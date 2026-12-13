@@ -1,0 +1,3957 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 47,
+    "name": "Sincan",
+    "slug": "sincan",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 1,
+    "plannedCount": 14,
+    "completedCount": 21,
+    "electricCount": 35,
+    "waterCount": 1,
+    "totalCount": 36,
+    "neighborhoodCount": 63,
+    "neighborhoods": [
+      {
+        "name": "29 Ekim",
+        "slug": "29-ekim"
+      },
+      {
+        "name": "Adalet",
+        "slug": "adalet"
+      },
+      {
+        "name": "Ahi Evran",
+        "slug": "ahi-evran"
+      },
+      {
+        "name": "Akçaören",
+        "slug": "akcaoren"
+      },
+      {
+        "name": "Akşemsettin",
+        "slug": "aksemsettin"
+      },
+      {
+        "name": "Alagöz",
+        "slug": "alagoz"
+      },
+      {
+        "name": "Alcı",
+        "slug": "alci"
+      },
+      {
+        "name": "Anayurt",
+        "slug": "anayurt"
+      },
+      {
+        "name": "Andiçen",
+        "slug": "andicen"
+      },
+      {
+        "name": "Anıttepe",
+        "slug": "anittepe"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Bacı",
+        "slug": "baci"
+      },
+      {
+        "name": "Beyobası",
+        "slug": "beyobasi"
+      },
+      {
+        "name": "Çiçektepe",
+        "slug": "cicektepe"
+      },
+      {
+        "name": "Çoğlu",
+        "slug": "coglu"
+      },
+      {
+        "name": "Çokören",
+        "slug": "cokoren"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Erkeksu",
+        "slug": "erkeksu"
+      },
+      {
+        "name": "Ertuğrulgazi",
+        "slug": "ertugrulgazi"
+      },
+      {
+        "name": "Esenler",
+        "slug": "esenler"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Fevzi Çakmak",
+        "slug": "fevzi-cakmak"
+      },
+      {
+        "name": "Gazi",
+        "slug": "gazi"
+      },
+      {
+        "name": "Gazi Osmanpaşa",
+        "slug": "gazi-osmanpasa"
+      },
+      {
+        "name": "Girmeç",
+        "slug": "girmec"
+      },
+      {
+        "name": "Gökçek",
+        "slug": "gokcek"
+      },
+      {
+        "name": "Hisarlıkaya",
+        "slug": "hisarlikaya"
+      },
+      {
+        "name": "Hürriyet",
+        "slug": "hurriyet"
+      },
+      {
+        "name": "İlyakut",
+        "slug": "ilyakut"
+      },
+      {
+        "name": "İncirlik",
+        "slug": "incirlik"
+      },
+      {
+        "name": "İrfaniye",
+        "slug": "irfaniye"
+      },
+      {
+        "name": "İstasyon",
+        "slug": "istasyon"
+      },
+      {
+        "name": "İstiklal",
+        "slug": "istiklal"
+      },
+      {
+        "name": "Kayalar",
+        "slug": "kayalar"
+      },
+      {
+        "name": "Kesiktaş",
+        "slug": "kesiktas"
+      },
+      {
+        "name": "Malazgirt",
+        "slug": "malazgirt"
+      },
+      {
+        "name": "Malıköy",
+        "slug": "malikoy"
+      },
+      {
+        "name": "Maraşal Çakmak",
+        "slug": "marasal-cakmak"
+      },
+      {
+        "name": "Menderes",
+        "slug": "menderes"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Mevlana",
+        "slug": "mevlana"
+      },
+      {
+        "name": "Mülk",
+        "slug": "mulk"
+      },
+      {
+        "name": "Mustafa Kemal",
+        "slug": "mustafa-kemal"
+      },
+      {
+        "name": "Osmaniye",
+        "slug": "osmaniye"
+      },
+      {
+        "name": "Osmanlı",
+        "slug": "osmanli"
+      },
+      {
+        "name": "Pınarbaşı",
+        "slug": "pinarbasi"
+      },
+      {
+        "name": "Plevne",
+        "slug": "plevne"
+      },
+      {
+        "name": "Polatlar",
+        "slug": "polatlar"
+      },
+      {
+        "name": "Saraycık",
+        "slug": "saraycik"
+      },
+      {
+        "name": "Şehit Osman Avci",
+        "slug": "sehit-osman-avci"
+      },
+      {
+        "name": "Selçuklu",
+        "slug": "selcuklu"
+      },
+      {
+        "name": "Tandoğan",
+        "slug": "tandogan"
+      },
+      {
+        "name": "Tatlar",
+        "slug": "tatlar"
+      },
+      {
+        "name": "Törekent",
+        "slug": "torekent"
+      },
+      {
+        "name": "Türkobası",
+        "slug": "turkobasi"
+      },
+      {
+        "name": "Ücret",
+        "slug": "ucret"
+      },
+      {
+        "name": "Ulubatlı Hasan",
+        "slug": "ulubatli-hasan"
+      },
+      {
+        "name": "Yeniçimşit",
+        "slug": "yenicimsit"
+      },
+      {
+        "name": "Yenihisar",
+        "slug": "yenihisar"
+      },
+      {
+        "name": "Yenikayı",
+        "slug": "yenikayi"
+      },
+      {
+        "name": "Yenikent",
+        "slug": "yenikent"
+      },
+      {
+        "name": "Yenipeçenek",
+        "slug": "yenipecenek"
+      },
+      {
+        "name": "Yunus Emre",
+        "slug": "yunus-emre"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.3038011,
+            39.7321172
+          ],
+          [
+            32.2981632,
+            39.7407512
+          ],
+          [
+            32.2974229,
+            39.7463403
+          ],
+          [
+            32.2888827,
+            39.7518093
+          ],
+          [
+            32.2936624,
+            39.756981
+          ],
+          [
+            32.2867691,
+            39.756915
+          ],
+          [
+            32.2888505,
+            39.7597522
+          ],
+          [
+            32.2844303,
+            39.7609316
+          ],
+          [
+            32.2855353,
+            39.7641233
+          ],
+          [
+            32.2813833,
+            39.7653604
+          ],
+          [
+            32.2822308,
+            39.7674468
+          ],
+          [
+            32.2756219,
+            39.7672407
+          ],
+          [
+            32.272253,
+            39.7728894
+          ],
+          [
+            32.2662663,
+            39.7766083
+          ],
+          [
+            32.2506988,
+            39.7788181
+          ],
+          [
+            32.2368693,
+            39.7872937
+          ],
+          [
+            32.2344553,
+            39.7963536
+          ],
+          [
+            32.2359894,
+            39.8003517
+          ],
+          [
+            32.243135,
+            39.8029149
+          ],
+          [
+            32.2519326,
+            39.8116679
+          ],
+          [
+            32.2671889,
+            39.8440654
+          ],
+          [
+            32.2802353,
+            39.8493207
+          ],
+          [
+            32.2895694,
+            39.8444937
+          ],
+          [
+            32.2929168,
+            39.8470308
+          ],
+          [
+            32.3125505,
+            39.8443454
+          ],
+          [
+            32.3233437,
+            39.8363052
+          ],
+          [
+            32.323221,
+            39.8305414
+          ],
+          [
+            32.3325062,
+            39.8103822
+          ],
+          [
+            32.3390507,
+            39.8073987
+          ],
+          [
+            32.3349779,
+            39.802029
+          ],
+          [
+            32.3424843,
+            39.7989892
+          ],
+          [
+            32.3602445,
+            39.8096075
+          ],
+          [
+            32.3599505,
+            39.8191342
+          ],
+          [
+            32.3653793,
+            39.8236498
+          ],
+          [
+            32.3656583,
+            39.8280827
+          ],
+          [
+            32.3595643,
+            39.833158
+          ],
+          [
+            32.3644781,
+            39.835712
+          ],
+          [
+            32.3479557,
+            39.8533731
+          ],
+          [
+            32.3550582,
+            39.8614608
+          ],
+          [
+            32.363255,
+            39.8638819
+          ],
+          [
+            32.3646068,
+            39.8611313
+          ],
+          [
+            32.3695958,
+            39.8638737
+          ],
+          [
+            32.3697352,
+            39.8664595
+          ],
+          [
+            32.3733938,
+            39.8665171
+          ],
+          [
+            32.3770362,
+            39.881544
+          ],
+          [
+            32.3750406,
+            39.8895831
+          ],
+          [
+            32.3804748,
+            39.8913817
+          ],
+          [
+            32.3828942,
+            39.8887681
+          ],
+          [
+            32.3818535,
+            39.8926206
+          ],
+          [
+            32.390871,
+            39.8942299
+          ],
+          [
+            32.3956132,
+            39.8989957
+          ],
+          [
+            32.4011064,
+            39.8994361
+          ],
+          [
+            32.4095768,
+            39.8875744
+          ],
+          [
+            32.415027,
+            39.8892702
+          ],
+          [
+            32.4195385,
+            39.8862161
+          ],
+          [
+            32.4319303,
+            39.883948
+          ],
+          [
+            32.4332178,
+            39.8751714
+          ],
+          [
+            32.4376823,
+            39.872384
+          ],
+          [
+            32.4497938,
+            39.875476
+          ],
+          [
+            32.4549222,
+            39.8854134
+          ],
+          [
+            32.4483776,
+            39.8925589
+          ],
+          [
+            32.4522829,
+            39.9027572
+          ],
+          [
+            32.4565422,
+            39.9048724
+          ],
+          [
+            32.4620783,
+            39.9025267
+          ],
+          [
+            32.4664825,
+            39.9071685
+          ],
+          [
+            32.4721312,
+            39.9191832
+          ],
+          [
+            32.4752426,
+            39.9453201
+          ],
+          [
+            32.4847772,
+            39.9498932
+          ],
+          [
+            32.4626255,
+            39.9617195
+          ],
+          [
+            32.4514139,
+            39.9569662
+          ],
+          [
+            32.4421227,
+            39.9655144
+          ],
+          [
+            32.4519074,
+            39.972261
+          ],
+          [
+            32.430439,
+            39.9838861
+          ],
+          [
+            32.4171567,
+            39.9788466
+          ],
+          [
+            32.400881,
+            39.9777285
+          ],
+          [
+            32.3881889,
+            39.9825427
+          ],
+          [
+            32.3953521,
+            39.983357
+          ],
+          [
+            32.4098074,
+            39.9919994
+          ],
+          [
+            32.4074364,
+            40.0025528
+          ],
+          [
+            32.419458,
+            40.0162105
+          ],
+          [
+            32.411862,
+            40.0353283
+          ],
+          [
+            32.4264813,
+            40.047336
+          ],
+          [
+            32.4102366,
+            40.0476243
+          ],
+          [
+            32.4079353,
+            40.0454314
+          ],
+          [
+            32.4040353,
+            40.0514145
+          ],
+          [
+            32.4049186,
+            40.0546045
+          ],
+          [
+            32.3998873,
+            40.0598401
+          ],
+          [
+            32.4064466,
+            40.0627572
+          ],
+          [
+            32.4058807,
+            40.0669017
+          ],
+          [
+            32.4139005,
+            40.0704281
+          ],
+          [
+            32.4146301,
+            40.073002
+          ],
+          [
+            32.4127579,
+            40.0731046
+          ],
+          [
+            32.4177843,
+            40.0815398
+          ],
+          [
+            32.43038,
+            40.0836823
+          ],
+          [
+            32.4340171,
+            40.0826028
+          ],
+          [
+            32.4346125,
+            40.0796148
+          ],
+          [
+            32.4423571,
+            40.0837432
+          ],
+          [
+            32.4490106,
+            40.0817122
+          ],
+          [
+            32.4530768,
+            40.0857878
+          ],
+          [
+            32.4565101,
+            40.0840558
+          ],
+          [
+            32.458452,
+            40.0856277
+          ],
+          [
+            32.4579155,
+            40.0880533
+          ],
+          [
+            32.4599808,
+            40.0888495
+          ],
+          [
+            32.4581033,
+            40.0929534
+          ],
+          [
+            32.4636662,
+            40.0966303
+          ],
+          [
+            32.4589455,
+            40.1003029
+          ],
+          [
+            32.4639773,
+            40.1041353
+          ],
+          [
+            32.4748027,
+            40.1260957
+          ],
+          [
+            32.4870168,
+            40.1404339
+          ],
+          [
+            32.4865543,
+            40.1433534
+          ],
+          [
+            32.5019789,
+            40.1545725
+          ],
+          [
+            32.510857,
+            40.1573605
+          ],
+          [
+            32.5159317,
+            40.1560362
+          ],
+          [
+            32.5116455,
+            40.1450105
+          ],
+          [
+            32.5236726,
+            40.1282286
+          ],
+          [
+            32.5300455,
+            40.1246518
+          ],
+          [
+            32.5327814,
+            40.1196966
+          ],
+          [
+            32.5392616,
+            40.1180311
+          ],
+          [
+            32.5479627,
+            40.1064001
+          ],
+          [
+            32.5576615,
+            40.0984358
+          ],
+          [
+            32.5611591,
+            40.1027607
+          ],
+          [
+            32.5678754,
+            40.0994453
+          ],
+          [
+            32.541976,
+            40.0688147
+          ],
+          [
+            32.5508058,
+            40.0576106
+          ],
+          [
+            32.5720983,
+            40.046917
+          ],
+          [
+            32.5800715,
+            40.0572788
+          ],
+          [
+            32.5833781,
+            40.0556893
+          ],
+          [
+            32.5735966,
+            40.0452753
+          ],
+          [
+            32.5722742,
+            40.0423678
+          ],
+          [
+            32.5747204,
+            40.0283374
+          ],
+          [
+            32.5643272,
+            40.0144087
+          ],
+          [
+            32.573371,
+            40.0074214
+          ],
+          [
+            32.5807044,
+            40.0077092
+          ],
+          [
+            32.586409,
+            40.0025845
+          ],
+          [
+            32.5822914,
+            40.0042219
+          ],
+          [
+            32.5795181,
+            39.9978208
+          ],
+          [
+            32.594103,
+            39.9964627
+          ],
+          [
+            32.598942,
+            39.9989628
+          ],
+          [
+            32.6025097,
+            39.9961492
+          ],
+          [
+            32.6008289,
+            39.9908888
+          ],
+          [
+            32.5975136,
+            39.9889107
+          ],
+          [
+            32.6025081,
+            39.9864262
+          ],
+          [
+            32.6004105,
+            39.9703065
+          ],
+          [
+            32.6054693,
+            39.9601796
+          ],
+          [
+            32.6052092,
+            39.9485444
+          ],
+          [
+            32.5994835,
+            39.9492852
+          ],
+          [
+            32.5969238,
+            39.9460902
+          ],
+          [
+            32.6023303,
+            39.9397492
+          ],
+          [
+            32.5956157,
+            39.9329264
+          ],
+          [
+            32.5981732,
+            39.9247054
+          ],
+          [
+            32.5955231,
+            39.9256089
+          ],
+          [
+            32.5943143,
+            39.9231325
+          ],
+          [
+            32.5962711,
+            39.9164775
+          ],
+          [
+            32.5933455,
+            39.9115798
+          ],
+          [
+            32.5978484,
+            39.9021426
+          ],
+          [
+            32.5896969,
+            39.8893286
+          ],
+          [
+            32.5842367,
+            39.8749985
+          ],
+          [
+            32.5645494,
+            39.8691028
+          ],
+          [
+            32.5681489,
+            39.8589489
+          ],
+          [
+            32.5638842,
+            39.8532331
+          ],
+          [
+            32.5431883,
+            39.8453174
+          ],
+          [
+            32.53495,
+            39.8492105
+          ],
+          [
+            32.5311398,
+            39.8425826
+          ],
+          [
+            32.5225031,
+            39.8456716
+          ],
+          [
+            32.4904883,
+            39.8341055
+          ],
+          [
+            32.502408,
+            39.8286925
+          ],
+          [
+            32.4982989,
+            39.8224055
+          ],
+          [
+            32.4999189,
+            39.8117503
+          ],
+          [
+            32.5038242,
+            39.8077119
+          ],
+          [
+            32.4916577,
+            39.8032282
+          ],
+          [
+            32.4807787,
+            39.7767485
+          ],
+          [
+            32.4816584,
+            39.7688817
+          ],
+          [
+            32.4887288,
+            39.7572779
+          ],
+          [
+            32.495327,
+            39.7514876
+          ],
+          [
+            32.5164263,
+            39.7591702
+          ],
+          [
+            32.5202393,
+            39.7575501
+          ],
+          [
+            32.5220632,
+            39.7624491
+          ],
+          [
+            32.5272238,
+            39.7623749
+          ],
+          [
+            32.531923,
+            39.7611131
+          ],
+          [
+            32.5377273,
+            39.7540034
+          ],
+          [
+            32.5564599,
+            39.7496152
+          ],
+          [
+            32.5630689,
+            39.7552654
+          ],
+          [
+            32.5674999,
+            39.7518423
+          ],
+          [
+            32.5675535,
+            39.7483118
+          ],
+          [
+            32.5709653,
+            39.7487903
+          ],
+          [
+            32.5735343,
+            39.7394113
+          ],
+          [
+            32.571094,
+            39.7372903
+          ],
+          [
+            32.5760475,
+            39.7326163
+          ],
+          [
+            32.5732612,
+            39.731812
+          ],
+          [
+            32.5726175,
+            39.7281319
+          ],
+          [
+            32.5770807,
+            39.7231809
+          ],
+          [
+            32.5710297,
+            39.7141939
+          ],
+          [
+            32.5742805,
+            39.7133438
+          ],
+          [
+            32.5729608,
+            39.7069803
+          ],
+          [
+            32.5704932,
+            39.7070876
+          ],
+          [
+            32.5637984,
+            39.6986764
+          ],
+          [
+            32.5633359,
+            39.6941121
+          ],
+          [
+            32.5666575,
+            39.6931813
+          ],
+          [
+            32.5648674,
+            39.6901815
+          ],
+          [
+            32.5692955,
+            39.6883714
+          ],
+          [
+            32.5676473,
+            39.6787421
+          ],
+          [
+            32.5714421,
+            39.6766777
+          ],
+          [
+            32.5674314,
+            39.673665
+          ],
+          [
+            32.5688283,
+            39.667476
+          ],
+          [
+            32.5596141,
+            39.6629316
+          ],
+          [
+            32.5479948,
+            39.667953
+          ],
+          [
+            32.5449585,
+            39.6654672
+          ],
+          [
+            32.5457524,
+            39.6633281
+          ],
+          [
+            32.5410318,
+            39.6639145
+          ],
+          [
+            32.5379955,
+            39.6538542
+          ],
+          [
+            32.5224601,
+            39.6538129
+          ],
+          [
+            32.5069141,
+            39.6431067
+          ],
+          [
+            32.5046611,
+            39.6368276
+          ],
+          [
+            32.5000905,
+            39.6353074
+          ],
+          [
+            32.4774205,
+            39.6425697
+          ],
+          [
+            32.4700713,
+            39.649476
+          ],
+          [
+            32.468301,
+            39.6461468
+          ],
+          [
+            32.4464679,
+            39.6445607
+          ],
+          [
+            32.437799,
+            39.6342167
+          ],
+          [
+            32.4184441,
+            39.6266311
+          ],
+          [
+            32.4175,
+            39.6303001
+          ],
+          [
+            32.4125004,
+            39.6321179
+          ],
+          [
+            32.4097323,
+            39.6283169
+          ],
+          [
+            32.4066639,
+            39.6288457
+          ],
+          [
+            32.3983383,
+            39.6385957
+          ],
+          [
+            32.3944974,
+            39.6328616
+          ],
+          [
+            32.3930382,
+            39.6349107
+          ],
+          [
+            32.3873734,
+            39.6313908
+          ],
+          [
+            32.3833394,
+            39.6373894
+          ],
+          [
+            32.3797774,
+            39.63848
+          ],
+          [
+            32.3625898,
+            39.6326302
+          ],
+          [
+            32.3468721,
+            39.6306802
+          ],
+          [
+            32.3454451,
+            39.6274905
+          ],
+          [
+            32.3387718,
+            39.6269617
+          ],
+          [
+            32.3355532,
+            39.6214414
+          ],
+          [
+            32.3249423,
+            39.6185324
+          ],
+          [
+            32.318784,
+            39.6227885
+          ],
+          [
+            32.3158228,
+            39.6222761
+          ],
+          [
+            32.3121107,
+            39.6297051
+          ],
+          [
+            32.3129153,
+            39.6322666
+          ],
+          [
+            32.3104584,
+            39.6350264
+          ],
+          [
+            32.314471,
+            39.6384552
+          ],
+          [
+            32.3136341,
+            39.642454
+          ],
+          [
+            32.3108339,
+            39.6432884
+          ],
+          [
+            32.3151898,
+            39.6516403
+          ],
+          [
+            32.3125827,
+            39.6551675
+          ],
+          [
+            32.3151469,
+            39.6577776
+          ],
+          [
+            32.3086882,
+            39.6618248
+          ],
+          [
+            32.3081088,
+            39.6669619
+          ],
+          [
+            32.310555,
+            39.6702984
+          ],
+          [
+            32.324363,
+            39.6682585
+          ],
+          [
+            32.3395014,
+            39.6695138
+          ],
+          [
+            32.3366475,
+            39.672429
+          ],
+          [
+            32.337935,
+            39.6736594
+          ],
+          [
+            32.3404884,
+            39.6717353
+          ],
+          [
+            32.3473012,
+            39.6723877
+          ],
+          [
+            32.3514211,
+            39.6772185
+          ],
+          [
+            32.3560452,
+            39.6931041
+          ],
+          [
+            32.3207796,
+            39.7003934
+          ],
+          [
+            32.3170888,
+            39.7040253
+          ],
+          [
+            32.315501,
+            39.7015985
+          ],
+          [
+            32.3108339,
+            39.7035961
+          ],
+          [
+            32.3099005,
+            39.7066254
+          ],
+          [
+            32.3045683,
+            39.7060971
+          ],
+          [
+            32.2987747,
+            39.710257
+          ],
+          [
+            32.2962856,
+            39.7085981
+          ],
+          [
+            32.2946441,
+            39.7126753
+          ],
+          [
+            32.2905993,
+            39.7127578
+          ],
+          [
+            32.2877133,
+            39.7170329
+          ],
+          [
+            32.2928953,
+            39.7186751
+          ],
+          [
+            32.2951484,
+            39.7263248
+          ],
+          [
+            32.3023742,
+            39.7319481
+          ],
+          [
+            32.3038011,
+            39.7321172
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452229,
+      "identityKey": "1944e0f72d60eb2ceabe801af5f19160db553e9631a3bcbb48fcc80829f2ec60",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-22-05-452229",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-22-05-452229",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T22:05:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, MUSTAFA KEMAL",
+      "neighborhoodName": "Mustafa Kemal",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Mustafa Kemal"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mustafa Kemal",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Mustafa Kemal",
+          "lat": 40.0037498,
+          "lon": 32.5183528
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448729,
+      "identityKey": "1760fd397903073f99a54355ca5acea17a89f73df5b1fa5fa1b1b87b80b22017",
+      "sourcePath": "/ankara/sincan/elektrik/16-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-448729",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/16-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-448729",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T08:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, BEYOBASI",
+      "neighborhoodName": "Beyobası",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beyobası"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beyobası",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beyobası",
+          "lat": 39.6555425,
+          "lon": 32.3414888
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448622,
+      "identityKey": "a55af899a1d1e50cbcc991dae3e71163a54db086771e637f405fef651b2acabe",
+      "sourcePath": "/ankara/sincan/elektrik/16-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448622",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/16-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448622",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, ERTUĞRULGAZİ",
+      "neighborhoodName": "Ertuğrulgazi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ertuğrulgazi",
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ertuğrulgazi",
+          "sokaklar": [],
+          "caddeler": [
+            "1562 Caddesi",
+            "1570 Caddesi",
+            "1564 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1572",
+            "1563",
+            "1574",
+            "1573"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1562 Caddesi",
+        "1570 Caddesi",
+        "1564 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "1572",
+        "1563",
+        "1574",
+        "1573"
+      ],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        },
+        {
+          "name": "Ertuğrulgazi",
+          "lat": 39.9460459,
+          "lon": 32.593719
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448727,
+      "identityKey": "e17cd7cab6dfde4ba7a178737c961cd3c744cc1d01b28703b5c682e3daae1957",
+      "sourcePath": "/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-10-00-448727",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-10-00-448727",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T13:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Uluç Ali Paşa Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [
+        "Uluç Ali Paşa Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448639,
+      "identityKey": "7317961c43de5621d8876062f2b9bb6e79f3627b0a0040d5ce2e331dcf01e6ce",
+      "sourcePath": "/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-448639",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-448639",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık",
+        "Esenler",
+        "Çiçektepe",
+        "Yenipeçenek",
+        "Polatlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Esenler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Esenler Mezra Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çiçektepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yenipeçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Polatlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Esenler Mezra Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Yenipeçenek",
+          "lat": 39.8833185,
+          "lon": 32.5542202
+        },
+        {
+          "name": "Esenler",
+          "lat": 39.8603427,
+          "lon": 32.4967816
+        },
+        {
+          "name": "Polatlar",
+          "lat": 39.8954347,
+          "lon": 32.5023335
+        },
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        },
+        {
+          "name": "Çiçektepe",
+          "lat": 39.8700665,
+          "lon": 32.536942
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448617,
+      "identityKey": "ea29684c0bf34e04c6ec6d99344cf28cd3cce10f222e39221f2e20c1ab8482e7",
+      "sourcePath": "/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448617",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448617",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, ERTUĞRULGAZİ",
+      "neighborhoodName": "Ertuğrulgazi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ertuğrulgazi",
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ertuğrulgazi",
+          "sokaklar": [
+            "51.. Sokak",
+            "1566 Sokak"
+          ],
+          "caddeler": [
+            "1570 Caddesi"
+          ],
+          "bulvarlar": [
+            "Ahi Mesud Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1569"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "51.. Sokak",
+        "1566 Sokak"
+      ],
+      "avenues": [
+        "1570 Caddesi"
+      ],
+      "boulevards": [
+        "Ahi Mesud Bulvarı"
+      ],
+      "places": [
+        "1569"
+      ],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        },
+        {
+          "name": "Ertuğrulgazi",
+          "lat": 39.9460459,
+          "lon": 32.593719
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448728,
+      "identityKey": "022d1dc9f536e60bf740b1e682d09e9385d5073284bf64a5818102315672b982",
+      "sourcePath": "/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448728",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/15-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448728",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T13:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [
+            "2444 Caddesi",
+            "2442 Caddesi",
+            "2446 Caddesi"
+          ],
+          "bulvarlar": [
+            "Uluç Ali Paşa Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "2444 Caddesi",
+        "2442 Caddesi",
+        "2446 Caddesi"
+      ],
+      "boulevards": [
+        "Uluç Ali Paşa Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448726,
+      "identityKey": "0b3bffbd1cb1fdbc7bdc80eeeb272cdc80c802e9ddf49910a3e05c74d80e0439",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-10-00-448726",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-10-00-448726",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T13:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [
+            "Şirinevler Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Şirinevler Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448724,
+      "identityKey": "906ae37c5b312ccb27ed0f57852076813642516af74987e8bb297b8c8f5ed92d",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-08-00-448724",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-08-00-448724",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, MARAŞAL ÇAKMAK",
+      "neighborhoodName": "Maraşal Çakmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Maraşal Çakmak",
+        "Andiçen"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Maraşal Çakmak",
+          "sokaklar": [
+            "Görenler Sokak",
+            "Şehit Ali Çalışır Sokak"
+          ],
+          "caddeler": [
+            "Oğuz Yılmaz Caddesi",
+            "Göktuğ Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Andiçen",
+          "sokaklar": [
+            "Gök Sokak",
+            "Itır Sokak",
+            "İlker Sokak",
+            "Gülüm Sokak",
+            "Adalar Arası Sokak",
+            "İdil Sokak",
+            "Güzelevler Sokak",
+            "Gölge Sokak",
+            "Gülbahar Sokak",
+            "Göz Sokak"
+          ],
+          "caddeler": [
+            "Gülhansı Caddesi",
+            "71 Caddesi",
+            "Gönlübol Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Görenler Sokak",
+        "Şehit Ali Çalışır Sokak",
+        "Gök Sokak",
+        "Itır Sokak",
+        "İlker Sokak",
+        "Gülüm Sokak",
+        "Adalar Arası Sokak",
+        "İdil Sokak",
+        "Güzelevler Sokak",
+        "Gölge Sokak",
+        "Gülbahar Sokak",
+        "Göz Sokak"
+      ],
+      "avenues": [
+        "Oğuz Yılmaz Caddesi",
+        "Göktuğ Caddesi",
+        "Gülhansı Caddesi",
+        "71 Caddesi",
+        "Gönlübol Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Andiçen",
+          "lat": 39.9532124,
+          "lon": 32.5850375
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448723,
+      "identityKey": "f27c9047f658fa0dbea096efa38c01df5acc65c2400583f73e0e0b53ff7e8aee",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-07-30-448723",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-07-30-448723",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, MARAŞAL ÇAKMAK",
+      "neighborhoodName": "Maraşal Çakmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Maraşal Çakmak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Maraşal Çakmak",
+          "sokaklar": [],
+          "caddeler": [
+            "Göktuğ Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Göktuğ Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448709,
+      "identityKey": "30b4d254c8b6a0e6bdabea863cfff4305e3b9668daf59600561f9f3223a30900",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-448709",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-448709",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, HÜRRİYET",
+      "neighborhoodName": "Hürriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hürriyet",
+        "Malıköy",
+        "Bacı",
+        "Alcı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hürriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Malıköy",
+          "sokaklar": [
+            "Abbas Sokak",
+            "Baytek Sokak",
+            "Hale Sokak",
+            "Vatan.. Sokak",
+            "Aşık Veysel Sokak"
+          ],
+          "caddeler": [
+            "Altınyıldız Caddesi",
+            "Arif Hikmet Caddesi",
+            "Güldereli Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Hamamönü Mevkii- Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Bacı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bacı Yolu Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [
+            "32. Sokak"
+          ],
+          "caddeler": [
+            "39 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alcı",
+          "sokaklar": [
+            "Bağ Yolu Sokak"
+          ],
+          "caddeler": [
+            "2099 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Abbas Sokak",
+        "Baytek Sokak",
+        "Hale Sokak",
+        "Vatan.. Sokak",
+        "Aşık Veysel Sokak",
+        "32. Sokak",
+        "Bağ Yolu Sokak"
+      ],
+      "avenues": [
+        "Altınyıldız Caddesi",
+        "Arif Hikmet Caddesi",
+        "Güldereli Caddesi",
+        "39 Caddesi",
+        "2099 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Hamamönü Mevkii- Küme Evleri",
+        "Bacı Yolu Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alcı",
+          "lat": 39.7916545,
+          "lon": 32.4567925
+        },
+        {
+          "name": "Bacı",
+          "lat": 39.7875183,
+          "lon": 32.2896082
+        },
+        {
+          "name": "Malıköy",
+          "lat": 39.783321,
+          "lon": 32.3881409
+        },
+        {
+          "name": "Hürriyet",
+          "lat": 39.7028691,
+          "lon": 32.35922
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448721,
+      "identityKey": "23999da67f5397b9038b8387b459eda4f758a74be22d08b7d395dd4cb73dad3c",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448721",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448721",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk",
+        "Mustafa Kemal",
+        "Gazi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [
+            "Korkmaz Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Mustafa Kemal",
+          "sokaklar": [
+            "Kısmet Sokak",
+            "977 Sokak",
+            "322 Sokak",
+            "319 Sokak",
+            "978 Sokak",
+            "Şehit Mehmet Akkaya Sokak",
+            "Işık.. Sokak",
+            "979 Sokak",
+            "321. Sokak",
+            "320 Sokak"
+          ],
+          "caddeler": [
+            "Eşref Bitlis Caddesi"
+          ],
+          "bulvarlar": [
+            "Vural Baylan Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Orhan"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Gazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Korkmaz Sokak",
+        "Kısmet Sokak",
+        "977 Sokak",
+        "322 Sokak",
+        "319 Sokak",
+        "978 Sokak",
+        "Şehit Mehmet Akkaya Sokak",
+        "Işık.. Sokak",
+        "979 Sokak",
+        "321. Sokak",
+        "320 Sokak"
+      ],
+      "avenues": [
+        "Eşref Bitlis Caddesi"
+      ],
+      "boulevards": [
+        "Vural Baylan Bulvarı"
+      ],
+      "places": [
+        "Orhan"
+      ],
+      "coordinates": [
+        {
+          "name": "Mustafa Kemal",
+          "lat": 40.0037498,
+          "lon": 32.5183528
+        },
+        {
+          "name": "Atatürk",
+          "lat": 39.9641128,
+          "lon": 32.5816913
+        },
+        {
+          "name": "Gazi",
+          "lat": 39.7288134,
+          "lon": 32.3554379
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448722,
+      "identityKey": "b07052aa00ca38dae5024faca1af817e7d52bd997f77965fe61e116b7b3c5c17",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448722",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448722",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, ANDİÇEN",
+      "neighborhoodName": "Andiçen",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Andiçen",
+        "Hürriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Andiçen",
+          "sokaklar": [
+            "Göl Sokak",
+            "Göz Sokak",
+            "Haki Sokak",
+            "Gülkurusu Sokak",
+            "78 Sokak",
+            "Gök Sokak"
+          ],
+          "caddeler": [
+            "Gülhansı Caddesi",
+            "Gülsuyu Caddesi",
+            "Göktuğ Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [
+            "Şehit Ali Çalışır Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hürriyet",
+          "sokaklar": [
+            "Zafer Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Göl Sokak",
+        "Göz Sokak",
+        "Haki Sokak",
+        "Gülkurusu Sokak",
+        "78 Sokak",
+        "Gök Sokak",
+        "Şehit Ali Çalışır Sokak",
+        "Zafer Sokak"
+      ],
+      "avenues": [
+        "Gülhansı Caddesi",
+        "Gülsuyu Caddesi",
+        "Göktuğ Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Andiçen",
+          "lat": 39.9532124,
+          "lon": 32.5850375
+        },
+        {
+          "name": "Hürriyet",
+          "lat": 39.7028691,
+          "lon": 32.35922
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448725,
+      "identityKey": "dccda09f411ca400e441c6c66c9e88cbe56d14a2a822bd8148ef3e5e270c297b",
+      "sourcePath": "/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448725",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/14-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-448725",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 210,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [
+            "2432 Caddesi",
+            "Şirinevler Caddesi",
+            "2434 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "2432 Caddesi",
+        "Şirinevler Caddesi",
+        "2434 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441337,
+      "identityKey": "dcbee96854379bb129d331ac871c9bffd7b3fdc49ff58f83d70acd6a93ad9523",
+      "sourcePath": "/ankara/sincan/elektrik/13-aralik-2026-sincan-ankara-elektrik-kesintisi-11-00-441337",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/13-aralik-2026-sincan-ankara-elektrik-kesintisi-11-00-441337",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [
+            "2436 Caddesi",
+            "1652 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "2436 Caddesi",
+        "1652 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450680,
+      "identityKey": "630c6830398afa682be4391f399ffa38fab3213cf5e62453305e8f21433bff12",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-11-56-450680",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-11-56-450680",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:56:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:44+00:00",
+      "durationMinutes": 18,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, ATATÜRK, MALAZGİRT, TANDOĞAN",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk",
+        "Malazgirt",
+        "Tandoğan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tandoğan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tandoğan",
+          "lat": 39.9650862,
+          "lon": 32.5762283
+        },
+        {
+          "name": "Malazgirt",
+          "lat": 39.9566483,
+          "lon": 32.5705119
+        },
+        {
+          "name": "Atatürk",
+          "lat": 39.9641128,
+          "lon": 32.5816913
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450679,
+      "identityKey": "f338ab3e4321a66ff51b919c7bd827c543054e13e0a177d89840b7c0f611e5bf",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-11-31-450679",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-11-31-450679",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:31:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:44+00:00",
+      "durationMinutes": 43,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 39.9641128,
+          "lon": 32.5816913
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450678,
+      "identityKey": "e485b7034fdcd52048800488d2fe11a706d5f9cadf265a8acd432836cc10abf2",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-10-51-450678",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-10-51-450678",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:51:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:44+00:00",
+      "durationMinutes": 83,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, 29 EKİM, AHİ EVRAN, TANDOĞAN",
+      "neighborhoodName": "29 Ekim",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "29 Ekim",
+        "Ahi Evran",
+        "Tandoğan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "29 Ekim",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ahi Evran",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tandoğan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tandoğan",
+          "lat": 39.9650862,
+          "lon": 32.5762283
+        },
+        {
+          "name": "Ahi Evran",
+          "lat": 39.9729318,
+          "lon": 32.5778046
+        },
+        {
+          "name": "29 Ekim",
+          "lat": 40.0130019,
+          "lon": 32.5308344
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450677,
+      "identityKey": "8bf0e7fb5d170b1341a416afd091eb7e05bebc9ea8e53bb33424d32841112f24",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-10-16-450677",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-10-16-450677",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:16:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:44+00:00",
+      "durationMinutes": 118,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, 29 EKİM, MENDERES, ÇOĞLU",
+      "neighborhoodName": "29 Ekim",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "29 Ekim",
+        "Menderes",
+        "Çoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "29 Ekim",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Menderes",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çoğlu",
+          "lat": 40.0159388,
+          "lon": 32.5410205
+        },
+        {
+          "name": "Menderes",
+          "lat": 40.0052632,
+          "lon": 32.5304518
+        },
+        {
+          "name": "29 Ekim",
+          "lat": 40.0130019,
+          "lon": 32.5308344
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450676,
+      "identityKey": "dacff2461821ab046602d37a856a63379fef78c6bb4b300c96275b603b9aae86",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-10-04-450676",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-10-04-450676",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:04:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:44+00:00",
+      "durationMinutes": 130,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, MALAZGİRT, YENİÇİMŞİT",
+      "neighborhoodName": "Malazgirt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malazgirt",
+        "Yeniçimşit"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeniçimşit",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeniçimşit",
+          "lat": 39.9501441,
+          "lon": 32.5529346
+        },
+        {
+          "name": "Malazgirt",
+          "lat": 39.9566483,
+          "lon": 32.5705119
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 449308,
+      "identityKey": null,
+      "sourcePath": "/ankara/sincan/su/12-aralik-2026-sincan-ankara-su-kesintisi-07-55-449308",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/su/12-aralik-2026-sincan-ankara-su-kesintisi-07-55-449308",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "su",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T07:55:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 245,
+      "cause": "Cumhuriyet Mahallesi Sanayi Caddesi içerisinde Ø160 lık PE ana iletim hattındaki arıza nedeniyle içme suyu kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve desteğiniz için teşekkür ederiz. Arıza Kaynaklı",
+      "rawArea": "Sincan",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Sanayi Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Sanayi Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Su İdaresi (Ulusal)",
+        "attribution": "ASKİ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T08:09:28+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450675,
+      "identityKey": "6bee87de5bb32e62ef4f28edae97c19f53b3a01c803b7f3da1be245269edee27",
+      "sourcePath": "/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-05-21-450675",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/12-aralik-2026-sincan-ankara-elektrik-kesintisi-05-21-450675",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T05:21:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:44+00:00",
+      "durationMinutes": 413,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, MALIKÖY",
+      "neighborhoodName": "Malıköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malıköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Malıköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Malıköy",
+          "lat": 39.783321,
+          "lon": 32.3881409
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448730,
+      "identityKey": "93f4dd199a7bb27cee6c8b96e62c5abf4ce240815849f208bb51490ea072115e",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-22-36-448730",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-22-36-448730",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T22:36:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:34+00:00",
+      "durationMinutes": 97,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, MUSTAFA KEMAL",
+      "neighborhoodName": "Mustafa Kemal",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Mustafa Kemal"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mustafa Kemal",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Mustafa Kemal",
+          "lat": 40.0037498,
+          "lon": 32.5183528
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445671,
+      "identityKey": "d3b0f4f68dda663d1b612b4b7824907380d0d9a5c85816f01c94b0d93f7f2b7d",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-54-445671",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-54-445671",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:54:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 22,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445669,
+      "identityKey": "747065e99479c63706fffa50abd630130a6a8e001d75c31935af3302415bde10",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-38-445669",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-38-445669",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:38:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 38,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 39.9641128,
+          "lon": 32.5816913
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445670,
+      "identityKey": "3169903c69d1cbc5a8bfd37c4425736f990949e72223108c86ea5d62a34285af",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-36-445670",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-36-445670",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:36:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 40,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, FEVZİ ÇAKMAK",
+      "neighborhoodName": "Fevzi Çakmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fevzi Çakmak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fevzi Çakmak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Fevzi Çakmak",
+          "lat": 40.0129054,
+          "lon": 32.5172005
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445668,
+      "identityKey": "bb89a6275fa9b427c3b9fa2c2daab1b99b19cdcef675dd26b0518eb0d4fb0a54",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-25-445668",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-25-445668",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:25:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 51,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445667,
+      "identityKey": "27cf81253b9e54475754c78c6e513283fe5db371978f429daaafe371df62082a",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-13-445667",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-11-13-445667",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:13:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 63,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, MEVLANA",
+      "neighborhoodName": "Mevlana",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Mevlana"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mevlana",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Mevlana",
+          "lat": 39.9890617,
+          "lon": 32.5705437
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445666,
+      "identityKey": "ca911c7032e1148cd5d12a420567fd46c31d19e86b58f75b354ff2c8354deb4d",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-08-35-445666",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-08-35-445666",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T08:35:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 221,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, ERTUĞRULGAZİ, OSMANLI, PINARBAŞI, PLEVNE, SARAYCIK",
+      "neighborhoodName": "Ertuğrulgazi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ertuğrulgazi",
+        "Osmanlı",
+        "Pınarbaşı",
+        "Plevne",
+        "Saraycık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ertuğrulgazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Osmanlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Pınarbaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Plevne",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        },
+        {
+          "name": "Pınarbaşı",
+          "lat": 39.9494709,
+          "lon": 32.5704168
+        },
+        {
+          "name": "Osmanlı",
+          "lat": 39.9479488,
+          "lon": 32.5819215
+        },
+        {
+          "name": "Ertuğrulgazi",
+          "lat": 39.9460459,
+          "lon": 32.593719
+        },
+        {
+          "name": "Plevne",
+          "lat": 39.9649906,
+          "lon": 32.5972253
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431886,
+      "identityKey": "2bee0bdec5d3c7c002ae15ea16a76a119f4f75cdddfcd36c65983e4885112a38",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-07-30-431886",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-07-30-431886",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T13:00:00+00:00",
+      "endedAt": "2026-12-11T13:00:00+00:00",
+      "durationMinutes": 330,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, OSMANLI",
+      "neighborhoodName": "Osmanlı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Osmanlı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Osmanlı",
+          "sokaklar": [
+            "Olgun Sokak"
+          ],
+          "caddeler": [
+            "Söyleşi Caddesi",
+            "Petrol Caddesi",
+            "Vatan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Olgun Sokak"
+      ],
+      "avenues": [
+        "Söyleşi Caddesi",
+        "Petrol Caddesi",
+        "Vatan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Osmanlı",
+          "lat": 39.9479488,
+          "lon": 32.5819215
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431887,
+      "identityKey": "a4a8510b46d8ccc7cb22b01d4db438f909a474e11124cba15c81bdf4928c9c7f",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-07-00-431887",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-07-00-431887",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T13:00:00+00:00",
+      "endedAt": "2026-12-11T13:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, SARAYCIK",
+      "neighborhoodName": "Saraycık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saraycık",
+        "Pınarbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saraycık",
+          "sokaklar": [
+            "1604 Sokak"
+          ],
+          "caddeler": [
+            "Vatan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Pınarbaşı",
+          "sokaklar": [
+            "Palamut Sokak"
+          ],
+          "caddeler": [
+            "Yaşar Kemal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1604 Sokak",
+        "Palamut Sokak"
+      ],
+      "avenues": [
+        "Vatan Caddesi",
+        "Yaşar Kemal Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saraycık",
+          "lat": 39.9388091,
+          "lon": 32.5771045
+        },
+        {
+          "name": "Pınarbaşı",
+          "lat": 39.9494709,
+          "lon": 32.5704168
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431870,
+      "identityKey": "117685b8b171fe8b52c2f0d2d23402c39fd292ded3e75c9e49b6d0d2f4dc839b",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-07-00-431870",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-07-00-431870",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T15:00:00+00:00",
+      "endedAt": "2026-12-11T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, CUMHURİYET",
+      "neighborhoodName": "Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Cumhuriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [
+            "Olukpınar Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yayla"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Olukpınar Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Cumhuriyet",
+          "lat": 39.7251826,
+          "lon": 32.3525824
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431747,
+      "identityKey": "e071595dae2fa740c6db353eab0b933bb715fa9a00c9da2f1c2151b7c0206e39",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-431747",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-06-30-431747",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T13:30:00+00:00",
+      "endedAt": "2026-12-11T13:30:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, AHİ EVRAN OSB",
+      "neighborhoodName": "Ahi Evran",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahi Evran",
+        "Eskişehir",
+        "Paşa",
+        "Yeni"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Eskişehir",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Paşa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431885,
+      "identityKey": "e2ef4b64faa8a0a96d1342eb7775b8b6219fea9dd90d10f3861eeae37f617ec3",
+      "sourcePath": "/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-431885",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/11-aralik-2026-sincan-ankara-elektrik-kesintisi-06-00-431885",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T12:30:00+00:00",
+      "endedAt": "2026-12-11T12:30:00+00:00",
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "SİNCAN, ULUBATLI HASAN",
+      "neighborhoodName": "Ulubatlı Hasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ulubatlı Hasan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ulubatlı Hasan",
+          "sokaklar": [
+            "Ergüven Sokak",
+            "Köklü Sokak",
+            "Üzümlü.. Sokak",
+            "Yapraklı Sokak",
+            "Gazel Sokak",
+            "Sedir Sokak"
+          ],
+          "caddeler": [
+            "Anıt Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Ergüven Sokak",
+        "Köklü Sokak",
+        "Üzümlü.. Sokak",
+        "Yapraklı Sokak",
+        "Gazel Sokak",
+        "Sedir Sokak"
+      ],
+      "avenues": [
+        "Anıt Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ulubatlı Hasan",
+          "lat": 39.9913946,
+          "lon": 32.5970093
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443397,
+      "identityKey": "40b0dfbc2f40008d379342ea782842a1fc3dcf217473b3387fae408e7d0f1e62",
+      "sourcePath": "/ankara/sincan/elektrik/10-aralik-2026-sincan-ankara-elektrik-kesintisi-16-23-443397",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/10-aralik-2026-sincan-ankara-elektrik-kesintisi-16-23-443397",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T16:23:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 1193,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, PLEVNE",
+      "neighborhoodName": "Plevne",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Plevne"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Plevne",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Plevne",
+          "lat": 39.9649906,
+          "lon": 32.5972253
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441344,
+      "identityKey": "d9c84f6a85b88318ab6d7da5e29f491a6c2c1beb8d875affbfb7e67dc03caa12",
+      "sourcePath": "/ankara/sincan/elektrik/10-aralik-2026-sincan-ankara-elektrik-kesintisi-12-11-441344",
+      "sourceUrl": "https://kesintivar.com/ankara/sincan/elektrik/10-aralik-2026-sincan-ankara-elektrik-kesintisi-12-11-441344",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 47,
+      "districtName": "Sincan",
+      "districtSlug": "sincan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T12:11:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
+      "endedAt": "2026-12-10T14:00:00+00:00",
+      "durationMinutes": 109,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "SİNCAN, MENDERES",
+      "neighborhoodName": "Menderes",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Menderes"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Menderes",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Menderes",
+          "lat": 40.0052632,
+          "lon": 32.5304518
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

@@ -1,0 +1,3990 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 45,
+    "name": "Mamak",
+    "slug": "mamak",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 2,
+    "plannedCount": 19,
+    "completedCount": 20,
+    "electricCount": 41,
+    "waterCount": 0,
+    "totalCount": 41,
+    "neighborhoodCount": 73,
+    "neighborhoods": [
+      {
+        "name": "Abidinpaşa",
+        "slug": "abidinpasa"
+      },
+      {
+        "name": "Akdere",
+        "slug": "akdere"
+      },
+      {
+        "name": "Akşemsettin",
+        "slug": "aksemsettin"
+      },
+      {
+        "name": "Altıağaç",
+        "slug": "altiagac"
+      },
+      {
+        "name": "Altınevler",
+        "slug": "altinevler"
+      },
+      {
+        "name": "Araplar",
+        "slug": "araplar"
+      },
+      {
+        "name": "Aşık Veysel",
+        "slug": "asik-veysel"
+      },
+      {
+        "name": "Bağlarbaşı",
+        "slug": "baglarbasi"
+      },
+      {
+        "name": "Bahçeleriçi",
+        "slug": "bahcelerici"
+      },
+      {
+        "name": "Bahçelerüstü",
+        "slug": "bahcelerustu"
+      },
+      {
+        "name": "Balkiraz",
+        "slug": "balkiraz"
+      },
+      {
+        "name": "Başak",
+        "slug": "basak"
+      },
+      {
+        "name": "Bayındır",
+        "slug": "bayindir"
+      },
+      {
+        "name": "Boğaziçi",
+        "slug": "bogazici"
+      },
+      {
+        "name": "Bostancık",
+        "slug": "bostancik"
+      },
+      {
+        "name": "Büyükdere",
+        "slug": "buyukdere"
+      },
+      {
+        "name": "Çağlayan",
+        "slug": "caglayan"
+      },
+      {
+        "name": "Cengizhan",
+        "slug": "cengizhan"
+      },
+      {
+        "name": "Çiğiltepe",
+        "slug": "cigiltepe"
+      },
+      {
+        "name": "Değirmenüstü",
+        "slug": "degirmenustu"
+      },
+      {
+        "name": "Demirlibahçe",
+        "slug": "demirlibahce"
+      },
+      {
+        "name": "Demiröz",
+        "slug": "demiroz"
+      },
+      {
+        "name": "Derbent",
+        "slug": "derbent"
+      },
+      {
+        "name": "Devlet",
+        "slug": "devlet"
+      },
+      {
+        "name": "Diriliş",
+        "slug": "dirilis"
+      },
+      {
+        "name": "Dışkapı",
+        "slug": "diskapi"
+      },
+      {
+        "name": "Dostlar",
+        "slug": "dostlar"
+      },
+      {
+        "name": "Durali Alıç",
+        "slug": "durali-alic"
+      },
+      {
+        "name": "Dutluk",
+        "slug": "dutluk"
+      },
+      {
+        "name": "Ege",
+        "slug": "ege"
+      },
+      {
+        "name": "Ekin",
+        "slug": "ekin"
+      },
+      {
+        "name": "Fahri Korutürk",
+        "slug": "fahri-koruturk"
+      },
+      {
+        "name": "General Zeki Doğan",
+        "slug": "general-zeki-dogan"
+      },
+      {
+        "name": "Gökçeyurt",
+        "slug": "gokceyurt"
+      },
+      {
+        "name": "Gülveren",
+        "slug": "gulveren"
+      },
+      {
+        "name": "Halide Edip Adıvar",
+        "slug": "halide-edip-adivar"
+      },
+      {
+        "name": "Harman",
+        "slug": "harman"
+      },
+      {
+        "name": "Hürel",
+        "slug": "hurel"
+      },
+      {
+        "name": "Hüseyingazi",
+        "slug": "huseyingazi"
+      },
+      {
+        "name": "Karaağaç",
+        "slug": "karaagac"
+      },
+      {
+        "name": "Karşıyaka",
+        "slug": "karsiyaka"
+      },
+      {
+        "name": "Kartaltepe",
+        "slug": "kartaltepe"
+      },
+      {
+        "name": "Kayaş",
+        "slug": "kayas"
+      },
+      {
+        "name": "Kazım Orbay",
+        "slug": "kazim-orbay"
+      },
+      {
+        "name": "Kıbrısköy",
+        "slug": "kibriskoy"
+      },
+      {
+        "name": "Kızılca",
+        "slug": "kizilca"
+      },
+      {
+        "name": "Köstence",
+        "slug": "kostence"
+      },
+      {
+        "name": "Küçük Kayaş",
+        "slug": "kucuk-kayas"
+      },
+      {
+        "name": "Kusunlar",
+        "slug": "kusunlar"
+      },
+      {
+        "name": "Kutlu",
+        "slug": "kutlu"
+      },
+      {
+        "name": "Kutludüğün",
+        "slug": "kutludugun"
+      },
+      {
+        "name": "Lalahan",
+        "slug": "lalahan"
+      },
+      {
+        "name": "Mehtap",
+        "slug": "mehtap"
+      },
+      {
+        "name": "Misket",
+        "slug": "misket"
+      },
+      {
+        "name": "Mutlu",
+        "slug": "mutlu"
+      },
+      {
+        "name": "Ortaköy",
+        "slug": "ortakoy"
+      },
+      {
+        "name": "Peyami Safa",
+        "slug": "peyami-safa"
+      },
+      {
+        "name": "Şafaktepe",
+        "slug": "safaktepe"
+      },
+      {
+        "name": "Şahap Gürler",
+        "slug": "sahap-gurler"
+      },
+      {
+        "name": "Şahintepe",
+        "slug": "sahintepe"
+      },
+      {
+        "name": "Saimekadın",
+        "slug": "saimekadin"
+      },
+      {
+        "name": "Şehit Cengiz Topel",
+        "slug": "sehit-cengiz-topel"
+      },
+      {
+        "name": "Şirintepe",
+        "slug": "sirintepe"
+      },
+      {
+        "name": "Siteler",
+        "slug": "siteler"
+      },
+      {
+        "name": "Tepecik",
+        "slug": "tepecik"
+      },
+      {
+        "name": "Türközü",
+        "slug": "turkozu"
+      },
+      {
+        "name": "Tuzluçayır",
+        "slug": "tuzlucayir"
+      },
+      {
+        "name": "Üreğil",
+        "slug": "uregil"
+      },
+      {
+        "name": "Yeni Bayındır",
+        "slug": "yeni-bayindir"
+      },
+      {
+        "name": "Yeşilbayır",
+        "slug": "yesilbayir"
+      },
+      {
+        "name": "Yücetepe",
+        "slug": "yucetepe"
+      },
+      {
+        "name": "Yukarı İmrohor",
+        "slug": "yukari-imrohor"
+      },
+      {
+        "name": "Zirvekent",
+        "slug": "zirvekent"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.1651926,
+            39.9134889
+          ],
+          [
+            33.1597423,
+            39.9129951
+          ],
+          [
+            33.1601715,
+            39.9099996
+          ],
+          [
+            33.1524467,
+            39.89986
+          ],
+          [
+            33.1518459,
+            39.8940324
+          ],
+          [
+            33.1547641,
+            39.8890933
+          ],
+          [
+            33.145709,
+            39.8810253
+          ],
+          [
+            33.1465673,
+            39.8725942
+          ],
+          [
+            33.1398725,
+            39.8705191
+          ],
+          [
+            33.147211,
+            39.8599455
+          ],
+          [
+            33.1448936,
+            39.8525001
+          ],
+          [
+            33.1585281,
+            39.8373076
+          ],
+          [
+            33.1394004,
+            39.8372774
+          ],
+          [
+            33.1266116,
+            39.8326638
+          ],
+          [
+            33.1003474,
+            39.8327956
+          ],
+          [
+            33.0648938,
+            39.8193077
+          ],
+          [
+            33.0466818,
+            39.8195792
+          ],
+          [
+            33.0333137,
+            39.8159203
+          ],
+          [
+            33.0218124,
+            39.8180959
+          ],
+          [
+            33.0175208,
+            39.81625
+          ],
+          [
+            33.0178641,
+            39.809591
+          ],
+          [
+            33.0273144,
+            39.7996108
+          ],
+          [
+            33.0043522,
+            39.7915103
+          ],
+          [
+            33.0037736,
+            39.7891821
+          ],
+          [
+            33.0004643,
+            39.7904973
+          ],
+          [
+            32.9952331,
+            39.7883477
+          ],
+          [
+            32.9939174,
+            39.7909954
+          ],
+          [
+            32.984738,
+            39.7937259
+          ],
+          [
+            32.9946808,
+            39.8090556
+          ],
+          [
+            32.9890896,
+            39.8101716
+          ],
+          [
+            32.9871214,
+            39.8175114
+          ],
+          [
+            32.983873,
+            39.8199215
+          ],
+          [
+            32.9852038,
+            39.8232835
+          ],
+          [
+            32.967075,
+            39.8378812
+          ],
+          [
+            32.9703891,
+            39.8428956
+          ],
+          [
+            32.966634,
+            39.8472038
+          ],
+          [
+            32.9589763,
+            39.8424405
+          ],
+          [
+            32.9521769,
+            39.8447079
+          ],
+          [
+            32.9412281,
+            39.8734958
+          ],
+          [
+            32.9093994,
+            39.8736198
+          ],
+          [
+            32.899211,
+            39.8812631
+          ],
+          [
+            32.9058208,
+            39.8876021
+          ],
+          [
+            32.9043813,
+            39.8913951
+          ],
+          [
+            32.907134,
+            39.8926279
+          ],
+          [
+            32.9011782,
+            39.8951172
+          ],
+          [
+            32.9047716,
+            39.8997982
+          ],
+          [
+            32.8978877,
+            39.901608
+          ],
+          [
+            32.8852888,
+            39.9108419
+          ],
+          [
+            32.8781474,
+            39.9114437
+          ],
+          [
+            32.8806277,
+            39.9161088
+          ],
+          [
+            32.8761698,
+            39.9192953
+          ],
+          [
+            32.8854489,
+            39.9229394
+          ],
+          [
+            32.8825602,
+            39.925344
+          ],
+          [
+            32.8854706,
+            39.9312857
+          ],
+          [
+            32.8759537,
+            39.9345273
+          ],
+          [
+            32.880049,
+            39.9415856
+          ],
+          [
+            32.8906108,
+            39.9444466
+          ],
+          [
+            32.8907977,
+            39.9479872
+          ],
+          [
+            32.8980813,
+            39.955857
+          ],
+          [
+            32.9104663,
+            39.9517943
+          ],
+          [
+            32.9105142,
+            39.9560427
+          ],
+          [
+            32.9165734,
+            39.9541038
+          ],
+          [
+            32.9247142,
+            39.959564
+          ],
+          [
+            32.9444953,
+            39.9640915
+          ],
+          [
+            32.9624687,
+            39.9721959
+          ],
+          [
+            32.9613469,
+            39.9648047
+          ],
+          [
+            32.9727686,
+            39.9540798
+          ],
+          [
+            32.9696015,
+            39.9523947
+          ],
+          [
+            32.9706493,
+            39.9498012
+          ],
+          [
+            32.9753118,
+            39.9504907
+          ],
+          [
+            32.9804455,
+            39.9475122
+          ],
+          [
+            32.9855197,
+            39.9511028
+          ],
+          [
+            32.9838251,
+            39.95162
+          ],
+          [
+            32.9888506,
+            39.9611658
+          ],
+          [
+            32.9995726,
+            39.9677507
+          ],
+          [
+            33.0052761,
+            39.9678576
+          ],
+          [
+            33.0055433,
+            39.9708113
+          ],
+          [
+            33.0163068,
+            39.9754033
+          ],
+          [
+            33.0151587,
+            39.977337
+          ],
+          [
+            33.0189043,
+            39.9802711
+          ],
+          [
+            33.0269948,
+            39.9799155
+          ],
+          [
+            33.0570647,
+            39.9889231
+          ],
+          [
+            33.0732549,
+            39.9906862
+          ],
+          [
+            33.0776142,
+            39.9751477
+          ],
+          [
+            33.0850742,
+            39.9731213
+          ],
+          [
+            33.0786795,
+            39.9692423
+          ],
+          [
+            33.0830105,
+            39.9627325
+          ],
+          [
+            33.0916975,
+            39.9630485
+          ],
+          [
+            33.089621,
+            39.9714624
+          ],
+          [
+            33.0913469,
+            39.9791459
+          ],
+          [
+            33.0970001,
+            39.9866564
+          ],
+          [
+            33.0929041,
+            39.9876804
+          ],
+          [
+            33.1107282,
+            39.9998194
+          ],
+          [
+            33.1096732,
+            40.0056381
+          ],
+          [
+            33.1134281,
+            40.0095314
+          ],
+          [
+            33.1087532,
+            40.0191066
+          ],
+          [
+            33.113,
+            40.0209087
+          ],
+          [
+            33.1240809,
+            40.0068242
+          ],
+          [
+            33.1478363,
+            39.9838604
+          ],
+          [
+            33.1351089,
+            39.9727133
+          ],
+          [
+            33.1383704,
+            39.9623856
+          ],
+          [
+            33.1347655,
+            39.9601488
+          ],
+          [
+            33.1335639,
+            39.9552803
+          ],
+          [
+            33.1399154,
+            39.9400146
+          ],
+          [
+            33.1687484,
+            39.9296241
+          ],
+          [
+            33.1652784,
+            39.922672
+          ],
+          [
+            33.1674671,
+            39.9188212
+          ],
+          [
+            33.1654071,
+            39.914608
+          ],
+          [
+            33.1651926,
+            39.9134889
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452219,
+      "identityKey": "8f4e7594eceeb5065af3b41e0d5d72b9ca8c86c2795c7db88b4aa607ab184363",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-23-45-452219",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-23-45-452219",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:45:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, YEŞİLBAYIR, ŞAHAP GÜRLER",
+      "neighborhoodName": "Yeşilbayır",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilbayır",
+        "Şahap Gürler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilbayır",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şahap Gürler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şahap Gürler",
+          "lat": 39.9057871,
+          "lon": 32.9531607
+        },
+        {
+          "name": "Yeşilbayır",
+          "lat": 39.9088997,
+          "lon": 32.9587338
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452218,
+      "identityKey": "545b4ec48f050e2dc26048ba738f35d025b03ef1be389fef7ff284ba7cb85ffe",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-16-41-452218",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-16-41-452218",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T16:41:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, DURALİ ALIÇ",
+      "neighborhoodName": "Durali Alıç",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Durali Alıç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Durali Alıç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Durali Alıç",
+          "lat": 39.9029715,
+          "lon": 32.9308802
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448703,
+      "identityKey": "9feba513e4c82a3a6328dfba946e395cc53f08d7470844ed007f893a361b3566",
+      "sourcePath": "/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-14-00-448703",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-14-00-448703",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T14:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka",
+        "Mutlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Gül 1 Sokak",
+            "Başçavuş Sokak",
+            "Gökdere Sokak",
+            "Gür Sokak",
+            "Eser Sokak",
+            "Pamuk Sokak"
+          ],
+          "caddeler": [
+            "Menderes Caddesi",
+            "Karadeniz Caddesi",
+            "Odabaşı Caddesi",
+            "Barbaros Caddesi",
+            "Hacı Bayram Veli Caddesi",
+            "Mimar Sinan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Gölgelikaya- Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Gül 1 Sokak",
+        "Başçavuş Sokak",
+        "Gökdere Sokak",
+        "Gür Sokak",
+        "Eser Sokak",
+        "Pamuk Sokak"
+      ],
+      "avenues": [
+        "Menderes Caddesi",
+        "Karadeniz Caddesi",
+        "Odabaşı Caddesi",
+        "Barbaros Caddesi",
+        "Hacı Bayram Veli Caddesi",
+        "Mimar Sinan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Gölgelikaya- Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Mutlu",
+          "lat": 39.906973,
+          "lon": 32.9037281
+        },
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448706,
+      "identityKey": "6520a1e53549db57fea6308d9234216dc4f0d76f0869290f9bd6a17dc0aa2098",
+      "sourcePath": "/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-448706",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-448706",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, LALAHAN",
+      "neighborhoodName": "Lalahan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalahan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalahan",
+          "sokaklar": [
+            "Burcu Sokak",
+            "Altın Sokak",
+            "Kelebek Sokak",
+            "Çamlıca Sokak"
+          ],
+          "caddeler": [
+            "Yıldız Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Burcu Sokak",
+        "Altın Sokak",
+        "Kelebek Sokak",
+        "Çamlıca Sokak"
+      ],
+      "avenues": [
+        "Yıldız Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Lalahan",
+          "lat": 39.9721013,
+          "lon": 33.1143929
+        },
+        {
+          "name": "Lalahan",
+          "lat": 39.9729183,
+          "lon": 33.1188297
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448700,
+      "identityKey": "4f258f955ae455e7608d32cde9388eefeb52bba71f2020a0f64fdcc57e5e704e",
+      "sourcePath": "/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-06-15-448700",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-06-15-448700",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Engin 2 Sokak",
+            "Doğukent.. Sokak",
+            "Engin 1 Sokak",
+            "3. Sokak",
+            "Engin 3 Sokak",
+            "Canan Sokak",
+            "Engin Sokak",
+            "Orman Sokak",
+            "Emek Sokak",
+            "Ceyhan Sokak"
+          ],
+          "caddeler": [
+            "Bahçe Caddesi",
+            "Baraj Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Engin 2 Sokak",
+        "Doğukent.. Sokak",
+        "Engin 1 Sokak",
+        "3. Sokak",
+        "Engin 3 Sokak",
+        "Canan Sokak",
+        "Engin Sokak",
+        "Orman Sokak",
+        "Emek Sokak",
+        "Ceyhan Sokak"
+      ],
+      "avenues": [
+        "Bahçe Caddesi",
+        "Baraj Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448701,
+      "identityKey": "9ecfc67d1ef34ef8a5d51fa91b7123ddd909adcbbbdf07dc42b553aee1f2fcbe",
+      "sourcePath": "/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-06-15-448701",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/16-aralik-2026-mamak-ankara-elektrik-kesintisi-06-15-448701",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KIBRISKÖY",
+      "neighborhoodName": "Kıbrısköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kıbrısköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kıbrısköy",
+          "sokaklar": [
+            "Mustafa Ay Sokak",
+            "Osman Alpınar Sokak"
+          ],
+          "caddeler": [
+            "Kavak Deresi Caddesi",
+            "Kıbrıs Köyü Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Köy Yolu"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Mustafa Ay Sokak",
+        "Osman Alpınar Sokak"
+      ],
+      "avenues": [
+        "Kavak Deresi Caddesi",
+        "Kıbrıs Köyü Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Köy Yolu"
+      ],
+      "coordinates": [
+        {
+          "name": "Kıbrısköy",
+          "lat": 39.875556,
+          "lon": 32.9969417
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448702,
+      "identityKey": "66b1f5cf140fbf017832b30e7035b889569d24a397ee5cad4c0989d107be2519",
+      "sourcePath": "/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-14-00-448702",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-14-00-448702",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T14:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka",
+        "Mutlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Gül 1 Sokak",
+            "Başçavuş Sokak",
+            "Gökdere Sokak",
+            "Gür Sokak",
+            "Eser Sokak",
+            "Pamuk Sokak"
+          ],
+          "caddeler": [
+            "Menderes Caddesi",
+            "Karadeniz Caddesi",
+            "Odabaşı Caddesi",
+            "Barbaros Caddesi",
+            "Hacı Bayram Veli Caddesi",
+            "Mimar Sinan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Gölgelikaya- Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Gül 1 Sokak",
+        "Başçavuş Sokak",
+        "Gökdere Sokak",
+        "Gür Sokak",
+        "Eser Sokak",
+        "Pamuk Sokak"
+      ],
+      "avenues": [
+        "Menderes Caddesi",
+        "Karadeniz Caddesi",
+        "Odabaşı Caddesi",
+        "Barbaros Caddesi",
+        "Hacı Bayram Veli Caddesi",
+        "Mimar Sinan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Gölgelikaya- Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Mutlu",
+          "lat": 39.906973,
+          "lon": 32.9037281
+        },
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448705,
+      "identityKey": "eedccf813c713baa9b593c372d978502fdde587a1b0e5ea09e151ab7c99dd6a1",
+      "sourcePath": "/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-11-00-448705",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-11-00-448705",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Mevlana.1 Sokak",
+            "Meyve Sokak"
+          ],
+          "caddeler": [
+            "Mimar Sinan Caddesi",
+            "Satılmış Karakaya Caddesi",
+            "Mehmet Akif Ersoy Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karakaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Mevlana.1 Sokak",
+        "Meyve Sokak"
+      ],
+      "avenues": [
+        "Mimar Sinan Caddesi",
+        "Satılmış Karakaya Caddesi",
+        "Mehmet Akif Ersoy Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Karakaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450653,
+      "identityKey": "b60bc1d99a9e4dece8608f2f1ee0ed42f3a0a70d2071911263252c425f97cd37",
+      "sourcePath": "/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-09-00-450653",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-09-00-450653",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T09:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T10:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, LALAHAN",
+      "neighborhoodName": "Lalahan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalahan",
+        "Karşıyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Etlik",
+            "Toburoğlu",
+            "Karakaya"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalahan",
+          "sokaklar": [],
+          "caddeler": [
+            "Lozan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Mevlana.1 Sokak",
+            "Han 2 Sokak",
+            "Meyve Sokak",
+            "Gündüz Sokak",
+            "Meşe Sokak",
+            "Gazi Sokak",
+            "Sincap Sokak",
+            "Özcan 7 Sokak",
+            "Serin Sokak",
+            "Sedef Sokak",
+            "Güzin Sokak",
+            "Güven Sokak",
+            "Güzel Sokak",
+            "Ada Sokak",
+            "Armağan Sokak",
+            "Özcan 6 Sokak",
+            "Özcan 8 Sokak",
+            "Özcan 1 Sokak",
+            "Ahlatlı Sokak",
+            "Özcan 2 Sokak",
+            "İl Sokak",
+            "Özcan 4 Sokak",
+            "Özcan 3 Sokak",
+            "Kudal Sokak",
+            "Alıç Sokak",
+            "Erdoğan Sokak",
+            "Özcan 5 Sokak"
+          ],
+          "caddeler": [
+            "Baraj Caddesi",
+            "Özcan Caddesi",
+            "Odabaşı Caddesi",
+            "Mimar Sinan Caddesi",
+            "Selım Caddesi",
+            "Taburoğlu Caddesi",
+            "Satılmış Karakaya Caddesi",
+            "Mehmet Akif Ersoy Caddesi",
+            "3147 Caddesi",
+            "Lala Harmanı Caddesi"
+          ],
+          "bulvarlar": [
+            "19 Mayıs Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Toburoğlu",
+            "Karakaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Mevlana.1 Sokak",
+        "Han 2 Sokak",
+        "Meyve Sokak",
+        "Gündüz Sokak",
+        "Meşe Sokak",
+        "Gazi Sokak",
+        "Sincap Sokak",
+        "Özcan 7 Sokak",
+        "Serin Sokak",
+        "Sedef Sokak",
+        "Güzin Sokak",
+        "Güven Sokak",
+        "Güzel Sokak",
+        "Ada Sokak",
+        "Armağan Sokak",
+        "Özcan 6 Sokak",
+        "Özcan 8 Sokak",
+        "Özcan 1 Sokak",
+        "Ahlatlı Sokak",
+        "Özcan 2 Sokak",
+        "İl Sokak",
+        "Özcan 4 Sokak",
+        "Özcan 3 Sokak",
+        "Kudal Sokak",
+        "Alıç Sokak",
+        "Erdoğan Sokak",
+        "Özcan 5 Sokak"
+      ],
+      "avenues": [
+        "Lozan Caddesi",
+        "Baraj Caddesi",
+        "Özcan Caddesi",
+        "Odabaşı Caddesi",
+        "Mimar Sinan Caddesi",
+        "Selım Caddesi",
+        "Taburoğlu Caddesi",
+        "Satılmış Karakaya Caddesi",
+        "Mehmet Akif Ersoy Caddesi",
+        "3147 Caddesi",
+        "Lala Harmanı Caddesi"
+      ],
+      "boulevards": [
+        "19 Mayıs Bulvarı"
+      ],
+      "places": [
+        "Etlik",
+        "Toburoğlu",
+        "Karakaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Lalahan",
+          "lat": 39.9721013,
+          "lon": 33.1143929
+        },
+        {
+          "name": "Lalahan",
+          "lat": 39.9729183,
+          "lon": 33.1188297
+        },
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448679,
+      "identityKey": "a03715c267253dd2e57d3a7c2a9230bf128fd863d715a97e92536396e70f5118",
+      "sourcePath": "/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-07-30-448679",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-07-30-448679",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T08:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Han 2 Sokak",
+            "Özcan 7 Sokak",
+            "Ada Sokak",
+            "Özcan 6 Sokak",
+            "Özcan 8 Sokak",
+            "Özcan 1 Sokak",
+            "Özcan 2 Sokak",
+            "İl Sokak",
+            "Özcan 4 Sokak",
+            "Özcan 3 Sokak",
+            "Kudal Sokak",
+            "Özcan 5 Sokak"
+          ],
+          "caddeler": [
+            "Özcan Caddesi",
+            "Odabaşı Caddesi",
+            "Selım Caddesi",
+            "Taburoğlu Caddesi",
+            "3147 Caddesi",
+            "Lala Harmanı Caddesi"
+          ],
+          "bulvarlar": [
+            "19 Mayıs Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Toburoğlu"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Han 2 Sokak",
+        "Özcan 7 Sokak",
+        "Ada Sokak",
+        "Özcan 6 Sokak",
+        "Özcan 8 Sokak",
+        "Özcan 1 Sokak",
+        "Özcan 2 Sokak",
+        "İl Sokak",
+        "Özcan 4 Sokak",
+        "Özcan 3 Sokak",
+        "Kudal Sokak",
+        "Özcan 5 Sokak"
+      ],
+      "avenues": [
+        "Özcan Caddesi",
+        "Odabaşı Caddesi",
+        "Selım Caddesi",
+        "Taburoğlu Caddesi",
+        "3147 Caddesi",
+        "Lala Harmanı Caddesi"
+      ],
+      "boulevards": [
+        "19 Mayıs Bulvarı"
+      ],
+      "places": [
+        "Toburoğlu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448582,
+      "identityKey": "fdacd22616fad47cc0cd0ee0cf8e590edb5b20dbff4c5059fd608cffd54f890a",
+      "sourcePath": "/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-07-00-448582",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-07-00-448582",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, LALAHAN, YAKUPABDAL",
+      "neighborhoodName": "Lalahan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalahan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalahan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Natoyolu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Yakupabdal"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Natoyolu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Yakupabdal"
+      ],
+      "coordinates": [
+        {
+          "name": "Lalahan",
+          "lat": 39.9721013,
+          "lon": 33.1143929
+        },
+        {
+          "name": "Lalahan",
+          "lat": 39.9729183,
+          "lon": 33.1188297
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448704,
+      "identityKey": "69b455a48d700ba71d0d7feece6e8d58ac8e1ac3c0ae9fc95277efdfd6b5ca61",
+      "sourcePath": "/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-448704",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/15-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-448704",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T07:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "Sincap Sokak"
+          ],
+          "caddeler": [
+            "Selım Caddesi",
+            "Satılmış Karakaya Caddesi",
+            "Odabaşı Caddesi",
+            "Lala Harmanı Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Sincap Sokak"
+      ],
+      "avenues": [
+        "Selım Caddesi",
+        "Satılmış Karakaya Caddesi",
+        "Odabaşı Caddesi",
+        "Lala Harmanı Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448594,
+      "identityKey": "b46a486325859eb36dacb11efe8d2ee3f0541101075a28b24767ef686b39affc",
+      "sourcePath": "/ankara/mamak/elektrik/14-aralik-2026-mamak-ankara-elektrik-kesintisi-10-15-448594",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/14-aralik-2026-mamak-ankara-elektrik-kesintisi-10-15-448594",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:15:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, LALAHAN",
+      "neighborhoodName": "Lalahan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalahan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalahan",
+          "sokaklar": [],
+          "caddeler": [
+            "Gençlik Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "198"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Gençlik Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "198"
+      ],
+      "coordinates": [
+        {
+          "name": "Lalahan",
+          "lat": 39.9721013,
+          "lon": 33.1143929
+        },
+        {
+          "name": "Lalahan",
+          "lat": 39.9729183,
+          "lon": 33.1188297
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448699,
+      "identityKey": "3601ca2270d6209debc8c090737e850d51d496e2494d539964d45f7e99dd132d",
+      "sourcePath": "/ankara/mamak/elektrik/14-aralik-2026-mamak-ankara-elektrik-kesintisi-06-15-448699",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/14-aralik-2026-mamak-ankara-elektrik-kesintisi-06-15-448699",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, LALAHAN",
+      "neighborhoodName": "Lalahan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalahan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalahan",
+          "sokaklar": [
+            "Zambak Sokak"
+          ],
+          "caddeler": [
+            "Gençlik Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Zambak Sokak"
+      ],
+      "avenues": [
+        "Gençlik Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Lalahan",
+          "lat": 39.9721013,
+          "lon": 33.1143929
+        },
+        {
+          "name": "Lalahan",
+          "lat": 39.9729183,
+          "lon": 33.1188297
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441322,
+      "identityKey": "0ff1e6bcc0b8bfeaf766770a76591424f5c16df667aa924b16c72dc0fd2402f8",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-12-30-441322",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-12-30-441322",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, ALTIAĞAÇ",
+      "neighborhoodName": "Altıağaç",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altıağaç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altıağaç",
+          "sokaklar": [
+            "209 Sokak",
+            "215 Sokak"
+          ],
+          "caddeler": [
+            "206 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "209 Sokak",
+        "215 Sokak"
+      ],
+      "avenues": [
+        "206 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altıağaç",
+          "lat": 39.940276,
+          "lon": 32.9185945
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441325,
+      "identityKey": "0147ad9c5547599915655f2ef0882d8652e424a654ef997b9698fe364ed3d156",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-10-30-441325",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-10-30-441325",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-13T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, HARMAN",
+      "neighborhoodName": "Harman",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Harman"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Harman",
+          "sokaklar": [
+            "169 Sokak"
+          ],
+          "caddeler": [
+            "17 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "169 Sokak"
+      ],
+      "avenues": [
+        "17 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Harman",
+          "lat": 39.9360678,
+          "lon": 32.9088086
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441324,
+      "identityKey": "3abe2b5c115d6536e084bd3297cb96cc750219dbc9160b836aadf364a17afa23",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-08-00-441324",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-08-00-441324",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, DİRİLİŞ",
+      "neighborhoodName": "Diriliş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Diriliş",
+        "Harman",
+        "Bahçelerüstü"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Diriliş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [
+            "1 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "110"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Harman",
+          "sokaklar": [],
+          "caddeler": [
+            "158 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bahçelerüstü",
+          "sokaklar": [
+            "33 Sokak"
+          ],
+          "caddeler": [
+            "57 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1 Sokak",
+        "33 Sokak"
+      ],
+      "avenues": [
+        "158 Caddesi",
+        "57 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "110"
+      ],
+      "coordinates": [
+        {
+          "name": "Harman",
+          "lat": 39.9360678,
+          "lon": 32.9088086
+        },
+        {
+          "name": "Bahçelerüstü",
+          "lat": 39.9405637,
+          "lon": 32.895715
+        },
+        {
+          "name": "Diriliş",
+          "lat": 39.9514066,
+          "lon": 32.9017354
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441321,
+      "identityKey": "29a0e50214e0eb1d4b6e8a40461bc9371eb9a023281b658f7a4c3303e764e813",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-07-00-441321",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-07-00-441321",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, KARŞIYAKA",
+      "neighborhoodName": "Karşıyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karşıyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [],
+          "caddeler": [
+            "Barbaros Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Barbaros Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441254,
+      "identityKey": "45e07732407c082e498909bc3c9f7362ecba0708cf8a5f0ed4995ff1002866ca",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-06-30-441254",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-06-30-441254",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, LALAHAN",
+      "neighborhoodName": "Lalahan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalahan",
+        "Ortaköy",
+        "Kazım Orbay",
+        "Karşıyaka",
+        "Türközü",
+        "Kutlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalahan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "19 Mayıs Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ortaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Samsun Devlet Yolu Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Nakış",
+            "Hasanoğlan Havuzbaşı",
+            "Bahçelievler Mah",
+            "Miraç",
+            "Bahçelievler"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kazım Orbay",
+          "sokaklar": [
+            "447 Sokak",
+            "450 Sokak",
+            "445 Sokak"
+          ],
+          "caddeler": [
+            "446 Caddesi",
+            "449 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karşıyaka",
+          "sokaklar": [
+            "56 Sokak",
+            "Dere Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Türközü",
+          "sokaklar": [
+            "409 Sokak",
+            "419 Sokak",
+            "426 Sokak",
+            "421 Sokak",
+            "420 Sokak",
+            "415- Sokak",
+            "429 Sokak",
+            "418 Sokak"
+          ],
+          "caddeler": [
+            "428 Caddesi",
+            "437 Caddesi",
+            "435 Caddesi",
+            "442 Caddesi",
+            "430 Caddesi",
+            "432 Caddesi",
+            "431 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kutlu",
+          "sokaklar": [
+            "471 Sokak",
+            "451 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "447 Sokak",
+        "450 Sokak",
+        "445 Sokak",
+        "56 Sokak",
+        "Dere Sokak",
+        "409 Sokak",
+        "419 Sokak",
+        "426 Sokak",
+        "421 Sokak",
+        "420 Sokak",
+        "415- Sokak",
+        "429 Sokak",
+        "418 Sokak",
+        "471 Sokak",
+        "451 Sokak"
+      ],
+      "avenues": [
+        "446 Caddesi",
+        "449 Caddesi",
+        "428 Caddesi",
+        "437 Caddesi",
+        "435 Caddesi",
+        "442 Caddesi",
+        "430 Caddesi",
+        "432 Caddesi",
+        "431 Caddesi"
+      ],
+      "boulevards": [
+        "19 Mayıs Bulvarı"
+      ],
+      "places": [
+        "Samsun Devlet Yolu Küme Evleri",
+        "Nakış",
+        "Hasanoğlan Havuzbaşı",
+        "Bahçelievler Mah",
+        "Miraç",
+        "Bahçelievler"
+      ],
+      "coordinates": [
+        {
+          "name": "Lalahan",
+          "lat": 39.9721013,
+          "lon": 33.1143929
+        },
+        {
+          "name": "Ortaköy",
+          "lat": 39.9309696,
+          "lon": 33.0216603
+        },
+        {
+          "name": "Kutlu",
+          "lat": 39.9137023,
+          "lon": 32.9004458
+        },
+        {
+          "name": "Kazım Orbay",
+          "lat": 39.9162714,
+          "lon": 32.8926333
+        },
+        {
+          "name": "Türközü",
+          "lat": 39.9119824,
+          "lon": 32.8873719
+        },
+        {
+          "name": "Lalahan",
+          "lat": 39.9729183,
+          "lon": 33.1188297
+        },
+        {
+          "name": "Karşıyaka",
+          "lat": 39.9689716,
+          "lon": 33.1157612
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450664,
+      "identityKey": "6a98a8b2d7ae4e7b51d558cccc339c944d86c2a654a0b4576691e22e8cc3938b",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-06-30-450664",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-06-30-450664",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, TOPÇU",
+      "neighborhoodName": "Kızılca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kızılca",
+        "Kayaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ahmetadil",
+            "İsmet Paşa"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kızılca",
+          "sokaklar": [
+            "2053 Sokak",
+            "Cami.. Sokak",
+            "Çoraklık Sokak",
+            "Harman Yeri Sokak",
+            "Burcular Sokak",
+            "Mehmet Akif Sokak",
+            "Bağ Deresi Sokak",
+            "Fatih Sokak",
+            "Üçgüller Sokak"
+          ],
+          "caddeler": [
+            "Günay Caddesi",
+            "Şehit Yüksel Arslan Caddesi"
+          ],
+          "bulvarlar": [
+            "19 Mayıs Bulvarı"
+          ],
+          "yerler": [
+            "Kızılcaköy Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kayaş",
+          "sokaklar": [
+            "1539 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Topçu",
+            "İsmet Paşa"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2053 Sokak",
+        "Cami.. Sokak",
+        "Çoraklık Sokak",
+        "Harman Yeri Sokak",
+        "Burcular Sokak",
+        "Mehmet Akif Sokak",
+        "Bağ Deresi Sokak",
+        "Fatih Sokak",
+        "Üçgüller Sokak",
+        "1539 Sokak"
+      ],
+      "avenues": [
+        "Günay Caddesi",
+        "Şehit Yüksel Arslan Caddesi"
+      ],
+      "boulevards": [
+        "19 Mayıs Bulvarı"
+      ],
+      "places": [
+        "Ahmetadil",
+        "İsmet Paşa",
+        "Kızılcaköy Küme Evleri",
+        "Topçu"
+      ],
+      "coordinates": [
+        {
+          "name": "Kızılca",
+          "lat": 39.9397114,
+          "lon": 32.9984215
+        },
+        {
+          "name": "Kayaş",
+          "lat": 39.9147936,
+          "lon": 32.9667683
+        },
+        {
+          "name": "Kayaş",
+          "lat": 39.9136246,
+          "lon": 32.9705738
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441323,
+      "identityKey": "e69607e81e2bca5cc118fa3e200b4c270b88c8340c92a829f71d5e413b737523",
+      "sourcePath": "/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-441323",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/13-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-441323",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, BAHÇELERÜSTÜ",
+      "neighborhoodName": "Bahçelerüstü",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bahçelerüstü",
+        "Harman"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bahçelerüstü",
+          "sokaklar": [
+            "33 Sokak"
+          ],
+          "caddeler": [
+            "57 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Harman",
+          "sokaklar": [],
+          "caddeler": [
+            "59 Caddesi",
+            "158 Caddesi",
+            "17 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "33 Sokak"
+      ],
+      "avenues": [
+        "57 Caddesi",
+        "59 Caddesi",
+        "158 Caddesi",
+        "17 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Harman",
+          "lat": 39.9360678,
+          "lon": 32.9088086
+        },
+        {
+          "name": "Bahçelerüstü",
+          "lat": 39.9405637,
+          "lon": 32.895715
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450670,
+      "identityKey": "97ad44611f7e1e96889a4686854ab05f7af0b77a83e1a1bcb47befc5261a97e1",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-57-450670",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-57-450670",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:57:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 123,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, DERBENT",
+      "neighborhoodName": "Derbent",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Derbent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Derbent",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Derbent",
+          "lat": 39.9230539,
+          "lon": 32.9332978
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450669,
+      "identityKey": "6f5b9fe8d4d1ce7c8355f788b11433c3f79c126b93fac3d0df7300118a4b9069",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-48-450669",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-48-450669",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:48:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 132,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, DEMİRLİBAHÇE",
+      "neighborhoodName": "Demirlibahçe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Demirlibahçe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Demirlibahçe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Demirlibahçe",
+          "lat": 39.9365913,
+          "lon": 32.8825623
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450668,
+      "identityKey": "cf7f9e0d90e7a5874891550d6d6a4b090c5ab4944f2178154ebd94acc0710fa2",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-44-450668",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-44-450668",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:44:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 136,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, KIBRISKÖY",
+      "neighborhoodName": "Kıbrısköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kıbrısköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kıbrısköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kıbrısköy",
+          "lat": 39.875556,
+          "lon": 32.9969417
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450665,
+      "identityKey": "2a403748e90c1194bf95c8497a6566070b2b0fb3b92d6dd788f29af4a4d5d584",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-450665",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-450665",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, DURALİ ALIÇ",
+      "neighborhoodName": "Durali Alıç",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Durali Alıç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Durali Alıç",
+          "sokaklar": [
+            "969 Sokak"
+          ],
+          "caddeler": [
+            "Sultan Fatih Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "969 Sokak"
+      ],
+      "avenues": [
+        "Sultan Fatih Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Durali Alıç",
+          "lat": 39.9029715,
+          "lon": 32.9308802
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436524,
+      "identityKey": "5a3ffde3df31ff85016e5a189955f771cf9b8129d31f35140c5ad10b269550f8",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-436524",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-436524",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, DURALİ ALIÇ",
+      "neighborhoodName": "Durali Alıç",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Durali Alıç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Durali Alıç",
+          "sokaklar": [
+            "969 Sokak"
+          ],
+          "caddeler": [
+            "Sultan Fatih Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "969 Sokak"
+      ],
+      "avenues": [
+        "Sultan Fatih Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Durali Alıç",
+          "lat": 39.9029715,
+          "lon": 32.9308802
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450667,
+      "identityKey": "8abc68f0948ed22f9b4eed2731d062c2955ab0bbf15227d23dc82b3ba8208493",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-20-450667",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-20-450667",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:20:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 160,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, AKŞEMSETTİN",
+      "neighborhoodName": "Akşemsettin",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akşemsettin"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akşemsettin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akşemsettin",
+          "lat": 39.9070655,
+          "lon": 32.9350097
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450666,
+      "identityKey": "5b7c4b74878392196838cd97fa45d33f4f0fef0c706a0dc15c34d0fdb65a0d92",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-15-450666",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-15-450666",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:15:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 195,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, AKŞEMSETTİN",
+      "neighborhoodName": "Akşemsettin",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akşemsettin",
+        "Durali Alıç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akşemsettin",
+          "sokaklar": [
+            "1122 Sokak"
+          ],
+          "caddeler": [
+            "Doğukent Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Durali Alıç",
+          "sokaklar": [
+            "969 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1122 Sokak",
+        "969 Sokak"
+      ],
+      "avenues": [
+        "Doğukent Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Durali Alıç",
+          "lat": 39.9029715,
+          "lon": 32.9308802
+        },
+        {
+          "name": "Akşemsettin",
+          "lat": 39.9070655,
+          "lon": 32.9350097
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436525,
+      "identityKey": "bfade9f83da7a9e9a00c330f85670d7fa12917d971d47b5a66f347a52ec37e48",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-15-436525",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-11-15-436525",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:15:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 195,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, AKŞEMSETTİN",
+      "neighborhoodName": "Akşemsettin",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akşemsettin",
+        "Durali Alıç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akşemsettin",
+          "sokaklar": [
+            "1122 Sokak"
+          ],
+          "caddeler": [
+            "Doğukent Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Durali Alıç",
+          "sokaklar": [
+            "969 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1122 Sokak",
+        "969 Sokak"
+      ],
+      "avenues": [
+        "Doğukent Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Durali Alıç",
+          "lat": 39.9029715,
+          "lon": 32.9308802
+        },
+        {
+          "name": "Akşemsettin",
+          "lat": 39.9070655,
+          "lon": 32.9350097
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436418,
+      "identityKey": "bfc01262733be694016eb4d3d46b272ec1d2227684604ade6bec94f608ffc738",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-436418",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-436418",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, YEŞİLBAYIR",
+      "neighborhoodName": "Yeşilbayır",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilbayır"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilbayır",
+          "sokaklar": [
+            "1779 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Köy İçi",
+            "Kozayağı",
+            "Ahmetadil"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1779 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Köy İçi",
+        "Kozayağı",
+        "Ahmetadil"
+      ],
+      "coordinates": [
+        {
+          "name": "Yeşilbayır",
+          "lat": 39.9088997,
+          "lon": 32.9587338
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450595,
+      "identityKey": "60e0ffe8b225808004d673e8b4448229405c49dcaacfc1b9e1ba997dba076445",
+      "sourcePath": "/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-450595",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/12-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-450595",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, YEŞİLBAYIR",
+      "neighborhoodName": "Yeşilbayır",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilbayır"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilbayır",
+          "sokaklar": [
+            "1779 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Köy İçi",
+            "Kozayağı",
+            "Ahmetadil"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1779 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Köy İçi",
+        "Kozayağı",
+        "Ahmetadil"
+      ],
+      "coordinates": [
+        {
+          "name": "Yeşilbayır",
+          "lat": 39.9088997,
+          "lon": 32.9587338
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445662,
+      "identityKey": "369a6e24deb8b7ddcfc8105eb0c18272cf3c0187e536b97598f92fed0099f2e2",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-12-06-445662",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-12-06-445662",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T12:06:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 114,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, YEŞİLBAYIR",
+      "neighborhoodName": "Yeşilbayır",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilbayır"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilbayır",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeşilbayır",
+          "lat": 39.9088997,
+          "lon": 32.9587338
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431857,
+      "identityKey": "a56135cbccf1a7252c152d5908657b61a9dfac01aca69855c5dae57fc45db6c7",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-431857",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-431857",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, ŞAHİNTEPE",
+      "neighborhoodName": "Şahintepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şahintepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şahintepe",
+          "sokaklar": [
+            "669 Sokak",
+            "668 Sokak"
+          ],
+          "caddeler": [
+            "Natoyolu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "669 Sokak",
+        "668 Sokak"
+      ],
+      "avenues": [
+        "Natoyolu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şahintepe",
+          "lat": 39.9189342,
+          "lon": 32.9165611
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445653,
+      "identityKey": "5e94ca402c20671ac437814ea0cf95412be9646054a85c12f8266475fbf08967",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-445653",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-30-445653",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, ŞAHİNTEPE",
+      "neighborhoodName": "Şahintepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şahintepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şahintepe",
+          "sokaklar": [
+            "669 Sokak",
+            "668 Sokak"
+          ],
+          "caddeler": [
+            "Natoyolu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "669 Sokak",
+        "668 Sokak"
+      ],
+      "avenues": [
+        "Natoyolu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şahintepe",
+          "lat": 39.9189342,
+          "lon": 32.9165611
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445661,
+      "identityKey": "aeb7166b4a7ce9edcb4e8b00a4d36c7a2954eb7bbe9cd6a0b31cbc20cb3343aa",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-23-445661",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-23-445661",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:23:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 157,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, YEŞİLBAYIR",
+      "neighborhoodName": "Yeşilbayır",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilbayır"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilbayır",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeşilbayır",
+          "lat": 39.9088997,
+          "lon": 32.9587338
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445660,
+      "identityKey": "dfd36f6b05bf4f680e2b426a683511db9df979f882253ba362ea6c5e9696195a",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-21-445660",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-11-21-445660",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:21:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 159,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, BAŞAK, ORTAKÖY",
+      "neighborhoodName": "Başak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Başak",
+        "Ortaköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Başak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ortaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ortaköy",
+          "lat": 39.9309696,
+          "lon": 33.0216603
+        },
+        {
+          "name": "Başak",
+          "lat": 39.9662363,
+          "lon": 32.9549787
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445659,
+      "identityKey": "a470786497297bce9129bd923802be9c6c2a3cce16936838e1582d2a78c065ab",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-10-59-445659",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-10-59-445659",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:59:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 181,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, ORTAKÖY",
+      "neighborhoodName": "Ortaköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ortaköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ortaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ortaköy",
+          "lat": 39.9309696,
+          "lon": 33.0216603
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431856,
+      "identityKey": "c4a640351bd4d4c48ff0e2e252eebd965478407b56f4a00b1e2154e52b7e0596",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-10-30-431856",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-10-30-431856",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T12:00:00+00:00",
+      "endedAt": "2026-12-11T12:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, GÜLVEREN",
+      "neighborhoodName": "Gülveren",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gülveren",
+        "Diriliş",
+        "Altınevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gülveren",
+          "sokaklar": [
+            "42 Sokak",
+            "76 Sokak",
+            "Koçyiğitler Sokak"
+          ],
+          "caddeler": [
+            "73 Caddesi",
+            "Abdülhakhamit Caddesi",
+            "Plevne Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Diriliş",
+          "sokaklar": [
+            "Kafdağı Sokak",
+            "89 Sokak"
+          ],
+          "caddeler": [
+            "Kalebent Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Müge"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Altınevler",
+          "sokaklar": [
+            "Bodur Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "42 Sokak",
+        "76 Sokak",
+        "Koçyiğitler Sokak",
+        "Kafdağı Sokak",
+        "89 Sokak",
+        "Bodur Sokak"
+      ],
+      "avenues": [
+        "73 Caddesi",
+        "Abdülhakhamit Caddesi",
+        "Plevne Caddesi",
+        "Kalebent Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Müge"
+      ],
+      "coordinates": [
+        {
+          "name": "Altınevler",
+          "lat": 39.9508759,
+          "lon": 32.8943761
+        },
+        {
+          "name": "Gülveren",
+          "lat": 39.9438122,
+          "lon": 32.894704
+        },
+        {
+          "name": "Diriliş",
+          "lat": 39.9514066,
+          "lon": 32.9017354
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448707,
+      "identityKey": "ef2074271b5d39f409cbe6df2274c7a64f625363884114e3096e987f30420c14",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-09-54-448707",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-09-54-448707",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:54:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:33+00:00",
+      "durationMinutes": 859,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "MAMAK, KIBRISKÖY, KUSUNLAR",
+      "neighborhoodName": "Kıbrısköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kıbrısköy",
+        "Kusunlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kıbrısköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kusunlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kusunlar",
+          "lat": 39.887909,
+          "lon": 32.970974
+        },
+        {
+          "name": "Kıbrısköy",
+          "lat": 39.875556,
+          "lon": 32.9969417
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431855,
+      "identityKey": "bc70459b8ed9c5e510a49b11a122a6161fc90feb5c8604f6993a0f2bd4db49b7",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-08-00-431855",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-08-00-431855",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T09:30:00+00:00",
+      "endedAt": "2026-12-11T09:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, DİRİLİŞ",
+      "neighborhoodName": "Diriliş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Diriliş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Diriliş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Turgut Özal 2 Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [
+        "Turgut Özal 2 Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Diriliş",
+          "lat": 39.9514066,
+          "lon": 32.9017354
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431854,
+      "identityKey": "97b71eb05252c7dcf89684d80f2b497add50d065ab5464ca87aa3df96c1dcc29",
+      "sourcePath": "/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-431854",
+      "sourceUrl": "https://kesintivar.com/ankara/mamak/elektrik/11-aralik-2026-mamak-ankara-elektrik-kesintisi-06-00-431854",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 45,
+      "districtName": "Mamak",
+      "districtSlug": "mamak",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T07:30:00+00:00",
+      "endedAt": "2026-12-11T07:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MAMAK, DİRİLİŞ",
+      "neighborhoodName": "Diriliş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Diriliş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Diriliş",
+          "sokaklar": [
+            "Fulbahri- Sokak",
+            "Yasemin Sokak",
+            "Destegül Sokak"
+          ],
+          "caddeler": [
+            "Elmalı Caddesi",
+            "Dağgülü Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "110"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Fulbahri- Sokak",
+        "Yasemin Sokak",
+        "Destegül Sokak"
+      ],
+      "avenues": [
+        "Elmalı Caddesi",
+        "Dağgülü Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "110"
+      ],
+      "coordinates": [
+        {
+          "name": "Diriliş",
+          "lat": 39.9514066,
+          "lon": 32.9017354
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

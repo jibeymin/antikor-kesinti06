@@ -1,0 +1,6480 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "districts": [
+    {
+      "id": 966,
+      "name": "Akyurt",
+      "slug": "akyurt",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 1,
+      "plannedCount": 11,
+      "completedCount": 20,
+      "electricCount": 32,
+      "waterCount": 0,
+      "totalCount": 32,
+      "neighborhoodCount": 26,
+      "neighborhoods": [
+        {
+          "name": "Ahmetadil",
+          "slug": "ahmetadil"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Balıkhisar",
+          "slug": "balikhisar"
+        },
+        {
+          "name": "Beyazıt",
+          "slug": "beyazit"
+        },
+        {
+          "name": "Büğdüz",
+          "slug": "bugduz"
+        },
+        {
+          "name": "Çam",
+          "slug": "cam"
+        },
+        {
+          "name": "Çardakbağı",
+          "slug": "cardakbagi"
+        },
+        {
+          "name": "Çınar",
+          "slug": "cinar"
+        },
+        {
+          "name": "Cücük",
+          "slug": "cucuk"
+        },
+        {
+          "name": "Elecik",
+          "slug": "elecik"
+        },
+        {
+          "name": "Güzelhisar",
+          "slug": "guzelhisar"
+        },
+        {
+          "name": "Haydar",
+          "slug": "haydar"
+        },
+        {
+          "name": "Kalaba",
+          "slug": "kalaba"
+        },
+        {
+          "name": "Karacakaya",
+          "slug": "karacakaya"
+        },
+        {
+          "name": "Karacalar",
+          "slug": "karacalar"
+        },
+        {
+          "name": "Karayatak",
+          "slug": "karayatak"
+        },
+        {
+          "name": "Kızık",
+          "slug": "kizik"
+        },
+        {
+          "name": "Kozayağı",
+          "slug": "kozayagi"
+        },
+        {
+          "name": "Samut",
+          "slug": "samut"
+        },
+        {
+          "name": "Saracalar",
+          "slug": "saracalar"
+        },
+        {
+          "name": "Şeyhler",
+          "slug": "seyhler"
+        },
+        {
+          "name": "Teberik",
+          "slug": "teberik"
+        },
+        {
+          "name": "Timurhan",
+          "slug": "timurhan"
+        },
+        {
+          "name": "Uzunlar",
+          "slug": "uzunlar"
+        },
+        {
+          "name": "Yeşiltepe",
+          "slug": "yesiltepe"
+        },
+        {
+          "name": "Yıldırım",
+          "slug": "yildirim"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Altındağ",
+      "slug": "altindag",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 2,
+      "plannedCount": 20,
+      "completedCount": 20,
+      "electricCount": 42,
+      "waterCount": 0,
+      "totalCount": 42,
+      "neighborhoodCount": 36,
+      "neighborhoods": [
+        {
+          "name": "Akdere",
+          "slug": "akdere"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Atıfbey",
+          "slug": "atifbey"
+        },
+        {
+          "name": "Aydıncık",
+          "slug": "aydincik"
+        },
+        {
+          "name": "Aydınlıkevler",
+          "slug": "aydinlikevler"
+        },
+        {
+          "name": "Baraj",
+          "slug": "baraj"
+        },
+        {
+          "name": "Başpınar",
+          "slug": "baspinar"
+        },
+        {
+          "name": "Battalgazi",
+          "slug": "battalgazi"
+        },
+        {
+          "name": "Beşikkaya",
+          "slug": "besikkaya"
+        },
+        {
+          "name": "Çinçin",
+          "slug": "cincin"
+        },
+        {
+          "name": "Doğantepe",
+          "slug": "dogantepe"
+        },
+        {
+          "name": "Feridun Çelik",
+          "slug": "feridun-celik"
+        },
+        {
+          "name": "Gicik",
+          "slug": "gicik"
+        },
+        {
+          "name": "Gültepe",
+          "slug": "gultepe"
+        },
+        {
+          "name": "Güneşevler",
+          "slug": "gunesevler"
+        },
+        {
+          "name": "Hacettepe",
+          "slug": "hacettepe"
+        },
+        {
+          "name": "Hacı Bayram",
+          "slug": "haci-bayram"
+        },
+        {
+          "name": "Hacıbayram",
+          "slug": "hacibayram"
+        },
+        {
+          "name": "Hamamönü",
+          "slug": "hamamonu"
+        },
+        {
+          "name": "Kale",
+          "slug": "kale"
+        },
+        {
+          "name": "Karacaören",
+          "slug": "karacaoren"
+        },
+        {
+          "name": "Karapürçek",
+          "slug": "karapurcek"
+        },
+        {
+          "name": "Kavaklı",
+          "slug": "kavakli"
+        },
+        {
+          "name": "Konutkent",
+          "slug": "konutkent"
+        },
+        {
+          "name": "Önder",
+          "slug": "onder"
+        },
+        {
+          "name": "Örnek",
+          "slug": "ornek"
+        },
+        {
+          "name": "Peçenek",
+          "slug": "pecenek"
+        },
+        {
+          "name": "Samanpazarı",
+          "slug": "samanpazari"
+        },
+        {
+          "name": "Şentepe",
+          "slug": "sentepe"
+        },
+        {
+          "name": "Solfasol",
+          "slug": "solfasol"
+        },
+        {
+          "name": "Tatlar",
+          "slug": "tatlar"
+        },
+        {
+          "name": "Ulubatlı Hasan",
+          "slug": "ulubatli-hasan"
+        },
+        {
+          "name": "Ulubey",
+          "slug": "ulubey"
+        },
+        {
+          "name": "Ulucanlar",
+          "slug": "ulucanlar"
+        },
+        {
+          "name": "Yıldıztepe",
+          "slug": "yildiztepe"
+        },
+        {
+          "name": "Zübeyde Hanım",
+          "slug": "zubeyde-hanim"
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Ayaş",
+      "slug": "ayas",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 2,
+      "completedCount": 20,
+      "electricCount": 22,
+      "waterCount": 0,
+      "totalCount": 22,
+      "neighborhoodCount": 36,
+      "neighborhoods": [
+        {
+          "name": "Akkaya",
+          "slug": "akkaya"
+        },
+        {
+          "name": "Aşağıçavundur",
+          "slug": "asagicavundur"
+        },
+        {
+          "name": "Ayaş Merkez",
+          "slug": "ayas-merkez"
+        },
+        {
+          "name": "Başayaş",
+          "slug": "basayas"
+        },
+        {
+          "name": "Başbereket",
+          "slug": "basbereket"
+        },
+        {
+          "name": "Bayat",
+          "slug": "bayat"
+        },
+        {
+          "name": "Bayram",
+          "slug": "bayram"
+        },
+        {
+          "name": "Camiatik",
+          "slug": "camiatik"
+        },
+        {
+          "name": "Çanıllı Çiğdemci",
+          "slug": "canilli-cigdemci"
+        },
+        {
+          "name": "Çanıllı Uluyol",
+          "slug": "canilli-uluyol"
+        },
+        {
+          "name": "Dervişimam",
+          "slug": "dervisimam"
+        },
+        {
+          "name": "Emine Tevfika Ayaşlı",
+          "slug": "emine-tevfika-ayasli"
+        },
+        {
+          "name": "Evci",
+          "slug": "evci"
+        },
+        {
+          "name": "Ferahfaki",
+          "slug": "ferahfaki"
+        },
+        {
+          "name": "Feruz",
+          "slug": "feruz"
+        },
+        {
+          "name": "Gençali",
+          "slug": "gencali"
+        },
+        {
+          "name": "Gökçebağ",
+          "slug": "gokcebag"
+        },
+        {
+          "name": "Gökler",
+          "slug": "gokler"
+        },
+        {
+          "name": "Hacımemi",
+          "slug": "hacimemi"
+        },
+        {
+          "name": "Hacırecep",
+          "slug": "hacirecep"
+        },
+        {
+          "name": "Hacıveli",
+          "slug": "haciveli"
+        },
+        {
+          "name": "İlhanköy",
+          "slug": "ilhankoy"
+        },
+        {
+          "name": "Ilıca",
+          "slug": "ilica"
+        },
+        {
+          "name": "Oltan",
+          "slug": "oltan"
+        },
+        {
+          "name": "Ömeroğlu",
+          "slug": "omeroglu"
+        },
+        {
+          "name": "Ortabereket",
+          "slug": "ortabereket"
+        },
+        {
+          "name": "Pınaryaka",
+          "slug": "pinaryaka"
+        },
+        {
+          "name": "Şeyhmuhittin",
+          "slug": "seyhmuhittin"
+        },
+        {
+          "name": "Sinanlı Cuma",
+          "slug": "sinanli-cuma"
+        },
+        {
+          "name": "Sinanlı Hocasinan",
+          "slug": "sinanli-hocasinan"
+        },
+        {
+          "name": "Sinanlı Mahkeme",
+          "slug": "sinanli-mahkeme"
+        },
+        {
+          "name": "Tekke",
+          "slug": "tekke"
+        },
+        {
+          "name": "Uğurçayırı",
+          "slug": "ugurcayiri"
+        },
+        {
+          "name": "Ulupınar",
+          "slug": "ulupinar"
+        },
+        {
+          "name": "Yağmurdede",
+          "slug": "yagmurdede"
+        },
+        {
+          "name": "Yukarıçavundur",
+          "slug": "yukaricavundur"
+        }
+      ]
+    },
+    {
+      "id": 967,
+      "name": "Bala",
+      "slug": "bala",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 4,
+      "completedCount": 20,
+      "electricCount": 24,
+      "waterCount": 0,
+      "totalCount": 24,
+      "neighborhoodCount": 56,
+      "neighborhoods": [
+        {
+          "name": "Abazlı",
+          "slug": "abazli"
+        },
+        {
+          "name": "Afşar Dadaloğlu",
+          "slug": "afsar-dadaloglu"
+        },
+        {
+          "name": "Afşar Dedebey",
+          "slug": "afsar-dedebey"
+        },
+        {
+          "name": "Ahmetçayırı",
+          "slug": "ahmetcayiri"
+        },
+        {
+          "name": "Akkoyunlu",
+          "slug": "akkoyunlu"
+        },
+        {
+          "name": "Aşağıhacıbekir",
+          "slug": "asagihacibekir"
+        },
+        {
+          "name": "Aşıkoğlu",
+          "slug": "asikoglu"
+        },
+        {
+          "name": "Aydoğan",
+          "slug": "aydogan"
+        },
+        {
+          "name": "Bahçekaradalak",
+          "slug": "bahcekaradalak"
+        },
+        {
+          "name": "Bektaşlı",
+          "slug": "bektasli"
+        },
+        {
+          "name": "Belçarşak",
+          "slug": "belcarsak"
+        },
+        {
+          "name": "Beynam",
+          "slug": "beynam"
+        },
+        {
+          "name": "Büyükbayat",
+          "slug": "buyukbayat"
+        },
+        {
+          "name": "Büyükboyalık",
+          "slug": "buyukboyalik"
+        },
+        {
+          "name": "Büyükcamili",
+          "slug": "buyukcamili"
+        },
+        {
+          "name": "Çatalçeşme",
+          "slug": "catalcesme"
+        },
+        {
+          "name": "Çatalören",
+          "slug": "cataloren"
+        },
+        {
+          "name": "Çiğdemli",
+          "slug": "cigdemli"
+        },
+        {
+          "name": "Davdanlı",
+          "slug": "davdanli"
+        },
+        {
+          "name": "Derekışla",
+          "slug": "derekisla"
+        },
+        {
+          "name": "Eğribasan",
+          "slug": "egribasan"
+        },
+        {
+          "name": "Ergin",
+          "slug": "ergin"
+        },
+        {
+          "name": "Göztepe",
+          "slug": "goztepe"
+        },
+        {
+          "name": "Gülbağı",
+          "slug": "gulbagi"
+        },
+        {
+          "name": "Hamidiye",
+          "slug": "hamidiye"
+        },
+        {
+          "name": "Hanburun",
+          "slug": "hanburun"
+        },
+        {
+          "name": "İsmetpaşa",
+          "slug": "ismetpasa"
+        },
+        {
+          "name": "Karahamzalı",
+          "slug": "karahamzali"
+        },
+        {
+          "name": "Kartaltepe",
+          "slug": "kartaltepe"
+        },
+        {
+          "name": "Kerişli",
+          "slug": "kerisli"
+        },
+        {
+          "name": "Kesikköprü",
+          "slug": "kesikkopru"
+        },
+        {
+          "name": "Kesikköprü Erdemli",
+          "slug": "kesikkopru-erdemli"
+        },
+        {
+          "name": "Kesikköprü Kızılırmak",
+          "slug": "kesikkopru-kizilirmak"
+        },
+        {
+          "name": "Koçyayla",
+          "slug": "kocyayla"
+        },
+        {
+          "name": "Köseli",
+          "slug": "koseli"
+        },
+        {
+          "name": "Küçükbayat",
+          "slug": "kucukbayat"
+        },
+        {
+          "name": "Küçükbıyık",
+          "slug": "kucukbiyik"
+        },
+        {
+          "name": "Küçükboyalık",
+          "slug": "kucukboyalik"
+        },
+        {
+          "name": "Küçükcamili",
+          "slug": "kucukcamili"
+        },
+        {
+          "name": "Kuyular",
+          "slug": "kuyular"
+        },
+        {
+          "name": "Sarıhüyük",
+          "slug": "sarihuyuk"
+        },
+        {
+          "name": "Şehriban",
+          "slug": "sehriban"
+        },
+        {
+          "name": "Şentepe",
+          "slug": "sentepe"
+        },
+        {
+          "name": "Sırapınar",
+          "slug": "sirapinar"
+        },
+        {
+          "name": "Sofular",
+          "slug": "sofular"
+        },
+        {
+          "name": "Suyugüzel",
+          "slug": "suyuguzel"
+        },
+        {
+          "name": "Tatarhüyük",
+          "slug": "tatarhuyuk"
+        },
+        {
+          "name": "Tepeköy",
+          "slug": "tepekoy"
+        },
+        {
+          "name": "Tolköy",
+          "slug": "tolkoy"
+        },
+        {
+          "name": "Üçem",
+          "slug": "ucem"
+        },
+        {
+          "name": "Yaylalıözü",
+          "slug": "yaylaliozu"
+        },
+        {
+          "name": "Yeniköy",
+          "slug": "yenikoy"
+        },
+        {
+          "name": "Yeniyapançarşak",
+          "slug": "yeniyapancarsak"
+        },
+        {
+          "name": "Yeniyapanşeyhli",
+          "slug": "yeniyapanseyhli"
+        },
+        {
+          "name": "Yöreli",
+          "slug": "yoreli"
+        },
+        {
+          "name": "Yukarıhacıbekir",
+          "slug": "yukarihacibekir"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Beypazarı",
+      "slug": "beypazari",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 4,
+      "completedCount": 22,
+      "electricCount": 24,
+      "waterCount": 2,
+      "totalCount": 26,
+      "neighborhoodCount": 81,
+      "neighborhoods": [
+        {
+          "name": "Acısu",
+          "slug": "acisu"
+        },
+        {
+          "name": "Adaören",
+          "slug": "adaoren"
+        },
+        {
+          "name": "Akçakavak",
+          "slug": "akcakavak"
+        },
+        {
+          "name": "Akçalı",
+          "slug": "akcali"
+        },
+        {
+          "name": "Aktaş",
+          "slug": "aktas"
+        },
+        {
+          "name": "Aşağıgüney",
+          "slug": "asagiguney"
+        },
+        {
+          "name": "Ayvaşık",
+          "slug": "ayvasik"
+        },
+        {
+          "name": "Bağözü",
+          "slug": "bagozu"
+        },
+        {
+          "name": "Başağaç",
+          "slug": "basagac"
+        },
+        {
+          "name": "Başören",
+          "slug": "basoren"
+        },
+        {
+          "name": "Batça",
+          "slug": "batca"
+        },
+        {
+          "name": "Beypazarı Merkez",
+          "slug": "beypazari-merkez"
+        },
+        {
+          "name": "Beytepe",
+          "slug": "beytepe"
+        },
+        {
+          "name": "Boyalı",
+          "slug": "boyali"
+        },
+        {
+          "name": "Çakıloba",
+          "slug": "cakiloba"
+        },
+        {
+          "name": "Çantırlı",
+          "slug": "cantirli"
+        },
+        {
+          "name": "Çayırhan",
+          "slug": "cayirhan"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Dağşeyhler",
+          "slug": "dagseyhler"
+        },
+        {
+          "name": "Dereli",
+          "slug": "dereli"
+        },
+        {
+          "name": "Dibecik",
+          "slug": "dibecik"
+        },
+        {
+          "name": "Dibekören",
+          "slug": "dibekoren"
+        },
+        {
+          "name": "Dikmen",
+          "slug": "dikmen"
+        },
+        {
+          "name": "Doğançalı",
+          "slug": "dogancali"
+        },
+        {
+          "name": "Doğanyurt",
+          "slug": "doganyurt"
+        },
+        {
+          "name": "Dudaş",
+          "slug": "dudas"
+        },
+        {
+          "name": "Fasıl",
+          "slug": "fasil"
+        },
+        {
+          "name": "Gazipaşa",
+          "slug": "gazipasa"
+        },
+        {
+          "name": "Geyikpınarı",
+          "slug": "geyikpinari"
+        },
+        {
+          "name": "Gürsöğüt",
+          "slug": "gursogut"
+        },
+        {
+          "name": "Hacıkara",
+          "slug": "hacikara"
+        },
+        {
+          "name": "Harmancık",
+          "slug": "harmancik"
+        },
+        {
+          "name": "Haydarlar",
+          "slug": "haydarlar"
+        },
+        {
+          "name": "Hırkatepe",
+          "slug": "hirkatepe"
+        },
+        {
+          "name": "İncepelit",
+          "slug": "incepelit"
+        },
+        {
+          "name": "İstiklal",
+          "slug": "istiklal"
+        },
+        {
+          "name": "Kabaca",
+          "slug": "kabaca"
+        },
+        {
+          "name": "Kabalar",
+          "slug": "kabalar"
+        },
+        {
+          "name": "Kaplan",
+          "slug": "kaplan"
+        },
+        {
+          "name": "Kapullu",
+          "slug": "kapullu"
+        },
+        {
+          "name": "Karacaören",
+          "slug": "karacaoren"
+        },
+        {
+          "name": "Karaören",
+          "slug": "karaoren"
+        },
+        {
+          "name": "Karaşar",
+          "slug": "karasar"
+        },
+        {
+          "name": "Kargı",
+          "slug": "kargi"
+        },
+        {
+          "name": "Kayabükü",
+          "slug": "kayabuku"
+        },
+        {
+          "name": "Kerbanlar",
+          "slug": "kerbanlar"
+        },
+        {
+          "name": "Kırbaşı",
+          "slug": "kirbasi"
+        },
+        {
+          "name": "Kırşeyhler",
+          "slug": "kirseyhler"
+        },
+        {
+          "name": "Kızılcasöğüt",
+          "slug": "kizilcasogut"
+        },
+        {
+          "name": "Köseler",
+          "slug": "koseler"
+        },
+        {
+          "name": "Köst",
+          "slug": "kost"
+        },
+        {
+          "name": "Kozağaç",
+          "slug": "kozagac"
+        },
+        {
+          "name": "Kozalan",
+          "slug": "kozalan"
+        },
+        {
+          "name": "Kurtkovan",
+          "slug": "kurtkovan"
+        },
+        {
+          "name": "Kurtuluş",
+          "slug": "kurtulus"
+        },
+        {
+          "name": "Kuyucak",
+          "slug": "kuyucak"
+        },
+        {
+          "name": "Kuyumcutekke",
+          "slug": "kuyumcutekke"
+        },
+        {
+          "name": "Macun",
+          "slug": "macun"
+        },
+        {
+          "name": "Mahmutlar",
+          "slug": "mahmutlar"
+        },
+        {
+          "name": "Mençeler",
+          "slug": "menceler"
+        },
+        {
+          "name": "Mikail",
+          "slug": "mikail"
+        },
+        {
+          "name": "Nuhhoca",
+          "slug": "nuhhoca"
+        },
+        {
+          "name": "Oymaağaç",
+          "slug": "oymaagac"
+        },
+        {
+          "name": "Rüstempaşa",
+          "slug": "rustempasa"
+        },
+        {
+          "name": "Saray",
+          "slug": "saray"
+        },
+        {
+          "name": "Sarıağıl",
+          "slug": "sariagil"
+        },
+        {
+          "name": "Sekli",
+          "slug": "sekli"
+        },
+        {
+          "name": "Sopçaalan",
+          "slug": "sopcaalan"
+        },
+        {
+          "name": "Tacettin",
+          "slug": "tacettin"
+        },
+        {
+          "name": "Tahir",
+          "slug": "tahir"
+        },
+        {
+          "name": "Üreğil",
+          "slug": "uregil"
+        },
+        {
+          "name": "Uruş",
+          "slug": "urus"
+        },
+        {
+          "name": "Uşakgöl",
+          "slug": "usakgol"
+        },
+        {
+          "name": "Yalnızçam",
+          "slug": "yalnizcam"
+        },
+        {
+          "name": "Yeşilağaç",
+          "slug": "yesilagac"
+        },
+        {
+          "name": "Yiğerler",
+          "slug": "yigerler"
+        },
+        {
+          "name": "Yıldız",
+          "slug": "yildiz"
+        },
+        {
+          "name": "Yoğunpelit",
+          "slug": "yogunpelit"
+        },
+        {
+          "name": "Yukarıgüney",
+          "slug": "yukariguney"
+        },
+        {
+          "name": "Yukarıulucak",
+          "slug": "yukariulucak"
+        },
+        {
+          "name": "Zafer",
+          "slug": "zafer"
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Çamlıdere",
+      "slug": "camlidere",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 8,
+      "completedCount": 20,
+      "electricCount": 28,
+      "waterCount": 0,
+      "totalCount": 28,
+      "neighborhoodCount": 52,
+      "neighborhoods": [
+        {
+          "name": "Ahatlar",
+          "slug": "ahatlar"
+        },
+        {
+          "name": "Akkaya",
+          "slug": "akkaya"
+        },
+        {
+          "name": "Alakoç",
+          "slug": "alakoc"
+        },
+        {
+          "name": "Atça",
+          "slug": "atca"
+        },
+        {
+          "name": "Avdan",
+          "slug": "avdan"
+        },
+        {
+          "name": "Avşarlar",
+          "slug": "avsarlar"
+        },
+        {
+          "name": "Bardakçılar",
+          "slug": "bardakcilar"
+        },
+        {
+          "name": "Bayındır",
+          "slug": "bayindir"
+        },
+        {
+          "name": "Beşbeyler",
+          "slug": "besbeyler"
+        },
+        {
+          "name": "Beyler",
+          "slug": "beyler"
+        },
+        {
+          "name": "Bökeler",
+          "slug": "bokeler"
+        },
+        {
+          "name": "Buğralar",
+          "slug": "bugralar"
+        },
+        {
+          "name": "Çamköy",
+          "slug": "camkoy"
+        },
+        {
+          "name": "Çamlıdere Merkez",
+          "slug": "camlidere-merkez"
+        },
+        {
+          "name": "Çukurören",
+          "slug": "cukuroren"
+        },
+        {
+          "name": "Dağkuzören",
+          "slug": "dagkuzoren"
+        },
+        {
+          "name": "Doğancı",
+          "slug": "doganci"
+        },
+        {
+          "name": "Doğanlar",
+          "slug": "doganlar"
+        },
+        {
+          "name": "Dörtkonak",
+          "slug": "dortkonak"
+        },
+        {
+          "name": "Doymuş",
+          "slug": "doymus"
+        },
+        {
+          "name": "Eldelek",
+          "slug": "eldelek"
+        },
+        {
+          "name": "Elmalı",
+          "slug": "elmali"
+        },
+        {
+          "name": "Elören",
+          "slug": "eloren"
+        },
+        {
+          "name": "Elvanlar",
+          "slug": "elvanlar"
+        },
+        {
+          "name": "Gümele",
+          "slug": "gumele"
+        },
+        {
+          "name": "Güney",
+          "slug": "guney"
+        },
+        {
+          "name": "Güvem",
+          "slug": "guvem"
+        },
+        {
+          "name": "İnceöz",
+          "slug": "inceoz"
+        },
+        {
+          "name": "Kayabaşı",
+          "slug": "kayabasi"
+        },
+        {
+          "name": "Körler",
+          "slug": "korler"
+        },
+        {
+          "name": "Kuşçular",
+          "slug": "kuscular"
+        },
+        {
+          "name": "Kuyubaşı",
+          "slug": "kuyubasi"
+        },
+        {
+          "name": "Meşeler",
+          "slug": "meseler"
+        },
+        {
+          "name": "Müsellim",
+          "slug": "musellim"
+        },
+        {
+          "name": "Muzrupağacın",
+          "slug": "muzrupagacin"
+        },
+        {
+          "name": "Ömerağa",
+          "slug": "omeraga"
+        },
+        {
+          "name": "Örenköy",
+          "slug": "orenkoy"
+        },
+        {
+          "name": "Orta",
+          "slug": "orta"
+        },
+        {
+          "name": "Osmansin",
+          "slug": "osmansin"
+        },
+        {
+          "name": "Özdemir",
+          "slug": "ozdemir"
+        },
+        {
+          "name": "Özmüş",
+          "slug": "ozmus"
+        },
+        {
+          "name": "Peçenek",
+          "slug": "pecenek"
+        },
+        {
+          "name": "Pelitçik",
+          "slug": "pelitcik"
+        },
+        {
+          "name": "Sarıkavak",
+          "slug": "sarikavak"
+        },
+        {
+          "name": "Tatlak",
+          "slug": "tatlak"
+        },
+        {
+          "name": "Tokar",
+          "slug": "tokar"
+        },
+        {
+          "name": "Yahşihan",
+          "slug": "yahsihan"
+        },
+        {
+          "name": "Yahyalar",
+          "slug": "yahyalar"
+        },
+        {
+          "name": "Yayalar",
+          "slug": "yayalar"
+        },
+        {
+          "name": "Yediören",
+          "slug": "yedioren"
+        },
+        {
+          "name": "Yılanlı",
+          "slug": "yilanli"
+        },
+        {
+          "name": "Yoncatepe",
+          "slug": "yoncatepe"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Çankaya",
+      "slug": "cankaya",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 10,
+      "plannedCount": 27,
+      "completedCount": 20,
+      "electricCount": 57,
+      "waterCount": 0,
+      "totalCount": 57,
+      "neighborhoodCount": 128,
+      "neighborhoods": [
+        {
+          "name": "100.Yıl",
+          "slug": "100yil"
+        },
+        {
+          "name": "50.Yıl",
+          "slug": "50yil"
+        },
+        {
+          "name": "Ahlatlıbel",
+          "slug": "ahlatlibel"
+        },
+        {
+          "name": "Akarlar",
+          "slug": "akarlar"
+        },
+        {
+          "name": "Akpınar",
+          "slug": "akpinar"
+        },
+        {
+          "name": "Alacaatlı",
+          "slug": "alacaatli"
+        },
+        {
+          "name": "Anıttepe",
+          "slug": "anittepe"
+        },
+        {
+          "name": "Arka Topraklık",
+          "slug": "arka-topraklik"
+        },
+        {
+          "name": "Aşağı İmrahor",
+          "slug": "asagi-imrahor"
+        },
+        {
+          "name": "Aşağı Öveçler",
+          "slug": "asagi-ovecler"
+        },
+        {
+          "name": "Aşıkpaşa",
+          "slug": "asikpasa"
+        },
+        {
+          "name": "Ata",
+          "slug": "ata"
+        },
+        {
+          "name": "Aydınlar",
+          "slug": "aydinlar"
+        },
+        {
+          "name": "Ayrancı",
+          "slug": "ayranci"
+        },
+        {
+          "name": "Aziziye",
+          "slug": "aziziye"
+        },
+        {
+          "name": "Bademlidere",
+          "slug": "bademlidere"
+        },
+        {
+          "name": "Bağcılar",
+          "slug": "bagcilar"
+        },
+        {
+          "name": "Bahçelievler",
+          "slug": "bahcelievler"
+        },
+        {
+          "name": "Balgat",
+          "slug": "balgat"
+        },
+        {
+          "name": "Barbaros",
+          "slug": "barbaros"
+        },
+        {
+          "name": "Bayraktar",
+          "slug": "bayraktar"
+        },
+        {
+          "name": "Beytepe",
+          "slug": "beytepe"
+        },
+        {
+          "name": "Birlik",
+          "slug": "birlik"
+        },
+        {
+          "name": "Boztepe",
+          "slug": "boztepe"
+        },
+        {
+          "name": "Büyükesat",
+          "slug": "buyukesat"
+        },
+        {
+          "name": "Çamlıtepe",
+          "slug": "camlitepe"
+        },
+        {
+          "name": "Çankaya",
+          "slug": "cankaya"
+        },
+        {
+          "name": "Çavuşlu",
+          "slug": "cavuslu"
+        },
+        {
+          "name": "Çayyolu",
+          "slug": "cayyolu"
+        },
+        {
+          "name": "Cebeci",
+          "slug": "cebeci"
+        },
+        {
+          "name": "Cevizlidere",
+          "slug": "cevizlidere"
+        },
+        {
+          "name": "Çiğdem",
+          "slug": "cigdem"
+        },
+        {
+          "name": "Çukurambar",
+          "slug": "cukurambar"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Devlet",
+          "slug": "devlet"
+        },
+        {
+          "name": "Dilekler",
+          "slug": "dilekler"
+        },
+        {
+          "name": "Dodurga",
+          "slug": "dodurga"
+        },
+        {
+          "name": "Doğuş",
+          "slug": "dogus"
+        },
+        {
+          "name": "Dumlupınar",
+          "slug": "dumlupinar"
+        },
+        {
+          "name": "Ehlibeyt",
+          "slug": "ehlibeyt"
+        },
+        {
+          "name": "Emek",
+          "slug": "emek"
+        },
+        {
+          "name": "Ertuğrulgazi",
+          "slug": "ertugrulgazi"
+        },
+        {
+          "name": "Erzurum",
+          "slug": "erzurum"
+        },
+        {
+          "name": "Esatoğlu",
+          "slug": "esatoglu"
+        },
+        {
+          "name": "Eti",
+          "slug": "eti"
+        },
+        {
+          "name": "Evciler",
+          "slug": "evciler"
+        },
+        {
+          "name": "Fakülteler",
+          "slug": "fakulteler"
+        },
+        {
+          "name": "Fidanlık",
+          "slug": "fidanlik"
+        },
+        {
+          "name": "Gaziosmanpaşa",
+          "slug": "gaziosmanpasa"
+        },
+        {
+          "name": "Gökkuşağı",
+          "slug": "gokkusagi"
+        },
+        {
+          "name": "Göktürk",
+          "slug": "gokturk"
+        },
+        {
+          "name": "Gölbaşı",
+          "slug": "golbasi"
+        },
+        {
+          "name": "Güvenevler",
+          "slug": "guvenevler"
+        },
+        {
+          "name": "Güzeltepe",
+          "slug": "guzeltepe"
+        },
+        {
+          "name": "Harbiye",
+          "slug": "harbiye"
+        },
+        {
+          "name": "Hilal",
+          "slug": "hilal"
+        },
+        {
+          "name": "Huzur",
+          "slug": "huzur"
+        },
+        {
+          "name": "İleri",
+          "slug": "ileri"
+        },
+        {
+          "name": "İlkadım",
+          "slug": "ilkadim"
+        },
+        {
+          "name": "İlkbahar",
+          "slug": "ilkbahar"
+        },
+        {
+          "name": "İlker",
+          "slug": "ilker"
+        },
+        {
+          "name": "İncesu",
+          "slug": "incesu"
+        },
+        {
+          "name": "İşçi Blokları",
+          "slug": "isci-bloklari"
+        },
+        {
+          "name": "Karahasanlı",
+          "slug": "karahasanli"
+        },
+        {
+          "name": "Karapınar",
+          "slug": "karapinar"
+        },
+        {
+          "name": "Karataş",
+          "slug": "karatas"
+        },
+        {
+          "name": "Kavaklıdere",
+          "slug": "kavaklidere"
+        },
+        {
+          "name": "Kazım Özalp",
+          "slug": "kazim-ozalp"
+        },
+        {
+          "name": "Keklik Pınarı",
+          "slug": "keklik-pinari"
+        },
+        {
+          "name": "Keklikpınarı",
+          "slug": "keklikpinari"
+        },
+        {
+          "name": "Kırkkonaklar",
+          "slug": "kirkkonaklar"
+        },
+        {
+          "name": "Kızılay",
+          "slug": "kizilay"
+        },
+        {
+          "name": "Kızılırmak",
+          "slug": "kizilirmak"
+        },
+        {
+          "name": "Kocatepe",
+          "slug": "kocatepe"
+        },
+        {
+          "name": "Kömürcü",
+          "slug": "komurcu"
+        },
+        {
+          "name": "Konutkent",
+          "slug": "konutkent"
+        },
+        {
+          "name": "Korkutreis",
+          "slug": "korkutreis"
+        },
+        {
+          "name": "Koru",
+          "slug": "koru"
+        },
+        {
+          "name": "Küçükesat",
+          "slug": "kucukesat"
+        },
+        {
+          "name": "Kültür",
+          "slug": "kultur"
+        },
+        {
+          "name": "Malazgirt",
+          "slug": "malazgirt"
+        },
+        {
+          "name": "Maltepe",
+          "slug": "maltepe"
+        },
+        {
+          "name": "Mebusevleri",
+          "slug": "mebusevleri"
+        },
+        {
+          "name": "Meşrutiyet",
+          "slug": "mesrutiyet"
+        },
+        {
+          "name": "Metin Akkuş",
+          "slug": "metin-akkus"
+        },
+        {
+          "name": "Metin Oktay",
+          "slug": "metin-oktay"
+        },
+        {
+          "name": "Mimar Sinan",
+          "slug": "mimar-sinan"
+        },
+        {
+          "name": "Muhsin Ertuğrul",
+          "slug": "muhsin-ertugrul"
+        },
+        {
+          "name": "Murat",
+          "slug": "murat"
+        },
+        {
+          "name": "Mürsel Uluç",
+          "slug": "mursel-uluc"
+        },
+        {
+          "name": "Mustafa Kemal",
+          "slug": "mustafa-kemal"
+        },
+        {
+          "name": "Mutlukent",
+          "slug": "mutlukent"
+        },
+        {
+          "name": "Naci Çakır",
+          "slug": "naci-cakir"
+        },
+        {
+          "name": "Namık Kemal",
+          "slug": "namik-kemal"
+        },
+        {
+          "name": "Nasuh Akar",
+          "slug": "nasuh-akar"
+        },
+        {
+          "name": "Oğuzlar",
+          "slug": "oguzlar"
+        },
+        {
+          "name": "Ön Cebeci",
+          "slug": "on-cebeci"
+        },
+        {
+          "name": "Oran",
+          "slug": "oran"
+        },
+        {
+          "name": "Orta İmrahor",
+          "slug": "orta-imrahor"
+        },
+        {
+          "name": "Osman Temiz",
+          "slug": "osman-temiz"
+        },
+        {
+          "name": "Öveçler",
+          "slug": "ovecler"
+        },
+        {
+          "name": "Papazın Bağı",
+          "slug": "papazin-bagi"
+        },
+        {
+          "name": "Prof. Dr. Ahmet Taner Kışlalı",
+          "slug": "prof-dr-ahmet-taner-kislali"
+        },
+        {
+          "name": "Remzi Oğuz Arık",
+          "slug": "remzi-oguz-arik"
+        },
+        {
+          "name": "Sağlık",
+          "slug": "saglik"
+        },
+        {
+          "name": "Sancak",
+          "slug": "sancak"
+        },
+        {
+          "name": "Şehit Cengiz Karaca",
+          "slug": "sehit-cengiz-karaca"
+        },
+        {
+          "name": "Şehit Cevdet Özdemir",
+          "slug": "sehit-cevdet-ozdemir"
+        },
+        {
+          "name": "Seyranbağları",
+          "slug": "seyranbaglari"
+        },
+        {
+          "name": "Söğütözü",
+          "slug": "sogutozu"
+        },
+        {
+          "name": "Sokullu Mehmet Paşa",
+          "slug": "sokullu-mehmet-pasa"
+        },
+        {
+          "name": "Tınaztepe",
+          "slug": "tinaztepe"
+        },
+        {
+          "name": "Tohumlar",
+          "slug": "tohumlar"
+        },
+        {
+          "name": "Topraklık",
+          "slug": "topraklik"
+        },
+        {
+          "name": "Ümit",
+          "slug": "umit"
+        },
+        {
+          "name": "Umut",
+          "slug": "umut"
+        },
+        {
+          "name": "Üniversiteler",
+          "slug": "universiteler"
+        },
+        {
+          "name": "Yakupabdal",
+          "slug": "yakupabdal"
+        },
+        {
+          "name": "Yaşamkent",
+          "slug": "yasamkent"
+        },
+        {
+          "name": "Yayla",
+          "slug": "yayla"
+        },
+        {
+          "name": "Yenimahalle",
+          "slug": "yenimahalle"
+        },
+        {
+          "name": "Yeşilkent",
+          "slug": "yesilkent"
+        },
+        {
+          "name": "Yıldızevler",
+          "slug": "yildizevler"
+        },
+        {
+          "name": "Yücetepe",
+          "slug": "yucetepe"
+        },
+        {
+          "name": "Yukarı Bahçelievler",
+          "slug": "yukari-bahcelievler"
+        },
+        {
+          "name": "Yukarı Dikmen",
+          "slug": "yukari-dikmen"
+        },
+        {
+          "name": "Yukarı Öveçler",
+          "slug": "yukari-ovecler"
+        },
+        {
+          "name": "Zafertepe",
+          "slug": "zafertepe"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Çubuk",
+      "slug": "cubuk",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 1,
+      "plannedCount": 12,
+      "completedCount": 22,
+      "electricCount": 33,
+      "waterCount": 2,
+      "totalCount": 35,
+      "neighborhoodCount": 86,
+      "neighborhoods": [
+        {
+          "name": "Ağılcık",
+          "slug": "agilcik"
+        },
+        {
+          "name": "Akbayır",
+          "slug": "akbayir"
+        },
+        {
+          "name": "Akkuzulu",
+          "slug": "akkuzulu"
+        },
+        {
+          "name": "Aşağıçavundur",
+          "slug": "asagicavundur"
+        },
+        {
+          "name": "Aşağıemirler",
+          "slug": "asagiemirler"
+        },
+        {
+          "name": "Aşağıobruk",
+          "slug": "asagiobruk"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Avcıova",
+          "slug": "avciova"
+        },
+        {
+          "name": "Balaban",
+          "slug": "balaban"
+        },
+        {
+          "name": "Barbaros",
+          "slug": "barbaros"
+        },
+        {
+          "name": "Camili",
+          "slug": "camili"
+        },
+        {
+          "name": "Çatokcular",
+          "slug": "catokcular"
+        },
+        {
+          "name": "Çitköy",
+          "slug": "citkoy"
+        },
+        {
+          "name": "Çubuk Merkez",
+          "slug": "cubuk-merkez"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Dağkalafat",
+          "slug": "dagkalafat"
+        },
+        {
+          "name": "Dalyasan",
+          "slug": "dalyasan"
+        },
+        {
+          "name": "Dedeler",
+          "slug": "dedeler"
+        },
+        {
+          "name": "Demirci",
+          "slug": "demirci"
+        },
+        {
+          "name": "Dumlupınar",
+          "slug": "dumlupinar"
+        },
+        {
+          "name": "Durhasan",
+          "slug": "durhasan"
+        },
+        {
+          "name": "Eğriekin",
+          "slug": "egriekin"
+        },
+        {
+          "name": "Esenboğa Merkez",
+          "slug": "esenboga-merkez"
+        },
+        {
+          "name": "Eskiçöte",
+          "slug": "eskicote"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Gökçedere",
+          "slug": "gokcedere"
+        },
+        {
+          "name": "Güldarpı",
+          "slug": "guldarpi"
+        },
+        {
+          "name": "Gümüşyayla",
+          "slug": "gumusyayla"
+        },
+        {
+          "name": "Hacılar",
+          "slug": "hacilar"
+        },
+        {
+          "name": "İkipınar",
+          "slug": "ikipinar"
+        },
+        {
+          "name": "İmamhüseyin",
+          "slug": "imamhuseyin"
+        },
+        {
+          "name": "Kapaklı",
+          "slug": "kapakli"
+        },
+        {
+          "name": "Karaağaç",
+          "slug": "karaagac"
+        },
+        {
+          "name": "Karaçam",
+          "slug": "karacam"
+        },
+        {
+          "name": "Karadana",
+          "slug": "karadana"
+        },
+        {
+          "name": "Karaman",
+          "slug": "karaman"
+        },
+        {
+          "name": "Karataş",
+          "slug": "karatas"
+        },
+        {
+          "name": "Kargın",
+          "slug": "kargin"
+        },
+        {
+          "name": "Kavaklı",
+          "slug": "kavakli"
+        },
+        {
+          "name": "Kışlacık",
+          "slug": "kislacik"
+        },
+        {
+          "name": "Kızılca",
+          "slug": "kizilca"
+        },
+        {
+          "name": "Kızılören",
+          "slug": "kiziloren"
+        },
+        {
+          "name": "Kızılöz",
+          "slug": "kiziloz"
+        },
+        {
+          "name": "Kösrelik",
+          "slug": "kosrelik"
+        },
+        {
+          "name": "Küçükali",
+          "slug": "kucukali"
+        },
+        {
+          "name": "Kuruçay",
+          "slug": "kurucay"
+        },
+        {
+          "name": "Kutuören",
+          "slug": "kutuoren"
+        },
+        {
+          "name": "Kuyumcu",
+          "slug": "kuyumcu"
+        },
+        {
+          "name": "Mahmutoğlan",
+          "slug": "mahmutoglan"
+        },
+        {
+          "name": "Melikşah",
+          "slug": "meliksah"
+        },
+        {
+          "name": "Meşeli",
+          "slug": "meseli"
+        },
+        {
+          "name": "Muhsin Yazıcıoğlu",
+          "slug": "muhsin-yazicioglu"
+        },
+        {
+          "name": "Mutlu",
+          "slug": "mutlu"
+        },
+        {
+          "name": "Nusratlar",
+          "slug": "nusratlar"
+        },
+        {
+          "name": "Okçular",
+          "slug": "okcular"
+        },
+        {
+          "name": "Ömercik",
+          "slug": "omercik"
+        },
+        {
+          "name": "Ovacık",
+          "slug": "ovacik"
+        },
+        {
+          "name": "Oyumiğde",
+          "slug": "oyumigde"
+        },
+        {
+          "name": "Özlüce",
+          "slug": "ozluce"
+        },
+        {
+          "name": "Saraycık",
+          "slug": "saraycik"
+        },
+        {
+          "name": "Sarıkoz",
+          "slug": "sarikoz"
+        },
+        {
+          "name": "Sarısu",
+          "slug": "sarisu"
+        },
+        {
+          "name": "Sele",
+          "slug": "sele"
+        },
+        {
+          "name": "Sığırlıhacı",
+          "slug": "sigirlihaci"
+        },
+        {
+          "name": "Sünlü",
+          "slug": "sunlu"
+        },
+        {
+          "name": "Susuz",
+          "slug": "susuz"
+        },
+        {
+          "name": "Tahtayazı",
+          "slug": "tahtayazi"
+        },
+        {
+          "name": "Taşpınar",
+          "slug": "taspinar"
+        },
+        {
+          "name": "Tuğla",
+          "slug": "tugla"
+        },
+        {
+          "name": "Uluağaç",
+          "slug": "uluagac"
+        },
+        {
+          "name": "Yakuphasan",
+          "slug": "yakuphasan"
+        },
+        {
+          "name": "Yavuzselim",
+          "slug": "yavuzselim"
+        },
+        {
+          "name": "Yaylak",
+          "slug": "yaylak"
+        },
+        {
+          "name": "Yazır",
+          "slug": "yazir"
+        },
+        {
+          "name": "Yazlıca",
+          "slug": "yazlica"
+        },
+        {
+          "name": "Yenice",
+          "slug": "yenice"
+        },
+        {
+          "name": "Yeşilkent",
+          "slug": "yesilkent"
+        },
+        {
+          "name": "Yiğitli",
+          "slug": "yigitli"
+        },
+        {
+          "name": "Yıldırım Beyazıt",
+          "slug": "yildirim-beyazit"
+        },
+        {
+          "name": "Yıldırımaydoğan",
+          "slug": "yildirimaydogan"
+        },
+        {
+          "name": "Yıldırımelören",
+          "slug": "yildirimeloren"
+        },
+        {
+          "name": "Yıldırımevci",
+          "slug": "yildirimevci"
+        },
+        {
+          "name": "Yılmazköy",
+          "slug": "yilmazkoy"
+        },
+        {
+          "name": "Yukarı Çavundur",
+          "slug": "yukari-cavundur"
+        },
+        {
+          "name": "Yukarıemirler",
+          "slug": "yukariemirler"
+        },
+        {
+          "name": "Yukarıobruk",
+          "slug": "yukariobruk"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Elmadağ",
+      "slug": "elmadag",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 3,
+      "plannedCount": 6,
+      "completedCount": 20,
+      "electricCount": 29,
+      "waterCount": 0,
+      "totalCount": 29,
+      "neighborhoodCount": 33,
+      "neighborhoods": [
+        {
+          "name": "Akçaali",
+          "slug": "akcaali"
+        },
+        {
+          "name": "Aşağıkamışlı",
+          "slug": "asagikamisli"
+        },
+        {
+          "name": "Bağlıca",
+          "slug": "baglica"
+        },
+        {
+          "name": "Deliler",
+          "slug": "deliler"
+        },
+        {
+          "name": "Ediğe",
+          "slug": "edige"
+        },
+        {
+          "name": "Elmadağ Merkez",
+          "slug": "elmadag-merkez"
+        },
+        {
+          "name": "Gümüşpala",
+          "slug": "gumuspala"
+        },
+        {
+          "name": "Hasanoğlan",
+          "slug": "hasanoglan"
+        },
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "slug": "hasanoglan-bahcelievler"
+        },
+        {
+          "name": "Hasanoğlan Fatih",
+          "slug": "hasanoglan-fatih"
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "slug": "hasanoglan-havuzbasi"
+        },
+        {
+          "name": "İsmetpaşa",
+          "slug": "ismetpasa"
+        },
+        {
+          "name": "İstasyon",
+          "slug": "istasyon"
+        },
+        {
+          "name": "Karacahasan",
+          "slug": "karacahasan"
+        },
+        {
+          "name": "Kayadibi",
+          "slug": "kayadibi"
+        },
+        {
+          "name": "Kemalpaşa",
+          "slug": "kemalpasa"
+        },
+        {
+          "name": "Kurtuluş",
+          "slug": "kurtulus"
+        },
+        {
+          "name": "Kuşçuali",
+          "slug": "kuscuali"
+        },
+        {
+          "name": "Lalabel",
+          "slug": "lalabel"
+        },
+        {
+          "name": "Muzaffer Ekşi",
+          "slug": "muzaffer-eksi"
+        },
+        {
+          "name": "Şehitlik",
+          "slug": "sehitlik"
+        },
+        {
+          "name": "Seyitcemali",
+          "slug": "seyitcemali"
+        },
+        {
+          "name": "Süleymanlı",
+          "slug": "suleymanli"
+        },
+        {
+          "name": "Taburlar",
+          "slug": "taburlar"
+        },
+        {
+          "name": "Tatlıca",
+          "slug": "tatlica"
+        },
+        {
+          "name": "Tekke",
+          "slug": "tekke"
+        },
+        {
+          "name": "Üçevler",
+          "slug": "ucevler"
+        },
+        {
+          "name": "Yenice",
+          "slug": "yenice"
+        },
+        {
+          "name": "Yenidoğan",
+          "slug": "yenidogan"
+        },
+        {
+          "name": "Yenimahalle",
+          "slug": "yenimahalle"
+        },
+        {
+          "name": "Yenipınar",
+          "slug": "yenipinar"
+        },
+        {
+          "name": "Yeşildere Fatih",
+          "slug": "yesildere-fatih"
+        },
+        {
+          "name": "Yukarıkamışlı",
+          "slug": "yukarikamisli"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Etimesgut",
+      "slug": "etimesgut",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 3,
+      "plannedCount": 30,
+      "completedCount": 20,
+      "electricCount": 53,
+      "waterCount": 0,
+      "totalCount": 53,
+      "neighborhoodCount": 43,
+      "neighborhoods": [
+        {
+          "name": "30 Ağustos",
+          "slug": "30-agustos"
+        },
+        {
+          "name": "Ahi Mesut",
+          "slug": "ahi-mesut"
+        },
+        {
+          "name": "Alsancak",
+          "slug": "alsancak"
+        },
+        {
+          "name": "Altay",
+          "slug": "altay"
+        },
+        {
+          "name": "Aşağıyurtçu",
+          "slug": "asagiyurtcu"
+        },
+        {
+          "name": "Atakent",
+          "slug": "atakent"
+        },
+        {
+          "name": "Atayurt",
+          "slug": "atayurt"
+        },
+        {
+          "name": "Ayyıldız",
+          "slug": "ayyildiz"
+        },
+        {
+          "name": "Bağlıca",
+          "slug": "baglica"
+        },
+        {
+          "name": "Bahçekapı",
+          "slug": "bahcekapi"
+        },
+        {
+          "name": "Balıkuyumcu",
+          "slug": "balikuyumcu"
+        },
+        {
+          "name": "Devlet",
+          "slug": "devlet"
+        },
+        {
+          "name": "Elvan",
+          "slug": "elvan"
+        },
+        {
+          "name": "Elvankent",
+          "slug": "elvankent"
+        },
+        {
+          "name": "Erler",
+          "slug": "erler"
+        },
+        {
+          "name": "Eryaman",
+          "slug": "eryaman"
+        },
+        {
+          "name": "Etiler",
+          "slug": "etiler"
+        },
+        {
+          "name": "Etimesgut Merkez",
+          "slug": "etimesgut-merkez"
+        },
+        {
+          "name": "Fatih Sultan",
+          "slug": "fatih-sultan"
+        },
+        {
+          "name": "Fevziye",
+          "slug": "fevziye"
+        },
+        {
+          "name": "Gaziosmanpaşa",
+          "slug": "gaziosmanpasa"
+        },
+        {
+          "name": "Göksu",
+          "slug": "goksu"
+        },
+        {
+          "name": "Güvercinlik",
+          "slug": "guvercinlik"
+        },
+        {
+          "name": "Güzelkent",
+          "slug": "guzelkent"
+        },
+        {
+          "name": "İstasyon",
+          "slug": "istasyon"
+        },
+        {
+          "name": "Kazım Karabekir",
+          "slug": "kazim-karabekir"
+        },
+        {
+          "name": "Nallıhan",
+          "slug": "nallihan"
+        },
+        {
+          "name": "Oğuzlar",
+          "slug": "oguzlar"
+        },
+        {
+          "name": "Orhun",
+          "slug": "orhun"
+        },
+        {
+          "name": "Piyade",
+          "slug": "piyade"
+        },
+        {
+          "name": "Şehit Osman Avcı",
+          "slug": "sehit-osman-avci"
+        },
+        {
+          "name": "Şehitali",
+          "slug": "sehitali"
+        },
+        {
+          "name": "Şeker",
+          "slug": "seker"
+        },
+        {
+          "name": "Şeyh Şamil",
+          "slug": "seyh-samil"
+        },
+        {
+          "name": "Süvari",
+          "slug": "suvari"
+        },
+        {
+          "name": "Topçu",
+          "slug": "topcu"
+        },
+        {
+          "name": "Tunahan",
+          "slug": "tunahan"
+        },
+        {
+          "name": "Turkuaz",
+          "slug": "turkuaz"
+        },
+        {
+          "name": "Yapracık",
+          "slug": "yapracik"
+        },
+        {
+          "name": "Yavuz Selim",
+          "slug": "yavuz-selim"
+        },
+        {
+          "name": "Yeni Bağlıca",
+          "slug": "yeni-baglica"
+        },
+        {
+          "name": "Yeşilova",
+          "slug": "yesilova"
+        },
+        {
+          "name": "Yukarıyurtçu",
+          "slug": "yukariyurtcu"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Evren",
+      "slug": "evren",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 1,
+      "plannedCount": 0,
+      "completedCount": 20,
+      "electricCount": 21,
+      "waterCount": 0,
+      "totalCount": 21,
+      "neighborhoodCount": 14,
+      "neighborhoods": [
+        {
+          "name": "Altınbaşak",
+          "slug": "altinbasak"
+        },
+        {
+          "name": "Çatalpınar",
+          "slug": "catalpinar"
+        },
+        {
+          "name": "Cebirli",
+          "slug": "cebirli"
+        },
+        {
+          "name": "Demirayak",
+          "slug": "demirayak"
+        },
+        {
+          "name": "Esentepe",
+          "slug": "esentepe"
+        },
+        {
+          "name": "Eskitorunobası",
+          "slug": "eskitorunobasi"
+        },
+        {
+          "name": "Evren Merkez",
+          "slug": "evren-merkez"
+        },
+        {
+          "name": "İbrahimbeyli",
+          "slug": "ibrahimbeyli"
+        },
+        {
+          "name": "İnebeyli",
+          "slug": "inebeyli"
+        },
+        {
+          "name": "Modern",
+          "slug": "modern"
+        },
+        {
+          "name": "Şerafettin Yılmaz",
+          "slug": "serafettin-yilmaz"
+        },
+        {
+          "name": "Solakuşağı",
+          "slug": "solakusagi"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yusufuşağı",
+          "slug": "yusufusagi"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Gölbaşı",
+      "slug": "golbasi",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 2,
+      "plannedCount": 16,
+      "completedCount": 22,
+      "electricCount": 38,
+      "waterCount": 2,
+      "totalCount": 40,
+      "neighborhoodCount": 56,
+      "neighborhoods": [
+        {
+          "name": "Ahiboz",
+          "slug": "ahiboz"
+        },
+        {
+          "name": "Akörençarşak",
+          "slug": "akorencarsak"
+        },
+        {
+          "name": "Altunçanak",
+          "slug": "altuncanak"
+        },
+        {
+          "name": "Bağiçi",
+          "slug": "bagici"
+        },
+        {
+          "name": "Bağlıca",
+          "slug": "baglica"
+        },
+        {
+          "name": "Bahçelievler",
+          "slug": "bahcelievler"
+        },
+        {
+          "name": "Ballıkpınar",
+          "slug": "ballikpinar"
+        },
+        {
+          "name": "Bezirhane",
+          "slug": "bezirhane"
+        },
+        {
+          "name": "Boyalık",
+          "slug": "boyalik"
+        },
+        {
+          "name": "Çayırlı",
+          "slug": "cayirli"
+        },
+        {
+          "name": "Çeltek",
+          "slug": "celtek"
+        },
+        {
+          "name": "Çimşit",
+          "slug": "cimsit"
+        },
+        {
+          "name": "Dikilitaş",
+          "slug": "dikilitas"
+        },
+        {
+          "name": "Emirler",
+          "slug": "emirler"
+        },
+        {
+          "name": "Eymir",
+          "slug": "eymir"
+        },
+        {
+          "name": "Gaziosmanpaşa",
+          "slug": "gaziosmanpasa"
+        },
+        {
+          "name": "Gökçehüyük",
+          "slug": "gokcehuyuk"
+        },
+        {
+          "name": "Gölbaşı Merkez",
+          "slug": "golbasi-merkez"
+        },
+        {
+          "name": "Gölbek",
+          "slug": "golbek"
+        },
+        {
+          "name": "Günalan",
+          "slug": "gunalan"
+        },
+        {
+          "name": "Hacıhasan",
+          "slug": "hacihasan"
+        },
+        {
+          "name": "Hacılar",
+          "slug": "hacilar"
+        },
+        {
+          "name": "Hacımuratlı",
+          "slug": "hacimuratli"
+        },
+        {
+          "name": "Halaçlı",
+          "slug": "halacli"
+        },
+        {
+          "name": "İkizce",
+          "slug": "ikizce"
+        },
+        {
+          "name": "İncek",
+          "slug": "incek"
+        },
+        {
+          "name": "Karaali Merkez",
+          "slug": "karaali-merkez"
+        },
+        {
+          "name": "Karaali Yazlık",
+          "slug": "karaali-yazlik"
+        },
+        {
+          "name": "Karacaören",
+          "slug": "karacaoren"
+        },
+        {
+          "name": "Karagedik Aydın",
+          "slug": "karagedik-aydin"
+        },
+        {
+          "name": "Karagedik Ercan",
+          "slug": "karagedik-ercan"
+        },
+        {
+          "name": "Karaoğlan",
+          "slug": "karaoglan"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kırıklı",
+          "slug": "kirikli"
+        },
+        {
+          "name": "Kızılcaşar",
+          "slug": "kizilcasar"
+        },
+        {
+          "name": "Koparan",
+          "slug": "koparan"
+        },
+        {
+          "name": "Mahmatlı",
+          "slug": "mahmatli"
+        },
+        {
+          "name": "Mahmatlıbahçe",
+          "slug": "mahmatlibahce"
+        },
+        {
+          "name": "Oğulbey",
+          "slug": "ogulbey"
+        },
+        {
+          "name": "Örencik",
+          "slug": "orencik"
+        },
+        {
+          "name": "Oyaca Akarsu",
+          "slug": "oyaca-akarsu"
+        },
+        {
+          "name": "Oyaca Yeşilçam",
+          "slug": "oyaca-yesilcam"
+        },
+        {
+          "name": "Şafak",
+          "slug": "safak"
+        },
+        {
+          "name": "Seğmenler",
+          "slug": "segmenler"
+        },
+        {
+          "name": "Selametli Şehit Emrah",
+          "slug": "selametli-sehit-emrah"
+        },
+        {
+          "name": "Soğulcak",
+          "slug": "sogulcak"
+        },
+        {
+          "name": "Subaşı",
+          "slug": "subasi"
+        },
+        {
+          "name": "Taşpınar",
+          "slug": "taspinar"
+        },
+        {
+          "name": "Tepeyurt",
+          "slug": "tepeyurt"
+        },
+        {
+          "name": "Topaklı",
+          "slug": "topakli"
+        },
+        {
+          "name": "Tulumtaş",
+          "slug": "tulumtas"
+        },
+        {
+          "name": "Velihimmetli",
+          "slug": "velihimmetli"
+        },
+        {
+          "name": "Yağlıpınar",
+          "slug": "yaglipinar"
+        },
+        {
+          "name": "Yavrucuk",
+          "slug": "yavrucuk"
+        },
+        {
+          "name": "Yaylabağ",
+          "slug": "yaylabag"
+        },
+        {
+          "name": "Yurtbeyi",
+          "slug": "yurtbeyi"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Güdül",
+      "slug": "gudul",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 1,
+      "completedCount": 20,
+      "electricCount": 21,
+      "waterCount": 0,
+      "totalCount": 21,
+      "neighborhoodCount": 34,
+      "neighborhoods": [
+        {
+          "name": "Adalıkuzu",
+          "slug": "adalikuzu"
+        },
+        {
+          "name": "Afşar",
+          "slug": "afsar"
+        },
+        {
+          "name": "Akbaş",
+          "slug": "akbas"
+        },
+        {
+          "name": "Akçakese",
+          "slug": "akcakese"
+        },
+        {
+          "name": "Aşağı",
+          "slug": "asagi"
+        },
+        {
+          "name": "Boyalı",
+          "slug": "boyali"
+        },
+        {
+          "name": "Çağa",
+          "slug": "caga"
+        },
+        {
+          "name": "Çukurören",
+          "slug": "cukuroren"
+        },
+        {
+          "name": "Emirler",
+          "slug": "emirler"
+        },
+        {
+          "name": "Garipçe",
+          "slug": "garipce"
+        },
+        {
+          "name": "Güdül Merkez",
+          "slug": "gudul-merkez"
+        },
+        {
+          "name": "Güneyce",
+          "slug": "guneyce"
+        },
+        {
+          "name": "Güzel",
+          "slug": "guzel"
+        },
+        {
+          "name": "Hacılar",
+          "slug": "hacilar"
+        },
+        {
+          "name": "Kadıobası",
+          "slug": "kadiobasi"
+        },
+        {
+          "name": "Kamanlar",
+          "slug": "kamanlar"
+        },
+        {
+          "name": "Karacaören",
+          "slug": "karacaoren"
+        },
+        {
+          "name": "Kavaközü",
+          "slug": "kavakozu"
+        },
+        {
+          "name": "Kayı",
+          "slug": "kayi"
+        },
+        {
+          "name": "Kirmir",
+          "slug": "kirmir"
+        },
+        {
+          "name": "Kırkkavak",
+          "slug": "kirkkavak"
+        },
+        {
+          "name": "Meyvabükü",
+          "slug": "meyvabuku"
+        },
+        {
+          "name": "Özçaltı",
+          "slug": "ozcalti"
+        },
+        {
+          "name": "Özköy",
+          "slug": "ozkoy"
+        },
+        {
+          "name": "Salihler",
+          "slug": "salihler"
+        },
+        {
+          "name": "Sapanlı",
+          "slug": "sapanli"
+        },
+        {
+          "name": "Sivri",
+          "slug": "sivri"
+        },
+        {
+          "name": "Sorgun",
+          "slug": "sorgun"
+        },
+        {
+          "name": "Tahtacıörencik",
+          "slug": "tahtaciorencik"
+        },
+        {
+          "name": "Taşören",
+          "slug": "tasoren"
+        },
+        {
+          "name": "Yelli",
+          "slug": "yelli"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yeşilöz",
+          "slug": "yesiloz"
+        },
+        {
+          "name": "Yukarı",
+          "slug": "yukari"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Haymana",
+      "slug": "haymana",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 3,
+      "completedCount": 20,
+      "electricCount": 23,
+      "waterCount": 0,
+      "totalCount": 23,
+      "neighborhoodCount": 81,
+      "neighborhoods": [
+        {
+          "name": "Ahırlıkuyu",
+          "slug": "ahirlikuyu"
+        },
+        {
+          "name": "Alaçık",
+          "slug": "alacik"
+        },
+        {
+          "name": "Alahacılı",
+          "slug": "alahacili"
+        },
+        {
+          "name": "Altıpınar",
+          "slug": "altipinar"
+        },
+        {
+          "name": "Ataköy",
+          "slug": "atakoy"
+        },
+        {
+          "name": "Bahçecik",
+          "slug": "bahcecik"
+        },
+        {
+          "name": "Balçıkhisar",
+          "slug": "balcikhisar"
+        },
+        {
+          "name": "Balıkhisar",
+          "slug": "balikhisar"
+        },
+        {
+          "name": "Baltalin",
+          "slug": "baltalin"
+        },
+        {
+          "name": "Boğazkaya",
+          "slug": "bogazkaya"
+        },
+        {
+          "name": "Bostanhüyük",
+          "slug": "bostanhuyuk"
+        },
+        {
+          "name": "Bumsuz",
+          "slug": "bumsuz"
+        },
+        {
+          "name": "Büyükkonak",
+          "slug": "buyukkonak"
+        },
+        {
+          "name": "Büyükyağcı",
+          "slug": "buyukyagci"
+        },
+        {
+          "name": "Çaldağ",
+          "slug": "caldag"
+        },
+        {
+          "name": "Çalış",
+          "slug": "calis"
+        },
+        {
+          "name": "Çatak",
+          "slug": "catak"
+        },
+        {
+          "name": "Çayraz",
+          "slug": "cayraz"
+        },
+        {
+          "name": "Çeltikli",
+          "slug": "celtikli"
+        },
+        {
+          "name": "Cihanşah",
+          "slug": "cihansah"
+        },
+        {
+          "name": "Cingirli",
+          "slug": "cingirli"
+        },
+        {
+          "name": "Culuk",
+          "slug": "culuk"
+        },
+        {
+          "name": "Demirözü",
+          "slug": "demirozu"
+        },
+        {
+          "name": "Dereköy",
+          "slug": "derekoy"
+        },
+        {
+          "name": "Deveci",
+          "slug": "deveci"
+        },
+        {
+          "name": "Devecipınarı",
+          "slug": "devecipinari"
+        },
+        {
+          "name": "Durupınar",
+          "slug": "durupinar"
+        },
+        {
+          "name": "Durutlar",
+          "slug": "durutlar"
+        },
+        {
+          "name": "Emirler",
+          "slug": "emirler"
+        },
+        {
+          "name": "Esen",
+          "slug": "esen"
+        },
+        {
+          "name": "Eskikışla",
+          "slug": "eskikisla"
+        },
+        {
+          "name": "Evci",
+          "slug": "evci"
+        },
+        {
+          "name": "Evliyafakı",
+          "slug": "evliyafaki"
+        },
+        {
+          "name": "Gedik",
+          "slug": "gedik"
+        },
+        {
+          "name": "Gökçekışla",
+          "slug": "gokcekisla"
+        },
+        {
+          "name": "Gültepe",
+          "slug": "gultepe"
+        },
+        {
+          "name": "Güzelcekale",
+          "slug": "guzelcekale"
+        },
+        {
+          "name": "Haymana Merkez",
+          "slug": "haymana-merkez"
+        },
+        {
+          "name": "İncirli",
+          "slug": "incirli"
+        },
+        {
+          "name": "Kadıköy",
+          "slug": "kadikoy"
+        },
+        {
+          "name": "Karahoca",
+          "slug": "karahoca"
+        },
+        {
+          "name": "Karapınar",
+          "slug": "karapinar"
+        },
+        {
+          "name": "Karasüleymanlı",
+          "slug": "karasuleymanli"
+        },
+        {
+          "name": "Katrancı",
+          "slug": "katranci"
+        },
+        {
+          "name": "Kavak",
+          "slug": "kavak"
+        },
+        {
+          "name": "Kayabaşı",
+          "slug": "kayabasi"
+        },
+        {
+          "name": "Kerpiç",
+          "slug": "kerpic"
+        },
+        {
+          "name": "Kesikkavak",
+          "slug": "kesikkavak"
+        },
+        {
+          "name": "Kirazoğlu",
+          "slug": "kirazoglu"
+        },
+        {
+          "name": "Kızılkoyunlu",
+          "slug": "kizilkoyunlu"
+        },
+        {
+          "name": "Küçükkonak",
+          "slug": "kucukkonak"
+        },
+        {
+          "name": "Küçükyağcı",
+          "slug": "kucukyagci"
+        },
+        {
+          "name": "Kutluhan",
+          "slug": "kutluhan"
+        },
+        {
+          "name": "Mandıra",
+          "slug": "mandira"
+        },
+        {
+          "name": "Medrese",
+          "slug": "medrese"
+        },
+        {
+          "name": "Saatli",
+          "slug": "saatli"
+        },
+        {
+          "name": "Sarıdeğirmen",
+          "slug": "saridegirmen"
+        },
+        {
+          "name": "Sarıgöl",
+          "slug": "sarigol"
+        },
+        {
+          "name": "Sazağası",
+          "slug": "sazagasi"
+        },
+        {
+          "name": "Şerefligökgöz",
+          "slug": "serefligokgoz"
+        },
+        {
+          "name": "Serinyayla",
+          "slug": "serinyayla"
+        },
+        {
+          "name": "Seyran",
+          "slug": "seyran"
+        },
+        {
+          "name": "Sinanlı",
+          "slug": "sinanli"
+        },
+        {
+          "name": "Sındıran",
+          "slug": "sindiran"
+        },
+        {
+          "name": "Sırçasaray",
+          "slug": "sircasaray"
+        },
+        {
+          "name": "Soğulca",
+          "slug": "sogulca"
+        },
+        {
+          "name": "Söğüttepe",
+          "slug": "soguttepe"
+        },
+        {
+          "name": "Tabaklı",
+          "slug": "tabakli"
+        },
+        {
+          "name": "Tepeköy",
+          "slug": "tepekoy"
+        },
+        {
+          "name": "Toyçayırı",
+          "slug": "toycayiri"
+        },
+        {
+          "name": "Türkhüyük",
+          "slug": "turkhuyuk"
+        },
+        {
+          "name": "Türkşerefli",
+          "slug": "turkserefli"
+        },
+        {
+          "name": "Yamak",
+          "slug": "yamak"
+        },
+        {
+          "name": "Yaprakbayırı",
+          "slug": "yaprakbayiri"
+        },
+        {
+          "name": "Yaylabeyi",
+          "slug": "yaylabeyi"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yeniköy",
+          "slug": "yenikoy"
+        },
+        {
+          "name": "Yergömü",
+          "slug": "yergomu"
+        },
+        {
+          "name": "Yeşilköy",
+          "slug": "yesilkoy"
+        },
+        {
+          "name": "Yukarısebil",
+          "slug": "yukarisebil"
+        },
+        {
+          "name": "Yurtbeyli",
+          "slug": "yurtbeyli"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Kahramankazan",
+      "slug": "kahramankazan",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 10,
+      "completedCount": 20,
+      "electricCount": 30,
+      "waterCount": 0,
+      "totalCount": 30,
+      "neighborhoodCount": 52,
+      "neighborhoods": [
+        {
+          "name": "Ahi",
+          "slug": "ahi"
+        },
+        {
+          "name": "Akçaören",
+          "slug": "akcaoren"
+        },
+        {
+          "name": "Akıncı",
+          "slug": "akinci"
+        },
+        {
+          "name": "Akören",
+          "slug": "akoren"
+        },
+        {
+          "name": "Alpagut",
+          "slug": "alpagut"
+        },
+        {
+          "name": "Aşağıkaraören",
+          "slug": "asagikaraoren"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Aydın",
+          "slug": "aydin"
+        },
+        {
+          "name": "Balıkhisar",
+          "slug": "balikhisar"
+        },
+        {
+          "name": "Beşiktaş",
+          "slug": "besiktas"
+        },
+        {
+          "name": "Bitik",
+          "slug": "bitik"
+        },
+        {
+          "name": "Çalta",
+          "slug": "calta"
+        },
+        {
+          "name": "Ciğir",
+          "slug": "cigir"
+        },
+        {
+          "name": "Çimşit",
+          "slug": "cimsit"
+        },
+        {
+          "name": "Dağyaka",
+          "slug": "dagyaka"
+        },
+        {
+          "name": "Dutözü",
+          "slug": "dutozu"
+        },
+        {
+          "name": "Emirgazi",
+          "slug": "emirgazi"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Fethiye",
+          "slug": "fethiye"
+        },
+        {
+          "name": "Günbaşı",
+          "slug": "gunbasi"
+        },
+        {
+          "name": "Güvenç",
+          "slug": "guvenc"
+        },
+        {
+          "name": "İçören",
+          "slug": "icoren"
+        },
+        {
+          "name": "İmrendi",
+          "slug": "imrendi"
+        },
+        {
+          "name": "İnceğiz",
+          "slug": "incegiz"
+        },
+        {
+          "name": "İne",
+          "slug": "ine"
+        },
+        {
+          "name": "İymir",
+          "slug": "iymir"
+        },
+        {
+          "name": "Kahramankazan Merkez",
+          "slug": "kahramankazan-merkez"
+        },
+        {
+          "name": "Kanuni Sultan Süleyman",
+          "slug": "kanuni-sultan-suleyman"
+        },
+        {
+          "name": "Karalar",
+          "slug": "karalar"
+        },
+        {
+          "name": "Kayı",
+          "slug": "kayi"
+        },
+        {
+          "name": "Kılıçlar",
+          "slug": "kiliclar"
+        },
+        {
+          "name": "Kınık",
+          "slug": "kinik"
+        },
+        {
+          "name": "Kışla",
+          "slug": "kisla"
+        },
+        {
+          "name": "Kumpınar",
+          "slug": "kumpinar"
+        },
+        {
+          "name": "Örencik",
+          "slug": "orencik"
+        },
+        {
+          "name": "Orhaniye",
+          "slug": "orhaniye"
+        },
+        {
+          "name": "Peçenek",
+          "slug": "pecenek"
+        },
+        {
+          "name": "Sancar",
+          "slug": "sancar"
+        },
+        {
+          "name": "Saraç",
+          "slug": "sarac"
+        },
+        {
+          "name": "Saray",
+          "slug": "saray"
+        },
+        {
+          "name": "Sarıayak",
+          "slug": "sariayak"
+        },
+        {
+          "name": "Sarılar",
+          "slug": "sarilar"
+        },
+        {
+          "name": "Satıkadın",
+          "slug": "satikadin"
+        },
+        {
+          "name": "Soğucak",
+          "slug": "sogucak"
+        },
+        {
+          "name": "Tekke",
+          "slug": "tekke"
+        },
+        {
+          "name": "Uçarı",
+          "slug": "ucari"
+        },
+        {
+          "name": "Yakupderviş",
+          "slug": "yakupdervis"
+        },
+        {
+          "name": "Yassıören",
+          "slug": "yassioren"
+        },
+        {
+          "name": "Yavuz Sultan Selim",
+          "slug": "yavuz-sultan-selim"
+        },
+        {
+          "name": "Yayalar",
+          "slug": "yayalar"
+        },
+        {
+          "name": "Yazıbeyli",
+          "slug": "yazibeyli"
+        },
+        {
+          "name": "Yıldırımbeyazıt",
+          "slug": "yildirimbeyazit"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Kalecik",
+      "slug": "kalecik",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 1,
+      "completedCount": 19,
+      "electricCount": 20,
+      "waterCount": 0,
+      "totalCount": 20,
+      "neighborhoodCount": 60,
+      "neighborhoods": [
+        {
+          "name": "Afşar",
+          "slug": "afsar"
+        },
+        {
+          "name": "Ahikemalşenyurt",
+          "slug": "ahikemalsenyurt"
+        },
+        {
+          "name": "Ahiler Yenice",
+          "slug": "ahiler-yenice"
+        },
+        {
+          "name": "Akcataş",
+          "slug": "akcatas"
+        },
+        {
+          "name": "Akkaynak",
+          "slug": "akkaynak"
+        },
+        {
+          "name": "Akkuzulu",
+          "slug": "akkuzulu"
+        },
+        {
+          "name": "Aktepe",
+          "slug": "aktepe"
+        },
+        {
+          "name": "Alibeyli",
+          "slug": "alibeyli"
+        },
+        {
+          "name": "Altıntaş",
+          "slug": "altintas"
+        },
+        {
+          "name": "Arkbürk",
+          "slug": "arkburk"
+        },
+        {
+          "name": "Beykavağı",
+          "slug": "beykavagi"
+        },
+        {
+          "name": "Buğra",
+          "slug": "bugra"
+        },
+        {
+          "name": "Çandır",
+          "slug": "candir"
+        },
+        {
+          "name": "Çanşa Kale",
+          "slug": "cansa-kale"
+        },
+        {
+          "name": "Çaykaya",
+          "slug": "caykaya"
+        },
+        {
+          "name": "Çiftlikköy",
+          "slug": "ciftlikkoy"
+        },
+        {
+          "name": "Cuma Saray",
+          "slug": "cuma-saray"
+        },
+        {
+          "name": "Dağdemir",
+          "slug": "dagdemir"
+        },
+        {
+          "name": "Değirmenkaya",
+          "slug": "degirmenkaya"
+        },
+        {
+          "name": "Demirtaş",
+          "slug": "demirtas"
+        },
+        {
+          "name": "Dodurga",
+          "slug": "dodurga"
+        },
+        {
+          "name": "Elmapınar",
+          "slug": "elmapinar"
+        },
+        {
+          "name": "Eskiköy",
+          "slug": "eskikoy"
+        },
+        {
+          "name": "Eşmedere",
+          "slug": "esmedere"
+        },
+        {
+          "name": "Gökçeören",
+          "slug": "gokceoren"
+        },
+        {
+          "name": "Gökdere",
+          "slug": "gokdere"
+        },
+        {
+          "name": "Gölköy",
+          "slug": "golkoy"
+        },
+        {
+          "name": "Gümüşpınar",
+          "slug": "gumuspinar"
+        },
+        {
+          "name": "Hacıköy",
+          "slug": "hacikoy"
+        },
+        {
+          "name": "Halilağa Tabakhane",
+          "slug": "halilaga-tabakhane"
+        },
+        {
+          "name": "Halitcevriaslangil",
+          "slug": "halitcevriaslangil"
+        },
+        {
+          "name": "Hançılı",
+          "slug": "hancili"
+        },
+        {
+          "name": "Hasayaz",
+          "slug": "hasayaz"
+        },
+        {
+          "name": "Hıdırlı",
+          "slug": "hidirli"
+        },
+        {
+          "name": "Kalecik Merkez",
+          "slug": "kalecik-merkez"
+        },
+        {
+          "name": "Karahöyük",
+          "slug": "karahoyuk"
+        },
+        {
+          "name": "Karalar",
+          "slug": "karalar"
+        },
+        {
+          "name": "Karatepe",
+          "slug": "karatepe"
+        },
+        {
+          "name": "Karkın",
+          "slug": "karkin"
+        },
+        {
+          "name": "Keklicek",
+          "slug": "keklicek"
+        },
+        {
+          "name": "Kılçak",
+          "slug": "kilcak"
+        },
+        {
+          "name": "Kınık",
+          "slug": "kinik"
+        },
+        {
+          "name": "Kızılkaya",
+          "slug": "kizilkaya"
+        },
+        {
+          "name": "Koyunbaba",
+          "slug": "koyunbaba"
+        },
+        {
+          "name": "Kuyucak",
+          "slug": "kuyucak"
+        },
+        {
+          "name": "Mahmutlar",
+          "slug": "mahmutlar"
+        },
+        {
+          "name": "Samanlık",
+          "slug": "samanlik"
+        },
+        {
+          "name": "Satılar",
+          "slug": "satilar"
+        },
+        {
+          "name": "Şemsettin",
+          "slug": "semsettin"
+        },
+        {
+          "name": "Şeyhmahmut",
+          "slug": "seyhmahmut"
+        },
+        {
+          "name": "Tavşancık",
+          "slug": "tavsancik"
+        },
+        {
+          "name": "Tilki",
+          "slug": "tilki"
+        },
+        {
+          "name": "Uyurca",
+          "slug": "uyurca"
+        },
+        {
+          "name": "Yalımköy",
+          "slug": "yalimkoy"
+        },
+        {
+          "name": "Yeniçöte",
+          "slug": "yenicote"
+        },
+        {
+          "name": "Yenidoğan Yeşilyurt",
+          "slug": "yenidogan-yesilyurt"
+        },
+        {
+          "name": "Yeşilöz",
+          "slug": "yesiloz"
+        },
+        {
+          "name": "Yılanlı",
+          "slug": "yilanli"
+        },
+        {
+          "name": "Yurtyenice",
+          "slug": "yurtyenice"
+        },
+        {
+          "name": "Yüzbey",
+          "slug": "yuzbey"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Keçiören",
+      "slug": "kecioren",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 4,
+      "plannedCount": 15,
+      "completedCount": 20,
+      "electricCount": 39,
+      "waterCount": 0,
+      "totalCount": 39,
+      "neighborhoodCount": 57,
+      "neighborhoods": [
+        {
+          "name": "19 Mayıs",
+          "slug": "19-mayis"
+        },
+        {
+          "name": "23 Nisan",
+          "slug": "23-nisan"
+        },
+        {
+          "name": "Adnan Menderes",
+          "slug": "adnan-menderes"
+        },
+        {
+          "name": "Akpınar",
+          "slug": "akpinar"
+        },
+        {
+          "name": "Aktepe",
+          "slug": "aktepe"
+        },
+        {
+          "name": "Aşağı Eğlence",
+          "slug": "asagi-eglence"
+        },
+        {
+          "name": "Atapark",
+          "slug": "atapark"
+        },
+        {
+          "name": "Ayvalı",
+          "slug": "ayvali"
+        },
+        {
+          "name": "Bademlik",
+          "slug": "bademlik"
+        },
+        {
+          "name": "Bağlarbaşı",
+          "slug": "baglarbasi"
+        },
+        {
+          "name": "Bağlum",
+          "slug": "baglum"
+        },
+        {
+          "name": "Bağlum Güzelyurt",
+          "slug": "baglum-guzelyurt"
+        },
+        {
+          "name": "Basınevleri",
+          "slug": "basinevleri"
+        },
+        {
+          "name": "Çaldıran",
+          "slug": "caldiran"
+        },
+        {
+          "name": "Çalseki",
+          "slug": "calseki"
+        },
+        {
+          "name": "Çiçekli",
+          "slug": "cicekli"
+        },
+        {
+          "name": "Dutluk",
+          "slug": "dutluk"
+        },
+        {
+          "name": "Emrah",
+          "slug": "emrah"
+        },
+        {
+          "name": "Esertepe",
+          "slug": "esertepe"
+        },
+        {
+          "name": "Etlik",
+          "slug": "etlik"
+        },
+        {
+          "name": "Gazino",
+          "slug": "gazino"
+        },
+        {
+          "name": "Güçlükaya",
+          "slug": "guclukaya"
+        },
+        {
+          "name": "Gümüşdere",
+          "slug": "gumusdere"
+        },
+        {
+          "name": "Güzelyurt",
+          "slug": "guzelyurt"
+        },
+        {
+          "name": "Hasköy",
+          "slug": "haskoy"
+        },
+        {
+          "name": "Hisar",
+          "slug": "hisar"
+        },
+        {
+          "name": "İncirli",
+          "slug": "incirli"
+        },
+        {
+          "name": "Kafkas",
+          "slug": "kafkas"
+        },
+        {
+          "name": "Kalaba",
+          "slug": "kalaba"
+        },
+        {
+          "name": "Kamil Ocak",
+          "slug": "kamil-ocak"
+        },
+        {
+          "name": "Kanuni",
+          "slug": "kanuni"
+        },
+        {
+          "name": "Karakaya",
+          "slug": "karakaya"
+        },
+        {
+          "name": "Karargahtepe",
+          "slug": "karargahtepe"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kavacık Subayevleri",
+          "slug": "kavacik-subayevleri"
+        },
+        {
+          "name": "Köşk",
+          "slug": "kosk"
+        },
+        {
+          "name": "Kösrelik",
+          "slug": "kosrelik"
+        },
+        {
+          "name": "Kuşcağız",
+          "slug": "kuscagiz"
+        },
+        {
+          "name": "Osmangazi",
+          "slug": "osmangazi"
+        },
+        {
+          "name": "Ovacık",
+          "slug": "ovacik"
+        },
+        {
+          "name": "Pınarbaşı",
+          "slug": "pinarbasi"
+        },
+        {
+          "name": "Sancaktepe",
+          "slug": "sancaktepe"
+        },
+        {
+          "name": "Sarıbeyler",
+          "slug": "saribeyler"
+        },
+        {
+          "name": "Şaşmaz",
+          "slug": "sasmaz"
+        },
+        {
+          "name": "Şefkat",
+          "slug": "sefkat"
+        },
+        {
+          "name": "Şehit Kubilay",
+          "slug": "sehit-kubilay"
+        },
+        {
+          "name": "Şenlik",
+          "slug": "senlik"
+        },
+        {
+          "name": "Şenyuva",
+          "slug": "senyuva"
+        },
+        {
+          "name": "Tatlıcak",
+          "slug": "tatlicak"
+        },
+        {
+          "name": "Tepebaşı",
+          "slug": "tepebasi"
+        },
+        {
+          "name": "Ufuktepe",
+          "slug": "ufuktepe"
+        },
+        {
+          "name": "Uyanış",
+          "slug": "uyanis"
+        },
+        {
+          "name": "Yakacık",
+          "slug": "yakacik"
+        },
+        {
+          "name": "Yayla",
+          "slug": "yayla"
+        },
+        {
+          "name": "Yeşilöz",
+          "slug": "yesiloz"
+        },
+        {
+          "name": "Yeşiltepe",
+          "slug": "yesiltepe"
+        },
+        {
+          "name": "Yükseltepe",
+          "slug": "yukseltepe"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Kızılcahamam",
+      "slug": "kizilcahamam",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 3,
+      "completedCount": 19,
+      "electricCount": 22,
+      "waterCount": 0,
+      "totalCount": 22,
+      "neighborhoodCount": 111,
+      "neighborhoods": [
+        {
+          "name": "Akçakese",
+          "slug": "akcakese"
+        },
+        {
+          "name": "Akçay",
+          "slug": "akcay"
+        },
+        {
+          "name": "Akdoğan",
+          "slug": "akdogan"
+        },
+        {
+          "name": "Aksak",
+          "slug": "aksak"
+        },
+        {
+          "name": "Alibey",
+          "slug": "alibey"
+        },
+        {
+          "name": "Alpagut",
+          "slug": "alpagut"
+        },
+        {
+          "name": "Aşağıada",
+          "slug": "asagiada"
+        },
+        {
+          "name": "Aşağıçanlı",
+          "slug": "asagicanli"
+        },
+        {
+          "name": "Aşağıhüyük",
+          "slug": "asagihuyuk"
+        },
+        {
+          "name": "Ayvacık",
+          "slug": "ayvacik"
+        },
+        {
+          "name": "Bademli",
+          "slug": "bademli"
+        },
+        {
+          "name": "Bağlıca",
+          "slug": "baglica"
+        },
+        {
+          "name": "Bağören",
+          "slug": "bagoren"
+        },
+        {
+          "name": "Balcılar",
+          "slug": "balcilar"
+        },
+        {
+          "name": "Başağaç",
+          "slug": "basagac"
+        },
+        {
+          "name": "Bayır",
+          "slug": "bayir"
+        },
+        {
+          "name": "Belpınar",
+          "slug": "belpinar"
+        },
+        {
+          "name": "Berçinçatak",
+          "slug": "bercincatak"
+        },
+        {
+          "name": "Berçinyayalar",
+          "slug": "bercinyayalar"
+        },
+        {
+          "name": "Beşkonak",
+          "slug": "beskonak"
+        },
+        {
+          "name": "Bezcikuzören",
+          "slug": "bezcikuzoren"
+        },
+        {
+          "name": "Binkoz",
+          "slug": "binkoz"
+        },
+        {
+          "name": "Bulak",
+          "slug": "bulak"
+        },
+        {
+          "name": "Çavuşlar",
+          "slug": "cavuslar"
+        },
+        {
+          "name": "Çeltikçi",
+          "slug": "celtikci"
+        },
+        {
+          "name": "Çeltikçi Akçaören",
+          "slug": "celtikci-akcaoren"
+        },
+        {
+          "name": "Çeltikçi Başören",
+          "slug": "celtikci-basoren"
+        },
+        {
+          "name": "Çeltikçi Kınık",
+          "slug": "celtikci-kinik"
+        },
+        {
+          "name": "Çeştepe",
+          "slug": "cestepe"
+        },
+        {
+          "name": "Ciğirler",
+          "slug": "cigirler"
+        },
+        {
+          "name": "Çırpan",
+          "slug": "cirpan"
+        },
+        {
+          "name": "Çukurca",
+          "slug": "cukurca"
+        },
+        {
+          "name": "Çukurören",
+          "slug": "cukuroren"
+        },
+        {
+          "name": "Değirmenönü",
+          "slug": "degirmenonu"
+        },
+        {
+          "name": "Demirciören",
+          "slug": "demircioren"
+        },
+        {
+          "name": "Dereneci",
+          "slug": "dereneci"
+        },
+        {
+          "name": "Doğanözü",
+          "slug": "doganozu"
+        },
+        {
+          "name": "Doymuşören",
+          "slug": "doymusoren"
+        },
+        {
+          "name": "Eğerlialören",
+          "slug": "egerlialoren"
+        },
+        {
+          "name": "Eğerlibaşköy",
+          "slug": "egerlibaskoy"
+        },
+        {
+          "name": "Eğerlidere",
+          "slug": "egerlidere"
+        },
+        {
+          "name": "Eğerlikozören",
+          "slug": "egerlikozoren"
+        },
+        {
+          "name": "Esenler",
+          "slug": "esenler"
+        },
+        {
+          "name": "Gazi Mustafa Kemalpaşa",
+          "slug": "gazi-mustafa-kemalpasa"
+        },
+        {
+          "name": "Gebeler",
+          "slug": "gebeler"
+        },
+        {
+          "name": "Gökbel",
+          "slug": "gokbel"
+        },
+        {
+          "name": "Göl",
+          "slug": "gol"
+        },
+        {
+          "name": "Gümele",
+          "slug": "gumele"
+        },
+        {
+          "name": "Güneysaray",
+          "slug": "guneysaray"
+        },
+        {
+          "name": "Güvem",
+          "slug": "guvem"
+        },
+        {
+          "name": "Hıdırlar",
+          "slug": "hidirlar"
+        },
+        {
+          "name": "İğdir",
+          "slug": "igdir"
+        },
+        {
+          "name": "İğmir",
+          "slug": "igmir"
+        },
+        {
+          "name": "İnceğez",
+          "slug": "incegez"
+        },
+        {
+          "name": "İsmetpaşa",
+          "slug": "ismetpasa"
+        },
+        {
+          "name": "İyceler",
+          "slug": "iyceler"
+        },
+        {
+          "name": "Kalemler",
+          "slug": "kalemler"
+        },
+        {
+          "name": "Karaağaç",
+          "slug": "karaagac"
+        },
+        {
+          "name": "Karacaören",
+          "slug": "karacaoren"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kasımlar",
+          "slug": "kasimlar"
+        },
+        {
+          "name": "Kavaközü",
+          "slug": "kavakozu"
+        },
+        {
+          "name": "Kırkırca",
+          "slug": "kirkirca"
+        },
+        {
+          "name": "Kırköy",
+          "slug": "kirkoy"
+        },
+        {
+          "name": "Kışlak",
+          "slug": "kislak"
+        },
+        {
+          "name": "Kızık",
+          "slug": "kizik"
+        },
+        {
+          "name": "Kızılcahamam Merkez",
+          "slug": "kizilcahamam-merkez"
+        },
+        {
+          "name": "Kızılcaköy",
+          "slug": "kizilcakoy"
+        },
+        {
+          "name": "Kızılcaören",
+          "slug": "kizilcaoren"
+        },
+        {
+          "name": "Kocalar",
+          "slug": "kocalar"
+        },
+        {
+          "name": "Kurumcu",
+          "slug": "kurumcu"
+        },
+        {
+          "name": "Kuşcuören",
+          "slug": "kuscuoren"
+        },
+        {
+          "name": "Mahkemeağcin",
+          "slug": "mahkemeagcin"
+        },
+        {
+          "name": "Oğlakcı",
+          "slug": "oglakci"
+        },
+        {
+          "name": "Olucak",
+          "slug": "olucak"
+        },
+        {
+          "name": "Örencik",
+          "slug": "orencik"
+        },
+        {
+          "name": "Ortaköy",
+          "slug": "ortakoy"
+        },
+        {
+          "name": "Otacı",
+          "slug": "otaci"
+        },
+        {
+          "name": "Pazar",
+          "slug": "pazar"
+        },
+        {
+          "name": "Pazar Başören",
+          "slug": "pazar-basoren"
+        },
+        {
+          "name": "Pazar Kınık",
+          "slug": "pazar-kinik"
+        },
+        {
+          "name": "Şahinler",
+          "slug": "sahinler"
+        },
+        {
+          "name": "Salın",
+          "slug": "salin"
+        },
+        {
+          "name": "Saray",
+          "slug": "saray"
+        },
+        {
+          "name": "Saraycık",
+          "slug": "saraycik"
+        },
+        {
+          "name": "Sazak",
+          "slug": "sazak"
+        },
+        {
+          "name": "Semeler",
+          "slug": "semeler"
+        },
+        {
+          "name": "Semer",
+          "slug": "semer"
+        },
+        {
+          "name": "Süleler",
+          "slug": "suleler"
+        },
+        {
+          "name": "Suyunucu",
+          "slug": "suyunucu"
+        },
+        {
+          "name": "Tahtalar",
+          "slug": "tahtalar"
+        },
+        {
+          "name": "Taşlıca",
+          "slug": "taslica"
+        },
+        {
+          "name": "Turnalı",
+          "slug": "turnali"
+        },
+        {
+          "name": "Üçbaş",
+          "slug": "ucbas"
+        },
+        {
+          "name": "Uğurlu",
+          "slug": "ugurlu"
+        },
+        {
+          "name": "Üyücek",
+          "slug": "uyucek"
+        },
+        {
+          "name": "Yağcıhüseyin",
+          "slug": "yagcihuseyin"
+        },
+        {
+          "name": "Yakakaya",
+          "slug": "yakakaya"
+        },
+        {
+          "name": "Yanık Özbekler",
+          "slug": "yanik-ozbekler"
+        },
+        {
+          "name": "Yenice",
+          "slug": "yenice"
+        },
+        {
+          "name": "Yeşilköy",
+          "slug": "yesilkoy"
+        },
+        {
+          "name": "Yıldırımçatak",
+          "slug": "yildirimcatak"
+        },
+        {
+          "name": "Yıldırımdemirciler",
+          "slug": "yildirimdemirciler"
+        },
+        {
+          "name": "Yıldırımhacılar",
+          "slug": "yildirimhacilar"
+        },
+        {
+          "name": "Yıldırımören",
+          "slug": "yildirimoren"
+        },
+        {
+          "name": "Yıldırımyağlıca",
+          "slug": "yildirimyaglica"
+        },
+        {
+          "name": "Yukarıada",
+          "slug": "yukariada"
+        },
+        {
+          "name": "Yukarıçanlı",
+          "slug": "yukaricanli"
+        },
+        {
+          "name": "Yukarıhüyük",
+          "slug": "yukarihuyuk"
+        },
+        {
+          "name": "Yukarıkaraören",
+          "slug": "yukarikaraoren"
+        },
+        {
+          "name": "Yukarıkese",
+          "slug": "yukarikese"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Mamak",
+      "slug": "mamak",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 2,
+      "plannedCount": 19,
+      "completedCount": 20,
+      "electricCount": 41,
+      "waterCount": 0,
+      "totalCount": 41,
+      "neighborhoodCount": 73,
+      "neighborhoods": [
+        {
+          "name": "Abidinpaşa",
+          "slug": "abidinpasa"
+        },
+        {
+          "name": "Akdere",
+          "slug": "akdere"
+        },
+        {
+          "name": "Akşemsettin",
+          "slug": "aksemsettin"
+        },
+        {
+          "name": "Altıağaç",
+          "slug": "altiagac"
+        },
+        {
+          "name": "Altınevler",
+          "slug": "altinevler"
+        },
+        {
+          "name": "Araplar",
+          "slug": "araplar"
+        },
+        {
+          "name": "Aşık Veysel",
+          "slug": "asik-veysel"
+        },
+        {
+          "name": "Bağlarbaşı",
+          "slug": "baglarbasi"
+        },
+        {
+          "name": "Bahçeleriçi",
+          "slug": "bahcelerici"
+        },
+        {
+          "name": "Bahçelerüstü",
+          "slug": "bahcelerustu"
+        },
+        {
+          "name": "Balkiraz",
+          "slug": "balkiraz"
+        },
+        {
+          "name": "Başak",
+          "slug": "basak"
+        },
+        {
+          "name": "Bayındır",
+          "slug": "bayindir"
+        },
+        {
+          "name": "Boğaziçi",
+          "slug": "bogazici"
+        },
+        {
+          "name": "Bostancık",
+          "slug": "bostancik"
+        },
+        {
+          "name": "Büyükdere",
+          "slug": "buyukdere"
+        },
+        {
+          "name": "Çağlayan",
+          "slug": "caglayan"
+        },
+        {
+          "name": "Cengizhan",
+          "slug": "cengizhan"
+        },
+        {
+          "name": "Çiğiltepe",
+          "slug": "cigiltepe"
+        },
+        {
+          "name": "Değirmenüstü",
+          "slug": "degirmenustu"
+        },
+        {
+          "name": "Demirlibahçe",
+          "slug": "demirlibahce"
+        },
+        {
+          "name": "Demiröz",
+          "slug": "demiroz"
+        },
+        {
+          "name": "Derbent",
+          "slug": "derbent"
+        },
+        {
+          "name": "Devlet",
+          "slug": "devlet"
+        },
+        {
+          "name": "Diriliş",
+          "slug": "dirilis"
+        },
+        {
+          "name": "Dışkapı",
+          "slug": "diskapi"
+        },
+        {
+          "name": "Dostlar",
+          "slug": "dostlar"
+        },
+        {
+          "name": "Durali Alıç",
+          "slug": "durali-alic"
+        },
+        {
+          "name": "Dutluk",
+          "slug": "dutluk"
+        },
+        {
+          "name": "Ege",
+          "slug": "ege"
+        },
+        {
+          "name": "Ekin",
+          "slug": "ekin"
+        },
+        {
+          "name": "Fahri Korutürk",
+          "slug": "fahri-koruturk"
+        },
+        {
+          "name": "General Zeki Doğan",
+          "slug": "general-zeki-dogan"
+        },
+        {
+          "name": "Gökçeyurt",
+          "slug": "gokceyurt"
+        },
+        {
+          "name": "Gülveren",
+          "slug": "gulveren"
+        },
+        {
+          "name": "Halide Edip Adıvar",
+          "slug": "halide-edip-adivar"
+        },
+        {
+          "name": "Harman",
+          "slug": "harman"
+        },
+        {
+          "name": "Hürel",
+          "slug": "hurel"
+        },
+        {
+          "name": "Hüseyingazi",
+          "slug": "huseyingazi"
+        },
+        {
+          "name": "Karaağaç",
+          "slug": "karaagac"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kartaltepe",
+          "slug": "kartaltepe"
+        },
+        {
+          "name": "Kayaş",
+          "slug": "kayas"
+        },
+        {
+          "name": "Kazım Orbay",
+          "slug": "kazim-orbay"
+        },
+        {
+          "name": "Kıbrısköy",
+          "slug": "kibriskoy"
+        },
+        {
+          "name": "Kızılca",
+          "slug": "kizilca"
+        },
+        {
+          "name": "Köstence",
+          "slug": "kostence"
+        },
+        {
+          "name": "Küçük Kayaş",
+          "slug": "kucuk-kayas"
+        },
+        {
+          "name": "Kusunlar",
+          "slug": "kusunlar"
+        },
+        {
+          "name": "Kutlu",
+          "slug": "kutlu"
+        },
+        {
+          "name": "Kutludüğün",
+          "slug": "kutludugun"
+        },
+        {
+          "name": "Lalahan",
+          "slug": "lalahan"
+        },
+        {
+          "name": "Mehtap",
+          "slug": "mehtap"
+        },
+        {
+          "name": "Misket",
+          "slug": "misket"
+        },
+        {
+          "name": "Mutlu",
+          "slug": "mutlu"
+        },
+        {
+          "name": "Ortaköy",
+          "slug": "ortakoy"
+        },
+        {
+          "name": "Peyami Safa",
+          "slug": "peyami-safa"
+        },
+        {
+          "name": "Şafaktepe",
+          "slug": "safaktepe"
+        },
+        {
+          "name": "Şahap Gürler",
+          "slug": "sahap-gurler"
+        },
+        {
+          "name": "Şahintepe",
+          "slug": "sahintepe"
+        },
+        {
+          "name": "Saimekadın",
+          "slug": "saimekadin"
+        },
+        {
+          "name": "Şehit Cengiz Topel",
+          "slug": "sehit-cengiz-topel"
+        },
+        {
+          "name": "Şirintepe",
+          "slug": "sirintepe"
+        },
+        {
+          "name": "Siteler",
+          "slug": "siteler"
+        },
+        {
+          "name": "Tepecik",
+          "slug": "tepecik"
+        },
+        {
+          "name": "Türközü",
+          "slug": "turkozu"
+        },
+        {
+          "name": "Tuzluçayır",
+          "slug": "tuzlucayir"
+        },
+        {
+          "name": "Üreğil",
+          "slug": "uregil"
+        },
+        {
+          "name": "Yeni Bayındır",
+          "slug": "yeni-bayindir"
+        },
+        {
+          "name": "Yeşilbayır",
+          "slug": "yesilbayir"
+        },
+        {
+          "name": "Yücetepe",
+          "slug": "yucetepe"
+        },
+        {
+          "name": "Yukarı İmrohor",
+          "slug": "yukari-imrohor"
+        },
+        {
+          "name": "Zirvekent",
+          "slug": "zirvekent"
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Nallıhan",
+      "slug": "nallihan",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 2,
+      "completedCount": 20,
+      "electricCount": 22,
+      "waterCount": 0,
+      "totalCount": 22,
+      "neighborhoodCount": 85,
+      "neighborhoods": [
+        {
+          "name": "100.Yıl",
+          "slug": "100yil"
+        },
+        {
+          "name": "Akdere",
+          "slug": "akdere"
+        },
+        {
+          "name": "Aksu",
+          "slug": "aksu"
+        },
+        {
+          "name": "Alan",
+          "slug": "alan"
+        },
+        {
+          "name": "Aliağa",
+          "slug": "aliaga"
+        },
+        {
+          "name": "Aliefe",
+          "slug": "aliefe"
+        },
+        {
+          "name": "Alpağut",
+          "slug": "alpagut"
+        },
+        {
+          "name": "Arkutça",
+          "slug": "arkutca"
+        },
+        {
+          "name": "Aşağıbağdere",
+          "slug": "asagibagdere"
+        },
+        {
+          "name": "Aşağıbağlıca",
+          "slug": "asagibaglica"
+        },
+        {
+          "name": "Aşağıkavacık",
+          "slug": "asagikavacik"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Atça",
+          "slug": "atca"
+        },
+        {
+          "name": "Aydoğmuş",
+          "slug": "aydogmus"
+        },
+        {
+          "name": "Belenalan",
+          "slug": "belenalan"
+        },
+        {
+          "name": "Belenören",
+          "slug": "belenoren"
+        },
+        {
+          "name": "Beyalan",
+          "slug": "beyalan"
+        },
+        {
+          "name": "Beycik",
+          "slug": "beycik"
+        },
+        {
+          "name": "Beydili",
+          "slug": "beydili"
+        },
+        {
+          "name": "Bozyaka",
+          "slug": "bozyaka"
+        },
+        {
+          "name": "Çalıcaalan",
+          "slug": "calicaalan"
+        },
+        {
+          "name": "Çamalan",
+          "slug": "camalan"
+        },
+        {
+          "name": "Çayırhan",
+          "slug": "cayirhan"
+        },
+        {
+          "name": "Cendere",
+          "slug": "cendere"
+        },
+        {
+          "name": "Çiller",
+          "slug": "ciller"
+        },
+        {
+          "name": "Çive",
+          "slug": "cive"
+        },
+        {
+          "name": "Çulhalar",
+          "slug": "culhalar"
+        },
+        {
+          "name": "Danişment",
+          "slug": "danisment"
+        },
+        {
+          "name": "Davutoğlan",
+          "slug": "davutoglan"
+        },
+        {
+          "name": "Demirköy",
+          "slug": "demirkoy"
+        },
+        {
+          "name": "Dereköy",
+          "slug": "derekoy"
+        },
+        {
+          "name": "Doğandere",
+          "slug": "dogandere"
+        },
+        {
+          "name": "Döğmeci",
+          "slug": "dogmeci"
+        },
+        {
+          "name": "Eğri",
+          "slug": "egri"
+        },
+        {
+          "name": "Emremsultan",
+          "slug": "emremsultan"
+        },
+        {
+          "name": "Epçeler",
+          "slug": "epceler"
+        },
+        {
+          "name": "Ericek",
+          "slug": "ericek"
+        },
+        {
+          "name": "Eymir",
+          "slug": "eymir"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Gökçeöz",
+          "slug": "gokceoz"
+        },
+        {
+          "name": "Güzelöz",
+          "slug": "guzeloz"
+        },
+        {
+          "name": "Hacıbey",
+          "slug": "hacibey"
+        },
+        {
+          "name": "Hacıhasanlar",
+          "slug": "hacihasanlar"
+        },
+        {
+          "name": "Hıdırlar",
+          "slug": "hidirlar"
+        },
+        {
+          "name": "İslamalan",
+          "slug": "islamalan"
+        },
+        {
+          "name": "Kabaca",
+          "slug": "kabaca"
+        },
+        {
+          "name": "Kadıköy",
+          "slug": "kadikoy"
+        },
+        {
+          "name": "Karacasu",
+          "slug": "karacasu"
+        },
+        {
+          "name": "Karahisar",
+          "slug": "karahisar"
+        },
+        {
+          "name": "Karahisargölcük",
+          "slug": "karahisargolcuk"
+        },
+        {
+          "name": "Karahisarkozlu",
+          "slug": "karahisarkozlu"
+        },
+        {
+          "name": "Karaköy",
+          "slug": "karakoy"
+        },
+        {
+          "name": "Kavakköy",
+          "slug": "kavakkoy"
+        },
+        {
+          "name": "Kulu",
+          "slug": "kulu"
+        },
+        {
+          "name": "Kuruca",
+          "slug": "kuruca"
+        },
+        {
+          "name": "Kuzucular",
+          "slug": "kuzucular"
+        },
+        {
+          "name": "Meyildere",
+          "slug": "meyildere"
+        },
+        {
+          "name": "Meyilhacılar",
+          "slug": "meyilhacilar"
+        },
+        {
+          "name": "Nallıdere",
+          "slug": "nallidere"
+        },
+        {
+          "name": "Nallıgölcük",
+          "slug": "nalligolcuk"
+        },
+        {
+          "name": "Nallıhan Merkez",
+          "slug": "nallihan-merkez"
+        },
+        {
+          "name": "Nasuhpaşa",
+          "slug": "nasuhpasa"
+        },
+        {
+          "name": "Nebioğlu",
+          "slug": "nebioglu"
+        },
+        {
+          "name": "Ömerşeyhler",
+          "slug": "omerseyhler"
+        },
+        {
+          "name": "Osmanköy",
+          "slug": "osmankoy"
+        },
+        {
+          "name": "Öşürler",
+          "slug": "osurler"
+        },
+        {
+          "name": "Ozan",
+          "slug": "ozan"
+        },
+        {
+          "name": "Sarıkaya",
+          "slug": "sarikaya"
+        },
+        {
+          "name": "Sarıyar",
+          "slug": "sariyar"
+        },
+        {
+          "name": "Sobran",
+          "slug": "sobran"
+        },
+        {
+          "name": "Soğukkuyu",
+          "slug": "sogukkuyu"
+        },
+        {
+          "name": "Subaşı",
+          "slug": "subasi"
+        },
+        {
+          "name": "Tekirler",
+          "slug": "tekirler"
+        },
+        {
+          "name": "Tekke",
+          "slug": "tekke"
+        },
+        {
+          "name": "Tepe",
+          "slug": "tepe"
+        },
+        {
+          "name": "Uluhan",
+          "slug": "uluhan"
+        },
+        {
+          "name": "Uluköy",
+          "slug": "ulukoy"
+        },
+        {
+          "name": "Uzunöz",
+          "slug": "uzunoz"
+        },
+        {
+          "name": "Yakapınar",
+          "slug": "yakapinar"
+        },
+        {
+          "name": "Yazı",
+          "slug": "yazi"
+        },
+        {
+          "name": "Yenice",
+          "slug": "yenice"
+        },
+        {
+          "name": "Yeşilyurt",
+          "slug": "yesilyurt"
+        },
+        {
+          "name": "Yukarıbağdere",
+          "slug": "yukaribagdere"
+        },
+        {
+          "name": "Yukarıbağlıca",
+          "slug": "yukaribaglica"
+        },
+        {
+          "name": "Yukarıkavacık",
+          "slug": "yukarikavacik"
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Polatlı",
+      "slug": "polatli",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 7,
+      "completedCount": 22,
+      "electricCount": 27,
+      "waterCount": 2,
+      "totalCount": 29,
+      "neighborhoodCount": 99,
+      "neighborhoods": [
+        {
+          "name": "Adatoprakpınar",
+          "slug": "adatoprakpinar"
+        },
+        {
+          "name": "Avdanlı",
+          "slug": "avdanli"
+        },
+        {
+          "name": "Avşar",
+          "slug": "avsar"
+        },
+        {
+          "name": "Babayakup",
+          "slug": "babayakup"
+        },
+        {
+          "name": "Ballıkaya",
+          "slug": "ballikaya"
+        },
+        {
+          "name": "Basrı",
+          "slug": "basri"
+        },
+        {
+          "name": "Beşköprü",
+          "slug": "beskopru"
+        },
+        {
+          "name": "Beyceğiz",
+          "slug": "beycegiz"
+        },
+        {
+          "name": "Beylikköprü",
+          "slug": "beylikkopru"
+        },
+        {
+          "name": "Boğazköy",
+          "slug": "bogazkoy"
+        },
+        {
+          "name": "Çamlıca",
+          "slug": "camlica"
+        },
+        {
+          "name": "Çanakçı",
+          "slug": "canakci"
+        },
+        {
+          "name": "Çekirdeksiz",
+          "slug": "cekirdeksiz"
+        },
+        {
+          "name": "Çiçekdağı",
+          "slug": "cicekdagi"
+        },
+        {
+          "name": "Çimenceğiz",
+          "slug": "cimencegiz"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Esentepe",
+          "slug": "esentepe"
+        },
+        {
+          "name": "Eskikarsak",
+          "slug": "eskikarsak"
+        },
+        {
+          "name": "Eskiköseler",
+          "slug": "eskikoseler"
+        },
+        {
+          "name": "Eskipolatlı",
+          "slug": "eskipolatli"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Gazi",
+          "slug": "gazi"
+        },
+        {
+          "name": "Gedikli",
+          "slug": "gedikli"
+        },
+        {
+          "name": "Gençali",
+          "slug": "gencali"
+        },
+        {
+          "name": "Gülpınar",
+          "slug": "gulpinar"
+        },
+        {
+          "name": "Gülveren",
+          "slug": "gulveren"
+        },
+        {
+          "name": "Gümüşyaka",
+          "slug": "gumusyaka"
+        },
+        {
+          "name": "Gündoğan",
+          "slug": "gundogan"
+        },
+        {
+          "name": "Güreş",
+          "slug": "gures"
+        },
+        {
+          "name": "Hacımusa",
+          "slug": "hacimusa"
+        },
+        {
+          "name": "Hacımuslu",
+          "slug": "hacimuslu"
+        },
+        {
+          "name": "Hacıosmanoğlu",
+          "slug": "haciosmanoglu"
+        },
+        {
+          "name": "Hacıtuğrul",
+          "slug": "hacitugrul"
+        },
+        {
+          "name": "Hıdırşeyh",
+          "slug": "hidirseyh"
+        },
+        {
+          "name": "İğciler",
+          "slug": "igciler"
+        },
+        {
+          "name": "Ilıca",
+          "slug": "ilica"
+        },
+        {
+          "name": "İnler",
+          "slug": "inler"
+        },
+        {
+          "name": "İstiklal",
+          "slug": "istiklal"
+        },
+        {
+          "name": "Kabak",
+          "slug": "kabak"
+        },
+        {
+          "name": "Karaahmet",
+          "slug": "karaahmet"
+        },
+        {
+          "name": "Karabenli",
+          "slug": "karabenli"
+        },
+        {
+          "name": "Karacaahmet",
+          "slug": "karacaahmet"
+        },
+        {
+          "name": "Karahamzalı",
+          "slug": "karahamzali"
+        },
+        {
+          "name": "Karailyas",
+          "slug": "karailyas"
+        },
+        {
+          "name": "Karakaya",
+          "slug": "karakaya"
+        },
+        {
+          "name": "Karakuyu",
+          "slug": "karakuyu"
+        },
+        {
+          "name": "Karapınar",
+          "slug": "karapinar"
+        },
+        {
+          "name": "Karayavşan",
+          "slug": "karayavsan"
+        },
+        {
+          "name": "Kargalı",
+          "slug": "kargali"
+        },
+        {
+          "name": "Kayabaşı",
+          "slug": "kayabasi"
+        },
+        {
+          "name": "Kıranharmanı",
+          "slug": "kiranharmani"
+        },
+        {
+          "name": "Kızılcakışla",
+          "slug": "kizilcakisla"
+        },
+        {
+          "name": "Kocahacılı",
+          "slug": "kocahacili"
+        },
+        {
+          "name": "Kurtuluş",
+          "slug": "kurtulus"
+        },
+        {
+          "name": "Kuşcu",
+          "slug": "kuscu"
+        },
+        {
+          "name": "Macun",
+          "slug": "macun"
+        },
+        {
+          "name": "Mehmetakif",
+          "slug": "mehmetakif"
+        },
+        {
+          "name": "Müslüm",
+          "slug": "muslum"
+        },
+        {
+          "name": "Oğuzlar",
+          "slug": "oguzlar"
+        },
+        {
+          "name": "Olukpınar",
+          "slug": "olukpinar"
+        },
+        {
+          "name": "Ömerler",
+          "slug": "omerler"
+        },
+        {
+          "name": "Ördekgölü",
+          "slug": "ordekgolu"
+        },
+        {
+          "name": "Özyurt",
+          "slug": "ozyurt"
+        },
+        {
+          "name": "Polatlı Merkez",
+          "slug": "polatli-merkez"
+        },
+        {
+          "name": "Poyraz",
+          "slug": "poyraz"
+        },
+        {
+          "name": "Sabanca",
+          "slug": "sabanca"
+        },
+        {
+          "name": "Şabanözü",
+          "slug": "sabanozu"
+        },
+        {
+          "name": "Sakarya",
+          "slug": "sakarya"
+        },
+        {
+          "name": "Sarıhalil",
+          "slug": "sarihalil"
+        },
+        {
+          "name": "Sarıoba",
+          "slug": "sarioba"
+        },
+        {
+          "name": "Sazlar",
+          "slug": "sazlar"
+        },
+        {
+          "name": "Şehitlik",
+          "slug": "sehitlik"
+        },
+        {
+          "name": "Şentepe",
+          "slug": "sentepe"
+        },
+        {
+          "name": "Şeyhali",
+          "slug": "seyhali"
+        },
+        {
+          "name": "Sinanlı",
+          "slug": "sinanli"
+        },
+        {
+          "name": "Sincik",
+          "slug": "sincik"
+        },
+        {
+          "name": "Sivri",
+          "slug": "sivri"
+        },
+        {
+          "name": "Şıhahmetli",
+          "slug": "sihahmetli"
+        },
+        {
+          "name": "Taşpınar",
+          "slug": "taspinar"
+        },
+        {
+          "name": "Tatlıkuyu",
+          "slug": "tatlikuyu"
+        },
+        {
+          "name": "Toydemir",
+          "slug": "toydemir"
+        },
+        {
+          "name": "Tüfekçioğlu",
+          "slug": "tufekcioglu"
+        },
+        {
+          "name": "Türkkarsak",
+          "slug": "turkkarsak"
+        },
+        {
+          "name": "Türktaciri",
+          "slug": "turktaciri"
+        },
+        {
+          "name": "Üçpınar",
+          "slug": "ucpinar"
+        },
+        {
+          "name": "Uzunbey",
+          "slug": "uzunbey"
+        },
+        {
+          "name": "Yağcıoğlu",
+          "slug": "yagcioglu"
+        },
+        {
+          "name": "Yağmurbaba",
+          "slug": "yagmurbaba"
+        },
+        {
+          "name": "Yaralı",
+          "slug": "yarali"
+        },
+        {
+          "name": "Yassıhüyük",
+          "slug": "yassihuyuk"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yenice",
+          "slug": "yenice"
+        },
+        {
+          "name": "Yenidoğan",
+          "slug": "yenidogan"
+        },
+        {
+          "name": "Yeniköseler",
+          "slug": "yenikoseler"
+        },
+        {
+          "name": "Yenimehmetli",
+          "slug": "yenimehmetli"
+        },
+        {
+          "name": "Yeşilöz",
+          "slug": "yesiloz"
+        },
+        {
+          "name": "Yıldızlı",
+          "slug": "yildizli"
+        },
+        {
+          "name": "Yüzükbaşı",
+          "slug": "yuzukbasi"
+        },
+        {
+          "name": "Zafer",
+          "slug": "zafer"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Pursaklar",
+      "slug": "pursaklar",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 2,
+      "plannedCount": 6,
+      "completedCount": 21,
+      "electricCount": 27,
+      "waterCount": 2,
+      "totalCount": 29,
+      "neighborhoodCount": 24,
+      "neighborhoods": [
+        {
+          "name": "Abadan",
+          "slug": "abadan"
+        },
+        {
+          "name": "Altınova",
+          "slug": "altinova"
+        },
+        {
+          "name": "Ayyıldız",
+          "slug": "ayyildiz"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Karacaören",
+          "slug": "karacaoren"
+        },
+        {
+          "name": "Karaköy",
+          "slug": "karakoy"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kösrelikkızığı",
+          "slug": "kosrelikkizigi"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Mimar Sinan",
+          "slug": "mimar-sinan"
+        },
+        {
+          "name": "Peçenek",
+          "slug": "pecenek"
+        },
+        {
+          "name": "Pursaklar Merkez",
+          "slug": "pursaklar-merkez"
+        },
+        {
+          "name": "Saray",
+          "slug": "saray"
+        },
+        {
+          "name": "Saray Cumhuriyet",
+          "slug": "saray-cumhuriyet"
+        },
+        {
+          "name": "Saray Fatih",
+          "slug": "saray-fatih"
+        },
+        {
+          "name": "Saray Gümüşoluk",
+          "slug": "saray-gumusoluk"
+        },
+        {
+          "name": "Saray Osmangazi",
+          "slug": "saray-osmangazi"
+        },
+        {
+          "name": "Sirkeli Yeşilova",
+          "slug": "sirkeli-yesilova"
+        },
+        {
+          "name": "Sirkeli Yeşilyurt",
+          "slug": "sirkeli-yesilyurt"
+        },
+        {
+          "name": "Tevfik İleri",
+          "slug": "tevfik-ileri"
+        },
+        {
+          "name": "Yeni Karaköy",
+          "slug": "yeni-karakoy"
+        },
+        {
+          "name": "Yıldırım Beyazıt",
+          "slug": "yildirim-beyazit"
+        },
+        {
+          "name": "Yunus Emre",
+          "slug": "yunus-emre"
+        },
+        {
+          "name": "Yuva",
+          "slug": "yuva"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Şereflikoçhisar",
+      "slug": "sereflikochisar",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 20,
+      "electricCount": 20,
+      "waterCount": 0,
+      "totalCount": 20,
+      "neighborhoodCount": 67,
+      "neighborhoods": [
+        {
+          "name": "Acıkuyu",
+          "slug": "acikuyu"
+        },
+        {
+          "name": "Acıöz",
+          "slug": "acioz"
+        },
+        {
+          "name": "Akarca",
+          "slug": "akarca"
+        },
+        {
+          "name": "Akin",
+          "slug": "akin"
+        },
+        {
+          "name": "Akseki",
+          "slug": "akseki"
+        },
+        {
+          "name": "Aktaş",
+          "slug": "aktas"
+        },
+        {
+          "name": "Aliuşağı",
+          "slug": "aliusagi"
+        },
+        {
+          "name": "Bağobası",
+          "slug": "bagobasi"
+        },
+        {
+          "name": "Balıkhisar",
+          "slug": "balikhisar"
+        },
+        {
+          "name": "Baltalı",
+          "slug": "baltali"
+        },
+        {
+          "name": "Boğaziçi",
+          "slug": "bogazici"
+        },
+        {
+          "name": "Büyükdamlacık",
+          "slug": "buyukdamlacik"
+        },
+        {
+          "name": "Büyükkışla",
+          "slug": "buyukkisla"
+        },
+        {
+          "name": "Çalören",
+          "slug": "caloren"
+        },
+        {
+          "name": "Çatçat",
+          "slug": "catcat"
+        },
+        {
+          "name": "Çavuşköy",
+          "slug": "cavuskoy"
+        },
+        {
+          "name": "Çayırönü",
+          "slug": "cayironu"
+        },
+        {
+          "name": "Cıngıl",
+          "slug": "cingil"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Deliller",
+          "slug": "deliller"
+        },
+        {
+          "name": "Devekovan",
+          "slug": "devekovan"
+        },
+        {
+          "name": "Doğankaya",
+          "slug": "dogankaya"
+        },
+        {
+          "name": "Ekici",
+          "slug": "ekici"
+        },
+        {
+          "name": "Eley",
+          "slug": "eley"
+        },
+        {
+          "name": "Emek",
+          "slug": "emek"
+        },
+        {
+          "name": "Fadıllı",
+          "slug": "fadilli"
+        },
+        {
+          "name": "Geçitli",
+          "slug": "gecitli"
+        },
+        {
+          "name": "Gülhüyük",
+          "slug": "gulhuyuk"
+        },
+        {
+          "name": "Hacıbektaşlı",
+          "slug": "hacibektasli"
+        },
+        {
+          "name": "Hacıenbiya",
+          "slug": "hacienbiya"
+        },
+        {
+          "name": "Hamzalı",
+          "slug": "hamzali"
+        },
+        {
+          "name": "Haydarlı",
+          "slug": "haydarli"
+        },
+        {
+          "name": "Hürriyet",
+          "slug": "hurriyet"
+        },
+        {
+          "name": "İstiklal",
+          "slug": "istiklal"
+        },
+        {
+          "name": "Kacarlı",
+          "slug": "kacarli"
+        },
+        {
+          "name": "Kadıncık",
+          "slug": "kadincik"
+        },
+        {
+          "name": "Kadıobası",
+          "slug": "kadiobasi"
+        },
+        {
+          "name": "Kale",
+          "slug": "kale"
+        },
+        {
+          "name": "Karabük",
+          "slug": "karabuk"
+        },
+        {
+          "name": "Karacaşar",
+          "slug": "karacasar"
+        },
+        {
+          "name": "Karamollauşağı",
+          "slug": "karamollausagi"
+        },
+        {
+          "name": "Karandere",
+          "slug": "karandere"
+        },
+        {
+          "name": "Küçükdamlacık",
+          "slug": "kucukdamlacik"
+        },
+        {
+          "name": "Mehmet Akif Ersoy",
+          "slug": "mehmet-akif-ersoy"
+        },
+        {
+          "name": "Mustafacık",
+          "slug": "mustafacik"
+        },
+        {
+          "name": "Musular",
+          "slug": "musular"
+        },
+        {
+          "name": "Odunboğazı",
+          "slug": "odunbogazi"
+        },
+        {
+          "name": "Palazobası",
+          "slug": "palazobasi"
+        },
+        {
+          "name": "Parlasan",
+          "slug": "parlasan"
+        },
+        {
+          "name": "Sadıklı",
+          "slug": "sadikli"
+        },
+        {
+          "name": "Sanayi",
+          "slug": "sanayi"
+        },
+        {
+          "name": "Şanlıkışla",
+          "slug": "sanlikisla"
+        },
+        {
+          "name": "Sarıkaya",
+          "slug": "sarikaya"
+        },
+        {
+          "name": "Şekerköy",
+          "slug": "sekerkoy"
+        },
+        {
+          "name": "Şereflidavutlu",
+          "slug": "sereflidavutlu"
+        },
+        {
+          "name": "Şereflikoçhisar Merkez",
+          "slug": "sereflikochisar-merkez"
+        },
+        {
+          "name": "Şeyh Kuyusu",
+          "slug": "seyh-kuyusu"
+        },
+        {
+          "name": "Şeyhli",
+          "slug": "seyhli"
+        },
+        {
+          "name": "Seymenli",
+          "slug": "seymenli"
+        },
+        {
+          "name": "Tuzla",
+          "slug": "tuzla"
+        },
+        {
+          "name": "Üzengilik",
+          "slug": "uzengilik"
+        },
+        {
+          "name": "Yalnızpınar",
+          "slug": "yalnizpinar"
+        },
+        {
+          "name": "Yazısöğüt",
+          "slug": "yazisogut"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yeşilova",
+          "slug": "yesilova"
+        },
+        {
+          "name": "Yeşilyurt",
+          "slug": "yesilyurt"
+        },
+        {
+          "name": "Yusufkuyusu",
+          "slug": "yusufkuyusu"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Sincan",
+      "slug": "sincan",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 1,
+      "plannedCount": 14,
+      "completedCount": 21,
+      "electricCount": 35,
+      "waterCount": 1,
+      "totalCount": 36,
+      "neighborhoodCount": 63,
+      "neighborhoods": [
+        {
+          "name": "29 Ekim",
+          "slug": "29-ekim"
+        },
+        {
+          "name": "Adalet",
+          "slug": "adalet"
+        },
+        {
+          "name": "Ahi Evran",
+          "slug": "ahi-evran"
+        },
+        {
+          "name": "Akçaören",
+          "slug": "akcaoren"
+        },
+        {
+          "name": "Akşemsettin",
+          "slug": "aksemsettin"
+        },
+        {
+          "name": "Alagöz",
+          "slug": "alagoz"
+        },
+        {
+          "name": "Alcı",
+          "slug": "alci"
+        },
+        {
+          "name": "Anayurt",
+          "slug": "anayurt"
+        },
+        {
+          "name": "Andiçen",
+          "slug": "andicen"
+        },
+        {
+          "name": "Anıttepe",
+          "slug": "anittepe"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Bacı",
+          "slug": "baci"
+        },
+        {
+          "name": "Beyobası",
+          "slug": "beyobasi"
+        },
+        {
+          "name": "Çiçektepe",
+          "slug": "cicektepe"
+        },
+        {
+          "name": "Çoğlu",
+          "slug": "coglu"
+        },
+        {
+          "name": "Çokören",
+          "slug": "cokoren"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Erkeksu",
+          "slug": "erkeksu"
+        },
+        {
+          "name": "Ertuğrulgazi",
+          "slug": "ertugrulgazi"
+        },
+        {
+          "name": "Esenler",
+          "slug": "esenler"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Fevzi Çakmak",
+          "slug": "fevzi-cakmak"
+        },
+        {
+          "name": "Gazi",
+          "slug": "gazi"
+        },
+        {
+          "name": "Gazi Osmanpaşa",
+          "slug": "gazi-osmanpasa"
+        },
+        {
+          "name": "Girmeç",
+          "slug": "girmec"
+        },
+        {
+          "name": "Gökçek",
+          "slug": "gokcek"
+        },
+        {
+          "name": "Hisarlıkaya",
+          "slug": "hisarlikaya"
+        },
+        {
+          "name": "Hürriyet",
+          "slug": "hurriyet"
+        },
+        {
+          "name": "İlyakut",
+          "slug": "ilyakut"
+        },
+        {
+          "name": "İncirlik",
+          "slug": "incirlik"
+        },
+        {
+          "name": "İrfaniye",
+          "slug": "irfaniye"
+        },
+        {
+          "name": "İstasyon",
+          "slug": "istasyon"
+        },
+        {
+          "name": "İstiklal",
+          "slug": "istiklal"
+        },
+        {
+          "name": "Kayalar",
+          "slug": "kayalar"
+        },
+        {
+          "name": "Kesiktaş",
+          "slug": "kesiktas"
+        },
+        {
+          "name": "Malazgirt",
+          "slug": "malazgirt"
+        },
+        {
+          "name": "Malıköy",
+          "slug": "malikoy"
+        },
+        {
+          "name": "Maraşal Çakmak",
+          "slug": "marasal-cakmak"
+        },
+        {
+          "name": "Menderes",
+          "slug": "menderes"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Mevlana",
+          "slug": "mevlana"
+        },
+        {
+          "name": "Mülk",
+          "slug": "mulk"
+        },
+        {
+          "name": "Mustafa Kemal",
+          "slug": "mustafa-kemal"
+        },
+        {
+          "name": "Osmaniye",
+          "slug": "osmaniye"
+        },
+        {
+          "name": "Osmanlı",
+          "slug": "osmanli"
+        },
+        {
+          "name": "Pınarbaşı",
+          "slug": "pinarbasi"
+        },
+        {
+          "name": "Plevne",
+          "slug": "plevne"
+        },
+        {
+          "name": "Polatlar",
+          "slug": "polatlar"
+        },
+        {
+          "name": "Saraycık",
+          "slug": "saraycik"
+        },
+        {
+          "name": "Şehit Osman Avci",
+          "slug": "sehit-osman-avci"
+        },
+        {
+          "name": "Selçuklu",
+          "slug": "selcuklu"
+        },
+        {
+          "name": "Tandoğan",
+          "slug": "tandogan"
+        },
+        {
+          "name": "Tatlar",
+          "slug": "tatlar"
+        },
+        {
+          "name": "Törekent",
+          "slug": "torekent"
+        },
+        {
+          "name": "Türkobası",
+          "slug": "turkobasi"
+        },
+        {
+          "name": "Ücret",
+          "slug": "ucret"
+        },
+        {
+          "name": "Ulubatlı Hasan",
+          "slug": "ulubatli-hasan"
+        },
+        {
+          "name": "Yeniçimşit",
+          "slug": "yenicimsit"
+        },
+        {
+          "name": "Yenihisar",
+          "slug": "yenihisar"
+        },
+        {
+          "name": "Yenikayı",
+          "slug": "yenikayi"
+        },
+        {
+          "name": "Yenikent",
+          "slug": "yenikent"
+        },
+        {
+          "name": "Yenipeçenek",
+          "slug": "yenipecenek"
+        },
+        {
+          "name": "Yunus Emre",
+          "slug": "yunus-emre"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Yenimahalle",
+      "slug": "yenimahalle",
+      "lastCheckedAt": "2026-12-13 00:12:24",
+      "activeCount": 3,
+      "plannedCount": 6,
+      "completedCount": 24,
+      "electricCount": 29,
+      "waterCount": 4,
+      "totalCount": 33,
+      "neighborhoodCount": 70,
+      "neighborhoods": [
+        {
+          "name": "25 Mart",
+          "slug": "25-mart"
+        },
+        {
+          "name": "Anadolu",
+          "slug": "anadolu"
+        },
+        {
+          "name": "Anıttepe",
+          "slug": "anittepe"
+        },
+        {
+          "name": "Aşağı Yahyalar",
+          "slug": "asagi-yahyalar"
+        },
+        {
+          "name": "Ata",
+          "slug": "ata"
+        },
+        {
+          "name": "Avcılar",
+          "slug": "avcilar"
+        },
+        {
+          "name": "Barış",
+          "slug": "baris"
+        },
+        {
+          "name": "Barıştepe",
+          "slug": "baristepe"
+        },
+        {
+          "name": "Batı Sitesi",
+          "slug": "bati-sitesi"
+        },
+        {
+          "name": "Batıkent",
+          "slug": "batikent"
+        },
+        {
+          "name": "Beştepe",
+          "slug": "bestepe"
+        },
+        {
+          "name": "Böğrek",
+          "slug": "bogrek"
+        },
+        {
+          "name": "Burç",
+          "slug": "burc"
+        },
+        {
+          "name": "Çakırlar",
+          "slug": "cakirlar"
+        },
+        {
+          "name": "Çamlıca",
+          "slug": "camlica"
+        },
+        {
+          "name": "Çarşı",
+          "slug": "carsi"
+        },
+        {
+          "name": "Çiğdemtepe",
+          "slug": "cigdemtepe"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Demetevler",
+          "slug": "demetevler"
+        },
+        {
+          "name": "Demetgül",
+          "slug": "demetgul"
+        },
+        {
+          "name": "Demetlale",
+          "slug": "demetlale"
+        },
+        {
+          "name": "Dışkapı",
+          "slug": "diskapi"
+        },
+        {
+          "name": "Emniyet",
+          "slug": "emniyet"
+        },
+        {
+          "name": "Ergazi",
+          "slug": "ergazi"
+        },
+        {
+          "name": "Ergenekon",
+          "slug": "ergenekon"
+        },
+        {
+          "name": "Eryaman",
+          "slug": "eryaman"
+        },
+        {
+          "name": "Esentepe",
+          "slug": "esentepe"
+        },
+        {
+          "name": "Etlik",
+          "slug": "etlik"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Gayret",
+          "slug": "gayret"
+        },
+        {
+          "name": "Gazi",
+          "slug": "gazi"
+        },
+        {
+          "name": "Güventepe",
+          "slug": "guventepe"
+        },
+        {
+          "name": "Güzelyaka",
+          "slug": "guzelyaka"
+        },
+        {
+          "name": "Hasköy",
+          "slug": "haskoy"
+        },
+        {
+          "name": "İlkyerleşim",
+          "slug": "ilkyerlesim"
+        },
+        {
+          "name": "İnönü",
+          "slug": "inonu"
+        },
+        {
+          "name": "Işınlar",
+          "slug": "isinlar"
+        },
+        {
+          "name": "İvedik",
+          "slug": "ivedik"
+        },
+        {
+          "name": "İvedikköy",
+          "slug": "ivedikkoy"
+        },
+        {
+          "name": "Kaletepe",
+          "slug": "kaletepe"
+        },
+        {
+          "name": "Karacakaya",
+          "slug": "karacakaya"
+        },
+        {
+          "name": "Kardelen",
+          "slug": "kardelen"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kayalar",
+          "slug": "kayalar"
+        },
+        {
+          "name": "Kentkoop",
+          "slug": "kentkoop"
+        },
+        {
+          "name": "Kuzey Yıldızı",
+          "slug": "kuzey-yildizi"
+        },
+        {
+          "name": "Macun",
+          "slug": "macun"
+        },
+        {
+          "name": "Macunköy",
+          "slug": "macunkoy"
+        },
+        {
+          "name": "Mehmet Akif Ersoy",
+          "slug": "mehmet-akif-ersoy"
+        },
+        {
+          "name": "Memlik",
+          "slug": "memlik"
+        },
+        {
+          "name": "Ostim",
+          "slug": "ostim"
+        },
+        {
+          "name": "Ovacık",
+          "slug": "ovacik"
+        },
+        {
+          "name": "Özevler",
+          "slug": "ozevler"
+        },
+        {
+          "name": "Pamuklar",
+          "slug": "pamuklar"
+        },
+        {
+          "name": "Ragıp Tüzmen",
+          "slug": "ragip-tuzmen"
+        },
+        {
+          "name": "Ragıp Tüzün",
+          "slug": "ragip-tuzun"
+        },
+        {
+          "name": "Serhat",
+          "slug": "serhat"
+        },
+        {
+          "name": "Susuz",
+          "slug": "susuz"
+        },
+        {
+          "name": "Tepealtı",
+          "slug": "tepealti"
+        },
+        {
+          "name": "Turgut Özal",
+          "slug": "turgut-ozal"
+        },
+        {
+          "name": "Uğur Mumcu",
+          "slug": "ugur-mumcu"
+        },
+        {
+          "name": "Varlık",
+          "slug": "varlik"
+        },
+        {
+          "name": "Yakacık",
+          "slug": "yakacik"
+        },
+        {
+          "name": "Yayla",
+          "slug": "yayla"
+        },
+        {
+          "name": "Yeni Batı",
+          "slug": "yeni-bati"
+        },
+        {
+          "name": "Yeniçağ",
+          "slug": "yenicag"
+        },
+        {
+          "name": "Yeşilevler",
+          "slug": "yesilevler"
+        },
+        {
+          "name": "Yukarı Yahyalar",
+          "slug": "yukari-yahyalar"
+        },
+        {
+          "name": "Yunus Emre",
+          "slug": "yunus-emre"
+        },
+        {
+          "name": "Yuvaköy",
+          "slug": "yuvakoy"
+        }
+      ]
+    }
+  ]
+}

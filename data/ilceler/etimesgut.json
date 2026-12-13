@@ -1,0 +1,4812 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 42,
+    "name": "Etimesgut",
+    "slug": "etimesgut",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 3,
+    "plannedCount": 30,
+    "completedCount": 20,
+    "electricCount": 53,
+    "waterCount": 0,
+    "totalCount": 53,
+    "neighborhoodCount": 43,
+    "neighborhoods": [
+      {
+        "name": "30 Ağustos",
+        "slug": "30-agustos"
+      },
+      {
+        "name": "Ahi Mesut",
+        "slug": "ahi-mesut"
+      },
+      {
+        "name": "Alsancak",
+        "slug": "alsancak"
+      },
+      {
+        "name": "Altay",
+        "slug": "altay"
+      },
+      {
+        "name": "Aşağıyurtçu",
+        "slug": "asagiyurtcu"
+      },
+      {
+        "name": "Atakent",
+        "slug": "atakent"
+      },
+      {
+        "name": "Atayurt",
+        "slug": "atayurt"
+      },
+      {
+        "name": "Ayyıldız",
+        "slug": "ayyildiz"
+      },
+      {
+        "name": "Bağlıca",
+        "slug": "baglica"
+      },
+      {
+        "name": "Bahçekapı",
+        "slug": "bahcekapi"
+      },
+      {
+        "name": "Balıkuyumcu",
+        "slug": "balikuyumcu"
+      },
+      {
+        "name": "Devlet",
+        "slug": "devlet"
+      },
+      {
+        "name": "Elvan",
+        "slug": "elvan"
+      },
+      {
+        "name": "Elvankent",
+        "slug": "elvankent"
+      },
+      {
+        "name": "Erler",
+        "slug": "erler"
+      },
+      {
+        "name": "Eryaman",
+        "slug": "eryaman"
+      },
+      {
+        "name": "Etiler",
+        "slug": "etiler"
+      },
+      {
+        "name": "Etimesgut Merkez",
+        "slug": "etimesgut-merkez"
+      },
+      {
+        "name": "Fatih Sultan",
+        "slug": "fatih-sultan"
+      },
+      {
+        "name": "Fevziye",
+        "slug": "fevziye"
+      },
+      {
+        "name": "Gaziosmanpaşa",
+        "slug": "gaziosmanpasa"
+      },
+      {
+        "name": "Göksu",
+        "slug": "goksu"
+      },
+      {
+        "name": "Güvercinlik",
+        "slug": "guvercinlik"
+      },
+      {
+        "name": "Güzelkent",
+        "slug": "guzelkent"
+      },
+      {
+        "name": "İstasyon",
+        "slug": "istasyon"
+      },
+      {
+        "name": "Kazım Karabekir",
+        "slug": "kazim-karabekir"
+      },
+      {
+        "name": "Nallıhan",
+        "slug": "nallihan"
+      },
+      {
+        "name": "Oğuzlar",
+        "slug": "oguzlar"
+      },
+      {
+        "name": "Orhun",
+        "slug": "orhun"
+      },
+      {
+        "name": "Piyade",
+        "slug": "piyade"
+      },
+      {
+        "name": "Şehit Osman Avcı",
+        "slug": "sehit-osman-avci"
+      },
+      {
+        "name": "Şehitali",
+        "slug": "sehitali"
+      },
+      {
+        "name": "Şeker",
+        "slug": "seker"
+      },
+      {
+        "name": "Şeyh Şamil",
+        "slug": "seyh-samil"
+      },
+      {
+        "name": "Süvari",
+        "slug": "suvari"
+      },
+      {
+        "name": "Topçu",
+        "slug": "topcu"
+      },
+      {
+        "name": "Tunahan",
+        "slug": "tunahan"
+      },
+      {
+        "name": "Turkuaz",
+        "slug": "turkuaz"
+      },
+      {
+        "name": "Yapracık",
+        "slug": "yapracik"
+      },
+      {
+        "name": "Yavuz Selim",
+        "slug": "yavuz-selim"
+      },
+      {
+        "name": "Yeni Bağlıca",
+        "slug": "yeni-baglica"
+      },
+      {
+        "name": "Yeşilova",
+        "slug": "yesilova"
+      },
+      {
+        "name": "Yukarıyurtçu",
+        "slug": "yukariyurtcu"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.5194347,
+            39.8448067
+          ],
+          [
+            32.4904883,
+            39.8341055
+          ],
+          [
+            32.502408,
+            39.8286925
+          ],
+          [
+            32.4982989,
+            39.8224055
+          ],
+          [
+            32.4999189,
+            39.8117503
+          ],
+          [
+            32.5038242,
+            39.8077119
+          ],
+          [
+            32.4916577,
+            39.8032282
+          ],
+          [
+            32.4807787,
+            39.7767485
+          ],
+          [
+            32.4816584,
+            39.7688817
+          ],
+          [
+            32.4887288,
+            39.7572779
+          ],
+          [
+            32.495327,
+            39.7514876
+          ],
+          [
+            32.5164263,
+            39.7591702
+          ],
+          [
+            32.5202393,
+            39.7575501
+          ],
+          [
+            32.5220632,
+            39.7624491
+          ],
+          [
+            32.5272238,
+            39.7623749
+          ],
+          [
+            32.531923,
+            39.7611131
+          ],
+          [
+            32.5377273,
+            39.7540034
+          ],
+          [
+            32.5519431,
+            39.7499369
+          ],
+          [
+            32.5564599,
+            39.7496152
+          ],
+          [
+            32.5630689,
+            39.7552654
+          ],
+          [
+            32.5674999,
+            39.7518423
+          ],
+          [
+            32.5675535,
+            39.7483118
+          ],
+          [
+            32.5709653,
+            39.7487903
+          ],
+          [
+            32.5735343,
+            39.7394113
+          ],
+          [
+            32.571094,
+            39.7372903
+          ],
+          [
+            32.5760475,
+            39.7326163
+          ],
+          [
+            32.5828931,
+            39.7345928
+          ],
+          [
+            32.5949061,
+            39.730789
+          ],
+          [
+            32.6013802,
+            39.7339492
+          ],
+          [
+            32.604563,
+            39.7306768
+          ],
+          [
+            32.6133273,
+            39.7307116
+          ],
+          [
+            32.6234593,
+            39.7384584
+          ],
+          [
+            32.6213958,
+            39.7413699
+          ],
+          [
+            32.6226653,
+            39.7484619
+          ],
+          [
+            32.6195586,
+            39.7503442
+          ],
+          [
+            32.6182185,
+            39.7577373
+          ],
+          [
+            32.6205324,
+            39.7639071
+          ],
+          [
+            32.6292793,
+            39.7640761
+          ],
+          [
+            32.6310817,
+            39.7689452
+          ],
+          [
+            32.636402,
+            39.7696304
+          ],
+          [
+            32.6482809,
+            39.7807719
+          ],
+          [
+            32.6555827,
+            39.7818134
+          ],
+          [
+            32.6637362,
+            39.7869753
+          ],
+          [
+            32.6446241,
+            39.8040338
+          ],
+          [
+            32.6461664,
+            39.8265131
+          ],
+          [
+            32.6443264,
+            39.8380455
+          ],
+          [
+            32.6265211,
+            39.8522409
+          ],
+          [
+            32.6354756,
+            39.8578585
+          ],
+          [
+            32.6385831,
+            39.8647288
+          ],
+          [
+            32.6362772,
+            39.8660256
+          ],
+          [
+            32.695091,
+            39.904412
+          ],
+          [
+            32.7339995,
+            39.906593
+          ],
+          [
+            32.7327093,
+            39.9109465
+          ],
+          [
+            32.7357077,
+            39.9119246
+          ],
+          [
+            32.7887171,
+            39.9179971
+          ],
+          [
+            32.7992465,
+            39.922486
+          ],
+          [
+            32.7933807,
+            39.9315389
+          ],
+          [
+            32.797284,
+            39.9364694
+          ],
+          [
+            32.795557,
+            39.9405213
+          ],
+          [
+            32.7839127,
+            39.9348227
+          ],
+          [
+            32.7586643,
+            39.9306889
+          ],
+          [
+            32.763337,
+            39.9387617
+          ],
+          [
+            32.762282,
+            39.9449657
+          ],
+          [
+            32.7087756,
+            39.9464906
+          ],
+          [
+            32.6615134,
+            39.9727139
+          ],
+          [
+            32.6555776,
+            39.9905552
+          ],
+          [
+            32.6563409,
+            40.0019886
+          ],
+          [
+            32.637709,
+            40.0041407
+          ],
+          [
+            32.6279058,
+            40.0027419
+          ],
+          [
+            32.6117371,
+            40.0056407
+          ],
+          [
+            32.5975136,
+            39.9889107
+          ],
+          [
+            32.6025081,
+            39.9864262
+          ],
+          [
+            32.6004105,
+            39.9703065
+          ],
+          [
+            32.6054693,
+            39.9601796
+          ],
+          [
+            32.6052092,
+            39.9485444
+          ],
+          [
+            32.5994835,
+            39.9492852
+          ],
+          [
+            32.5969238,
+            39.9460902
+          ],
+          [
+            32.6023303,
+            39.9397492
+          ],
+          [
+            32.5956157,
+            39.9329264
+          ],
+          [
+            32.5981732,
+            39.9247054
+          ],
+          [
+            32.5955231,
+            39.9256089
+          ],
+          [
+            32.5943143,
+            39.9231325
+          ],
+          [
+            32.5962711,
+            39.9164775
+          ],
+          [
+            32.5933455,
+            39.9115798
+          ],
+          [
+            32.5978484,
+            39.9021426
+          ],
+          [
+            32.5896969,
+            39.8893286
+          ],
+          [
+            32.5842367,
+            39.8749985
+          ],
+          [
+            32.5645494,
+            39.8691028
+          ],
+          [
+            32.5681489,
+            39.8589489
+          ],
+          [
+            32.5638842,
+            39.8532331
+          ],
+          [
+            32.5431883,
+            39.8453174
+          ],
+          [
+            32.53495,
+            39.8492105
+          ],
+          [
+            32.5311398,
+            39.8425826
+          ],
+          [
+            32.5225031,
+            39.8456716
+          ],
+          [
+            32.5194347,
+            39.8448067
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452215,
+      "identityKey": "4f72386dadf5cbd2f08819fd51fb43afae0dd7292466f2d6c1d6ff829833025f",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-16-45-452215",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-16-45-452215",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T16:45:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ETİMESGUT, GÖKSU",
+      "neighborhoodName": "Göksu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Göksu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Göksu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Göksu",
+          "lat": 39.9898979,
+          "lon": 32.6411265
+        },
+        {
+          "name": "Göksu",
+          "lat": 39.9879653,
+          "lon": 32.6479282
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452214,
+      "identityKey": "7902035a9ebe778c6319e2b6737a8261eb13a0743b84a48f30d038ff59dc416d",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-09-15-452214",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-09-15-452214",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T09:15:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ETİMESGUT, ERLER",
+      "neighborhoodName": "Erler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erler",
+          "lat": 39.9416749,
+          "lon": 32.6833439
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452213,
+      "identityKey": "44ca0275b3e62efc4e5fea03d200bd59e16d99e1f16c1989807d3857e5fa46b6",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-19-452213",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-19-452213",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T08:19:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ETİMESGUT, BAHÇEKAPI",
+      "neighborhoodName": "Bahçekapı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bahçekapı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bahçekapı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Bahçekapı",
+          "lat": 39.9429637,
+          "lon": 32.7122483
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448636,
+      "identityKey": "2a193a334839143304df12c6ab77a0eab40d67453ae2bb8cb3f3b3e105c2c041",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448636",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448636",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [],
+          "caddeler": [
+            "Akasya Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Akasya Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448623,
+      "identityKey": "de1968b1bf63baa9fab4e1f9ceb214cdca341f130bb13fd7a78fbd0787f31cb4",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448623",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448623",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon",
+        "Atakent",
+        "Topçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [],
+          "caddeler": [
+            "2319 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atakent",
+          "sokaklar": [
+            "Elvankent Banka Konutları Sokak",
+            "1471 Sokak",
+            "1474 Sokak",
+            "1475 Sokak",
+            "1469 Sokak"
+          ],
+          "caddeler": [
+            "1472 Caddesi",
+            "Şehit Celal İşen Caddesi",
+            "1478 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [
+            "1499 Sokak",
+            "1534 Sokak",
+            "1518 Sokak",
+            "1531 Sokak",
+            "1506 Sokak",
+            "1540 Sokak",
+            "1519 Sokak",
+            "1503 Sokak",
+            "1517 Sokak",
+            "Şehit Erdal Yılmaz Sokak",
+            "1496 Sokak",
+            "Şehit Pilot Levent Şahin Sokak",
+            "1520 Sokak",
+            "1497 Sokak",
+            "1502 Sokak"
+          ],
+          "caddeler": [
+            "1544 Caddesi",
+            "1504 Caddesi",
+            "Şehit Murat Üçöz Caddesi",
+            "1512 Caddesi",
+            "1498 Caddesi",
+            "1501 Caddesi",
+            "1514 Caddesi",
+            "1521 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Elvankent Banka Konutları Sokak",
+        "1471 Sokak",
+        "1474 Sokak",
+        "1475 Sokak",
+        "1469 Sokak",
+        "1499 Sokak",
+        "1534 Sokak",
+        "1518 Sokak",
+        "1531 Sokak",
+        "1506 Sokak",
+        "1540 Sokak",
+        "1519 Sokak",
+        "1503 Sokak",
+        "1517 Sokak",
+        "Şehit Erdal Yılmaz Sokak",
+        "1496 Sokak",
+        "Şehit Pilot Levent Şahin Sokak",
+        "1520 Sokak",
+        "1497 Sokak",
+        "1502 Sokak"
+      ],
+      "avenues": [
+        "2319 Caddesi",
+        "1472 Caddesi",
+        "Şehit Celal İşen Caddesi",
+        "1478 Caddesi",
+        "1544 Caddesi",
+        "1504 Caddesi",
+        "Şehit Murat Üçöz Caddesi",
+        "1512 Caddesi",
+        "1498 Caddesi",
+        "1501 Caddesi",
+        "1514 Caddesi",
+        "1521 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atakent",
+          "lat": 39.9525155,
+          "lon": 32.6100851
+        },
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        },
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448624,
+      "identityKey": "dfa6b6b1c7e22645e97b9610a40759d48052544ee64d6e06fbcfd96edfb154a4",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448624",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448624",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, AYYILDIZ",
+      "neighborhoodName": "Ayyıldız",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ayyıldız"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ayyıldız",
+          "sokaklar": [],
+          "caddeler": [
+            "1543 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1543 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ayyıldız",
+          "lat": 39.9389392,
+          "lon": 32.6177422
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448637,
+      "identityKey": "819bb9d6e5e15e0c8d9fa723d59807e40a0ccb7c78ea96cbc47b9ad602ce82ad",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448637",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448637",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2358 Sokak",
+            "2361 Sokak",
+            "2310 Sokak",
+            "2360 Sokak",
+            "2355 Sokak",
+            "2356 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Hikmet Özer Caddesi",
+            "2362 Caddesi",
+            "2351 Caddesi",
+            "2359 Caddesi",
+            "2357 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2358 Sokak",
+        "2361 Sokak",
+        "2310 Sokak",
+        "2360 Sokak",
+        "2355 Sokak",
+        "2356 Sokak"
+      ],
+      "avenues": [
+        "Şehit Hikmet Özer Caddesi",
+        "2362 Caddesi",
+        "2351 Caddesi",
+        "2359 Caddesi",
+        "2357 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448610,
+      "identityKey": "f454936bd6e7290228c3e976a8808b72f932cbabac19a8bc0838c727e390f344",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-00-448610",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-00-448610",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, BAHÇEKAPI",
+      "neighborhoodName": "Bahçekapı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bahçekapı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bahçekapı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Atatürk Orman Çiftliği Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Atatürk Orman Çiftliği Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Bahçekapı",
+          "lat": 39.9429637,
+          "lon": 32.7122483
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448619,
+      "identityKey": "987dff966f974c2fa7f9b1d5eafeaa009cbfa8f796c1d86ea68f4454af9644c2",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448619",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448619",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, TOPÇU",
+      "neighborhoodName": "Topçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Topçu",
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [
+            "1515 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Murat Üçöz Caddesi"
+          ],
+          "bulvarlar": [
+            "Ahi Mesud Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [
+            "1588 Sokak",
+            "Onur Sokak",
+            "1587 Sokak"
+          ],
+          "caddeler": [
+            "1589 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1515 Sokak",
+        "1588 Sokak",
+        "Onur Sokak",
+        "1587 Sokak"
+      ],
+      "avenues": [
+        "Şehit Murat Üçöz Caddesi",
+        "1589 Caddesi"
+      ],
+      "boulevards": [
+        "Ahi Mesud Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        },
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448633,
+      "identityKey": "c54ba4d62eec8c965bfc14be6cff1469e87678c41bc4c84d5593c26ee39ebd41",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448633",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448633",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon",
+        "Etiler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2307 Sokak",
+            "2308 Sokak",
+            "Alan Sokak"
+          ],
+          "caddeler": [
+            "2306 Caddesi",
+            "Fırat Yılmaz Çakıroğlu Caddesi",
+            "Alparslan Türkeş Caddesi",
+            "Şehit Hikmet Özer Caddesi",
+            "Tüzün Caddesi",
+            "2309 Caddesi",
+            "2314 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Etiler",
+          "sokaklar": [
+            "1444 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Devlet Demir Yolları Lojmanları Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2307 Sokak",
+        "2308 Sokak",
+        "Alan Sokak",
+        "1444 Sokak"
+      ],
+      "avenues": [
+        "2306 Caddesi",
+        "Fırat Yılmaz Çakıroğlu Caddesi",
+        "Alparslan Türkeş Caddesi",
+        "Şehit Hikmet Özer Caddesi",
+        "Tüzün Caddesi",
+        "2309 Caddesi",
+        "2314 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Devlet Demir Yolları Lojmanları Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        },
+        {
+          "name": "Etiler",
+          "lat": 39.951051,
+          "lon": 32.6652682
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448640,
+      "identityKey": "4937b7aeaebdd0fd70907da85ea20f104f9c1235a6276a7573ebf3c64a8fd46e",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-30-448640",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-30-448640",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T11:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, YUKARIYURTÇU",
+      "neighborhoodName": "Yukarıyurtçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yukarıyurtçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yukarıyurtçu",
+          "sokaklar": [
+            "4447 Sokak"
+          ],
+          "caddeler": [
+            "4449 Caddesi",
+            "İmam Gazali Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "4447 Sokak"
+      ],
+      "avenues": [
+        "4449 Caddesi",
+        "İmam Gazali Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yukarıyurtçu",
+          "lat": 39.823077,
+          "lon": 32.5497806
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448635,
+      "identityKey": "d75eed651e2b2dd2258c79646a0ff55a1eb94ad97c72076ab7c502406e0e49da",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448635",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448635",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon",
+        "Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "Gül Sokak",
+            "2303 Sokak",
+            "Alan Sokak",
+            "Sınır Sokak"
+          ],
+          "caddeler": [
+            "Akasya Caddesi",
+            "Leylak Caddesi",
+            "2314 Caddesi",
+            "Ulubatlı Hasan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Gül Sokak",
+        "2303 Sokak",
+        "Alan Sokak",
+        "Sınır Sokak"
+      ],
+      "avenues": [
+        "Akasya Caddesi",
+        "Leylak Caddesi",
+        "2314 Caddesi",
+        "Ulubatlı Hasan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8940734,
+          "lon": 32.6480435
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8922921,
+          "lon": 32.6485825
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448625,
+      "identityKey": "89d1a0313c65ebf22bfca6465c426c993e31856164dd229ccca89d5900e58df9",
+      "sourcePath": "/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448625",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/16-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448625",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, 30 AĞUSTOS",
+      "neighborhoodName": "30 Ağustos",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "30 Ağustos",
+        "Erler",
+        "Fatih Sultan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "30 Ağustos",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Erler",
+          "sokaklar": [],
+          "caddeler": [
+            "Türk Kızılayı Caddesi"
+          ],
+          "bulvarlar": [
+            "Dumlupınar Bulvarı"
+          ],
+          "yerler": [
+            "Havacılar Lojmanları 3. İstihkam- Küme Evleri",
+            "Kara Lojmanları Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih Sultan",
+          "sokaklar": [
+            "2701 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2701 Sokak"
+      ],
+      "avenues": [
+        "Türk Kızılayı Caddesi"
+      ],
+      "boulevards": [
+        "Dumlupınar Bulvarı"
+      ],
+      "places": [
+        "Havacılar Lojmanları 3. İstihkam- Küme Evleri",
+        "Kara Lojmanları Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Fatih Sultan",
+          "lat": 39.8834106,
+          "lon": 32.6566452
+        },
+        {
+          "name": "Erler",
+          "lat": 39.9416749,
+          "lon": 32.6833439
+        },
+        {
+          "name": "30 Ağustos",
+          "lat": 39.9435499,
+          "lon": 32.6558978
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448621,
+      "identityKey": "2736119b80ee0d09b5a8c55e96d9821542f4470904f8b94d589b576cc1512617",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448621",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448621",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [],
+          "caddeler": [
+            "1543 Caddesi",
+            "1604 Caddesi",
+            "1599 Caddesi",
+            "1605 Caddesi",
+            "1597 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1596"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1543 Caddesi",
+        "1604 Caddesi",
+        "1599 Caddesi",
+        "1605 Caddesi",
+        "1597 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "1596"
+      ],
+      "coordinates": [
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448634,
+      "identityKey": "9153621c339ddb2bbb19ad6274c365c55b444129e4e7723f9c3a2ba80e497988",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448634",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448634",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, ALSANCAK",
+      "neighborhoodName": "Alsancak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alsancak",
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alsancak",
+          "sokaklar": [],
+          "caddeler": [
+            "Şehit Hikmet Özer Caddesi",
+            "2066 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2344 Sokak",
+            "2352 Sokak",
+            "2335 Sokak",
+            "2358 Sokak",
+            "2336 Sokak",
+            "2334 Sokak",
+            "2349 Sokak",
+            "2343 Sokak",
+            "2353 Sokak",
+            "2342 Sokak",
+            "2354 Sokak",
+            "2338 Sokak",
+            "2356 Sokak",
+            "2355 Sokak"
+          ],
+          "caddeler": [
+            "2324 Caddesi",
+            "2351 Caddesi",
+            "Huzur Dudayev Caddesi",
+            "2340 Caddesi",
+            "2357 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2344 Sokak",
+        "2352 Sokak",
+        "2335 Sokak",
+        "2358 Sokak",
+        "2336 Sokak",
+        "2334 Sokak",
+        "2349 Sokak",
+        "2343 Sokak",
+        "2353 Sokak",
+        "2342 Sokak",
+        "2354 Sokak",
+        "2338 Sokak",
+        "2356 Sokak",
+        "2355 Sokak"
+      ],
+      "avenues": [
+        "Şehit Hikmet Özer Caddesi",
+        "2066 Caddesi",
+        "2324 Caddesi",
+        "2351 Caddesi",
+        "Huzur Dudayev Caddesi",
+        "2340 Caddesi",
+        "2357 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        },
+        {
+          "name": "Alsancak",
+          "lat": 39.9340199,
+          "lon": 32.6494081
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448620,
+      "identityKey": "57e94ea757ed2d360e2a913ac5ece6b2fed9e4d46dc3af8c3bd93463151758c6",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448620",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448620",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [
+            "1575 Sokak",
+            "1579 Sokak",
+            "1576 Sokak"
+          ],
+          "caddeler": [
+            "1581 Caddesi",
+            "1562 Caddesi",
+            "1564 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1575 Sokak",
+        "1579 Sokak",
+        "1576 Sokak"
+      ],
+      "avenues": [
+        "1581 Caddesi",
+        "1562 Caddesi",
+        "1564 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448632,
+      "identityKey": "00ffbe8cd81b24847aff82696ab2560a32e0801929540b2570e393a4482505ca",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448632",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448632",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2303 Sokak",
+            "Sütcüler Sokak",
+            "Or Sokak"
+          ],
+          "caddeler": [
+            "Ulubatlı Hasan Caddesi",
+            "Akasya Caddesi",
+            "Kutlugün Caddesi",
+            "Türk Kızılayı Caddesi",
+            "Leylak Caddesi",
+            "2306 Caddesi",
+            "2304 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2303 Sokak",
+        "Sütcüler Sokak",
+        "Or Sokak"
+      ],
+      "avenues": [
+        "Ulubatlı Hasan Caddesi",
+        "Akasya Caddesi",
+        "Kutlugün Caddesi",
+        "Türk Kızılayı Caddesi",
+        "Leylak Caddesi",
+        "2306 Caddesi",
+        "2304 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448616,
+      "identityKey": "a3680cd455c6389101d6ade11c8944f56a36b83c5f12eb44f458e573035063dd",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448616",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448616",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar",
+        "Atakent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [
+            "1579 Sokak"
+          ],
+          "caddeler": [
+            "1578 Caddesi",
+            "1564 Caddesi",
+            "1581 Caddesi",
+            "1574 Caddesi",
+            "1562 Caddesi",
+            "1580 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atakent",
+          "sokaklar": [
+            "Elvankent Banka Konutları Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1579 Sokak",
+        "Elvankent Banka Konutları Sokak"
+      ],
+      "avenues": [
+        "1578 Caddesi",
+        "1564 Caddesi",
+        "1581 Caddesi",
+        "1574 Caddesi",
+        "1562 Caddesi",
+        "1580 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atakent",
+          "lat": 39.9525155,
+          "lon": 32.6100851
+        },
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448630,
+      "identityKey": "e140c84699bd8461a771fef73f35c96c592985624ad8e3e1a309d92245df1243",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448630",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448630",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2325 Sokak"
+          ],
+          "caddeler": [
+            "2319 Caddesi",
+            "2324 Caddesi",
+            "2321 Caddesi",
+            "2326 Caddesi",
+            "Alparslan Türkeş Caddesi",
+            "2318 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2325 Sokak"
+      ],
+      "avenues": [
+        "2319 Caddesi",
+        "2324 Caddesi",
+        "2321 Caddesi",
+        "2326 Caddesi",
+        "Alparslan Türkeş Caddesi",
+        "2318 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448638,
+      "identityKey": "2f9102ec6c15721c907685f447853c289ce14bf7e993cca03df7b1bcd9cd95e4",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-30-448638",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-30-448638",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T11:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, ATAKENT",
+      "neighborhoodName": "Atakent",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atakent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atakent",
+          "sokaklar": [
+            "Elvankent Banka Konutları Sokak"
+          ],
+          "caddeler": [
+            "Şehit Celal İşen Caddesi",
+            "Prof.dr.necmettin Erbakan Caddesi",
+            "804 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Elvankent Banka Konutları Sokak"
+      ],
+      "avenues": [
+        "Şehit Celal İşen Caddesi",
+        "Prof.dr.necmettin Erbakan Caddesi",
+        "804 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atakent",
+          "lat": 39.9525155,
+          "lon": 32.6100851
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448608,
+      "identityKey": "f275f4182c63db783e3ea948251e346b3462dbfc5df6a15fc9aa1a5258a851c4",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448608",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448608",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, YAPRACIK",
+      "neighborhoodName": "Yapracık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yapracık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yapracık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yapracık",
+          "lat": 39.865294,
+          "lon": 32.5817705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448631,
+      "identityKey": "8bdd2597d064ce45909466360e6e630ec213793e4e78845cd06c78b628d726f5",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448631",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448631",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon",
+        "Etiler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "Or Sokak",
+            "2308 Sokak",
+            "Sınır Sokak",
+            "Alan Sokak"
+          ],
+          "caddeler": [
+            "Leylak Caddesi",
+            "Türk Kızılayı Caddesi",
+            "Tüzün Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Etiler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Devlet Demir Yolları Lojmanları Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Or Sokak",
+        "2308 Sokak",
+        "Sınır Sokak",
+        "Alan Sokak"
+      ],
+      "avenues": [
+        "Leylak Caddesi",
+        "Türk Kızılayı Caddesi",
+        "Tüzün Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Devlet Demir Yolları Lojmanları Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        },
+        {
+          "name": "Etiler",
+          "lat": 39.951051,
+          "lon": 32.6652682
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448510,
+      "identityKey": "bc5598225c3b07a2a2acd64aa370cb5eb14c75d39324d285aae81d8b6c05d79b",
+      "sourcePath": "/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448510",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/15-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448510",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T09:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, YAPRACIK",
+      "neighborhoodName": "Yapracık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yapracık",
+        "Ayyıldız",
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yapracık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Eskişehir Devlet Yolu Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ayyıldız",
+          "sokaklar": [
+            "1622 Sokak",
+            "1613 Sokak",
+            "1632 Sokak",
+            "1611 Sokak",
+            "1652 Sokak",
+            "1646 Sokak",
+            "1615 Sokak",
+            "1626 Sokak"
+          ],
+          "caddeler": [
+            "1625 Caddesi",
+            "1630 Caddesi",
+            "1633 Caddesi",
+            "1614 Caddesi",
+            "1616 Caddesi",
+            "1620 Caddesi",
+            "1618 Caddesi",
+            "1619 Caddesi"
+          ],
+          "bulvarlar": [
+            "Ahi Mesud Bulvarı",
+            "Uluç Ali Paşa Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çiçektepe",
+            "1610",
+            "1609",
+            "2436",
+            "Saraycık",
+            "1612",
+            "Çimşit",
+            "Yeni Peçenek",
+            "Aşağıkaraören"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [],
+          "caddeler": [
+            "1602 Caddesi",
+            "1601 Caddesi",
+            "1606 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1622 Sokak",
+        "1613 Sokak",
+        "1632 Sokak",
+        "1611 Sokak",
+        "1652 Sokak",
+        "1646 Sokak",
+        "1615 Sokak",
+        "1626 Sokak"
+      ],
+      "avenues": [
+        "1625 Caddesi",
+        "1630 Caddesi",
+        "1633 Caddesi",
+        "1614 Caddesi",
+        "1616 Caddesi",
+        "1620 Caddesi",
+        "1618 Caddesi",
+        "1619 Caddesi",
+        "1602 Caddesi",
+        "1601 Caddesi",
+        "1606 Caddesi"
+      ],
+      "boulevards": [
+        "Eskişehir Devlet Yolu Bulvarı",
+        "Ahi Mesud Bulvarı",
+        "Uluç Ali Paşa Bulvarı"
+      ],
+      "places": [
+        "Çiçektepe",
+        "1610",
+        "1609",
+        "2436",
+        "Saraycık",
+        "1612",
+        "Çimşit",
+        "Yeni Peçenek",
+        "Aşağıkaraören"
+      ],
+      "coordinates": [
+        {
+          "name": "Yapracık",
+          "lat": 39.865294,
+          "lon": 32.5817705
+        },
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        },
+        {
+          "name": "Ayyıldız",
+          "lat": 39.9389392,
+          "lon": 32.6177422
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448627,
+      "identityKey": "635fb86f271aec95fe5753be7b6dbbea5b5e4de4a0a1bfcc6894a5348c783b15",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448627",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448627",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [],
+          "caddeler": [
+            "Akasya Caddesi",
+            "2304 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Akasya Caddesi",
+        "2304 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448615,
+      "identityKey": "0584f478e06c0484d48e8ee56163b0a3aadafb1a926f3eb4b4f3cdad582ce936",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448615",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-448615",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar",
+        "Turkuaz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [
+            "1563 Sokak"
+          ],
+          "caddeler": [
+            "1573 Caddesi",
+            "Prof.dr.necmettin Erbakan Caddesi",
+            "1570 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Turkuaz",
+          "sokaklar": [],
+          "caddeler": [
+            "4331 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1563 Sokak"
+      ],
+      "avenues": [
+        "1573 Caddesi",
+        "Prof.dr.necmettin Erbakan Caddesi",
+        "1570 Caddesi",
+        "4331 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        },
+        {
+          "name": "Turkuaz",
+          "lat": 39.813935,
+          "lon": 32.5702419
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448629,
+      "identityKey": "0c998bcf5d296b1350fa3ec2aceef12318c708b1548eb3db3d5f863d24fa1915",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448629",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448629",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2330 Sokak"
+          ],
+          "caddeler": [
+            "2321 Caddesi",
+            "2323 Caddesi",
+            "2318 Caddesi",
+            "Ulubatlı Hasan Caddesi",
+            "Tüzün Caddesi",
+            "2319 Caddesi",
+            "Şehit Hikmet Özer Caddesi",
+            "2324 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2330 Sokak"
+      ],
+      "avenues": [
+        "2321 Caddesi",
+        "2323 Caddesi",
+        "2318 Caddesi",
+        "Ulubatlı Hasan Caddesi",
+        "Tüzün Caddesi",
+        "2319 Caddesi",
+        "Şehit Hikmet Özer Caddesi",
+        "2324 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448618,
+      "identityKey": "c5d4481ea88c6f63ca7ae6f4bc87bf64decb234ab9c9ec72195b5b021d78d933",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448618",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-448618",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [],
+          "caddeler": [
+            "1589 Caddesi",
+            "1599 Caddesi",
+            "1604 Caddesi",
+            "1601 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1589 Caddesi",
+        "1599 Caddesi",
+        "1604 Caddesi",
+        "1601 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448628,
+      "identityKey": "779129185162c3dca59a11d7ee95d2b8f386e001aea58cb8da234d3112989705",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448628",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448628",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [
+            "2342 Sokak",
+            "2329 Sokak",
+            "2348 Sokak",
+            "2341 Sokak",
+            "2330 Sokak",
+            "2345 Sokak",
+            "2344 Sokak",
+            "2347 Sokak",
+            "2349 Sokak"
+          ],
+          "caddeler": [
+            "2326 Caddesi",
+            "2324 Caddesi",
+            "2351 Caddesi",
+            "2340 Caddesi",
+            "2318 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2342 Sokak",
+        "2329 Sokak",
+        "2348 Sokak",
+        "2341 Sokak",
+        "2330 Sokak",
+        "2345 Sokak",
+        "2344 Sokak",
+        "2347 Sokak",
+        "2349 Sokak"
+      ],
+      "avenues": [
+        "2326 Caddesi",
+        "2324 Caddesi",
+        "2351 Caddesi",
+        "2340 Caddesi",
+        "2318 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448611,
+      "identityKey": "3779b4e0aa9d3ef3b7bd1fd3cda44de323f58188b753e69da846d42e214e0360",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448611",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448611",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T10:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, ELVAN",
+      "neighborhoodName": "Elvan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Elvan",
+        "Piyade"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Elvan",
+          "sokaklar": [
+            "1942 Sokak",
+            "1849 Sokak",
+            "1837 Sokak",
+            "1836 Sokak",
+            "1847 Sokak",
+            "1841 Sokak",
+            "1838 Sokak"
+          ],
+          "caddeler": [
+            "1834 Caddesi",
+            "1835 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Piyade",
+          "sokaklar": [],
+          "caddeler": [
+            "1848 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1942 Sokak",
+        "1849 Sokak",
+        "1837 Sokak",
+        "1836 Sokak",
+        "1847 Sokak",
+        "1841 Sokak",
+        "1838 Sokak"
+      ],
+      "avenues": [
+        "1834 Caddesi",
+        "1835 Caddesi",
+        "1848 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Elvan",
+          "lat": 39.9489178,
+          "lon": 32.6291227
+        },
+        {
+          "name": "Piyade",
+          "lat": 39.9509373,
+          "lon": 32.6379972
+        },
+        {
+          "name": "Elvan",
+          "lat": 39.9422148,
+          "lon": 32.6299524
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448614,
+      "identityKey": "eb52a0aa78956c13363243aa9f219beeb4dec25c4ff33d404f769b643734d31b",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448614",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-448614",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar",
+        "Atakent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [],
+          "caddeler": [
+            "Bahçeli Caddesi",
+            "1564 Caddesi"
+          ],
+          "bulvarlar": [
+            "Ahi Mesud Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atakent",
+          "sokaklar": [
+            "1491 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Mustafa Sağlam Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1491 Sokak"
+      ],
+      "avenues": [
+        "Bahçeli Caddesi",
+        "1564 Caddesi",
+        "Şehit Mustafa Sağlam Caddesi"
+      ],
+      "boulevards": [
+        "Ahi Mesud Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atakent",
+          "lat": 39.9525155,
+          "lon": 32.6100851
+        },
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448626,
+      "identityKey": "02be7cb566be63f4b51632dd2b41872ad7f9a6920049d7038bf196f94cb14e6b",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448626",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448626",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [],
+          "caddeler": [
+            "Türk Kızılayı Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Türk Kızılayı Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448613,
+      "identityKey": "29f0595c4ab105138681d21adae774cf03b87f7cf91d19f5715ebde4ff5f447e",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448613",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448613",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [],
+          "caddeler": [
+            "1581 Caddesi",
+            "1602 Caddesi",
+            "1543 Caddesi",
+            "Prof.dr.necmettin Erbakan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1581 Caddesi",
+        "1602 Caddesi",
+        "1543 Caddesi",
+        "Prof.dr.necmettin Erbakan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9460524,
+          "lon": 32.6058963
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448612,
+      "identityKey": "1bd5c74047c1fdd0a0fcc9c049c3d0fe0e8f692cf9d05cea2c1b770cdee3f28d",
+      "sourcePath": "/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448612",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/14-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-448612",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, YENİ BAĞLICA",
+      "neighborhoodName": "Yeni Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeni Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [],
+          "caddeler": [
+            "Murat Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Murat Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 436478,
+      "identityKey": "8cbe7536de9d86da22098600c74812439a8456a79477a195b742f0e0a77d02c4",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-436478",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-436478",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, TOPÇU",
+      "neighborhoodName": "Topçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Topçu",
+        "İstasyon"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [
+            "1540 Sokak",
+            "1532 Sokak",
+            "1519 Sokak",
+            "1542 Sokak",
+            "1535 Sokak"
+          ],
+          "caddeler": [
+            "1512 Caddesi",
+            "1544 Caddesi",
+            "1541 Caddesi",
+            "1514 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "667"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1540 Sokak",
+        "1532 Sokak",
+        "1519 Sokak",
+        "1542 Sokak",
+        "1535 Sokak"
+      ],
+      "avenues": [
+        "1512 Caddesi",
+        "1544 Caddesi",
+        "1541 Caddesi",
+        "1514 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "667"
+      ],
+      "coordinates": [
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        },
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436469,
+      "identityKey": "926027e1eb5254cbc1835b34c06771935b85b168170f81f1d305a89dd5960758",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-436469",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-12-30-436469",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, BAĞLICA",
+      "neighborhoodName": "Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bağlıca",
+        "Alsancak",
+        "Yeni Bağlıca",
+        "Elvan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alsancak",
+          "sokaklar": [
+            "2223 Sokak",
+            "2225 Sokak",
+            "2219 Sokak",
+            "2224 Sokak"
+          ],
+          "caddeler": [
+            "2218 Caddesi",
+            "Şehit Hikmet Özer Caddesi",
+            "2206 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [
+            "2235 Sokak",
+            "2240 Sokak"
+          ],
+          "caddeler": [
+            "Kızılelma Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Elvan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2223 Sokak",
+        "2225 Sokak",
+        "2219 Sokak",
+        "2224 Sokak",
+        "2235 Sokak",
+        "2240 Sokak"
+      ],
+      "avenues": [
+        "2218 Caddesi",
+        "Şehit Hikmet Özer Caddesi",
+        "2206 Caddesi",
+        "Kızılelma Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Elvan",
+          "lat": 39.9489178,
+          "lon": 32.6291227
+        },
+        {
+          "name": "Alsancak",
+          "lat": 39.9340199,
+          "lon": 32.6494081
+        },
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8940734,
+          "lon": 32.6480435
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8922921,
+          "lon": 32.6485825
+        },
+        {
+          "name": "Elvan",
+          "lat": 39.9422148,
+          "lon": 32.6299524
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436474,
+      "identityKey": "dc4219496d5cfa784380e6c90b4fa4ce95a8f31876ac4e9fc7e39c2e1e370da3",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-30-436474",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-30-436474",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T13:00:00+00:00",
+      "endedAt": "2026-12-12T13:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, İSTASYON",
+      "neighborhoodName": "İstasyon",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İstasyon",
+        "Topçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İstasyon",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [
+            "1502 Sokak",
+            "1499 Sokak",
+            "1496 Sokak",
+            "1497 Sokak"
+          ],
+          "caddeler": [
+            "1544 Caddesi",
+            "1504 Caddesi",
+            "Şehit Murat Üçöz Caddesi",
+            "1512 Caddesi",
+            "1501 Caddesi",
+            "1498 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1502 Sokak",
+        "1499 Sokak",
+        "1496 Sokak",
+        "1497 Sokak"
+      ],
+      "avenues": [
+        "1544 Caddesi",
+        "1504 Caddesi",
+        "Şehit Murat Üçöz Caddesi",
+        "1512 Caddesi",
+        "1501 Caddesi",
+        "1498 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        },
+        {
+          "name": "İstasyon",
+          "lat": 39.9469837,
+          "lon": 32.6633365
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450632,
+      "identityKey": "a0eb148b6f5f35805463cbc7764e56acebab73e5c19cb8eee284297f3ff98ed4",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-27-450632",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-27-450632",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:27:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 153,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ETİMESGUT, BAĞLICA, YENİ BAĞLICA",
+      "neighborhoodName": "Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bağlıca",
+        "Yeni Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8940734,
+          "lon": 32.6480435
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8922921,
+          "lon": 32.6485825
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436472,
+      "identityKey": "05948f02879fafd3a6e9478b1ed36ee09e18ee6d23327d25cddca2342169061e",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-436472",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-436472",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
+      "endedAt": "2026-12-12T12:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, ALSANCAK",
+      "neighborhoodName": "Alsancak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alsancak",
+        "Ahi Mesut"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alsancak",
+          "sokaklar": [
+            "2168 Sokak",
+            "2193 Sokak",
+            "2161 Sokak",
+            "2170 Sokak",
+            "Çiğdem Sokak",
+            "2169 Sokak",
+            "2160 Sokak",
+            "2165 Sokak",
+            "2192 Sokak"
+          ],
+          "caddeler": [
+            "Keskin Caddesi",
+            "2158 Caddesi",
+            "2166 Caddesi",
+            "1773 Caddesi",
+            "2190 Caddesi",
+            "Mehmet Akif Ersoy Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "2149"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ahi Mesut",
+          "sokaklar": [],
+          "caddeler": [
+            "1779 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2168 Sokak",
+        "2193 Sokak",
+        "2161 Sokak",
+        "2170 Sokak",
+        "Çiğdem Sokak",
+        "2169 Sokak",
+        "2160 Sokak",
+        "2165 Sokak",
+        "2192 Sokak"
+      ],
+      "avenues": [
+        "Keskin Caddesi",
+        "2158 Caddesi",
+        "2166 Caddesi",
+        "1773 Caddesi",
+        "2190 Caddesi",
+        "Mehmet Akif Ersoy Caddesi",
+        "1779 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "2149"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahi Mesut",
+          "lat": 39.9343671,
+          "lon": 32.6385704
+        },
+        {
+          "name": "Alsancak",
+          "lat": 39.9340199,
+          "lon": 32.6494081
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436477,
+      "identityKey": "a41b6df4ce8c4440198c17a702a6578450dff5d3e66fbfc976299110987437b9",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-436477",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-436477",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
+      "endedAt": "2026-12-12T12:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, TOPÇU",
+      "neighborhoodName": "Topçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Topçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [
+            "1522 Sokak",
+            "1520 Sokak",
+            "1523 Sokak",
+            "1515 Sokak",
+            "Şehit Ender Alper Sokak"
+          ],
+          "caddeler": [
+            "1544 Caddesi",
+            "Bahçeli Caddesi",
+            "1501 Caddesi",
+            "Şehit Murat Üçöz Caddesi",
+            "1538 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1522 Sokak",
+        "1520 Sokak",
+        "1523 Sokak",
+        "1515 Sokak",
+        "Şehit Ender Alper Sokak"
+      ],
+      "avenues": [
+        "1544 Caddesi",
+        "Bahçeli Caddesi",
+        "1501 Caddesi",
+        "Şehit Murat Üçöz Caddesi",
+        "1538 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436468,
+      "identityKey": "aa771b883deb5b6d7803e47571a2526c3dfa96c45140b3e6683b70bffef4a1e4",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-436468",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-30-436468",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:30:00+00:00",
+      "endedAt": "2026-12-12T12:30:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, BAĞLICA",
+      "neighborhoodName": "Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bağlıca",
+          "sokaklar": [
+            "1308 Sokak",
+            "1306 Sokak",
+            "1309 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1308 Sokak",
+        "1306 Sokak",
+        "1309 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Bağlıca",
+          "lat": 39.8940734,
+          "lon": 32.6480435
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8922921,
+          "lon": 32.6485825
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450631,
+      "identityKey": "2a9f6f788b2e7e28edcd871776d065e4111ede0517f2fa4c20c1358d7d95c4a0",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-13-450631",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-10-13-450631",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:13:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 227,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ETİMESGUT, ŞEYH ŞAMİL",
+      "neighborhoodName": "Şeyh Şamil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyh Şamil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyh Şamil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şeyh Şamil",
+          "lat": 39.9980098,
+          "lon": 32.6313499
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436476,
+      "identityKey": "86029df802b3ea23e1bd710e72598253056dd8752b3ef00e64ddb0e33bd9ca8a",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-436476",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-436476",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T09:30:00+00:00",
+      "endedAt": "2026-12-12T09:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, TOPÇU",
+      "neighborhoodName": "Topçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Topçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Ahi Mesud Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [
+        "Ahi Mesud Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436479,
+      "identityKey": "fab6ada4043be95716b8be202a84a03360561d3a6143f1ba5128ff825ee09f93",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-436479",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-436479",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T09:00:00+00:00",
+      "endedAt": "2026-12-12T09:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, PİYADE",
+      "neighborhoodName": "Piyade",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Piyade"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Piyade",
+          "sokaklar": [
+            "2012 Sokak",
+            "2007 Sokak",
+            "2008 Sokak",
+            "2009 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Taner Çiçek Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2012 Sokak",
+        "2007 Sokak",
+        "2008 Sokak",
+        "2009 Sokak"
+      ],
+      "avenues": [
+        "Şehit Taner Çiçek Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Piyade",
+          "lat": 39.9509373,
+          "lon": 32.6379972
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436470,
+      "identityKey": "b6cb1423fefe48cda7481dfe9f448ab2193afda049362c0411e3eb8f97d43136",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-436470",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-08-00-436470",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T09:30:00+00:00",
+      "endedAt": "2026-12-12T09:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, AHİ MESUT",
+      "neighborhoodName": "Ahi Mesut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahi Mesut"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahi Mesut",
+          "sokaklar": [
+            "2179 Sokak",
+            "1783 Sokak",
+            "1784 Sokak",
+            "2180 Sokak",
+            "1782 Sokak"
+          ],
+          "caddeler": [
+            "Kürşat Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2179 Sokak",
+        "1783 Sokak",
+        "1784 Sokak",
+        "2180 Sokak",
+        "1782 Sokak"
+      ],
+      "avenues": [
+        "Kürşat Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahi Mesut",
+          "lat": 39.9343671,
+          "lon": 32.6385704
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436467,
+      "identityKey": "41ea1f37e01e9ee63bc4e01b763896f56e5291313d2965538592ecd282456c39",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-30-436467",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-30-436467",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T09:00:00+00:00",
+      "endedAt": "2026-12-12T09:00:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, BAĞLICA",
+      "neighborhoodName": "Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bağlıca",
+        "Yeni Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [
+            "1068 Sokak",
+            "1069 Sokak",
+            "1070 Sokak"
+          ],
+          "caddeler": [
+            "Murat Caddesi",
+            "Yalınkılıç Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1068 Sokak",
+        "1069 Sokak",
+        "1070 Sokak"
+      ],
+      "avenues": [
+        "Murat Caddesi",
+        "Yalınkılıç Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8940734,
+          "lon": 32.6480435
+        },
+        {
+          "name": "Bağlıca",
+          "lat": 39.8922921,
+          "lon": 32.6485825
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450628,
+      "identityKey": "ab29ba196022f578b044c3527a8472b2651addccdf9cf9ebf1f75aa008d7a1a4",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-20-450628",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-20-450628",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:20:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 460,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, YENİ BAĞLICA",
+      "neighborhoodName": "Yeni Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeni Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [],
+          "caddeler": [
+            "Murat Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Murat Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436480,
+      "identityKey": "42937551ed4e993c7bcaef35beeef79dfd6ce101c72ca8b27e386a2bba83c4b6",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-20-436480",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-20-436480",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:20:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 460,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, YENİ BAĞLICA",
+      "neighborhoodName": "Yeni Bağlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeni Bağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [],
+          "caddeler": [
+            "Murat Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Murat Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436471,
+      "identityKey": "0f1d5eeb43e11e24f2dd8e9fcc517d26eea56384c10be8d948bdb09293f55fd4",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-436471",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-436471",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T07:30:00+00:00",
+      "endedAt": "2026-12-12T07:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, AHİ MESUT",
+      "neighborhoodName": "Ahi Mesut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahi Mesut",
+        "Yeni Bağlıca",
+        "Elvan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahi Mesut",
+          "sokaklar": [
+            "Ahmet Hamdi Tanpınar Sokak",
+            "1785 Sokak"
+          ],
+          "caddeler": [
+            "1786 Caddesi",
+            "1789 Caddesi",
+            "Zirve Caddesi",
+            "1776 Caddesi",
+            "Kürşat Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [
+            "2287 Sokak"
+          ],
+          "caddeler": [
+            "Kahyaoğlu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Elvan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Ahmet Hamdi Tanpınar Sokak",
+        "1785 Sokak",
+        "2287 Sokak"
+      ],
+      "avenues": [
+        "1786 Caddesi",
+        "1789 Caddesi",
+        "Zirve Caddesi",
+        "1776 Caddesi",
+        "Kürşat Caddesi",
+        "Kahyaoğlu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Elvan",
+          "lat": 39.9489178,
+          "lon": 32.6291227
+        },
+        {
+          "name": "Ahi Mesut",
+          "lat": 39.9343671,
+          "lon": 32.6385704
+        },
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        },
+        {
+          "name": "Elvan",
+          "lat": 39.9422148,
+          "lon": 32.6299524
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436473,
+      "identityKey": "c2e449b5f04ab470a4b3d765564b987c2377a1eeb9604829720e26afb0b73f41",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-436473",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-436473",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
+      "endedAt": "2026-12-12T12:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, ŞEYH ŞAMİL",
+      "neighborhoodName": "Şeyh Şamil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyh Şamil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyh Şamil",
+          "sokaklar": [],
+          "caddeler": [
+            "603 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "603 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şeyh Şamil",
+          "lat": 39.9980098,
+          "lon": 32.6313499
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436475,
+      "identityKey": "5e3380960f003952078b8139564d4c4a18659d978c72682b9f9bc480ec6fa29e",
+      "sourcePath": "/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-436475",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/12-aralik-2026-etimesgut-ankara-elektrik-kesintisi-06-00-436475",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T07:30:00+00:00",
+      "endedAt": "2026-12-12T07:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, TOPÇU",
+      "neighborhoodName": "Topçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Topçu",
+        "Ayyıldız"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Topçu",
+          "sokaklar": [
+            "1550 Sokak",
+            "1551 Sokak"
+          ],
+          "caddeler": [
+            "1543 Caddesi",
+            "1558 Caddesi"
+          ],
+          "bulvarlar": [
+            "Ahi Mesud Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ayyıldız",
+          "sokaklar": [],
+          "caddeler": [
+            "1621 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1550 Sokak",
+        "1551 Sokak"
+      ],
+      "avenues": [
+        "1543 Caddesi",
+        "1558 Caddesi",
+        "1621 Caddesi"
+      ],
+      "boulevards": [
+        "Ahi Mesud Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Topçu",
+          "lat": 39.9544543,
+          "lon": 32.6162905
+        },
+        {
+          "name": "Ayyıldız",
+          "lat": 39.9389392,
+          "lon": 32.6177422
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448641,
+      "identityKey": "777524b6163a7a62c728139bd4c9317045254bf7f477f4062167b29a3cd6405a",
+      "sourcePath": "/ankara/etimesgut/elektrik/11-aralik-2026-etimesgut-ankara-elektrik-kesintisi-17-38-448641",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/11-aralik-2026-etimesgut-ankara-elektrik-kesintisi-17-38-448641",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T17:38:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:32+00:00",
+      "durationMinutes": 395,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ETİMESGUT, BAHÇEKAPI",
+      "neighborhoodName": "Bahçekapı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bahçekapı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bahçekapı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Bahçekapı",
+          "lat": 39.9429637,
+          "lon": 32.7122483
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431780,
+      "identityKey": "e58cb4ea378ec3486da78dab73c2d7fdf4a2dc2fe2ac5224ec80374448be8e5e",
+      "sourcePath": "/ankara/etimesgut/elektrik/11-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-30-431780",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/11-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-30-431780",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T13:00:00+00:00",
+      "endedAt": "2026-12-11T13:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, AHİ MESUT",
+      "neighborhoodName": "Ahi Mesut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahi Mesut",
+        "Yeni Bağlıca",
+        "Elvan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahi Mesut",
+          "sokaklar": [
+            "2213 Sokak",
+            "1783 Sokak",
+            "2208 Sokak",
+            "2211 Sokak"
+          ],
+          "caddeler": [
+            "2207 Caddesi",
+            "2210 Caddesi",
+            "1789 Caddesi",
+            "Kürşat Caddesi",
+            "2202 Caddesi",
+            "1790 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [
+            "2287 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Elvan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2213 Sokak",
+        "1783 Sokak",
+        "2208 Sokak",
+        "2211 Sokak",
+        "2287 Sokak"
+      ],
+      "avenues": [
+        "2207 Caddesi",
+        "2210 Caddesi",
+        "1789 Caddesi",
+        "Kürşat Caddesi",
+        "2202 Caddesi",
+        "1790 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Elvan",
+          "lat": 39.9489178,
+          "lon": 32.6291227
+        },
+        {
+          "name": "Ahi Mesut",
+          "lat": 39.9343671,
+          "lon": 32.6385704
+        },
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        },
+        {
+          "name": "Elvan",
+          "lat": 39.9422148,
+          "lon": 32.6299524
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445619,
+      "identityKey": "d9aec5e9b896cc8a0890a9934737daec5144f2a9cee89a5a6793a2b7ef284e63",
+      "sourcePath": "/ankara/etimesgut/elektrik/11-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-30-445619",
+      "sourceUrl": "https://kesintivar.com/ankara/etimesgut/elektrik/11-aralik-2026-etimesgut-ankara-elektrik-kesintisi-11-30-445619",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 42,
+      "districtName": "Etimesgut",
+      "districtSlug": "etimesgut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T13:00:00+00:00",
+      "endedAt": "2026-12-11T13:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ETİMESGUT, AHİ MESUT",
+      "neighborhoodName": "Ahi Mesut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahi Mesut",
+        "Yeni Bağlıca",
+        "Elvan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahi Mesut",
+          "sokaklar": [
+            "2213 Sokak",
+            "1783 Sokak",
+            "2208 Sokak",
+            "2211 Sokak"
+          ],
+          "caddeler": [
+            "2207 Caddesi",
+            "2210 Caddesi",
+            "1789 Caddesi",
+            "Kürşat Caddesi",
+            "2202 Caddesi",
+            "1790 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Bağlıca",
+          "sokaklar": [
+            "2287 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Elvan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2213 Sokak",
+        "1783 Sokak",
+        "2208 Sokak",
+        "2211 Sokak",
+        "2287 Sokak"
+      ],
+      "avenues": [
+        "2207 Caddesi",
+        "2210 Caddesi",
+        "1789 Caddesi",
+        "Kürşat Caddesi",
+        "2202 Caddesi",
+        "1790 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Elvan",
+          "lat": 39.9489178,
+          "lon": 32.6291227
+        },
+        {
+          "name": "Ahi Mesut",
+          "lat": 39.9343671,
+          "lon": 32.6385704
+        },
+        {
+          "name": "Yeni Bağlıca",
+          "lat": 39.9007102,
+          "lon": 32.6397785
+        },
+        {
+          "name": "Elvan",
+          "lat": 39.9422148,
+          "lon": 32.6299524
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

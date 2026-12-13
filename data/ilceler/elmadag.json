@@ -1,0 +1,3468 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 56,
+    "name": "Elmadağ",
+    "slug": "elmadag",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 3,
+    "plannedCount": 6,
+    "completedCount": 20,
+    "electricCount": 29,
+    "waterCount": 0,
+    "totalCount": 29,
+    "neighborhoodCount": 33,
+    "neighborhoods": [
+      {
+        "name": "Akçaali",
+        "slug": "akcaali"
+      },
+      {
+        "name": "Aşağıkamışlı",
+        "slug": "asagikamisli"
+      },
+      {
+        "name": "Bağlıca",
+        "slug": "baglica"
+      },
+      {
+        "name": "Deliler",
+        "slug": "deliler"
+      },
+      {
+        "name": "Ediğe",
+        "slug": "edige"
+      },
+      {
+        "name": "Elmadağ Merkez",
+        "slug": "elmadag-merkez"
+      },
+      {
+        "name": "Gümüşpala",
+        "slug": "gumuspala"
+      },
+      {
+        "name": "Hasanoğlan",
+        "slug": "hasanoglan"
+      },
+      {
+        "name": "Hasanoğlan Bahçelievler",
+        "slug": "hasanoglan-bahcelievler"
+      },
+      {
+        "name": "Hasanoğlan Fatih",
+        "slug": "hasanoglan-fatih"
+      },
+      {
+        "name": "Hasanoğlan Havuzbaşı",
+        "slug": "hasanoglan-havuzbasi"
+      },
+      {
+        "name": "İsmetpaşa",
+        "slug": "ismetpasa"
+      },
+      {
+        "name": "İstasyon",
+        "slug": "istasyon"
+      },
+      {
+        "name": "Karacahasan",
+        "slug": "karacahasan"
+      },
+      {
+        "name": "Kayadibi",
+        "slug": "kayadibi"
+      },
+      {
+        "name": "Kemalpaşa",
+        "slug": "kemalpasa"
+      },
+      {
+        "name": "Kurtuluş",
+        "slug": "kurtulus"
+      },
+      {
+        "name": "Kuşçuali",
+        "slug": "kuscuali"
+      },
+      {
+        "name": "Lalabel",
+        "slug": "lalabel"
+      },
+      {
+        "name": "Muzaffer Ekşi",
+        "slug": "muzaffer-eksi"
+      },
+      {
+        "name": "Şehitlik",
+        "slug": "sehitlik"
+      },
+      {
+        "name": "Seyitcemali",
+        "slug": "seyitcemali"
+      },
+      {
+        "name": "Süleymanlı",
+        "slug": "suleymanli"
+      },
+      {
+        "name": "Taburlar",
+        "slug": "taburlar"
+      },
+      {
+        "name": "Tatlıca",
+        "slug": "tatlica"
+      },
+      {
+        "name": "Tekke",
+        "slug": "tekke"
+      },
+      {
+        "name": "Üçevler",
+        "slug": "ucevler"
+      },
+      {
+        "name": "Yenice",
+        "slug": "yenice"
+      },
+      {
+        "name": "Yenidoğan",
+        "slug": "yenidogan"
+      },
+      {
+        "name": "Yenimahalle",
+        "slug": "yenimahalle"
+      },
+      {
+        "name": "Yenipınar",
+        "slug": "yenipinar"
+      },
+      {
+        "name": "Yeşildere Fatih",
+        "slug": "yesildere-fatih"
+      },
+      {
+        "name": "Yukarıkamışlı",
+        "slug": "yukarikamisli"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.2485058,
+            40.0665116
+          ],
+          [
+            33.2497234,
+            40.0602685
+          ],
+          [
+            33.2754836,
+            40.0594587
+          ],
+          [
+            33.28763,
+            40.0480515
+          ],
+          [
+            33.2918357,
+            40.0391809
+          ],
+          [
+            33.3121903,
+            40.0259211
+          ],
+          [
+            33.3328532,
+            40.0184919
+          ],
+          [
+            33.3344273,
+            40.0135294
+          ],
+          [
+            33.3399016,
+            40.0088177
+          ],
+          [
+            33.356543,
+            40.004355
+          ],
+          [
+            33.3603594,
+            39.9922303
+          ],
+          [
+            33.3776767,
+            39.989088
+          ],
+          [
+            33.3812643,
+            39.98195
+          ],
+          [
+            33.3800139,
+            39.9769949
+          ],
+          [
+            33.3847397,
+            39.9687462
+          ],
+          [
+            33.3895758,
+            39.9688479
+          ],
+          [
+            33.3896827,
+            39.9633724
+          ],
+          [
+            33.3829021,
+            39.9517274
+          ],
+          [
+            33.3766364,
+            39.9260619
+          ],
+          [
+            33.3666801,
+            39.9236923
+          ],
+          [
+            33.3556937,
+            39.9175046
+          ],
+          [
+            33.3457374,
+            39.9186237
+          ],
+          [
+            33.3391284,
+            39.9167805
+          ],
+          [
+            33.3399867,
+            39.9130281
+          ],
+          [
+            33.33149,
+            39.9138307
+          ],
+          [
+            33.3283985,
+            39.9091124
+          ],
+          [
+            33.314746,
+            39.900644
+          ],
+          [
+            33.3067231,
+            39.9001888
+          ],
+          [
+            33.3036708,
+            39.8884855
+          ],
+          [
+            33.3112803,
+            39.8818982
+          ],
+          [
+            33.311747,
+            39.8755547
+          ],
+          [
+            33.3002143,
+            39.8647592
+          ],
+          [
+            33.2934814,
+            39.8619961
+          ],
+          [
+            33.3023475,
+            39.8567766
+          ],
+          [
+            33.3046807,
+            39.8525803
+          ],
+          [
+            33.2985477,
+            39.8450056
+          ],
+          [
+            33.2840251,
+            39.8496008
+          ],
+          [
+            33.2807635,
+            39.8490077
+          ],
+          [
+            33.2813644,
+            39.8447903
+          ],
+          [
+            33.2761287,
+            39.8455152
+          ],
+          [
+            33.2581042,
+            39.8539497
+          ],
+          [
+            33.2572459,
+            39.8439995
+          ],
+          [
+            33.2603358,
+            39.8420884
+          ],
+          [
+            33.2633399,
+            39.8329274
+          ],
+          [
+            33.2711505,
+            39.8298295
+          ],
+          [
+            33.2811927,
+            39.8296977
+          ],
+          [
+            33.2863425,
+            39.8250836
+          ],
+          [
+            33.2981673,
+            39.821028
+          ],
+          [
+            33.2890816,
+            39.8125995
+          ],
+          [
+            33.2903966,
+            39.8109393
+          ],
+          [
+            33.285208,
+            39.8090021
+          ],
+          [
+            33.2841644,
+            39.8028562
+          ],
+          [
+            33.2769906,
+            39.7918788
+          ],
+          [
+            33.2793767,
+            39.7747363
+          ],
+          [
+            33.276594,
+            39.7730431
+          ],
+          [
+            33.2765117,
+            39.7666096
+          ],
+          [
+            33.2672275,
+            39.762998
+          ],
+          [
+            33.2663364,
+            39.7465463
+          ],
+          [
+            33.2773515,
+            39.7531431
+          ],
+          [
+            33.2826486,
+            39.7614829
+          ],
+          [
+            33.2859332,
+            39.760436
+          ],
+          [
+            33.2840209,
+            39.738476
+          ],
+          [
+            33.2788033,
+            39.7363361
+          ],
+          [
+            33.2702231,
+            39.7366927
+          ],
+          [
+            33.268252,
+            39.7399025
+          ],
+          [
+            33.2642112,
+            39.7385481
+          ],
+          [
+            33.2617067,
+            39.7314863
+          ],
+          [
+            33.2655098,
+            39.7249943
+          ],
+          [
+            33.2631909,
+            39.720785
+          ],
+          [
+            33.2584602,
+            39.7209991
+          ],
+          [
+            33.2553064,
+            39.716076
+          ],
+          [
+            33.2559664,
+            39.7123155
+          ],
+          [
+            33.2430702,
+            39.7140043
+          ],
+          [
+            33.2403157,
+            39.7105335
+          ],
+          [
+            33.2373237,
+            39.7105701
+          ],
+          [
+            33.2391284,
+            39.7138947
+          ],
+          [
+            33.235329,
+            39.7237579
+          ],
+          [
+            33.230205,
+            39.7249774
+          ],
+          [
+            33.2262611,
+            39.7308218
+          ],
+          [
+            33.2193946,
+            39.7329341
+          ],
+          [
+            33.1986236,
+            39.7325381
+          ],
+          [
+            33.194847,
+            39.7306898
+          ],
+          [
+            33.1982802,
+            39.7266632
+          ],
+          [
+            33.1951903,
+            39.7247488
+          ],
+          [
+            33.1977653,
+            39.7223062
+          ],
+          [
+            33.1916713,
+            39.7142517
+          ],
+          [
+            33.1757927,
+            39.7017059
+          ],
+          [
+            33.1718444,
+            39.6892239
+          ],
+          [
+            33.1608632,
+            39.6924002
+          ],
+          [
+            33.1544861,
+            39.6973072
+          ],
+          [
+            33.1420542,
+            39.6953785
+          ],
+          [
+            33.1420082,
+            39.6988403
+          ],
+          [
+            33.1353994,
+            39.7054184
+          ],
+          [
+            33.1252304,
+            39.7080073
+          ],
+          [
+            33.1272194,
+            39.7154463
+          ],
+          [
+            33.1137489,
+            39.7221422
+          ],
+          [
+            33.1160471,
+            39.7278629
+          ],
+          [
+            33.1132315,
+            39.7314713
+          ],
+          [
+            33.1154126,
+            39.7393828
+          ],
+          [
+            33.1203885,
+            39.7427312
+          ],
+          [
+            33.1324233,
+            39.7436656
+          ],
+          [
+            33.1382328,
+            39.7496631
+          ],
+          [
+            33.14353,
+            39.7501169
+          ],
+          [
+            33.1399235,
+            39.7563882
+          ],
+          [
+            33.1278903,
+            39.7632703
+          ],
+          [
+            33.1025156,
+            39.7611886
+          ],
+          [
+            33.0911783,
+            39.7722289
+          ],
+          [
+            33.0918055,
+            39.7751646
+          ],
+          [
+            33.0834182,
+            39.7791336
+          ],
+          [
+            33.0810206,
+            39.794089
+          ],
+          [
+            33.0671978,
+            39.7883906
+          ],
+          [
+            33.0607566,
+            39.7882523
+          ],
+          [
+            33.057003,
+            39.7916878
+          ],
+          [
+            33.0511991,
+            39.7913762
+          ],
+          [
+            33.0422448,
+            39.7956221
+          ],
+          [
+            33.0324484,
+            39.7955718
+          ],
+          [
+            33.0178641,
+            39.809591
+          ],
+          [
+            33.0175208,
+            39.81625
+          ],
+          [
+            33.0218124,
+            39.8180959
+          ],
+          [
+            33.0333137,
+            39.8159203
+          ],
+          [
+            33.0466818,
+            39.8195792
+          ],
+          [
+            33.0648938,
+            39.8193077
+          ],
+          [
+            33.1003474,
+            39.8327956
+          ],
+          [
+            33.1266116,
+            39.8326638
+          ],
+          [
+            33.1394004,
+            39.8372774
+          ],
+          [
+            33.1585281,
+            39.8373076
+          ],
+          [
+            33.1448936,
+            39.8525001
+          ],
+          [
+            33.147211,
+            39.8599455
+          ],
+          [
+            33.1398725,
+            39.8705191
+          ],
+          [
+            33.1465673,
+            39.8725942
+          ],
+          [
+            33.145709,
+            39.8810253
+          ],
+          [
+            33.1547641,
+            39.8890933
+          ],
+          [
+            33.1518459,
+            39.8940324
+          ],
+          [
+            33.1524467,
+            39.89986
+          ],
+          [
+            33.1601715,
+            39.9099996
+          ],
+          [
+            33.1597423,
+            39.9129951
+          ],
+          [
+            33.1651926,
+            39.9134889
+          ],
+          [
+            33.1674671,
+            39.9188212
+          ],
+          [
+            33.1652784,
+            39.922672
+          ],
+          [
+            33.1687484,
+            39.9296241
+          ],
+          [
+            33.1399154,
+            39.9400146
+          ],
+          [
+            33.1335639,
+            39.9552803
+          ],
+          [
+            33.1347655,
+            39.9601488
+          ],
+          [
+            33.1383704,
+            39.9623856
+          ],
+          [
+            33.1351089,
+            39.9727133
+          ],
+          [
+            33.1478363,
+            39.9838604
+          ],
+          [
+            33.1240809,
+            40.0068242
+          ],
+          [
+            33.1113445,
+            40.0243185
+          ],
+          [
+            33.1168356,
+            40.0269032
+          ],
+          [
+            33.1158723,
+            40.0297331
+          ],
+          [
+            33.1255018,
+            40.033924
+          ],
+          [
+            33.133671,
+            40.045165
+          ],
+          [
+            33.1434674,
+            40.0483987
+          ],
+          [
+            33.1587309,
+            40.0468421
+          ],
+          [
+            33.1594317,
+            40.0511414
+          ],
+          [
+            33.1767479,
+            40.0536138
+          ],
+          [
+            33.1815509,
+            40.0591233
+          ],
+          [
+            33.1938093,
+            40.0626304
+          ],
+          [
+            33.2014598,
+            40.0632351
+          ],
+          [
+            33.2093146,
+            40.0601952
+          ],
+          [
+            33.2239942,
+            40.0645365
+          ],
+          [
+            33.2394598,
+            40.0633715
+          ],
+          [
+            33.2485058,
+            40.0665116
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452212,
+      "identityKey": "9dc99420b210dea7aa9b3d55bbdab780e953028e9880cda38eed329f87c14e1b",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-23-55-452212",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-23-55-452212",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:55:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KEMALPAŞA",
+      "neighborhoodName": "Kemalpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kemalpaşa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kemalpaşa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kemalpaşa",
+          "lat": 39.9215062,
+          "lon": 33.2273045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452211,
+      "identityKey": "6f6c60137338fb92b91d07a99a9df344b87d054bcb183c579741ea7e0637a142",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-09-45-452211",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-09-45-452211",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T09:45:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN BAHÇELİEVLER",
+      "neighborhoodName": "Hasanoğlan Bahçelievler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Bahçelievler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452210,
+      "identityKey": "416f077e740e809823d51f6d3d2ced7650ac1055bb9ee15e98836b10f2c162f3",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-07-32-452210",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-07-32-452210",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T07:32:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN HAVUZBAŞI, ŞEHİTLİK",
+      "neighborhoodName": "Hasanoğlan Havuzbaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Havuzbaşı",
+        "Şehitlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şehitlik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şehitlik",
+          "lat": 39.9988598,
+          "lon": 33.179213
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448597,
+      "identityKey": "46443a617407cb85378b80b866b6d89b3b1ba8b956459e68cc1aeb61a9d968c2",
+      "sourcePath": "/ankara/elmadag/elektrik/16-aralik-2026-elmadag-ankara-elektrik-kesintisi-08-30-448597",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/16-aralik-2026-elmadag-ankara-elektrik-kesintisi-08-30-448597",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T08:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T10:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN HAVUZBAŞI",
+      "neighborhoodName": "Hasanoğlan Havuzbaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "167 Sokak",
+            "179 Sokak",
+            "150 Sokak"
+          ],
+          "caddeler": [
+            "166 Caddesi",
+            "172 Caddesi",
+            "149 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "167 Sokak",
+        "179 Sokak",
+        "150 Sokak"
+      ],
+      "avenues": [
+        "166 Caddesi",
+        "172 Caddesi",
+        "149 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448596,
+      "identityKey": "c56df7b9dd1c0bfc4429588a2b72676dfe1260ff3a22a5baf482fc33f7ca6a9a",
+      "sourcePath": "/ankara/elmadag/elektrik/16-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-448596",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/16-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-448596",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, YENİPINAR",
+      "neighborhoodName": "Yenipınar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yenipınar",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yenipınar",
+          "sokaklar": [
+            "Çırçır Sokak",
+            "Şahinler Sokak",
+            "Sümbül Sokak",
+            "Yalçın Sokak",
+            "Hacı Yusuf Ağa Sokak",
+            "Hacı Ahmet Ağa Sokak",
+            "Yavuz Sultan Selim Sokak",
+            "Meral Sokak",
+            "Güç Sokak",
+            "Kuzpınar Sokak"
+          ],
+          "caddeler": [
+            "Haydar Manav Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çırçır Sokak",
+        "Şahinler Sokak",
+        "Sümbül Sokak",
+        "Yalçın Sokak",
+        "Hacı Yusuf Ağa Sokak",
+        "Hacı Ahmet Ağa Sokak",
+        "Yavuz Sultan Selim Sokak",
+        "Meral Sokak",
+        "Güç Sokak",
+        "Kuzpınar Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Haydar Manav Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Yenipınar",
+          "lat": 39.9195501,
+          "lon": 33.2397248
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448599,
+      "identityKey": "8a4f711c90706c2df4c2da0a1af44671ed6974b08b949e29df8bfcb368eb6287",
+      "sourcePath": "/ankara/elmadag/elektrik/16-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-00-448599",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/16-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-00-448599",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T08:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, MUZAFFER EKŞİ",
+      "neighborhoodName": "Muzaffer Ekşi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Muzaffer Ekşi",
+        "Hasanoğlan Fatih",
+        "Hasanoğlan Bahçelievler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Muzaffer Ekşi",
+          "sokaklar": [
+            "276 Sokak",
+            "279 Sokak",
+            "275 Sokak",
+            "271 Sokak",
+            "278 Sokak",
+            "267 Sokak",
+            "272 Sokak",
+            "273 Sokak",
+            "Köybağı 3 Sokak",
+            "269 Sokak"
+          ],
+          "caddeler": [
+            "Fevzi Çakmak Caddesi",
+            "Fatih Caddesi",
+            "202 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Fatih",
+          "sokaklar": [
+            "Bağlarbaşı Sokak",
+            "259 Sokak",
+            "261 Sokak",
+            "263 Sokak",
+            "233 Sokak",
+            "254 Sokak",
+            "265 Sokak",
+            "260 Sokak",
+            "255 Sokak",
+            "253 Sokak",
+            "264 Sokak",
+            "247 Sokak",
+            "248 Sokak",
+            "210 Sokak",
+            "257 Sokak",
+            "258 Sokak"
+          ],
+          "caddeler": [
+            "214 Caddesi",
+            "236 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Belardı Mevkii Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "276 Sokak",
+        "279 Sokak",
+        "275 Sokak",
+        "271 Sokak",
+        "278 Sokak",
+        "267 Sokak",
+        "272 Sokak",
+        "273 Sokak",
+        "Köybağı 3 Sokak",
+        "269 Sokak",
+        "Bağlarbaşı Sokak",
+        "259 Sokak",
+        "261 Sokak",
+        "263 Sokak",
+        "233 Sokak",
+        "254 Sokak",
+        "265 Sokak",
+        "260 Sokak",
+        "255 Sokak",
+        "253 Sokak",
+        "264 Sokak",
+        "247 Sokak",
+        "248 Sokak",
+        "210 Sokak",
+        "257 Sokak",
+        "258 Sokak"
+      ],
+      "avenues": [
+        "Fevzi Çakmak Caddesi",
+        "Fatih Caddesi",
+        "202 Caddesi",
+        "214 Caddesi",
+        "236 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Belardı Mevkii Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Fatih",
+          "lat": 39.989436,
+          "lon": 33.1816704
+        },
+        {
+          "name": "Muzaffer Ekşi",
+          "lat": 39.9805592,
+          "lon": 33.1766871
+        },
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448595,
+      "identityKey": "68f270439cfb93f811a82c5668c706bf790c795db5ec294ea2fffe8dfa38d4ca",
+      "sourcePath": "/ankara/elmadag/elektrik/15-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-448595",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/15-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-448595",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, LALABEL",
+      "neighborhoodName": "Lalabel",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalabel",
+        "Tatlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kargalı Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kargalı Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448598,
+      "identityKey": "4fe0966f29fb477626a71df96b5e6a79b46f71ea3640a94f361e79b464c55563",
+      "sourcePath": "/ankara/elmadag/elektrik/14-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-448598",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/14-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-448598",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KARACAHASAN",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca",
+        "Lalabel",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [
+            "Çobanlı Sokak",
+            "Köksal Sokak",
+            "Cihan Sokak",
+            "Cansever Sokak",
+            "Ardacık Sokak",
+            "Akça Sokak",
+            "Duman Sokak",
+            "Desen Sokak",
+            "Ölmez Sokak",
+            "Atlıyol Sokak",
+            "Koza Sokak"
+          ],
+          "caddeler": [
+            "Sungur Caddesi",
+            "Farabi Caddesi",
+            "Mert Caddesi",
+            "İbni Sina Caddesi",
+            "Kuşburnu Caddesi",
+            "Pancar Caddesi",
+            "Orman Caddesi",
+            "Yunus Emre Caddesi",
+            "Turan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Sungur Orman Küme Evleri",
+            "Kargalı Küme Evleri",
+            "Soğulçak Orman Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [
+            "Adil Yalman Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aski Pompa İstasyonu"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çobanlı Sokak",
+        "Köksal Sokak",
+        "Cihan Sokak",
+        "Cansever Sokak",
+        "Ardacık Sokak",
+        "Akça Sokak",
+        "Duman Sokak",
+        "Desen Sokak",
+        "Ölmez Sokak",
+        "Atlıyol Sokak",
+        "Koza Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Sungur Caddesi",
+        "Farabi Caddesi",
+        "Mert Caddesi",
+        "İbni Sina Caddesi",
+        "Kuşburnu Caddesi",
+        "Pancar Caddesi",
+        "Orman Caddesi",
+        "Yunus Emre Caddesi",
+        "Turan Caddesi",
+        "Adil Yalman Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sungur Orman Küme Evleri",
+        "Kargalı Küme Evleri",
+        "Soğulçak Orman Küme Evleri",
+        "Aski Pompa İstasyonu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448600,
+      "identityKey": "23eb2dac343ec45c0ca314dc330eda920ace5405fabd355d6cb9d72614a6ffcb",
+      "sourcePath": "/ankara/elmadag/elektrik/14-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-448600",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/14-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-448600",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T10:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, LALABEL",
+      "neighborhoodName": "Lalabel",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Lalabel"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [
+            "Çilek Sokak",
+            "Yazı Sokak"
+          ],
+          "caddeler": [
+            "Yeşildere Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Yazı Mevkii Çiftlik Ve Bahçe Evleri Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çilek Sokak",
+        "Yazı Sokak"
+      ],
+      "avenues": [
+        "Yeşildere Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Yazı Mevkii Çiftlik Ve Bahçe Evleri Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450610,
+      "identityKey": "ab65b437104641983b1732cc2d891b302ed8a9f9c6fd9a00ca982536290ade04",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-10-47-450610",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-10-47-450610",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:47:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 193,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KEMALPAŞA, KURTULUŞ",
+      "neighborhoodName": "Kemalpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kemalpaşa",
+        "Kurtuluş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kemalpaşa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kurtuluş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kurtuluş",
+          "lat": 39.9119876,
+          "lon": 33.2383576
+        },
+        {
+          "name": "Kemalpaşa",
+          "lat": 39.9215062,
+          "lon": 33.2273045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450609,
+      "identityKey": "bdcf47e54f813df2c0c644e010e08470780df6cb342537dd6d1a7cbe22ebf039",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-09-33-450609",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-09-33-450609",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T09:33:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 267,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN BAHÇELİEVLER",
+      "neighborhoodName": "Hasanoğlan Bahçelievler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Bahçelievler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450606,
+      "identityKey": "bb9df08bcdee25739d6dcc6fe94d49811bd9548e6e091e5b7e694e65939e6371",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-450606",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-450606",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KARACAHASAN",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca",
+        "Lalabel",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [
+            "Çobanlı Sokak",
+            "Köksal Sokak",
+            "Cihan Sokak",
+            "Cansever Sokak",
+            "Ardacık Sokak",
+            "Akça Sokak",
+            "Duman Sokak",
+            "Desen Sokak",
+            "Ölmez Sokak",
+            "Atlıyol Sokak",
+            "Koza Sokak"
+          ],
+          "caddeler": [
+            "Sungur Caddesi",
+            "Farabi Caddesi",
+            "Mert Caddesi",
+            "İbni Sina Caddesi",
+            "Kuşburnu Caddesi",
+            "Pancar Caddesi",
+            "Orman Caddesi",
+            "Yunus Emre Caddesi",
+            "Turan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Sungur Orman Küme Evleri",
+            "Kargalı Küme Evleri",
+            "Soğulçak Orman Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [
+            "Adil Yalman Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aski Pompa İstasyonu"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çobanlı Sokak",
+        "Köksal Sokak",
+        "Cihan Sokak",
+        "Cansever Sokak",
+        "Ardacık Sokak",
+        "Akça Sokak",
+        "Duman Sokak",
+        "Desen Sokak",
+        "Ölmez Sokak",
+        "Atlıyol Sokak",
+        "Koza Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Sungur Caddesi",
+        "Farabi Caddesi",
+        "Mert Caddesi",
+        "İbni Sina Caddesi",
+        "Kuşburnu Caddesi",
+        "Pancar Caddesi",
+        "Orman Caddesi",
+        "Yunus Emre Caddesi",
+        "Turan Caddesi",
+        "Adil Yalman Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sungur Orman Küme Evleri",
+        "Kargalı Küme Evleri",
+        "Soğulçak Orman Küme Evleri",
+        "Aski Pompa İstasyonu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436435,
+      "identityKey": "b10fd25008bec2ca6879267507c86e62eb4c890f45b0745fbb029f03f22d8345",
+      "sourcePath": "/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-436435",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/12-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-436435",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KARACAHASAN",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca",
+        "Lalabel",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [
+            "Çobanlı Sokak",
+            "Köksal Sokak",
+            "Cihan Sokak",
+            "Cansever Sokak",
+            "Ardacık Sokak",
+            "Akça Sokak",
+            "Duman Sokak",
+            "Desen Sokak",
+            "Ölmez Sokak",
+            "Atlıyol Sokak",
+            "Koza Sokak"
+          ],
+          "caddeler": [
+            "Sungur Caddesi",
+            "Farabi Caddesi",
+            "Mert Caddesi",
+            "İbni Sina Caddesi",
+            "Kuşburnu Caddesi",
+            "Pancar Caddesi",
+            "Orman Caddesi",
+            "Yunus Emre Caddesi",
+            "Turan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Sungur Orman Küme Evleri",
+            "Kargalı Küme Evleri",
+            "Soğulçak Orman Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [
+            "Adil Yalman Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aski Pompa İstasyonu"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çobanlı Sokak",
+        "Köksal Sokak",
+        "Cihan Sokak",
+        "Cansever Sokak",
+        "Ardacık Sokak",
+        "Akça Sokak",
+        "Duman Sokak",
+        "Desen Sokak",
+        "Ölmez Sokak",
+        "Atlıyol Sokak",
+        "Koza Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Sungur Caddesi",
+        "Farabi Caddesi",
+        "Mert Caddesi",
+        "İbni Sina Caddesi",
+        "Kuşburnu Caddesi",
+        "Pancar Caddesi",
+        "Orman Caddesi",
+        "Yunus Emre Caddesi",
+        "Turan Caddesi",
+        "Adil Yalman Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sungur Orman Küme Evleri",
+        "Kargalı Küme Evleri",
+        "Soğulçak Orman Küme Evleri",
+        "Aski Pompa İstasyonu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445596,
+      "identityKey": "b92b30a8b6b27306aaefd4e217e0ea41a095b47203c95f9f76ae0d89a2a3d71e",
+      "sourcePath": "/ankara/elmadag/elektrik/11-aralik-2026-elmadag-ankara-elektrik-kesintisi-10-59-445596",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/11-aralik-2026-elmadag-ankara-elektrik-kesintisi-10-59-445596",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:59:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:42+00:00",
+      "durationMinutes": 77,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN HAVUZBAŞI",
+      "neighborhoodName": "Hasanoğlan Havuzbaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445595,
+      "identityKey": "d1580fb727ff965fe78203f7234d0331e4f8e78a2648e07df263b52eae5faf03",
+      "sourcePath": "/ankara/elmadag/elektrik/11-aralik-2026-elmadag-ankara-elektrik-kesintisi-09-10-445595",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/11-aralik-2026-elmadag-ankara-elektrik-kesintisi-09-10-445595",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:10:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 186,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KEMALPAŞA, ŞEHİTLİK",
+      "neighborhoodName": "Kemalpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kemalpaşa",
+        "Şehitlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kemalpaşa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şehitlik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şehitlik",
+          "lat": 39.9988598,
+          "lon": 33.179213
+        },
+        {
+          "name": "Kemalpaşa",
+          "lat": 39.9215062,
+          "lon": 33.2273045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445594,
+      "identityKey": "b5f7b7dbdc9fdc4946fe803bc98e80930a839644bb0884a923e2311ad1bf885d",
+      "sourcePath": "/ankara/elmadag/elektrik/11-aralik-2026-elmadag-ankara-elektrik-kesintisi-08-34-445594",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/11-aralik-2026-elmadag-ankara-elektrik-kesintisi-08-34-445594",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T08:34:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 222,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KEMALPAŞA",
+      "neighborhoodName": "Kemalpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kemalpaşa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kemalpaşa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kemalpaşa",
+          "lat": 39.9215062,
+          "lon": 33.2273045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443376,
+      "identityKey": "36fa5b4dfa0c9f3e3962001b63ecaa6f828d96379266e2181eac498721eb3bd3",
+      "sourcePath": "/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-22-13-443376",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-22-13-443376",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T22:13:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T00:12:46+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KEMALPAŞA",
+      "neighborhoodName": "Kemalpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kemalpaşa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kemalpaşa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kemalpaşa",
+          "lat": 39.9215062,
+          "lon": 33.2273045
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441271,
+      "identityKey": "f6f717981dbee7309b5b4cf6fbc87500846011b5c5ffb9de719f9257d1d373e0",
+      "sourcePath": "/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-10-18-441271",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-10-18-441271",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T10:18:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
+      "endedAt": "2026-12-10T14:00:00+00:00",
+      "durationMinutes": 222,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN HAVUZBAŞI",
+      "neighborhoodName": "Hasanoğlan Havuzbaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441270,
+      "identityKey": "4c95a7abcfbefca0e46ab33a16b5bd68a83560c722d9904bc4b2d516b4ebf397",
+      "sourcePath": "/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-441270",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-441270",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
+      "endedAt": "2026-12-10T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KARACAHASAN",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca",
+        "Lalabel",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [
+            "Çobanlı Sokak",
+            "Köksal Sokak",
+            "Cihan Sokak",
+            "Cansever Sokak",
+            "Ardacık Sokak",
+            "Akça Sokak",
+            "Duman Sokak",
+            "Desen Sokak",
+            "Ölmez Sokak",
+            "Atlıyol Sokak",
+            "Koza Sokak"
+          ],
+          "caddeler": [
+            "Sungur Caddesi",
+            "Farabi Caddesi",
+            "Mert Caddesi",
+            "İbni Sina Caddesi",
+            "Kuşburnu Caddesi",
+            "Pancar Caddesi",
+            "Orman Caddesi",
+            "Yunus Emre Caddesi",
+            "Turan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Sungur Orman Küme Evleri",
+            "Kargalı Küme Evleri",
+            "Soğulçak Orman Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [
+            "Adil Yalman Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aski Pompa İstasyonu"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çobanlı Sokak",
+        "Köksal Sokak",
+        "Cihan Sokak",
+        "Cansever Sokak",
+        "Ardacık Sokak",
+        "Akça Sokak",
+        "Duman Sokak",
+        "Desen Sokak",
+        "Ölmez Sokak",
+        "Atlıyol Sokak",
+        "Koza Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Sungur Caddesi",
+        "Farabi Caddesi",
+        "Mert Caddesi",
+        "İbni Sina Caddesi",
+        "Kuşburnu Caddesi",
+        "Pancar Caddesi",
+        "Orman Caddesi",
+        "Yunus Emre Caddesi",
+        "Turan Caddesi",
+        "Adil Yalman Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sungur Orman Küme Evleri",
+        "Kargalı Küme Evleri",
+        "Soğulçak Orman Küme Evleri",
+        "Aski Pompa İstasyonu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426718,
+      "identityKey": "41ac850fdbd768fb7d7ae4a1517f00ac7d37c8df5edef9e28a6ccac462640ff5",
+      "sourcePath": "/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-426718",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/10-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-426718",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
+      "endedAt": "2026-12-10T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KARACAHASAN",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca",
+        "Lalabel",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [
+            "Çobanlı Sokak",
+            "Köksal Sokak",
+            "Cihan Sokak",
+            "Cansever Sokak",
+            "Ardacık Sokak",
+            "Akça Sokak",
+            "Duman Sokak",
+            "Desen Sokak",
+            "Ölmez Sokak",
+            "Atlıyol Sokak",
+            "Koza Sokak"
+          ],
+          "caddeler": [
+            "Sungur Caddesi",
+            "Farabi Caddesi",
+            "Mert Caddesi",
+            "İbni Sina Caddesi",
+            "Kuşburnu Caddesi",
+            "Pancar Caddesi",
+            "Orman Caddesi",
+            "Yunus Emre Caddesi",
+            "Turan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Sungur Orman Küme Evleri",
+            "Kargalı Küme Evleri",
+            "Soğulçak Orman Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [
+            "Adil Yalman Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aski Pompa İstasyonu"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çobanlı Sokak",
+        "Köksal Sokak",
+        "Cihan Sokak",
+        "Cansever Sokak",
+        "Ardacık Sokak",
+        "Akça Sokak",
+        "Duman Sokak",
+        "Desen Sokak",
+        "Ölmez Sokak",
+        "Atlıyol Sokak",
+        "Koza Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Sungur Caddesi",
+        "Farabi Caddesi",
+        "Mert Caddesi",
+        "İbni Sina Caddesi",
+        "Kuşburnu Caddesi",
+        "Pancar Caddesi",
+        "Orman Caddesi",
+        "Yunus Emre Caddesi",
+        "Turan Caddesi",
+        "Adil Yalman Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sungur Orman Küme Evleri",
+        "Kargalı Küme Evleri",
+        "Soğulçak Orman Küme Evleri",
+        "Aski Pompa İstasyonu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436440,
+      "identityKey": "bb03ad65436c80a1934831f6c79617d0a98448b4a3eee963073597a6d7ac804d",
+      "sourcePath": "/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-12-04-436440",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-12-04-436440",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T12:04:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 116,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KURTULUŞ",
+      "neighborhoodName": "Kurtuluş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kurtuluş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kurtuluş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kurtuluş",
+          "lat": 39.9119876,
+          "lon": 33.2383576
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436439,
+      "identityKey": "b32049da1ecf03a707911056ec3343b8dbf142415732655b042885627998904d",
+      "sourcePath": "/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-11-23-436439",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-11-23-436439",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:23:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 157,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, KARACAHASAN, TATLICA",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436438,
+      "identityKey": "59f094d76e25d40d09f53e9303d93214c4bdb348e9d2cd457dab0ff0491e82dd",
+      "sourcePath": "/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-07-00-436438",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-07-00-436438",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN BAHÇELİEVLER",
+      "neighborhoodName": "Hasanoğlan Bahçelievler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Bahçelievler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [
+            "406 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [
+            "19 Mayıs Bulvarı",
+            "Menderes Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "406 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [
+        "19 Mayıs Bulvarı",
+        "Menderes Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416857,
+      "identityKey": "b4080864a216a800d4635a8fdf9a36d7224aa9e2f67259f044d2e7d08be63e1e",
+      "sourcePath": "/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-07-00-416857",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-07-00-416857",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN BAHÇELİEVLER",
+      "neighborhoodName": "Hasanoğlan Bahçelievler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Bahçelievler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [
+            "406 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [
+            "19 Mayıs Bulvarı",
+            "Menderes Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "406 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [
+        "19 Mayıs Bulvarı",
+        "Menderes Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436436,
+      "identityKey": "982faad615ba762b38ec09fa93b0ab1848b91b9e04bca7413f5b0c04c955f1d7",
+      "sourcePath": "/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-436436",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-436436",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:15:00+00:00",
+      "endedAt": "2026-12-09T14:15:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ",
+      "neighborhoodName": "Akçaali",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akçaali",
+        "Kuşçuali",
+        "Yenimahalle"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akçaali",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuşçuali",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Adatepe Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yenimahalle",
+          "sokaklar": [
+            "Armutlu Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Armutlu Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Adatepe Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Akçaali",
+          "lat": 39.808968,
+          "lon": 33.1104545
+        },
+        {
+          "name": "Kuşçuali",
+          "lat": 39.7854605,
+          "lon": 33.2588048
+        },
+        {
+          "name": "Yenimahalle",
+          "lat": 39.9301328,
+          "lon": 33.2530928
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416855,
+      "identityKey": "3980d33c70e299b7394622c6c12bd8811eb09fb6bd05e54968e2a5c5203ee283",
+      "sourcePath": "/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-416855",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/9-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-15-416855",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:15:00+00:00",
+      "endedAt": "2026-12-09T14:15:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KIBRISKÖY",
+      "neighborhoodName": "Akçaali",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akçaali",
+        "Kuşçuali",
+        "Yenimahalle"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kıbrısköy"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Akçaali",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuşçuali",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Adatepe Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yenimahalle",
+          "sokaklar": [
+            "Armutlu Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Armutlu Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kıbrısköy",
+        "Adatepe Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Akçaali",
+          "lat": 39.808968,
+          "lon": 33.1104545
+        },
+        {
+          "name": "Kuşçuali",
+          "lat": 39.7854605,
+          "lon": 33.2588048
+        },
+        {
+          "name": "Yenimahalle",
+          "lat": 39.9301328,
+          "lon": 33.2530928
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426720,
+      "identityKey": "9f37684ce59c1791682917981ab46a7394ddda27e618a6a9bc016f228bc9f5fb",
+      "sourcePath": "/ankara/elmadag/elektrik/7-aralik-2026-elmadag-ankara-elektrik-kesintisi-11-24-426720",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/7-aralik-2026-elmadag-ankara-elektrik-kesintisi-11-24-426720",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T11:24:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:15:00+00:00",
+      "endedAt": "2026-12-07T14:15:00+00:00",
+      "durationMinutes": 171,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN BAHÇELİEVLER",
+      "neighborhoodName": "Hasanoğlan Bahçelievler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Bahçelievler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 429357,
+      "identityKey": "533483aa7146556b8748fe29d14d1162ed6c8c876c01dae69cae56bcfbbf6449",
+      "sourcePath": "/ankara/elmadag/elektrik/7-aralik-2026-elmadag-ankara-elektrik-kesintisi-08-35-429357",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/7-aralik-2026-elmadag-ankara-elektrik-kesintisi-08-35-429357",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T08:35:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-08T12:15:52+00:00",
+      "durationMinutes": 1661,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ELMADAĞ, HASANOĞLAN BAHÇELİEVLER, HASANOĞLAN HAVUZBAŞI, LALABEL, SEYİTCEMALİ, YENİMAHALLE, YEŞİLDERE FATİH, ÜÇEVLER",
+      "neighborhoodName": "Hasanoğlan Bahçelievler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hasanoğlan Bahçelievler",
+        "Lalabel",
+        "Seyitcemali",
+        "Yenimahalle",
+        "Yeşildere Fatih",
+        "Üçevler",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hasanoğlan Bahçelievler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kıbrısköy"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Seyitcemali",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yenimahalle",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşildere Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Üçevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kıbrısköy"
+      ],
+      "coordinates": [
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Hasanoğlan Bahçelievler",
+          "lat": 39.98221,
+          "lon": 33.1674098
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Yeşildere Fatih",
+          "lat": 39.9915527,
+          "lon": 33.2506096
+        },
+        {
+          "name": "Seyitcemali",
+          "lat": 39.9939738,
+          "lon": 33.2536746
+        },
+        {
+          "name": "Yenimahalle",
+          "lat": 39.9301328,
+          "lon": 33.2530928
+        },
+        {
+          "name": "Üçevler",
+          "lat": 39.9301511,
+          "lon": 33.2302892
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T00:10:28+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416856,
+      "identityKey": "a49274d694d953fa032116508b9fcfd6c3ef4fef1a72d69b1cf942f2ca814e8a",
+      "sourcePath": "/ankara/elmadag/elektrik/7-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-416856",
+      "sourceUrl": "https://kesintivar.com/ankara/elmadag/elektrik/7-aralik-2026-elmadag-ankara-elektrik-kesintisi-06-30-416856",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 56,
+      "districtName": "Elmadağ",
+      "districtSlug": "elmadag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:30:00+00:00",
+      "endedAt": "2026-12-07T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ELMADAĞ, KARACAHASAN",
+      "neighborhoodName": "Karacahasan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacahasan",
+        "Tatlıca",
+        "Lalabel",
+        "Hasanoğlan Havuzbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacahasan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlıca",
+          "sokaklar": [
+            "Çobanlı Sokak",
+            "Köksal Sokak",
+            "Cihan Sokak",
+            "Cansever Sokak",
+            "Ardacık Sokak",
+            "Akça Sokak",
+            "Duman Sokak",
+            "Desen Sokak",
+            "Ölmez Sokak",
+            "Atlıyol Sokak",
+            "Koza Sokak"
+          ],
+          "caddeler": [
+            "Sungur Caddesi",
+            "Farabi Caddesi",
+            "Mert Caddesi",
+            "İbni Sina Caddesi",
+            "Kuşburnu Caddesi",
+            "Pancar Caddesi",
+            "Orman Caddesi",
+            "Yunus Emre Caddesi",
+            "Turan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Sungur Orman Küme Evleri",
+            "Kargalı Küme Evleri",
+            "Soğulçak Orman Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Lalabel",
+          "sokaklar": [],
+          "caddeler": [
+            "Adil Yalman Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aski Pompa İstasyonu"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hasanoğlan Havuzbaşı",
+          "sokaklar": [
+            "Kayalı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çobanlı Sokak",
+        "Köksal Sokak",
+        "Cihan Sokak",
+        "Cansever Sokak",
+        "Ardacık Sokak",
+        "Akça Sokak",
+        "Duman Sokak",
+        "Desen Sokak",
+        "Ölmez Sokak",
+        "Atlıyol Sokak",
+        "Koza Sokak",
+        "Kayalı Sokak"
+      ],
+      "avenues": [
+        "Sungur Caddesi",
+        "Farabi Caddesi",
+        "Mert Caddesi",
+        "İbni Sina Caddesi",
+        "Kuşburnu Caddesi",
+        "Pancar Caddesi",
+        "Orman Caddesi",
+        "Yunus Emre Caddesi",
+        "Turan Caddesi",
+        "Adil Yalman Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sungur Orman Küme Evleri",
+        "Kargalı Küme Evleri",
+        "Soğulçak Orman Küme Evleri",
+        "Aski Pompa İstasyonu"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacahasan",
+          "lat": 39.853153,
+          "lon": 33.22411
+        },
+        {
+          "name": "Hasanoğlan Havuzbaşı",
+          "lat": 39.9995777,
+          "lon": 33.1821857
+        },
+        {
+          "name": "Lalabel",
+          "lat": 39.9605685,
+          "lon": 33.1908832
+        },
+        {
+          "name": "Tatlıca",
+          "lat": 39.9133395,
+          "lon": 33.2304705
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

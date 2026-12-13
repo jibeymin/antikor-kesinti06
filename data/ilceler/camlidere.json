@@ -1,0 +1,3842 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 60,
+    "name": "Çamlıdere",
+    "slug": "camlidere",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 0,
+    "plannedCount": 8,
+    "completedCount": 20,
+    "electricCount": 28,
+    "waterCount": 0,
+    "totalCount": 28,
+    "neighborhoodCount": 52,
+    "neighborhoods": [
+      {
+        "name": "Ahatlar",
+        "slug": "ahatlar"
+      },
+      {
+        "name": "Akkaya",
+        "slug": "akkaya"
+      },
+      {
+        "name": "Alakoç",
+        "slug": "alakoc"
+      },
+      {
+        "name": "Atça",
+        "slug": "atca"
+      },
+      {
+        "name": "Avdan",
+        "slug": "avdan"
+      },
+      {
+        "name": "Avşarlar",
+        "slug": "avsarlar"
+      },
+      {
+        "name": "Bardakçılar",
+        "slug": "bardakcilar"
+      },
+      {
+        "name": "Bayındır",
+        "slug": "bayindir"
+      },
+      {
+        "name": "Beşbeyler",
+        "slug": "besbeyler"
+      },
+      {
+        "name": "Beyler",
+        "slug": "beyler"
+      },
+      {
+        "name": "Bökeler",
+        "slug": "bokeler"
+      },
+      {
+        "name": "Buğralar",
+        "slug": "bugralar"
+      },
+      {
+        "name": "Çamköy",
+        "slug": "camkoy"
+      },
+      {
+        "name": "Çamlıdere Merkez",
+        "slug": "camlidere-merkez"
+      },
+      {
+        "name": "Çukurören",
+        "slug": "cukuroren"
+      },
+      {
+        "name": "Dağkuzören",
+        "slug": "dagkuzoren"
+      },
+      {
+        "name": "Doğancı",
+        "slug": "doganci"
+      },
+      {
+        "name": "Doğanlar",
+        "slug": "doganlar"
+      },
+      {
+        "name": "Dörtkonak",
+        "slug": "dortkonak"
+      },
+      {
+        "name": "Doymuş",
+        "slug": "doymus"
+      },
+      {
+        "name": "Eldelek",
+        "slug": "eldelek"
+      },
+      {
+        "name": "Elmalı",
+        "slug": "elmali"
+      },
+      {
+        "name": "Elören",
+        "slug": "eloren"
+      },
+      {
+        "name": "Elvanlar",
+        "slug": "elvanlar"
+      },
+      {
+        "name": "Gümele",
+        "slug": "gumele"
+      },
+      {
+        "name": "Güney",
+        "slug": "guney"
+      },
+      {
+        "name": "Güvem",
+        "slug": "guvem"
+      },
+      {
+        "name": "İnceöz",
+        "slug": "inceoz"
+      },
+      {
+        "name": "Kayabaşı",
+        "slug": "kayabasi"
+      },
+      {
+        "name": "Körler",
+        "slug": "korler"
+      },
+      {
+        "name": "Kuşçular",
+        "slug": "kuscular"
+      },
+      {
+        "name": "Kuyubaşı",
+        "slug": "kuyubasi"
+      },
+      {
+        "name": "Meşeler",
+        "slug": "meseler"
+      },
+      {
+        "name": "Müsellim",
+        "slug": "musellim"
+      },
+      {
+        "name": "Muzrupağacın",
+        "slug": "muzrupagacin"
+      },
+      {
+        "name": "Ömerağa",
+        "slug": "omeraga"
+      },
+      {
+        "name": "Örenköy",
+        "slug": "orenkoy"
+      },
+      {
+        "name": "Orta",
+        "slug": "orta"
+      },
+      {
+        "name": "Osmansin",
+        "slug": "osmansin"
+      },
+      {
+        "name": "Özdemir",
+        "slug": "ozdemir"
+      },
+      {
+        "name": "Özmüş",
+        "slug": "ozmus"
+      },
+      {
+        "name": "Peçenek",
+        "slug": "pecenek"
+      },
+      {
+        "name": "Pelitçik",
+        "slug": "pelitcik"
+      },
+      {
+        "name": "Sarıkavak",
+        "slug": "sarikavak"
+      },
+      {
+        "name": "Tatlak",
+        "slug": "tatlak"
+      },
+      {
+        "name": "Tokar",
+        "slug": "tokar"
+      },
+      {
+        "name": "Yahşihan",
+        "slug": "yahsihan"
+      },
+      {
+        "name": "Yahyalar",
+        "slug": "yahyalar"
+      },
+      {
+        "name": "Yayalar",
+        "slug": "yayalar"
+      },
+      {
+        "name": "Yediören",
+        "slug": "yedioren"
+      },
+      {
+        "name": "Yılanlı",
+        "slug": "yilanli"
+      },
+      {
+        "name": "Yoncatepe",
+        "slug": "yoncatepe"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.4541297,
+            40.6236838
+          ],
+          [
+            32.4405885,
+            40.6257811
+          ],
+          [
+            32.4270353,
+            40.6399647
+          ],
+          [
+            32.4173467,
+            40.6424411
+          ],
+          [
+            32.4208259,
+            40.6329425
+          ],
+          [
+            32.436146,
+            40.624724
+          ],
+          [
+            32.441159,
+            40.624997
+          ],
+          [
+            32.433322,
+            40.617866
+          ],
+          [
+            32.439629,
+            40.615295
+          ],
+          [
+            32.440236,
+            40.61294
+          ],
+          [
+            32.4364317,
+            40.6080758
+          ],
+          [
+            32.4312151,
+            40.6062606
+          ],
+          [
+            32.437399,
+            40.598643
+          ],
+          [
+            32.4318551,
+            40.5942865
+          ],
+          [
+            32.4319275,
+            40.5911138
+          ],
+          [
+            32.4376513,
+            40.5907012
+          ],
+          [
+            32.4482656,
+            40.5812097
+          ],
+          [
+            32.4550279,
+            40.5793938
+          ],
+          [
+            32.4645434,
+            40.5834475
+          ],
+          [
+            32.4604377,
+            40.575505
+          ],
+          [
+            32.4539532,
+            40.5718545
+          ],
+          [
+            32.450531,
+            40.561079
+          ],
+          [
+            32.4358158,
+            40.5593605
+          ],
+          [
+            32.430276,
+            40.553892
+          ],
+          [
+            32.415371,
+            40.554724
+          ],
+          [
+            32.4120996,
+            40.5497086
+          ],
+          [
+            32.39733,
+            40.546499
+          ],
+          [
+            32.3865721,
+            40.5518373
+          ],
+          [
+            32.36186,
+            40.540743
+          ],
+          [
+            32.36009,
+            40.551851
+          ],
+          [
+            32.3629,
+            40.554506
+          ],
+          [
+            32.36186,
+            40.557798
+          ],
+          [
+            32.364527,
+            40.563173
+          ],
+          [
+            32.359242,
+            40.56973
+          ],
+          [
+            32.3701373,
+            40.5744228
+          ],
+          [
+            32.3748709,
+            40.5861803
+          ],
+          [
+            32.3676256,
+            40.5887663
+          ],
+          [
+            32.3620709,
+            40.5948733
+          ],
+          [
+            32.3479668,
+            40.5956252
+          ],
+          [
+            32.3439577,
+            40.5941948
+          ],
+          [
+            32.33558,
+            40.584942
+          ],
+          [
+            32.330146,
+            40.584497
+          ],
+          [
+            32.3277524,
+            40.5900134
+          ],
+          [
+            32.3234536,
+            40.5926543
+          ],
+          [
+            32.318277,
+            40.588534
+          ],
+          [
+            32.3071758,
+            40.5872441
+          ],
+          [
+            32.295942,
+            40.575369
+          ],
+          [
+            32.2959698,
+            40.568002
+          ],
+          [
+            32.2695245,
+            40.5699099
+          ],
+          [
+            32.2554687,
+            40.5632502
+          ],
+          [
+            32.2558309,
+            40.5548926
+          ],
+          [
+            32.2524739,
+            40.5452859
+          ],
+          [
+            32.2330445,
+            40.5441481
+          ],
+          [
+            32.2168996,
+            40.5538466
+          ],
+          [
+            32.2097424,
+            40.5503406
+          ],
+          [
+            32.2135073,
+            40.5498072
+          ],
+          [
+            32.1887745,
+            40.5387067
+          ],
+          [
+            32.182281,
+            40.5297046
+          ],
+          [
+            32.1803661,
+            40.5155709
+          ],
+          [
+            32.1663938,
+            40.5024927
+          ],
+          [
+            32.1487585,
+            40.4915194
+          ],
+          [
+            32.1407496,
+            40.495253
+          ],
+          [
+            32.123307,
+            40.4904718
+          ],
+          [
+            32.1131146,
+            40.4808241
+          ],
+          [
+            32.1224328,
+            40.4668575
+          ],
+          [
+            32.1226103,
+            40.4615236
+          ],
+          [
+            32.1346855,
+            40.4584954
+          ],
+          [
+            32.1409962,
+            40.4591461
+          ],
+          [
+            32.1421869,
+            40.4618278
+          ],
+          [
+            32.1571942,
+            40.4580051
+          ],
+          [
+            32.1582937,
+            40.4460776
+          ],
+          [
+            32.1461414,
+            40.4358927
+          ],
+          [
+            32.1439822,
+            40.4272452
+          ],
+          [
+            32.1285192,
+            40.4225749
+          ],
+          [
+            32.102009,
+            40.4199001
+          ],
+          [
+            32.1114062,
+            40.4124505
+          ],
+          [
+            32.1314906,
+            40.4082025
+          ],
+          [
+            32.1426486,
+            40.4016013
+          ],
+          [
+            32.1443652,
+            40.397418
+          ],
+          [
+            32.1511458,
+            40.3963068
+          ],
+          [
+            32.155609,
+            40.3928423
+          ],
+          [
+            32.155609,
+            40.3834283
+          ],
+          [
+            32.1657371,
+            40.3785246
+          ],
+          [
+            32.1606609,
+            40.3724062
+          ],
+          [
+            32.1655653,
+            40.3689125
+          ],
+          [
+            32.1646213,
+            40.3606724
+          ],
+          [
+            32.1729468,
+            40.364204
+          ],
+          [
+            32.1811008,
+            40.3613264
+          ],
+          [
+            32.1871089,
+            40.3638116
+          ],
+          [
+            32.1924304,
+            40.3597568
+          ],
+          [
+            32.2011851,
+            40.359953
+          ],
+          [
+            32.2097682,
+            40.3547206
+          ],
+          [
+            32.2355603,
+            40.355391
+          ],
+          [
+            32.2510528,
+            40.3481795
+          ],
+          [
+            32.2533702,
+            40.348245
+          ],
+          [
+            32.2587775,
+            40.3569444
+          ],
+          [
+            32.2653007,
+            40.3585795
+          ],
+          [
+            32.2753919,
+            40.3528187
+          ],
+          [
+            32.2855567,
+            40.3610648
+          ],
+          [
+            32.2861575,
+            40.3679316
+          ],
+          [
+            32.2927665,
+            40.3706781
+          ],
+          [
+            32.2994613,
+            40.3795708
+          ],
+          [
+            32.3067569,
+            40.3842782
+          ],
+          [
+            32.3104137,
+            40.377898
+          ],
+          [
+            32.3147595,
+            40.3792956
+          ],
+          [
+            32.318773,
+            40.386088
+          ],
+          [
+            32.323408,
+            40.3832321
+          ],
+          [
+            32.3231505,
+            40.378917
+          ],
+          [
+            32.3309611,
+            40.3806169
+          ],
+          [
+            32.3291587,
+            40.371659
+          ],
+          [
+            32.3458957,
+            40.3727052
+          ],
+          [
+            32.3641394,
+            40.3773201
+          ],
+          [
+            32.3669831,
+            40.3821702
+          ],
+          [
+            32.378327,
+            40.3820803
+          ],
+          [
+            32.3857072,
+            40.3867424
+          ],
+          [
+            32.3957863,
+            40.3843002
+          ],
+          [
+            32.3967899,
+            40.386991
+          ],
+          [
+            32.4049589,
+            40.3862079
+          ],
+          [
+            32.4160292,
+            40.3894131
+          ],
+          [
+            32.4185535,
+            40.3975632
+          ],
+          [
+            32.4311058,
+            40.3959104
+          ],
+          [
+            32.4373634,
+            40.3919636
+          ],
+          [
+            32.440518,
+            40.3962382
+          ],
+          [
+            32.4538166,
+            40.3990654
+          ],
+          [
+            32.4632352,
+            40.3980014
+          ],
+          [
+            32.4737759,
+            40.3917906
+          ],
+          [
+            32.5093628,
+            40.3951748
+          ],
+          [
+            32.5139713,
+            40.3920065
+          ],
+          [
+            32.5171843,
+            40.3821176
+          ],
+          [
+            32.5211947,
+            40.3851749
+          ],
+          [
+            32.5350122,
+            40.38671
+          ],
+          [
+            32.5400447,
+            40.3956531
+          ],
+          [
+            32.5303096,
+            40.4119412
+          ],
+          [
+            32.5335941,
+            40.4214045
+          ],
+          [
+            32.532419,
+            40.4247697
+          ],
+          [
+            32.5358777,
+            40.4255553
+          ],
+          [
+            32.5352344,
+            40.4286637
+          ],
+          [
+            32.5383073,
+            40.4293676
+          ],
+          [
+            32.5467735,
+            40.4235226
+          ],
+          [
+            32.5668101,
+            40.4246417
+          ],
+          [
+            32.5782072,
+            40.4283613
+          ],
+          [
+            32.5870482,
+            40.4371606
+          ],
+          [
+            32.5875172,
+            40.44848
+          ],
+          [
+            32.5800989,
+            40.4642516
+          ],
+          [
+            32.567476,
+            40.4719383
+          ],
+          [
+            32.5641023,
+            40.4843384
+          ],
+          [
+            32.5726204,
+            40.5022667
+          ],
+          [
+            32.569376,
+            40.5108815
+          ],
+          [
+            32.562232,
+            40.5128857
+          ],
+          [
+            32.5696573,
+            40.5173941
+          ],
+          [
+            32.5649561,
+            40.5231269
+          ],
+          [
+            32.5648957,
+            40.5291624
+          ],
+          [
+            32.5631429,
+            40.53083
+          ],
+          [
+            32.5577795,
+            40.5293938
+          ],
+          [
+            32.5571229,
+            40.5343487
+          ],
+          [
+            32.5591308,
+            40.5383459
+          ],
+          [
+            32.582935,
+            40.5414857
+          ],
+          [
+            32.5845208,
+            40.5441384
+          ],
+          [
+            32.5801812,
+            40.5488997
+          ],
+          [
+            32.5748022,
+            40.5484008
+          ],
+          [
+            32.5638458,
+            40.5577205
+          ],
+          [
+            32.5636342,
+            40.5687561
+          ],
+          [
+            32.5677533,
+            40.5738174
+          ],
+          [
+            32.568814,
+            40.5804487
+          ],
+          [
+            32.5607045,
+            40.5833975
+          ],
+          [
+            32.5570922,
+            40.5783638
+          ],
+          [
+            32.5462658,
+            40.5712575
+          ],
+          [
+            32.5394622,
+            40.5732696
+          ],
+          [
+            32.5349869,
+            40.5713203
+          ],
+          [
+            32.5266346,
+            40.5732536
+          ],
+          [
+            32.5275903,
+            40.577588
+          ],
+          [
+            32.5225423,
+            40.5802915
+          ],
+          [
+            32.5115296,
+            40.5943586
+          ],
+          [
+            32.4936085,
+            40.5934976
+          ],
+          [
+            32.4808295,
+            40.5900544
+          ],
+          [
+            32.4744213,
+            40.5947666
+          ],
+          [
+            32.4740837,
+            40.6005791
+          ],
+          [
+            32.468825,
+            40.6082326
+          ],
+          [
+            32.4709024,
+            40.6120196
+          ],
+          [
+            32.4619998,
+            40.6097575
+          ],
+          [
+            32.4566526,
+            40.6116662
+          ],
+          [
+            32.4584015,
+            40.6207468
+          ],
+          [
+            32.4559019,
+            40.6220094
+          ],
+          [
+            32.4632445,
+            40.62103
+          ],
+          [
+            32.4555933,
+            40.6236715
+          ],
+          [
+            32.4541297,
+            40.6236838
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 448549,
+      "identityKey": "0b2ec5ab5c4c10d67e3e466ad4b66011fa4929c21ba2ec9341e820eff84013b7",
+      "sourcePath": "/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-448549",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-448549",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇUKURÖREN",
+      "neighborhoodName": "Çukurören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çukurören",
+        "Yılanlı",
+        "Peçenek",
+        "Osmansin",
+        "Güney"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yılanlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Camili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mandıra",
+            "Yayla",
+            "Benli Yaylası Küme Evleri",
+            "Benli Yaylası"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Osmansin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Güney",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Benli Yayla Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Camili Küme Evleri",
+        "Mandıra",
+        "Yayla",
+        "Benli Yaylası Küme Evleri",
+        "Benli Yaylası",
+        "Benli Yayla Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Güney Mahallesi",
+          "lat": 40.4204501,
+          "lon": 32.2168529
+        },
+        {
+          "name": "Güney",
+          "lat": 40.462467,
+          "lon": 32.221394
+        },
+        {
+          "name": "Osmansin",
+          "lat": 40.4329486,
+          "lon": 32.2488446
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.4189199,
+          "lon": 32.3072343
+        },
+        {
+          "name": "Yılanlı",
+          "lat": 40.414417,
+          "lon": 32.26046
+        },
+        {
+          "name": "Çukurören",
+          "lat": 40.467003,
+          "lon": 32.246956
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448547,
+      "identityKey": "162f5773ade3881eee09cec70ae3eaa80fe0994ce7a6343f69597bd68ae2a08b",
+      "sourcePath": "/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448547",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448547",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yayla"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448552,
+      "identityKey": "43d6106a75367292d0860102c3e2caa609f14b8d80f358f42f22cf0645e9d34a",
+      "sourcePath": "/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448552",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448552",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, GÜMELE",
+      "neighborhoodName": "Gümele",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gümele",
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gümele",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Akkaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşağı Akkaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.374454,
+          "lon": 32.278355
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448554,
+      "identityKey": "96fd23f6f214d3fe122de512942cd6802ccb648cb32c5b5d5733de82e7b4800a",
+      "sourcePath": "/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448554",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/16-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448554",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Meşeler",
+        "Avşarlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Muammer Aksoy",
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448550,
+      "identityKey": "49027840d2e91c2ea52c578a17eb90007f5c87995e01f57d37c3d1bd2bf2f4da",
+      "sourcePath": "/ankara/camlidere/elektrik/15-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-448550",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/15-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-448550",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇUKURÖREN",
+      "neighborhoodName": "Çukurören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çukurören",
+        "Yılanlı",
+        "Peçenek",
+        "Osmansin",
+        "Güney"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yılanlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Camili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mandıra",
+            "Yayla",
+            "Benli Yaylası Küme Evleri",
+            "Benli Yaylası"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Osmansin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Güney",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Benli Yayla Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Camili Küme Evleri",
+        "Mandıra",
+        "Yayla",
+        "Benli Yaylası Küme Evleri",
+        "Benli Yaylası",
+        "Benli Yayla Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Güney Mahallesi",
+          "lat": 40.4204501,
+          "lon": 32.2168529
+        },
+        {
+          "name": "Güney",
+          "lat": 40.462467,
+          "lon": 32.221394
+        },
+        {
+          "name": "Osmansin",
+          "lat": 40.4329486,
+          "lon": 32.2488446
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.4189199,
+          "lon": 32.3072343
+        },
+        {
+          "name": "Yılanlı",
+          "lat": 40.414417,
+          "lon": 32.26046
+        },
+        {
+          "name": "Çukurören",
+          "lat": 40.467003,
+          "lon": 32.246956
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448548,
+      "identityKey": "618f6086ddce018ec430aa4eef985cded8720be3e3a47dd94a0ceb22f7fcd2f0",
+      "sourcePath": "/ankara/camlidere/elektrik/14-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-448548",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/14-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-448548",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Yılanlı",
+        "Peçenek",
+        "Osmansin",
+        "Güney",
+        "Çukurören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yılanlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Camili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mandıra",
+            "Yayla",
+            "Benli Yaylası Küme Evleri",
+            "Benli Yaylası"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Osmansin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Güney",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Benli Yayla Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çukurören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Camili Küme Evleri",
+        "Mandıra",
+        "Yayla",
+        "Benli Yaylası Küme Evleri",
+        "Benli Yaylası",
+        "Benli Yayla Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        },
+        {
+          "name": "Güney Mahallesi",
+          "lat": 40.4204501,
+          "lon": 32.2168529
+        },
+        {
+          "name": "Güney",
+          "lat": 40.462467,
+          "lon": 32.221394
+        },
+        {
+          "name": "Osmansin",
+          "lat": 40.4329486,
+          "lon": 32.2488446
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.4189199,
+          "lon": 32.3072343
+        },
+        {
+          "name": "Yılanlı",
+          "lat": 40.414417,
+          "lon": 32.26046
+        },
+        {
+          "name": "Çukurören",
+          "lat": 40.467003,
+          "lon": 32.246956
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448551,
+      "identityKey": "301fa18a8aa2ba7af74a2adfb51fd6f0794d28db72202ed790a1af6af7c28c2e",
+      "sourcePath": "/ankara/camlidere/elektrik/14-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448551",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/14-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448551",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, GÜMELE",
+      "neighborhoodName": "Gümele",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gümele",
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gümele",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Akkaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşağı Akkaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.374454,
+          "lon": 32.278355
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448553,
+      "identityKey": "5f1bdcec3cf62cf6da6e7d2ee9549f7719d3dd06d35d3b80f0d566ec182079d6",
+      "sourcePath": "/ankara/camlidere/elektrik/14-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448553",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/14-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-448553",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, GÜMELE, MUSTAFA KEMAL",
+      "neighborhoodName": "Gümele",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gümele",
+        "Çamköy",
+        "Meşeler",
+        "Avşarlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gümele",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mustafa Kemal",
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Mustafa Kemal",
+        "Muammer Aksoy",
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 445593,
+      "identityKey": "889e689096da8c289020ceeda584b6f977d4878f27155fa896880a0efb96b6f6",
+      "sourcePath": "/ankara/camlidere/elektrik/11-aralik-2026-camlidere-ankara-elektrik-kesintisi-09-19-445593",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/11-aralik-2026-camlidere-ankara-elektrik-kesintisi-09-19-445593",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:19:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 177,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, AHATLAR, BUĞRALAR, BÖKELER, DOĞANLAR, DÖRTKONAK, ELDELEK, ELVANLAR, KUYUBAŞI, PEÇENEK, SARIKAVAK, TATLAK, TOKAR, YAHŞİHAN, YONCATEPE, ÖZMÜŞ, İNCEÖZ",
+      "neighborhoodName": "Ahatlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahatlar",
+        "Buğralar",
+        "Bökeler",
+        "Doğanlar",
+        "Dörtkonak",
+        "Eldelek",
+        "Elvanlar",
+        "Kuyubaşı",
+        "Peçenek",
+        "Sarıkavak",
+        "Tatlak",
+        "Tokar",
+        "Yahşihan",
+        "Yoncatepe",
+        "Özmüş",
+        "İnceöz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahatlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Buğralar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bökeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Doğanlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Dörtkonak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Eldelek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Elvanlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuyubaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sarıkavak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tatlak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tokar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yahşihan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yoncatepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Özmüş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İnceöz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahatlar",
+          "lat": 40.4916344,
+          "lon": 32.4115244
+        },
+        {
+          "name": "Özmüş",
+          "lat": 40.488171,
+          "lon": 32.248138
+        },
+        {
+          "name": "Dörtkonak",
+          "lat": 40.50753,
+          "lon": 32.327683
+        },
+        {
+          "name": "Kuyubaşı",
+          "lat": 40.521519,
+          "lon": 32.365238
+        },
+        {
+          "name": "Buğralar",
+          "lat": 40.4158903,
+          "lon": 32.4188369
+        },
+        {
+          "name": "Bökeler",
+          "lat": 40.452904,
+          "lon": 32.338017
+        },
+        {
+          "name": "Eldelek",
+          "lat": 40.478638,
+          "lon": 32.36866
+        },
+        {
+          "name": "Elvanlar",
+          "lat": 40.458729,
+          "lon": 32.341465
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.4189199,
+          "lon": 32.3072343
+        },
+        {
+          "name": "Sarıkavak",
+          "lat": 40.4717706,
+          "lon": 32.3226338
+        },
+        {
+          "name": "Tatlak",
+          "lat": 40.4664762,
+          "lon": 32.3747439
+        },
+        {
+          "name": "Tokar",
+          "lat": 40.4981526,
+          "lon": 32.2869151
+        },
+        {
+          "name": "Yahşihan",
+          "lat": 40.4248052,
+          "lon": 32.382547
+        },
+        {
+          "name": "Yoncatepe",
+          "lat": 40.4408169,
+          "lon": 32.3096621
+        },
+        {
+          "name": "İnceöz",
+          "lat": 40.428932,
+          "lon": 32.349545
+        },
+        {
+          "name": "Doğanlar",
+          "lat": 40.4815733,
+          "lon": 32.3540275
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431765,
+      "identityKey": "6c226701429e75cd9d5a046e66809a05e32598c608c39154ec59fd5f40350e15",
+      "sourcePath": "/ankara/camlidere/elektrik/11-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-431765",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/11-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-431765",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:30:00+00:00",
+      "endedAt": "2026-12-11T14:30:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, GÜMELE",
+      "neighborhoodName": "Gümele",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gümele",
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gümele",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Akkaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşağı Akkaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.374454,
+          "lon": 32.278355
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441253,
+      "identityKey": "84120e2fbee33ea39350e37df4ac7ecdce1c1b73263525b25b0bb880a76114a2",
+      "sourcePath": "/ankara/camlidere/elektrik/11-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-441253",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/11-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-441253",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ULUBATLI HASAN",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Meşeler",
+        "Avşarlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ulubatlı Hasan",
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ulubatlı Hasan",
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ulubatlı Hasan",
+        "Muammer Aksoy",
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426681,
+      "identityKey": "f12e1729948a0e3e94b4594e3f82c500e8ff691a2a1266b0a87147091b3ac073",
+      "sourcePath": "/ankara/camlidere/elektrik/10-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-426681",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/10-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-30-426681",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
+      "endedAt": "2026-12-10T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yayla"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436434,
+      "identityKey": "c7afd69590588552d4a7a480a838018b285a8c7421bfc15408b4b18f37dea1df",
+      "sourcePath": "/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-11-55-436434",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-11-55-436434",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:55:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 125,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, KAYABAŞI",
+      "neighborhoodName": "Kayabaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kayabaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kayabaşı",
+          "lat": 40.4886558,
+          "lon": 32.4783969
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426680,
+      "identityKey": "1df04ccfd935699a6ccaf1c41fae1dfeb605f79b8ef0894cbe6228dc608ef682",
+      "sourcePath": "/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-426680",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-426680",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Beşbeyler",
+        "Elmalı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Gebeler"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Beşbeyler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Üreğil Çiftliği Küme Evleri",
+            "Sofu Deresi Küme Evleri",
+            "Yukarıdere Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Elmalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kargalar Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Gebeler",
+        "Üreğil Çiftliği Küme Evleri",
+        "Sofu Deresi Küme Evleri",
+        "Yukarıdere Küme Evleri",
+        "Kargalar Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Elmalı",
+          "lat": 40.411423,
+          "lon": 32.497826
+        },
+        {
+          "name": "Beşbeyler",
+          "lat": 40.4458478,
+          "lon": 32.474952
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431763,
+      "identityKey": "d22f78501a85d014f4d71ccabb479a5e2dd60651038a8fef9c7da313e5fe26d8",
+      "sourcePath": "/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-431763",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-431763",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, SARAYCIK",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Meşeler",
+        "Avşarlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yenihisar",
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yenihisar",
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Saraycık",
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Yenihisar",
+        "Muammer Aksoy",
+        "Yayla",
+        "Saraycık"
+      ],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436432,
+      "identityKey": "4d5c07436d2d9f32cc4d40596031d4e010a73dd82f3e0d1cf40ae406e39ab2c9",
+      "sourcePath": "/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-436432",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-436432",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Meşeler",
+        "Avşarlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Muammer Aksoy",
+            "Yayla"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Muammer Aksoy",
+        "Yayla"
+      ],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436433,
+      "identityKey": "3d9d2811fa3655186ee2f1693d22c5a26a9846c081661cd482ab4fca775ba1d6",
+      "sourcePath": "/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-436433",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/9-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-436433",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Beşbeyler",
+        "Elmalı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beşbeyler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Üreğil Çiftliği Küme Evleri",
+            "Sofu Deresi Küme Evleri",
+            "Yukarıdere Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Elmalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kargalar Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Üreğil Çiftliği Küme Evleri",
+        "Sofu Deresi Küme Evleri",
+        "Yukarıdere Küme Evleri",
+        "Kargalar Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Elmalı",
+          "lat": 40.411423,
+          "lon": 32.497826
+        },
+        {
+          "name": "Beşbeyler",
+          "lat": 40.4458478,
+          "lon": 32.474952
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431768,
+      "identityKey": "4a804d11630a78f3ee41e2870ff2178b40a9a69cf497250eb0c4bfe612f55f60",
+      "sourcePath": "/ankara/camlidere/elektrik/8-aralik-2026-camlidere-ankara-elektrik-kesintisi-11-27-431768",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/8-aralik-2026-camlidere-ankara-elektrik-kesintisi-11-27-431768",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T11:27:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-08T12:15:51+00:00",
+      "durationMinutes": 49,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, KAYABAŞI",
+      "neighborhoodName": "Kayabaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kayabaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kayabaşı",
+          "lat": 40.4886558,
+          "lon": 32.4783969
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431767,
+      "identityKey": "a6d06bb0e870ca3dc4ebafd311bfad9d3d303df872965cfcc5008b1aff643118",
+      "sourcePath": "/ankara/camlidere/elektrik/8-aralik-2026-camlidere-ankara-elektrik-kesintisi-08-16-431767",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/8-aralik-2026-camlidere-ankara-elektrik-kesintisi-08-16-431767",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T08:16:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-08T12:15:51+00:00",
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, KAYABAŞI",
+      "neighborhoodName": "Kayabaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kayabaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kayabaşı",
+          "lat": 40.4886558,
+          "lon": 32.4783969
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431766,
+      "identityKey": "45e7bf208c614ddb27753224215d4ff1345db6945a70dd1ea437c7a4aaac3f18",
+      "sourcePath": "/ankara/camlidere/elektrik/8-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-58-431766",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/8-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-58-431766",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T06:58:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-08T12:15:51+00:00",
+      "durationMinutes": 318,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, KÖRLER, YAYALAR",
+      "neighborhoodName": "Körler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Körler",
+        "Yayalar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Körler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yayalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yayalar",
+          "lat": 40.4913811,
+          "lon": 32.4712837
+        },
+        {
+          "name": "Körler",
+          "lat": 40.4914282,
+          "lon": 32.4740448
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426685,
+      "identityKey": "39ada8509b40168c66d247c1038e1f0e00a8659e647f18bd69bab60d1a4317d9",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-10-38-426685",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-10-38-426685",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T10:38:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:30:00+00:00",
+      "endedAt": "2026-12-07T14:30:00+00:00",
+      "durationMinutes": 232,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, KAYABAŞI",
+      "neighborhoodName": "Kayabaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kayabaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kayabaşı",
+          "lat": 40.4886558,
+          "lon": 32.4783969
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426684,
+      "identityKey": "65f1a4f686982feb1e2fd1315095a65ba3891275adda58bfd118cd692d6bf6a4",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-426684",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-426684",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:30:00+00:00",
+      "endedAt": "2026-12-07T14:30:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, GÜMELE",
+      "neighborhoodName": "Gümele",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gümele",
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gümele",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Akkaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşağı Akkaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.374454,
+          "lon": 32.278355
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416806,
+      "identityKey": "b36c645cde94cfd30119a89cf79c3d5b2c0c27ad02e01aed3ff79e1c40209135",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-416806",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-07-00-416806",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:30:00+00:00",
+      "endedAt": "2026-12-07T14:30:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, GÜMELE",
+      "neighborhoodName": "Gümele",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gümele",
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gümele",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Akkaya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşağı Akkaya"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.374454,
+          "lon": 32.278355
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426683,
+      "identityKey": "2f9f97d50af6e32e3aa3396ef4043db1784a1227309b0e1cf8044d899d5d1d2b",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-426683",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-426683",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:00:00+00:00",
+      "endedAt": "2026-12-07T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, MEŞELER",
+      "neighborhoodName": "Meşeler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Meşeler",
+        "Kayabaşı",
+        "Bardakçılar",
+        "Kuşçular",
+        "Beyler",
+        "Avşarlar",
+        "Örenköy",
+        "Avdan",
+        "Alakoç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [
+            "Mavi Sokak"
+          ],
+          "caddeler": [
+            "İ Melih Gökçek Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bardakçılar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hacıgil Küme Evleri",
+            "Yeni Yerleşim- Küme Evleri",
+            "Avdandere Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yayla Gebeler",
+            "Üyücek",
+            "Korkmazlar",
+            "Yayla",
+            "Yayla Üyücek",
+            "Yeni Yayla",
+            "Yayla Kasımlar",
+            "Hamzalar",
+            "Karaağaç",
+            "Berçinyayalar",
+            "Eskice Şahinler",
+            "Süleler",
+            "Dereneci",
+            "Gökbel",
+            "Yayla Evleri Hıdırlar",
+            "Şahinler",
+            "Berçinçatak",
+            "Gebeler"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuşçular",
+          "sokaklar": [
+            "6 Sokak",
+            "14 Sokak",
+            "21 Sokak",
+            "5 Sokak",
+            "17 Sokak",
+            "8 Sokak",
+            "18 Sokak",
+            "10 Sokak",
+            "9 Sokak",
+            "19 Sokak",
+            "24 Sokak"
+          ],
+          "caddeler": [
+            "25 Caddesi",
+            "15 Caddesi",
+            "13 Caddesi",
+            "1 Caddesi",
+            "16 Caddesi",
+            "12 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beyler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dikilitaş Küme Evleri",
+            "Kuyucak Küme Evleri",
+            "Gölün Yazı Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Örenköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avdan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alakoç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Mavi Sokak",
+        "6 Sokak",
+        "14 Sokak",
+        "21 Sokak",
+        "5 Sokak",
+        "17 Sokak",
+        "8 Sokak",
+        "18 Sokak",
+        "10 Sokak",
+        "9 Sokak",
+        "19 Sokak",
+        "24 Sokak"
+      ],
+      "avenues": [
+        "İ Melih Gökçek Caddesi",
+        "25 Caddesi",
+        "15 Caddesi",
+        "13 Caddesi",
+        "1 Caddesi",
+        "16 Caddesi",
+        "12 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Hacıgil Küme Evleri",
+        "Yeni Yerleşim- Küme Evleri",
+        "Avdandere Küme Evleri",
+        "Yayla Gebeler",
+        "Üyücek",
+        "Korkmazlar",
+        "Yayla",
+        "Yayla Üyücek",
+        "Yeni Yayla",
+        "Yayla Kasımlar",
+        "Hamzalar",
+        "Karaağaç",
+        "Berçinyayalar",
+        "Eskice Şahinler",
+        "Süleler",
+        "Dereneci",
+        "Gökbel",
+        "Yayla Evleri Hıdırlar",
+        "Şahinler",
+        "Berçinçatak",
+        "Gebeler",
+        "Dikilitaş Küme Evleri",
+        "Kuyucak Küme Evleri",
+        "Gölün Yazı Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alakoç",
+          "lat": 40.55883,
+          "lon": 32.477535
+        },
+        {
+          "name": "Avdan",
+          "lat": 40.5461168,
+          "lon": 32.5265141
+        },
+        {
+          "name": "Bardakçılar",
+          "lat": 40.519333,
+          "lon": 32.524273
+        },
+        {
+          "name": "Kuşçular",
+          "lat": 40.54715,
+          "lon": 32.498653
+        },
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Kayabaşı",
+          "lat": 40.4886558,
+          "lon": 32.4783969
+        },
+        {
+          "name": "Beyler",
+          "lat": 40.493274,
+          "lon": 32.4779892
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416803,
+      "identityKey": "b0caf952dccf0876ccba9859843f493451b6959eef90c1dc59efa003d5a488cb",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-416803",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-416803",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:00:00+00:00",
+      "endedAt": "2026-12-07T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, ÇAMKÖY",
+      "neighborhoodName": "Çamköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamköy",
+        "Meşeler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Çamköy",
+          "lat": 40.524262,
+          "lon": 32.431015
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416804,
+      "identityKey": "b9f425887d5b5f6be1082bc4187ac100c811ad03cf1f7be35d22e8024560eaec",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-416804",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-416804",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:00:00+00:00",
+      "endedAt": "2026-12-07T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE, MEŞELER, OĞLAKCI",
+      "neighborhoodName": "Meşeler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Meşeler",
+        "Kayabaşı",
+        "Bardakçılar",
+        "Kuşçular",
+        "Beyler",
+        "Avşarlar",
+        "Örenköy",
+        "Avdan",
+        "Alakoç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Oğlakcı",
+            "Yayla Gebeler",
+            "Üyücek",
+            "Korkmazlar",
+            "Yayla",
+            "Yayla Üyücek",
+            "Yeni Yayla",
+            "Yayla Kasımlar",
+            "Hamzalar",
+            "Karaağaç",
+            "Berçinyayalar",
+            "Eskice Şahinler",
+            "Süleler",
+            "Dereneci",
+            "Gökbel",
+            "Yayla Evleri Hıdırlar",
+            "Şahinler",
+            "Berçinçatak",
+            "Gebeler"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [
+            "Mavi Sokak"
+          ],
+          "caddeler": [
+            "İ Melih Gökçek Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bardakçılar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hacıgil Küme Evleri",
+            "Yeni Yerleşim- Küme Evleri",
+            "Avdandere Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuşçular",
+          "sokaklar": [
+            "6 Sokak",
+            "14 Sokak",
+            "21 Sokak",
+            "5 Sokak",
+            "17 Sokak",
+            "8 Sokak",
+            "18 Sokak",
+            "10 Sokak",
+            "9 Sokak",
+            "19 Sokak",
+            "24 Sokak"
+          ],
+          "caddeler": [
+            "25 Caddesi",
+            "15 Caddesi",
+            "13 Caddesi",
+            "1 Caddesi",
+            "16 Caddesi",
+            "12 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beyler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dikilitaş Küme Evleri",
+            "Kuyucak Küme Evleri",
+            "Gölün Yazı Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Avşarlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Örenköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Avdan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alakoç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Mavi Sokak",
+        "6 Sokak",
+        "14 Sokak",
+        "21 Sokak",
+        "5 Sokak",
+        "17 Sokak",
+        "8 Sokak",
+        "18 Sokak",
+        "10 Sokak",
+        "9 Sokak",
+        "19 Sokak",
+        "24 Sokak"
+      ],
+      "avenues": [
+        "İ Melih Gökçek Caddesi",
+        "25 Caddesi",
+        "15 Caddesi",
+        "13 Caddesi",
+        "1 Caddesi",
+        "16 Caddesi",
+        "12 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Oğlakcı",
+        "Yayla Gebeler",
+        "Üyücek",
+        "Korkmazlar",
+        "Yayla",
+        "Yayla Üyücek",
+        "Yeni Yayla",
+        "Yayla Kasımlar",
+        "Hamzalar",
+        "Karaağaç",
+        "Berçinyayalar",
+        "Eskice Şahinler",
+        "Süleler",
+        "Dereneci",
+        "Gökbel",
+        "Yayla Evleri Hıdırlar",
+        "Şahinler",
+        "Berçinçatak",
+        "Gebeler",
+        "Hacıgil Küme Evleri",
+        "Yeni Yerleşim- Küme Evleri",
+        "Avdandere Küme Evleri",
+        "Dikilitaş Küme Evleri",
+        "Kuyucak Küme Evleri",
+        "Gölün Yazı Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alakoç",
+          "lat": 40.55883,
+          "lon": 32.477535
+        },
+        {
+          "name": "Avdan",
+          "lat": 40.5461168,
+          "lon": 32.5265141
+        },
+        {
+          "name": "Bardakçılar",
+          "lat": 40.519333,
+          "lon": 32.524273
+        },
+        {
+          "name": "Kuşçular",
+          "lat": 40.54715,
+          "lon": 32.498653
+        },
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        },
+        {
+          "name": "Avşarlar",
+          "lat": 40.510632,
+          "lon": 32.440651
+        },
+        {
+          "name": "Kayabaşı",
+          "lat": 40.4886558,
+          "lon": 32.4783969
+        },
+        {
+          "name": "Beyler",
+          "lat": 40.493274,
+          "lon": 32.4779892
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426682,
+      "identityKey": "75c1e29e4d67b87b12d84d6e1ac429f9bccabde73906d3bb6759de5589cf8dca",
+      "sourcePath": "/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-426682",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/7-aralik-2026-camlidere-ankara-elektrik-kesintisi-06-00-426682",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:00:00+00:00",
+      "endedAt": "2026-12-07T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇAMLIDERE",
+      "neighborhoodName": "Meşeler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Meşeler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Meşeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Meşeler",
+          "lat": 40.489391,
+          "lon": 32.448086
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 423144,
+      "identityKey": "b78e42569e4d5b73e55499aa79d6401dec639371fe47402d7aad1b1c491efce1",
+      "sourcePath": "/ankara/camlidere/elektrik/6-aralik-2026-camlidere-ankara-elektrik-kesintisi-09-26-423144",
+      "sourceUrl": "https://kesintivar.com/ankara/camlidere/elektrik/6-aralik-2026-camlidere-ankara-elektrik-kesintisi-09-26-423144",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 60,
+      "districtName": "Çamlıdere",
+      "districtSlug": "camlidere",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-06T09:26:00+00:00",
+      "estimatedEndAt": "2026-12-06T14:00:00+00:00",
+      "endedAt": "2026-12-06T14:00:00+00:00",
+      "durationMinutes": 274,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇAMLIDERE, ÖZMÜŞ",
+      "neighborhoodName": "Özmüş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Özmüş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Özmüş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Özmüş",
+          "lat": 40.488171,
+          "lon": 32.248138
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-06T12:10:51+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

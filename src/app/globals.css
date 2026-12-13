@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  /* Kullanıcı tarafından belirlenen buton ve temel renk paleti */
+  --btn-primary: #00082d;
+  --btn-primary-hover: #0d1c4d;
+  --btn-primary-active: #00105c;
+  --btn-secondary: transparent;
+  --btn-secondary-hover: #15275a;
+  --btn-text: #f2f4ff;
+  --btn-icon: #b4b4b4;
+  --btn-border: #b4b4b4;
+  --btn-disabled: #273963;
+  --btn-disabled-text: #b4b4b4;
+  --btn-danger: #e11d48;
+  --btn-danger-hover: #be123c;
+  --btn-focus-ring: #b4b4b4;
+  --btn-radius: 12px;
+
+  /* Arayüz yüzey tokenları */
+  --bg-canvas: #04081a;
+  --bg-surface: #08102e;
+  --bg-surface-elevated: #0d1740;
+  --bg-surface-muted: #111e4f;
+  --text-primary: #f2f4ff;
+  --text-muted: #b4b4b4;
+  --border-subtle: rgba(180, 180, 180, 0.22);
+  --border-strong: #b4b4b4;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    min-height: 100%;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+}

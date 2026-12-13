@@ -1,0 +1,3170 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 58,
+    "name": "Güdül",
+    "slug": "gudul",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 0,
+    "plannedCount": 1,
+    "completedCount": 20,
+    "electricCount": 21,
+    "waterCount": 0,
+    "totalCount": 21,
+    "neighborhoodCount": 34,
+    "neighborhoods": [
+      {
+        "name": "Adalıkuzu",
+        "slug": "adalikuzu"
+      },
+      {
+        "name": "Afşar",
+        "slug": "afsar"
+      },
+      {
+        "name": "Akbaş",
+        "slug": "akbas"
+      },
+      {
+        "name": "Akçakese",
+        "slug": "akcakese"
+      },
+      {
+        "name": "Aşağı",
+        "slug": "asagi"
+      },
+      {
+        "name": "Boyalı",
+        "slug": "boyali"
+      },
+      {
+        "name": "Çağa",
+        "slug": "caga"
+      },
+      {
+        "name": "Çukurören",
+        "slug": "cukuroren"
+      },
+      {
+        "name": "Emirler",
+        "slug": "emirler"
+      },
+      {
+        "name": "Garipçe",
+        "slug": "garipce"
+      },
+      {
+        "name": "Güdül Merkez",
+        "slug": "gudul-merkez"
+      },
+      {
+        "name": "Güneyce",
+        "slug": "guneyce"
+      },
+      {
+        "name": "Güzel",
+        "slug": "guzel"
+      },
+      {
+        "name": "Hacılar",
+        "slug": "hacilar"
+      },
+      {
+        "name": "Kadıobası",
+        "slug": "kadiobasi"
+      },
+      {
+        "name": "Kamanlar",
+        "slug": "kamanlar"
+      },
+      {
+        "name": "Karacaören",
+        "slug": "karacaoren"
+      },
+      {
+        "name": "Kavaközü",
+        "slug": "kavakozu"
+      },
+      {
+        "name": "Kayı",
+        "slug": "kayi"
+      },
+      {
+        "name": "Kirmir",
+        "slug": "kirmir"
+      },
+      {
+        "name": "Kırkkavak",
+        "slug": "kirkkavak"
+      },
+      {
+        "name": "Meyvabükü",
+        "slug": "meyvabuku"
+      },
+      {
+        "name": "Özçaltı",
+        "slug": "ozcalti"
+      },
+      {
+        "name": "Özköy",
+        "slug": "ozkoy"
+      },
+      {
+        "name": "Salihler",
+        "slug": "salihler"
+      },
+      {
+        "name": "Sapanlı",
+        "slug": "sapanli"
+      },
+      {
+        "name": "Sivri",
+        "slug": "sivri"
+      },
+      {
+        "name": "Sorgun",
+        "slug": "sorgun"
+      },
+      {
+        "name": "Tahtacıörencik",
+        "slug": "tahtaciorencik"
+      },
+      {
+        "name": "Taşören",
+        "slug": "tasoren"
+      },
+      {
+        "name": "Yelli",
+        "slug": "yelli"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      },
+      {
+        "name": "Yeşilöz",
+        "slug": "yesiloz"
+      },
+      {
+        "name": "Yukarı",
+        "slug": "yukari"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.0507099,
+            39.9955378
+          ],
+          [
+            32.0712375,
+            40.001205
+          ],
+          [
+            32.0888599,
+            40.0091673
+          ],
+          [
+            32.1194958,
+            40.0386059
+          ],
+          [
+            32.1162021,
+            40.0516732
+          ],
+          [
+            32.1176183,
+            40.0620202
+          ],
+          [
+            32.1138847,
+            40.0648367
+          ],
+          [
+            32.1191311,
+            40.0688271
+          ],
+          [
+            32.1242916,
+            40.0816178
+          ],
+          [
+            32.1270811,
+            40.0819954
+          ],
+          [
+            32.1315014,
+            40.0747958
+          ],
+          [
+            32.147423,
+            40.0765281
+          ],
+          [
+            32.1527016,
+            40.0717746
+          ],
+          [
+            32.1677971,
+            40.0939055
+          ],
+          [
+            32.1664774,
+            40.097533
+          ],
+          [
+            32.1633661,
+            40.097927
+          ],
+          [
+            32.1623468,
+            40.1005203
+          ],
+          [
+            32.1646857,
+            40.1014887
+          ],
+          [
+            32.1629906,
+            40.1035567
+          ],
+          [
+            32.1597934,
+            40.1027853
+          ],
+          [
+            32.1608662,
+            40.1051323
+          ],
+          [
+            32.1583772,
+            40.1062976
+          ],
+          [
+            32.1501481,
+            40.1047384
+          ],
+          [
+            32.1488929,
+            40.1094158
+          ],
+          [
+            32.1477449,
+            40.1055426
+          ],
+          [
+            32.140224,
+            40.1042543
+          ],
+          [
+            32.1282613,
+            40.1102363
+          ],
+          [
+            32.1180904,
+            40.1076597
+          ],
+          [
+            32.1092866,
+            40.1017999
+          ],
+          [
+            32.1180151,
+            40.1128704
+          ],
+          [
+            32.1153544,
+            40.1159554
+          ],
+          [
+            32.1167493,
+            40.1211159
+          ],
+          [
+            32.127918,
+            40.128245
+          ],
+          [
+            32.1286368,
+            40.1307961
+          ],
+          [
+            32.1238947,
+            40.1328879
+          ],
+          [
+            32.127521,
+            40.1357014
+          ],
+          [
+            32.1255898,
+            40.147069
+          ],
+          [
+            32.1326816,
+            40.1478152
+          ],
+          [
+            32.1353531,
+            40.1527356
+          ],
+          [
+            32.1356857,
+            40.1568111
+          ],
+          [
+            32.1319306,
+            40.1602795
+          ],
+          [
+            32.1240771,
+            40.1605911
+          ],
+          [
+            32.1202791,
+            40.1637724
+          ],
+          [
+            32.1316194,
+            40.1659697
+          ],
+          [
+            32.1358681,
+            40.1692901
+          ],
+          [
+            32.1338832,
+            40.1788733
+          ],
+          [
+            32.1400309,
+            40.1845947
+          ],
+          [
+            32.1238732,
+            40.1852259
+          ],
+          [
+            32.1086597,
+            40.1901353
+          ],
+          [
+            32.0932585,
+            40.1918032
+          ],
+          [
+            32.0936716,
+            40.196073
+          ],
+          [
+            32.090351,
+            40.199437
+          ],
+          [
+            32.0916009,
+            40.2060621
+          ],
+          [
+            32.0881087,
+            40.2088889
+          ],
+          [
+            32.0891815,
+            40.2137598
+          ],
+          [
+            32.0866871,
+            40.2146242
+          ],
+          [
+            32.0857859,
+            40.2217598
+          ],
+          [
+            32.0918369,
+            40.2250406
+          ],
+          [
+            32.0921802,
+            40.2295786
+          ],
+          [
+            32.1057844,
+            40.2291772
+          ],
+          [
+            32.1095931,
+            40.2339197
+          ],
+          [
+            32.1152955,
+            40.2316141
+          ],
+          [
+            32.1267968,
+            40.2358363
+          ],
+          [
+            32.1317428,
+            40.2317369
+          ],
+          [
+            32.1309757,
+            40.2261055
+          ],
+          [
+            32.1272153,
+            40.2231893
+          ],
+          [
+            32.129302,
+            40.2167911
+          ],
+          [
+            32.1156979,
+            40.2082375
+          ],
+          [
+            32.1387702,
+            40.2104457
+          ],
+          [
+            32.1477556,
+            40.2147389
+          ],
+          [
+            32.1536887,
+            40.2121212
+          ],
+          [
+            32.1641868,
+            40.2160169
+          ],
+          [
+            32.1728986,
+            40.2235128
+          ],
+          [
+            32.1809077,
+            40.2228411
+          ],
+          [
+            32.1869802,
+            40.2299841
+          ],
+          [
+            32.1961427,
+            40.2297998
+          ],
+          [
+            32.1984011,
+            40.2357257
+          ],
+          [
+            32.1977949,
+            40.2376586
+          ],
+          [
+            32.1898234,
+            40.2346896
+          ],
+          [
+            32.1899736,
+            40.2385104
+          ],
+          [
+            32.186932,
+            40.2405456
+          ],
+          [
+            32.1821201,
+            40.2377978
+          ],
+          [
+            32.1754253,
+            40.2436535
+          ],
+          [
+            32.1667135,
+            40.2431007
+          ],
+          [
+            32.1636289,
+            40.2524565
+          ],
+          [
+            32.1541715,
+            40.2612174
+          ],
+          [
+            32.1537799,
+            40.2592852
+          ],
+          [
+            32.1436089,
+            40.2556048
+          ],
+          [
+            32.137692,
+            40.2631864
+          ],
+          [
+            32.1327889,
+            40.2642834
+          ],
+          [
+            32.1293932,
+            40.2632601
+          ],
+          [
+            32.1307933,
+            40.260632
+          ],
+          [
+            32.1241736,
+            40.2583968
+          ],
+          [
+            32.1256059,
+            40.2611478
+          ],
+          [
+            32.1232241,
+            40.269089
+          ],
+          [
+            32.1107304,
+            40.2743198
+          ],
+          [
+            32.1161268,
+            40.2839783
+          ],
+          [
+            32.1121786,
+            40.2890852
+          ],
+          [
+            32.1156119,
+            40.2906565
+          ],
+          [
+            32.1164702,
+            40.2975959
+          ],
+          [
+            32.0965574,
+            40.3029636
+          ],
+          [
+            32.0939825,
+            40.3079382
+          ],
+          [
+            32.0950125,
+            40.313436
+          ],
+          [
+            32.109432,
+            40.323645
+          ],
+          [
+            32.1123503,
+            40.3371238
+          ],
+          [
+            32.1267698,
+            40.3400024
+          ],
+          [
+            32.1310614,
+            40.3485721
+          ],
+          [
+            32.1399878,
+            40.352693
+          ],
+          [
+            32.1228216,
+            40.3592336
+          ],
+          [
+            32.1185301,
+            40.3621113
+          ],
+          [
+            32.12059,
+            40.3643348
+          ],
+          [
+            32.1458243,
+            40.3674739
+          ],
+          [
+            32.1606609,
+            40.3724062
+          ],
+          [
+            32.1655653,
+            40.3689125
+          ],
+          [
+            32.1646213,
+            40.3606724
+          ],
+          [
+            32.1729468,
+            40.364204
+          ],
+          [
+            32.1811008,
+            40.3613264
+          ],
+          [
+            32.1871089,
+            40.3638116
+          ],
+          [
+            32.1924304,
+            40.3597568
+          ],
+          [
+            32.2011851,
+            40.359953
+          ],
+          [
+            32.2097682,
+            40.3547206
+          ],
+          [
+            32.2355603,
+            40.355391
+          ],
+          [
+            32.2510528,
+            40.3481795
+          ],
+          [
+            32.2533702,
+            40.348245
+          ],
+          [
+            32.2587775,
+            40.3569444
+          ],
+          [
+            32.2653007,
+            40.3585795
+          ],
+          [
+            32.287445,
+            40.3492262
+          ],
+          [
+            32.2828101,
+            40.3470675
+          ],
+          [
+            32.2846984,
+            40.341965
+          ],
+          [
+            32.2997188,
+            40.3407874
+          ],
+          [
+            32.2981738,
+            40.3290106
+          ],
+          [
+            32.3192882,
+            40.32816
+          ],
+          [
+            32.335081,
+            40.3322167
+          ],
+          [
+            32.3576545,
+            40.3239722
+          ],
+          [
+            32.3555087,
+            40.3171009
+          ],
+          [
+            32.3759364,
+            40.3190642
+          ],
+          [
+            32.3767089,
+            40.3157266
+          ],
+          [
+            32.3738765,
+            40.3147449
+          ],
+          [
+            32.3755931,
+            40.309509
+          ],
+          [
+            32.3625468,
+            40.3046
+          ],
+          [
+            32.3697567,
+            40.2966793
+          ],
+          [
+            32.3705291,
+            40.292555
+          ],
+          [
+            32.3646926,
+            40.2909183
+          ],
+          [
+            32.3581695,
+            40.2938644
+          ],
+          [
+            32.3508738,
+            40.2902636
+          ],
+          [
+            32.3555946,
+            40.2839128
+          ],
+          [
+            32.3649501,
+            40.2799841
+          ],
+          [
+            32.3664092,
+            40.2752039
+          ],
+          [
+            32.3631476,
+            40.2747455
+          ],
+          [
+            32.3628902,
+            40.2700959
+          ],
+          [
+            32.355852,
+            40.2695065
+          ],
+          [
+            32.3543071,
+            40.2645946
+          ],
+          [
+            32.3458099,
+            40.2624987
+          ],
+          [
+            32.3539638,
+            40.2575863
+          ],
+          [
+            32.3499297,
+            40.2480224
+          ],
+          [
+            32.3319053,
+            40.2252864
+          ],
+          [
+            32.329502,
+            40.2128996
+          ],
+          [
+            32.3309611,
+            40.2109332
+          ],
+          [
+            32.3389434,
+            40.215718
+          ],
+          [
+            32.3489856,
+            40.2251553
+          ],
+          [
+            32.3666667,
+            40.2290872
+          ],
+          [
+            32.3748206,
+            40.2264005
+          ],
+          [
+            32.3834037,
+            40.228694
+          ],
+          [
+            32.3855495,
+            40.2359674
+          ],
+          [
+            32.3960208,
+            40.2330188
+          ],
+          [
+            32.4092387,
+            40.2505773
+          ],
+          [
+            32.4153327,
+            40.2514944
+          ],
+          [
+            32.4234866,
+            40.2480879
+          ],
+          [
+            32.4150752,
+            40.2343293
+          ],
+          [
+            32.4191041,
+            40.2124536
+          ],
+          [
+            32.4039874,
+            40.2112598
+          ],
+          [
+            32.3969396,
+            40.208233
+          ],
+          [
+            32.3828357,
+            40.209779
+          ],
+          [
+            32.3684346,
+            40.2042388
+          ],
+          [
+            32.3672641,
+            40.1964902
+          ],
+          [
+            32.3719833,
+            40.1860758
+          ],
+          [
+            32.3621177,
+            40.1842013
+          ],
+          [
+            32.3458678,
+            40.1732974
+          ],
+          [
+            32.3364644,
+            40.173582
+          ],
+          [
+            32.3325469,
+            40.1691285
+          ],
+          [
+            32.3261739,
+            40.1669273
+          ],
+          [
+            32.3187849,
+            40.1580264
+          ],
+          [
+            32.3070125,
+            40.1544849
+          ],
+          [
+            32.3055097,
+            40.1502731
+          ],
+          [
+            32.3085592,
+            40.1349223
+          ],
+          [
+            32.304611,
+            40.1328224
+          ],
+          [
+            32.3003195,
+            40.1253411
+          ],
+          [
+            32.3065852,
+            40.1238971
+          ],
+          [
+            32.3084735,
+            40.1206812
+          ],
+          [
+            32.3071002,
+            40.1191716
+          ],
+          [
+            32.3009204,
+            40.1227814
+          ],
+          [
+            32.2992896,
+            40.1107697
+          ],
+          [
+            32.2972297,
+            40.109982
+          ],
+          [
+            32.2857284,
+            40.118187
+          ],
+          [
+            32.2710513,
+            40.1154302
+          ],
+          [
+            32.2671889,
+            40.1240284
+          ],
+          [
+            32.2556876,
+            40.1274411
+          ],
+          [
+            32.2466754,
+            40.1269817
+          ],
+          [
+            32.2434138,
+            40.1216657
+          ],
+          [
+            32.2465037,
+            40.1095881
+          ],
+          [
+            32.2385215,
+            40.1066341
+          ],
+          [
+            32.2386073,
+            40.0990842
+          ],
+          [
+            32.2318267,
+            40.0928467
+          ],
+          [
+            32.2329211,
+            40.0876839
+          ],
+          [
+            32.240839,
+            40.0855826
+          ],
+          [
+            32.2261727,
+            40.0739256
+          ],
+          [
+            32.2201538,
+            40.0738189
+          ],
+          [
+            32.2040578,
+            40.0631161
+          ],
+          [
+            32.2138764,
+            40.0587319
+          ],
+          [
+            32.2021072,
+            40.0533083
+          ],
+          [
+            32.193868,
+            40.0561079
+          ],
+          [
+            32.1952843,
+            40.0480843
+          ],
+          [
+            32.181766,
+            40.0334472
+          ],
+          [
+            32.1706187,
+            40.0304242
+          ],
+          [
+            32.1610271,
+            40.0319356
+          ],
+          [
+            32.1557271,
+            40.0301366
+          ],
+          [
+            32.1591454,
+            40.0200267
+          ],
+          [
+            32.1198818,
+            39.9713566
+          ],
+          [
+            32.0830607,
+            39.9582245
+          ],
+          [
+            32.0834039,
+            39.9494081
+          ],
+          [
+            32.076001,
+            39.9469899
+          ],
+          [
+            32.070583,
+            39.9486925
+          ],
+          [
+            32.0582771,
+            39.9468747
+          ],
+          [
+            32.0489858,
+            39.9526321
+          ],
+          [
+            32.0413685,
+            39.9609383
+          ],
+          [
+            32.0356821,
+            39.9735684
+          ],
+          [
+            32.0372194,
+            39.977247
+          ],
+          [
+            32.054286,
+            39.9777778
+          ],
+          [
+            32.0429777,
+            39.9889746
+          ],
+          [
+            32.0507099,
+            39.9955378
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 448509,
+      "identityKey": "18fd8e1bb1704a52622967f49708db97a01d737391f9689b3ce43da6343aca30",
+      "sourcePath": "/ankara/gudul/elektrik/14-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-448509",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/14-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-448509",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, HACIMEMİ, OĞUZLAR, SİNANLI HOCASİNAN",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hacımemi",
+            "Oğuzlar",
+            "Sinanlı Hocasinan",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Hacımemi",
+        "Oğuzlar",
+        "Sinanlı Hocasinan",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450634,
+      "identityKey": "d06dc451507bd67d2dd8751f1d9988538901e0874ef51cf582251941196b6266",
+      "sourcePath": "/ankara/gudul/elektrik/12-aralik-2026-gudul-ankara-elektrik-kesintisi-08-48-450634",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/12-aralik-2026-gudul-ankara-elektrik-kesintisi-08-48-450634",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T08:48:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:41+00:00",
+      "durationMinutes": 206,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "GÜDÜL, TAHTACIÖRENCİK",
+      "neighborhoodName": "Tahtacıörencik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tahtacıörencik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tahtacıörencik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tahtacıörencik",
+          "lat": 40.2798195,
+          "lon": 32.1405131
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445623,
+      "identityKey": "3d9f05e75263a6db8bca7619fc56a4662bbd6f94e11d7d6cf0f8102320cf3af2",
+      "sourcePath": "/ankara/gudul/elektrik/11-aralik-2026-gudul-ankara-elektrik-kesintisi-12-07-445623",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/11-aralik-2026-gudul-ankara-elektrik-kesintisi-12-07-445623",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T12:07:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:42+00:00",
+      "durationMinutes": 9,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "GÜDÜL, ÖZKÖY",
+      "neighborhoodName": "Özköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Özköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Özköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Özköy",
+          "lat": 40.2326851,
+          "lon": 32.1253368
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431746,
+      "identityKey": "0624bf2e49a1b7f3ebe06f27e53398971c35572acaa16cf94b180c2562494321",
+      "sourcePath": "/ankara/gudul/elektrik/11-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-431746",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/11-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-431746",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, AHİ MESUT, BAŞAYAŞ, GÜNEYCE",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ahi Mesut",
+            "Başayaş",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Ahi Mesut",
+        "Başayaş",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441284,
+      "identityKey": "881c05d1eadf80e6b550bf67c114d6e6fa1c7c8d78dfc69580c560901537771c",
+      "sourcePath": "/ankara/gudul/elektrik/10-aralik-2026-gudul-ankara-elektrik-kesintisi-12-09-441284",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/10-aralik-2026-gudul-ankara-elektrik-kesintisi-12-09-441284",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T12:09:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:02+00:00",
+      "durationMinutes": 6,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "GÜDÜL, GÜNEYCE, ÖZKÖY",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Özköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Özköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Özköy",
+          "lat": 40.2326851,
+          "lon": 32.1253368
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441283,
+      "identityKey": "c164ca245319fdb338afdb806d15df4b3ad3c6c492d38762b12ac4ba4489fc37",
+      "sourcePath": "/ankara/gudul/elektrik/10-aralik-2026-gudul-ankara-elektrik-kesintisi-11-12-441283",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/10-aralik-2026-gudul-ankara-elektrik-kesintisi-11-12-441283",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T11:12:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:02+00:00",
+      "durationMinutes": 63,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "GÜDÜL, GÜNEYCE, ÇAĞA",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416773,
+      "identityKey": "aeb6abd3cc5591c1833d38f6e1741046ec0bcb4556a27a7d135ce0ee99605314",
+      "sourcePath": "/ankara/gudul/elektrik/9-aralik-2026-gudul-ankara-elektrik-kesintisi-07-00-416773",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/9-aralik-2026-gudul-ankara-elektrik-kesintisi-07-00-416773",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T13:30:00+00:00",
+      "endedAt": "2026-12-09T13:30:00+00:00",
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "TAŞKÖPRÜ, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Aşağı",
+        "Gökçeören",
+        "Yukarı",
+        "Karaman",
+        "Demirci"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Gökçeören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karaman",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Demirci",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436411,
+      "identityKey": "95e6d43debe1a31312eacf497599072dff16c1e70f7383a94c9e9a60fbded0b8",
+      "sourcePath": "/ankara/gudul/elektrik/9-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-436411",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/9-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-436411",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, YENİ BAĞLICA",
+      "neighborhoodName": "Yeni",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeni",
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Bağlıca",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        },
+        {
+          "name": "Yeni",
+          "lat": 40.2120645,
+          "lon": 32.2415551
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431745,
+      "identityKey": "7bd4405c4b46033294931d306f392e0955a23708f4c368f8631b2e468075fada",
+      "sourcePath": "/ankara/gudul/elektrik/9-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-431745",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/9-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-431745",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, ATAKENT",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Atakent",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Atakent",
+            "İstasyon",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Atakent",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Atakent",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri",
+        "İstasyon"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426650,
+      "identityKey": "19c243e033ec19af7eed67d3578001bfc119926255220ba6983813491ed7b744",
+      "sourcePath": "/ankara/gudul/elektrik/7-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-426650",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/7-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-426650",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:00:00+00:00",
+      "endedAt": "2026-12-07T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, ERYAMAN",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Eryaman",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Eryaman",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 420823,
+      "identityKey": "a5cf3d17f3e0f09f699c15870df9e434d39a89f0f618d87395f8052ca9a1f061",
+      "sourcePath": "/ankara/gudul/elektrik/7-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-420823",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/7-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-420823",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-07T14:00:00+00:00",
+      "endedAt": "2026-12-07T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, ALSANCAK, İSTASYON",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Alsancak",
+            "İstasyon",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Alsancak",
+            "İstasyon",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Alsancak",
+        "İstasyon",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-05T12:13:23+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 420824,
+      "identityKey": "5ad047e186a95c1fc293725a4b1ae20de009e04cfbdfa774297894750efd1884",
+      "sourcePath": "/ankara/gudul/elektrik/5-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-420824",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/5-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-420824",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-05T14:00:00+00:00",
+      "endedAt": "2026-12-05T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1773"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak"
+          ],
+          "caddeler": [
+            "Pirireis Caddesi",
+            "Özal Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Bayrak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Barbaros Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak"
+      ],
+      "avenues": [
+        "Pirireis Caddesi",
+        "Özal Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Bayrak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Barbaros Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "1773"
+      ],
+      "coordinates": [
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-05T12:13:23+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 413171,
+      "identityKey": "9cda595f94bffc0af05bbaa25f6ce5ec5d6ee4ef45cc480a78d9fb0bbc3f2d96",
+      "sourcePath": "/ankara/gudul/elektrik/5-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-413171",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/5-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-413171",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-05T14:00:00+00:00",
+      "endedAt": "2026-12-05T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, BAĞLICA",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlıca",
+            "1773"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak"
+          ],
+          "caddeler": [
+            "Pirireis Caddesi",
+            "Özal Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Bayrak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Barbaros Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlıca",
+            "1773"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak"
+      ],
+      "avenues": [
+        "Pirireis Caddesi",
+        "Özal Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Bayrak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Barbaros Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Bağlıca",
+        "1773"
+      ],
+      "coordinates": [
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T12:13:49+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416912,
+      "identityKey": "d2df61fbb44ac0943d1971565c2b5a6f5e05f3d18337456f7e6354502bda90c4",
+      "sourcePath": "/ankara/gudul/elektrik/4-aralik-2026-gudul-ankara-elektrik-kesintisi-10-58-416912",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/4-aralik-2026-gudul-ankara-elektrik-kesintisi-10-58-416912",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T10:58:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:55+00:00",
+      "durationMinutes": 78,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "GÜDÜL, YUKARI",
+      "neighborhoodName": "Yukarı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yukarı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yukarı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yukarı",
+          "lat": 40.2103024,
+          "lon": 32.244081
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417005,
+      "identityKey": "8cc46b761101ab8143c35957592577d0084bf22ebd49858e51942e4d34944b8b",
+      "sourcePath": "/ankara/gudul/elektrik/4-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-417005",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/4-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-417005",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-04T14:30:00+00:00",
+      "endedAt": "2026-12-04T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MERKEZ, ERGENEKON",
+      "neighborhoodName": "Yukarı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yukarı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yukarı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yukarı",
+          "lat": 40.2103024,
+          "lon": 32.244081
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 407304,
+      "identityKey": "f488c3dc91df1f03e92eb321de47b60394fbe703ce2ad061ac612953d2d6650c",
+      "sourcePath": "/ankara/gudul/elektrik/4-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-407304",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/4-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-407304",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-04T14:30:00+00:00",
+      "endedAt": "2026-12-04T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MERKEZ, ERGENEKON",
+      "neighborhoodName": "Yukarı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yukarı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yukarı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yukarı",
+          "lat": 40.2103024,
+          "lon": 32.244081
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T12:12:31+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 410928,
+      "identityKey": "782c83dbb841cea1fde2140a6993ca4f15fba7340f5d7824aab12f84a382c035",
+      "sourcePath": "/ankara/gudul/elektrik/3-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-410928",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/3-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-410928",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-03T14:00:00+00:00",
+      "endedAt": "2026-12-03T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, BAĞLICA",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlıca",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlıca",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Bağlıca",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T00:11:42+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 413172,
+      "identityKey": "65314a28e98de178f9873d8f8e6a4d93c0a7f269f62e9a9f72541f9e2b54d4e0",
+      "sourcePath": "/ankara/gudul/elektrik/3-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-413172",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/3-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-413172",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-03T14:00:00+00:00",
+      "endedAt": "2026-12-03T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, BAĞLICA",
+      "neighborhoodName": "Güneyce",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneyce",
+        "Çağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlıca",
+            "A Kümesi İlhanköy",
+            "1773",
+            "A Kümesi Ilıca"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Orhangazi Sokak",
+            "Karagöl Sokak",
+            "Ergenekon Sokak"
+          ],
+          "caddeler": [
+            "Şehit Caddesi",
+            "Bayrak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Sancak Caddesi",
+            "Oğuzhan Caddesi",
+            "Mareşal Caddesi",
+            "Barbaros Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Vatan Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çağa",
+          "sokaklar": [],
+          "caddeler": [
+            "Kanuni Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Orhangazi Sokak",
+        "Karagöl Sokak",
+        "Ergenekon Sokak"
+      ],
+      "avenues": [
+        "Şehit Caddesi",
+        "Bayrak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Sancak Caddesi",
+        "Oğuzhan Caddesi",
+        "Mareşal Caddesi",
+        "Barbaros Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Vatan Caddesi",
+        "Özal Caddesi",
+        "Kanuni Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Bağlıca",
+        "A Kümesi İlhanköy",
+        "1773",
+        "A Kümesi Ilıca",
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çağa",
+          "lat": 40.12714,
+          "lon": 32.213509
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T12:13:49+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 407284,
+      "identityKey": "b4d8ac68f5bdfd31020da17171ae8d40a827181d8efa98cc99ed9eca3922bae4",
+      "sourcePath": "/ankara/gudul/elektrik/1-aralik-2026-gudul-ankara-elektrik-kesintisi-11-30-407284",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/1-aralik-2026-gudul-ankara-elektrik-kesintisi-11-30-407284",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-01T14:00:00+00:00",
+      "endedAt": "2026-12-01T14:00:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "GÜDÜL, SORGUN",
+      "neighborhoodName": "Sorgun",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sorgun"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sorgun",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Sorgun",
+          "lat": 40.3383084,
+          "lon": 32.2680968
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T12:12:31+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 394524,
+      "identityKey": "86c92d8607382053409b2d522cdaab0426d7a56fd80a59a9c2c129d16f74a362",
+      "sourcePath": "/ankara/gudul/elektrik/1-aralik-2026-gudul-ankara-elektrik-kesintisi-07-30-394524",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/1-aralik-2026-gudul-ankara-elektrik-kesintisi-07-30-394524",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-01T10:30:00+00:00",
+      "endedAt": "2026-12-01T10:30:00+00:00",
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, SORGUN",
+      "neighborhoodName": "Sorgun",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sorgun",
+        "Yeni"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sorgun",
+          "sokaklar": [
+            "Köroğlu Sokak",
+            "Çiğdem Sokak",
+            "Savaşlar Sokak",
+            "Ahmet Çavuş Sokak",
+            "Şehit Ayhan Oğuz Sokak",
+            "Pamuk Dede Sokak",
+            "Mehmet Çavuş Sokak",
+            "Koca Muhtar Sokak",
+            "Sancakcılar Sokak",
+            "Menekşe Sokak",
+            "İmamoğlu Sokak",
+            "Beğböğrek Sokak",
+            "Oğuz Kaan Sokak",
+            "Öksüzler Sokak",
+            "Alperenler Sokak",
+            "Yağmur Baba Sokak",
+            "Sele Sokak",
+            "Karagöz Sokak",
+            "Semerci Sokak",
+            "Ahmet Onbaşı Sokak"
+          ],
+          "caddeler": [
+            "Şehit Necibettin Altay Caddesi",
+            "Yunus Emre Caddesi",
+            "Gazi Ali Çavuş Caddesi",
+            "Atatürk.. Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Fatih Sultan Mehmet Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [
+            "Lale Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Köroğlu Sokak",
+        "Çiğdem Sokak",
+        "Savaşlar Sokak",
+        "Ahmet Çavuş Sokak",
+        "Şehit Ayhan Oğuz Sokak",
+        "Pamuk Dede Sokak",
+        "Mehmet Çavuş Sokak",
+        "Koca Muhtar Sokak",
+        "Sancakcılar Sokak",
+        "Menekşe Sokak",
+        "İmamoğlu Sokak",
+        "Beğböğrek Sokak",
+        "Oğuz Kaan Sokak",
+        "Öksüzler Sokak",
+        "Alperenler Sokak",
+        "Yağmur Baba Sokak",
+        "Sele Sokak",
+        "Karagöz Sokak",
+        "Semerci Sokak",
+        "Ahmet Onbaşı Sokak",
+        "Lale Sokak"
+      ],
+      "avenues": [
+        "Şehit Necibettin Altay Caddesi",
+        "Yunus Emre Caddesi",
+        "Gazi Ali Çavuş Caddesi",
+        "Atatürk.. Caddesi",
+        "Fatih Sultan Mehmet Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Sorgun",
+          "lat": 40.3383084,
+          "lon": 32.2680968
+        },
+        {
+          "name": "Yeni",
+          "lat": 40.2120645,
+          "lon": 32.2415551
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-27T12:12:21+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 394389,
+      "identityKey": "b418c736c97d60366978ac97eef4a0845d84ef13bc7e1ed961f05e362e8fcaf7",
+      "sourcePath": "/ankara/gudul/elektrik/1-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-394389",
+      "sourceUrl": "https://kesintivar.com/ankara/gudul/elektrik/1-aralik-2026-gudul-ankara-elektrik-kesintisi-06-30-394389",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 58,
+      "districtName": "Güdül",
+      "districtSlug": "gudul",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-01T14:00:00+00:00",
+      "endedAt": "2026-12-01T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "GÜDÜL, YEŞİLÖZ",
+      "neighborhoodName": "Yeşilöz",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilöz",
+        "Güneyce"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilöz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneyce",
+          "sokaklar": [
+            "Ergenekon Sokak",
+            "Karagöl Sokak"
+          ],
+          "caddeler": [
+            "Bayrak Caddesi",
+            "Vatan Caddesi",
+            "Sancak Caddesi",
+            "Maraşal Fevzi Çakmak Caddesi",
+            "Mareşal Caddesi",
+            "Pirireis Caddesi",
+            "Hilal Caddesi",
+            "Yıldız Caddesi",
+            "Özal Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Mimarsinan- Meydanı",
+            "Perili Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Ergenekon Sokak",
+        "Karagöl Sokak"
+      ],
+      "avenues": [
+        "Bayrak Caddesi",
+        "Vatan Caddesi",
+        "Sancak Caddesi",
+        "Maraşal Fevzi Çakmak Caddesi",
+        "Mareşal Caddesi",
+        "Pirireis Caddesi",
+        "Hilal Caddesi",
+        "Yıldız Caddesi",
+        "Özal Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Mimarsinan- Meydanı",
+        "Perili Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Yeşilöz",
+          "lat": 40.2567035,
+          "lon": 32.2659133
+        },
+        {
+          "name": "Güneyce",
+          "lat": 40.0672904,
+          "lon": 32.2020559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-27T12:12:21+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

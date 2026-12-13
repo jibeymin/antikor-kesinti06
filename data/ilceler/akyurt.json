@@ -1,0 +1,3204 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 966,
+    "name": "Akyurt",
+    "slug": "akyurt",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 1,
+    "plannedCount": 11,
+    "completedCount": 20,
+    "electricCount": 32,
+    "waterCount": 0,
+    "totalCount": 32,
+    "neighborhoodCount": 26,
+    "neighborhoods": [
+      {
+        "name": "Ahmetadil",
+        "slug": "ahmetadil"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Balıkhisar",
+        "slug": "balikhisar"
+      },
+      {
+        "name": "Beyazıt",
+        "slug": "beyazit"
+      },
+      {
+        "name": "Büğdüz",
+        "slug": "bugduz"
+      },
+      {
+        "name": "Çam",
+        "slug": "cam"
+      },
+      {
+        "name": "Çardakbağı",
+        "slug": "cardakbagi"
+      },
+      {
+        "name": "Çınar",
+        "slug": "cinar"
+      },
+      {
+        "name": "Cücük",
+        "slug": "cucuk"
+      },
+      {
+        "name": "Elecik",
+        "slug": "elecik"
+      },
+      {
+        "name": "Güzelhisar",
+        "slug": "guzelhisar"
+      },
+      {
+        "name": "Haydar",
+        "slug": "haydar"
+      },
+      {
+        "name": "Kalaba",
+        "slug": "kalaba"
+      },
+      {
+        "name": "Karacakaya",
+        "slug": "karacakaya"
+      },
+      {
+        "name": "Karacalar",
+        "slug": "karacalar"
+      },
+      {
+        "name": "Karayatak",
+        "slug": "karayatak"
+      },
+      {
+        "name": "Kızık",
+        "slug": "kizik"
+      },
+      {
+        "name": "Kozayağı",
+        "slug": "kozayagi"
+      },
+      {
+        "name": "Samut",
+        "slug": "samut"
+      },
+      {
+        "name": "Saracalar",
+        "slug": "saracalar"
+      },
+      {
+        "name": "Şeyhler",
+        "slug": "seyhler"
+      },
+      {
+        "name": "Teberik",
+        "slug": "teberik"
+      },
+      {
+        "name": "Timurhan",
+        "slug": "timurhan"
+      },
+      {
+        "name": "Uzunlar",
+        "slug": "uzunlar"
+      },
+      {
+        "name": "Yeşiltepe",
+        "slug": "yesiltepe"
+      },
+      {
+        "name": "Yıldırım",
+        "slug": "yildirim"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.1158723,
+            40.0297331
+          ],
+          [
+            33.0855938,
+            40.0236519
+          ],
+          [
+            33.0781556,
+            40.0389495
+          ],
+          [
+            33.0696798,
+            40.0472042
+          ],
+          [
+            33.0553246,
+            40.0491671
+          ],
+          [
+            33.0531681,
+            40.0518937
+          ],
+          [
+            33.0437919,
+            40.0473023
+          ],
+          [
+            33.043016,
+            40.044573
+          ],
+          [
+            33.0292237,
+            40.0460074
+          ],
+          [
+            33.0267084,
+            40.0410041
+          ],
+          [
+            33.0196479,
+            40.0376081
+          ],
+          [
+            33.0109208,
+            40.0428315
+          ],
+          [
+            33.0039133,
+            40.0435065
+          ],
+          [
+            32.9997575,
+            40.0476561
+          ],
+          [
+            32.9853617,
+            40.0464355
+          ],
+          [
+            32.983212,
+            40.0500283
+          ],
+          [
+            32.9860633,
+            40.0594941
+          ],
+          [
+            32.9833417,
+            40.0597669
+          ],
+          [
+            32.9879086,
+            40.0759727
+          ],
+          [
+            32.9793366,
+            40.07239
+          ],
+          [
+            32.9724124,
+            40.0763944
+          ],
+          [
+            32.9661396,
+            40.0706725
+          ],
+          [
+            32.9631412,
+            40.0729923
+          ],
+          [
+            32.95408,
+            40.0736695
+          ],
+          [
+            32.9542864,
+            40.0777903
+          ],
+          [
+            32.9574264,
+            40.0834019
+          ],
+          [
+            32.9614342,
+            40.0834644
+          ],
+          [
+            32.9656476,
+            40.0871166
+          ],
+          [
+            32.9703032,
+            40.096975
+          ],
+          [
+            32.974848,
+            40.0978188
+          ],
+          [
+            32.9759888,
+            40.1033433
+          ],
+          [
+            32.9826995,
+            40.1109395
+          ],
+          [
+            32.9861614,
+            40.1099592
+          ],
+          [
+            32.9897124,
+            40.112237
+          ],
+          [
+            32.9881134,
+            40.1143321
+          ],
+          [
+            33.0018852,
+            40.11655
+          ],
+          [
+            33.0046819,
+            40.120665
+          ],
+          [
+            33.0099732,
+            40.1206996
+          ],
+          [
+            33.0198753,
+            40.1395293
+          ],
+          [
+            33.016466,
+            40.144063
+          ],
+          [
+            33.03154,
+            40.1510368
+          ],
+          [
+            33.0361597,
+            40.155876
+          ],
+          [
+            33.0356955,
+            40.1586232
+          ],
+          [
+            33.0401587,
+            40.1580903
+          ],
+          [
+            33.0500936,
+            40.1452401
+          ],
+          [
+            33.0523145,
+            40.1463063
+          ],
+          [
+            33.0513811,
+            40.1490782
+          ],
+          [
+            33.0574107,
+            40.1501197
+          ],
+          [
+            33.0598998,
+            40.1538755
+          ],
+          [
+            33.0661805,
+            40.1526721
+          ],
+          [
+            33.065833,
+            40.1572165
+          ],
+          [
+            33.0755332,
+            40.1567917
+          ],
+          [
+            33.0798828,
+            40.1664882
+          ],
+          [
+            33.0769479,
+            40.1688474
+          ],
+          [
+            33.0802309,
+            40.1706428
+          ],
+          [
+            33.0808873,
+            40.1795385
+          ],
+          [
+            33.0757248,
+            40.1802504
+          ],
+          [
+            33.0715352,
+            40.1875618
+          ],
+          [
+            33.0758321,
+            40.1879798
+          ],
+          [
+            33.0761003,
+            40.1922908
+          ],
+          [
+            33.0779457,
+            40.1926596
+          ],
+          [
+            33.0718088,
+            40.1986749
+          ],
+          [
+            33.0767391,
+            40.2008574
+          ],
+          [
+            33.0753862,
+            40.2044013
+          ],
+          [
+            33.0890628,
+            40.2022998
+          ],
+          [
+            33.0871918,
+            40.1997113
+          ],
+          [
+            33.1027439,
+            40.1991544
+          ],
+          [
+            33.101328,
+            40.1923477
+          ],
+          [
+            33.1043106,
+            40.1904301
+          ],
+          [
+            33.1057589,
+            40.192616
+          ],
+          [
+            33.1114953,
+            40.1887302
+          ],
+          [
+            33.1341443,
+            40.1895516
+          ],
+          [
+            33.1352667,
+            40.1843896
+          ],
+          [
+            33.1413326,
+            40.1805121
+          ],
+          [
+            33.1523867,
+            40.185606
+          ],
+          [
+            33.1590784,
+            40.1793199
+          ],
+          [
+            33.1700552,
+            40.1841581
+          ],
+          [
+            33.1768626,
+            40.1839472
+          ],
+          [
+            33.1847388,
+            40.1680385
+          ],
+          [
+            33.1927736,
+            40.172216
+          ],
+          [
+            33.2047492,
+            40.1724865
+          ],
+          [
+            33.2127486,
+            40.1773933
+          ],
+          [
+            33.2215456,
+            40.1777887
+          ],
+          [
+            33.2329998,
+            40.1736238
+          ],
+          [
+            33.2365441,
+            40.1747817
+          ],
+          [
+            33.239542,
+            40.1800977
+          ],
+          [
+            33.2448475,
+            40.1830931
+          ],
+          [
+            33.2561127,
+            40.198598
+          ],
+          [
+            33.2572141,
+            40.2051838
+          ],
+          [
+            33.2625213,
+            40.2099759
+          ],
+          [
+            33.2577888,
+            40.2165779
+          ],
+          [
+            33.2646102,
+            40.2183801
+          ],
+          [
+            33.2729537,
+            40.2260022
+          ],
+          [
+            33.2825789,
+            40.2253859
+          ],
+          [
+            33.2867137,
+            40.2216266
+          ],
+          [
+            33.2823817,
+            40.2200928
+          ],
+          [
+            33.2829548,
+            40.218253
+          ],
+          [
+            33.2897619,
+            40.2131632
+          ],
+          [
+            33.2864328,
+            40.2104361
+          ],
+          [
+            33.2931699,
+            40.2053112
+          ],
+          [
+            33.2948217,
+            40.1991118
+          ],
+          [
+            33.3038794,
+            40.1945435
+          ],
+          [
+            33.3063684,
+            40.1872902
+          ],
+          [
+            33.3098553,
+            40.1867083
+          ],
+          [
+            33.3103274,
+            40.1803805
+          ],
+          [
+            33.307216,
+            40.1754047
+          ],
+          [
+            33.3088361,
+            40.1743882
+          ],
+          [
+            33.3141361,
+            40.1782329
+          ],
+          [
+            33.3171938,
+            40.1766098
+          ],
+          [
+            33.3005818,
+            40.1555684
+          ],
+          [
+            33.2843229,
+            40.1541368
+          ],
+          [
+            33.2826562,
+            40.1491462
+          ],
+          [
+            33.2698511,
+            40.1413426
+          ],
+          [
+            33.2741288,
+            40.1386365
+          ],
+          [
+            33.277211,
+            40.1320528
+          ],
+          [
+            33.2930884,
+            40.1322657
+          ],
+          [
+            33.281716,
+            40.0943408
+          ],
+          [
+            33.2816755,
+            40.0877944
+          ],
+          [
+            33.2893839,
+            40.0878439
+          ],
+          [
+            33.2699739,
+            40.0671383
+          ],
+          [
+            33.2576428,
+            40.0721212
+          ],
+          [
+            33.2394598,
+            40.0633715
+          ],
+          [
+            33.2239942,
+            40.0645365
+          ],
+          [
+            33.2093146,
+            40.0601952
+          ],
+          [
+            33.2014598,
+            40.0632351
+          ],
+          [
+            33.1849929,
+            40.0608583
+          ],
+          [
+            33.1767479,
+            40.0536138
+          ],
+          [
+            33.1594317,
+            40.0511414
+          ],
+          [
+            33.1587309,
+            40.0468421
+          ],
+          [
+            33.1434674,
+            40.0483987
+          ],
+          [
+            33.133671,
+            40.045165
+          ],
+          [
+            33.1255018,
+            40.033924
+          ],
+          [
+            33.1207596,
+            40.0310242
+          ],
+          [
+            33.1158723,
+            40.0297331
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452196,
+      "identityKey": "79e8e599f02d9f3bedb84fe4794d80fdfe329d30de32755b9b9322890a13023b",
+      "sourcePath": "/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-23-45-452196",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-23-45-452196",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:45:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448516,
+      "identityKey": "6f2ff87cb65e5fb4fa077c00bca33fa864e3135fbb9ac2bb3f0e8e58507f8ab3",
+      "sourcePath": "/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-09-30-448516",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-09-30-448516",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T09:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T11:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, BALIKHİSAR",
+      "neighborhoodName": "Balıkhisar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Balıkhisar",
+        "Ahmetadil",
+        "Yıldırım",
+        "Atatürk",
+        "Beyazıt",
+        "Yeşiltepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Balıkhisar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Balıkhisar Köy İçi Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ankara2.kısım",
+            "Zaman 2",
+            "Erenler",
+            "Yazır Yolu",
+            "Vefa",
+            "Kılıç 2",
+            "Beste 4",
+            "Şehit İbrahim Akpunar",
+            "Şehit İsmail Kansu",
+            "Kılıç 5",
+            "Doruk",
+            "Safa",
+            "Devran",
+            "Bayrak",
+            "Derman",
+            "Kılıç 4"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [],
+          "caddeler": [
+            "Zaman Caddesi",
+            "Meziyet Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [
+            "İstiklal Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beyazıt",
+          "sokaklar": [
+            "Sögüt Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşiltepe",
+          "sokaklar": [
+            "Serçe Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "İstiklal Sokak",
+        "Sögüt Sokak",
+        "Serçe Sokak"
+      ],
+      "avenues": [
+        "Zaman Caddesi",
+        "Meziyet Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Balıkhisar Köy İçi Küme Evleri",
+        "Ankara2.kısım",
+        "Zaman 2",
+        "Erenler",
+        "Yazır Yolu",
+        "Vefa",
+        "Kılıç 2",
+        "Beste 4",
+        "Şehit İbrahim Akpunar",
+        "Şehit İsmail Kansu",
+        "Kılıç 5",
+        "Doruk",
+        "Safa",
+        "Devran",
+        "Bayrak",
+        "Derman",
+        "Kılıç 4"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        },
+        {
+          "name": "Balıkhisar",
+          "lat": 40.1024748,
+          "lon": 32.9994355
+        },
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        },
+        {
+          "name": "Yeşiltepe",
+          "lat": 40.1389577,
+          "lon": 33.089533
+        },
+        {
+          "name": "Atatürk",
+          "lat": 40.1299151,
+          "lon": 33.0944316
+        },
+        {
+          "name": "Beyazıt",
+          "lat": 40.1323446,
+          "lon": 33.0864482
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448570,
+      "identityKey": "0bac1e09fac892f1d2584301b185a53e5d9c1ff2c9ee0e715fc0c7edc8b0dd95",
+      "sourcePath": "/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-09-30-448570",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-09-30-448570",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T09:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T11:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "MERKEZ, SAĞLIK",
+      "neighborhoodName": "Fevzi Çakmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fevzi Çakmak",
+        "Gökçek",
+        "Sağlık",
+        "Atatürk",
+        "Gazi",
+        "Yunus Emre",
+        "Kafkas"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fevzi Çakmak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Gökçek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sağlık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Gazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kafkas",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 39.9641128,
+          "lon": 32.5816913
+        },
+        {
+          "name": "Yunus Emre",
+          "lat": 39.9779999,
+          "lon": 32.599985
+        },
+        {
+          "name": "Gökçek",
+          "lat": 39.9852085,
+          "lon": 32.5762678
+        },
+        {
+          "name": "Fevzi Çakmak",
+          "lat": 40.0129054,
+          "lon": 32.5172005
+        },
+        {
+          "name": "Gazi",
+          "lat": 39.7288134,
+          "lon": 32.3554379
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448518,
+      "identityKey": "99d82be1a05d1668d98fb52c2401070de121b2c775585a8109d01c8f21fa0228",
+      "sourcePath": "/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-30-448518",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-30-448518",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil",
+        "Yeşiltepe",
+        "Yıldırım",
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşiltepe",
+          "sokaklar": [
+            "Atlas Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hikmet Öz",
+            "Bıyıktay",
+            "Şinasi",
+            "Üzümlü",
+            "Atilla",
+            "Şahin",
+            "Bilgen"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [
+            "Geçit Sokak",
+            "Menekşe Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [
+            "Ceylan Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Atlas Sokak",
+        "Geçit Sokak",
+        "Menekşe Sokak",
+        "Ceylan Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hikmet Öz",
+        "Bıyıktay",
+        "Şinasi",
+        "Üzümlü",
+        "Atilla",
+        "Şahin",
+        "Bilgen"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        },
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        },
+        {
+          "name": "Yeşiltepe",
+          "lat": 40.1389577,
+          "lon": 33.089533
+        },
+        {
+          "name": "Atatürk",
+          "lat": 40.1299151,
+          "lon": 33.0944316
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448519,
+      "identityKey": "7a1eea946418c8a7f783f8b20766b450aa8b9e10a2b4ea76333939744c5fbe1f",
+      "sourcePath": "/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-15-448519",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/16-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-15-448519",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, YEŞİLTEPE",
+      "neighborhoodName": "Yeşiltepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşiltepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşiltepe",
+          "sokaklar": [
+            "Tunç Sokak",
+            "Uğur Sokak",
+            "Uzay Sokak",
+            "Oğuz Sokak",
+            "Tuna Sokak",
+            "Uzman Sokak",
+            "Özgün Sokak",
+            "Toraman Sokak",
+            "Ülkü Sokak",
+            "Alparslan Sokak",
+            "Özlem Sokak",
+            "Terzi Sokak",
+            "Akasya Sokak",
+            "Tuğra Sokak",
+            "Oflaz Sokak",
+            "Optimum Sokak",
+            "Oğlak Sokak",
+            "Oya Sokak",
+            "Tılsım Sokak",
+            "Aybüke Sokak",
+            "Titiz Sokak",
+            "Opal Sokak",
+            "Teselli Sokak",
+            "Yaldız Sokak",
+            "Tertip Sokak",
+            "Zil Sokak",
+            "Özgür Sokak",
+            "Yankı Sokak",
+            "Tercüman Sokak",
+            "Alptekin Sokak",
+            "Zümrüt Sokak",
+            "Oymak Sokak",
+            "Tutku Sokak",
+            "İmren Sokak",
+            "Zakkum Sokak",
+            "Ömür Sokak",
+            "Oltu Sokak"
+          ],
+          "caddeler": [
+            "Bağlar Caddesi",
+            "Elçi Caddesi",
+            "Mehmet Özal Caddesi",
+            "Ender Caddesi",
+            "Muslihattin Tunca Caddesi",
+            "Yılmaz Caddesi",
+            "Uzayan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yıldız",
+            "Bozyer"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Tunç Sokak",
+        "Uğur Sokak",
+        "Uzay Sokak",
+        "Oğuz Sokak",
+        "Tuna Sokak",
+        "Uzman Sokak",
+        "Özgün Sokak",
+        "Toraman Sokak",
+        "Ülkü Sokak",
+        "Alparslan Sokak",
+        "Özlem Sokak",
+        "Terzi Sokak",
+        "Akasya Sokak",
+        "Tuğra Sokak",
+        "Oflaz Sokak",
+        "Optimum Sokak",
+        "Oğlak Sokak",
+        "Oya Sokak",
+        "Tılsım Sokak",
+        "Aybüke Sokak",
+        "Titiz Sokak",
+        "Opal Sokak",
+        "Teselli Sokak",
+        "Yaldız Sokak",
+        "Tertip Sokak",
+        "Zil Sokak",
+        "Özgür Sokak",
+        "Yankı Sokak",
+        "Tercüman Sokak",
+        "Alptekin Sokak",
+        "Zümrüt Sokak",
+        "Oymak Sokak",
+        "Tutku Sokak",
+        "İmren Sokak",
+        "Zakkum Sokak",
+        "Ömür Sokak",
+        "Oltu Sokak"
+      ],
+      "avenues": [
+        "Bağlar Caddesi",
+        "Elçi Caddesi",
+        "Mehmet Özal Caddesi",
+        "Ender Caddesi",
+        "Muslihattin Tunca Caddesi",
+        "Yılmaz Caddesi",
+        "Uzayan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Yıldız",
+        "Bozyer"
+      ],
+      "coordinates": [
+        {
+          "name": "Yeşiltepe",
+          "lat": 40.1389577,
+          "lon": 33.089533
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448515,
+      "identityKey": "6386581f7c843e3bf779264770325df9c534762fbc966d88cb7c6d6fe995c0e5",
+      "sourcePath": "/ankara/akyurt/elektrik/15-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-448515",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/15-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-448515",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T08:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, GÜLDARPI, KARŞIYAKA",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk",
+        "Yeşiltepe",
+        "Yıldırım"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Güldarpı",
+            "Karşıyaka",
+            "10",
+            "11",
+            "Hükümet1.kısım",
+            "İzzet Korman",
+            "P.t.t",
+            "Şehit Fatih Korçam",
+            "Şamdan",
+            "İnci",
+            "2",
+            "6",
+            "1011",
+            "Deva",
+            "Yavuz",
+            "Arda",
+            "Santral",
+            "Ant",
+            "4",
+            "Filiz",
+            "Arı",
+            "9",
+            "Kıbrıs"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [
+            "Şehit Mustafa Kale Caddesi",
+            "Fidanlık Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşiltepe",
+          "sokaklar": [
+            "Ege Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [
+            "Mercan Sokak",
+            "Mutlu Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Ege Sokak",
+        "Mercan Sokak",
+        "Mutlu Sokak"
+      ],
+      "avenues": [
+        "Şehit Mustafa Kale Caddesi",
+        "Fidanlık Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Güldarpı",
+        "Karşıyaka",
+        "10",
+        "11",
+        "Hükümet1.kısım",
+        "İzzet Korman",
+        "P.t.t",
+        "Şehit Fatih Korçam",
+        "Şamdan",
+        "İnci",
+        "2",
+        "6",
+        "1011",
+        "Deva",
+        "Yavuz",
+        "Arda",
+        "Santral",
+        "Ant",
+        "4",
+        "Filiz",
+        "Arı",
+        "9",
+        "Kıbrıs"
+      ],
+      "coordinates": [
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        },
+        {
+          "name": "Yeşiltepe",
+          "lat": 40.1389577,
+          "lon": 33.089533
+        },
+        {
+          "name": "Atatürk",
+          "lat": 40.1299151,
+          "lon": 33.0944316
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448514,
+      "identityKey": "5a576d9de763438daede92bf0014db9e96c17e77cfbf20981ef5a7998b403973",
+      "sourcePath": "/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-30-448514",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-30-448514",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, BÜĞDÜZ",
+      "neighborhoodName": "Büğdüz",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Büğdüz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Büğdüz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Büğdüzsılınecek",
+            "Ortayol",
+            "Güldarpı Kümeevleri",
+            "Harmanyolu"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Büğdüzsılınecek",
+        "Ortayol",
+        "Güldarpı Kümeevleri",
+        "Harmanyolu"
+      ],
+      "coordinates": [
+        {
+          "name": "Büğdüz",
+          "lat": 40.1199188,
+          "lon": 33.0456371
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448513,
+      "identityKey": "ae6dd59cf06a712a02d9819a5c68e78e413188a246fdf37455cc145b5ad623f3",
+      "sourcePath": "/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-30-448513",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-30-448513",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, KALABA",
+      "neighborhoodName": "Kalaba",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kalaba"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kalaba",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlar Galaba Küme Evleri",
+            "Galaba- Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Taşpınar"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Bağlar Galaba Küme Evleri",
+        "Galaba- Küme Evleri",
+        "Taşpınar"
+      ],
+      "coordinates": [
+        {
+          "name": "Kalaba",
+          "lat": 40.1565078,
+          "lon": 33.0935766
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448511,
+      "identityKey": "ffd73c7d9765e1b694b9c8e1f2a67376b0a011b032d1d96e4495fa25b66d5775",
+      "sourcePath": "/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-448511",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-448511",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, BÜĞDÜZ",
+      "neighborhoodName": "Büğdüz",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Büğdüz",
+        "Saracalar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Büğdüz",
+          "sokaklar": [
+            "159 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saracalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Taşpınar"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "159 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Taşpınar"
+      ],
+      "coordinates": [
+        {
+          "name": "Büğdüz",
+          "lat": 40.1199188,
+          "lon": 33.0456371
+        },
+        {
+          "name": "Saracalar",
+          "lat": 40.077668,
+          "lon": 32.967888
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448517,
+      "identityKey": "aa30fd95e3127977f2917eb30e78053c3fc36cdbb0957cd03b3cb737d182d044",
+      "sourcePath": "/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-448517",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/14-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-448517",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "226",
+            "Atadan",
+            "Etlik",
+            "Mustafa Üstündağ",
+            "Adnan Yüksel"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "226",
+        "Atadan",
+        "Etlik",
+        "Mustafa Üstündağ",
+        "Adnan Yüksel"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441229,
+      "identityKey": "ce055a83dcaf1a730150a990af8c14ba9dbf03905b2f281246cf18980d94b24e",
+      "sourcePath": "/ankara/akyurt/elektrik/13-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-15-441229",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/13-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-15-441229",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, BALIKHİSAR",
+      "neighborhoodName": "Balıkhisar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Balıkhisar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Balıkhisar",
+          "sokaklar": [],
+          "caddeler": [
+            "48 Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [
+            "Balıkhisar Köy İçi Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "48 Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [
+        "Balıkhisar Köy İçi Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Balıkhisar",
+          "lat": 40.1024748,
+          "lon": 32.9994355
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441230,
+      "identityKey": "7e5eb8c6d511dba8805c1288c0e9635dba2b8f7b4ef5d0c83c04187a3082f60b",
+      "sourcePath": "/ankara/akyurt/elektrik/13-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-441230",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/13-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-441230",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T11:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "12",
+            "19",
+            "2185",
+            "15",
+            "18",
+            "Şehit Meryem Yılmaztürk"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "12",
+        "19",
+        "2185",
+        "15",
+        "18",
+        "Şehit Meryem Yılmaztürk"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 436415,
+      "identityKey": "a0ee17524b983d17a842fa51fe587f8845c96b09a9ddf74f9f5a1d53bd343535",
+      "sourcePath": "/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-30-436415",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-30-436415",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "447",
+            "429",
+            "433",
+            "434",
+            "448",
+            "435"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "447",
+        "429",
+        "433",
+        "434",
+        "448",
+        "435"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450596,
+      "identityKey": "6bc32757b7d5c03165c4343b3257b88a4ee2ae3f4198e7434eb3ab4bd265a63e",
+      "sourcePath": "/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-11-26-450596",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-11-26-450596",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:26:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 154,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, BÜĞDÜZ",
+      "neighborhoodName": "Büğdüz",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Büğdüz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Büğdüz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Büğdüz",
+          "lat": 40.1199188,
+          "lon": 33.0456371
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436419,
+      "identityKey": "5ed3de8c868f6f7794b3687f8c2801679f5a3e5a6a0b67a9fb1b863735d01470",
+      "sourcePath": "/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-15-436419",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-15-436419",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-12T11:15:00+00:00",
+      "endedAt": "2026-12-12T11:15:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, SARACALAR",
+      "neighborhoodName": "Saracalar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saracalar",
+        "Yıldırım"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saracalar",
+          "sokaklar": [
+            "62 Sokak",
+            "64 Sokak"
+          ],
+          "caddeler": [
+            "63 Caddesi",
+            "59 Caddesi",
+            "61 Caddesi",
+            "50 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "62 Sokak",
+        "64 Sokak"
+      ],
+      "avenues": [
+        "63 Caddesi",
+        "59 Caddesi",
+        "61 Caddesi",
+        "50 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        },
+        {
+          "name": "Saracalar",
+          "lat": 40.077668,
+          "lon": 32.967888
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436416,
+      "identityKey": "f8a8cb2d47e7e7a1020d7537ee1395eeaff7b320d8b9fa243b293bcf62a12372",
+      "sourcePath": "/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-436416",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/12-aralik-2026-akyurt-ankara-elektrik-kesintisi-06-00-436416",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T08:00:00+00:00",
+      "endedAt": "2026-12-12T08:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil",
+        "Yıldırım",
+        "Kalaba",
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [
+            "Mısır Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Özbek 3",
+            "Tugay",
+            "Ulus 2",
+            "Ulus 3",
+            "Öztürk",
+            "Çatal",
+            "Nadide 1",
+            "Aliyurt",
+            "Hicran 1",
+            "Özbek",
+            "Yiğitli 1",
+            "Özbek 4",
+            "Ferda",
+            "Öztürk 1",
+            "Özbek 5",
+            "Yiğitli 2"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kalaba",
+          "sokaklar": [
+            "Bayır Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [
+            "Cennet Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Mısır Sokak",
+        "Bayır Sokak",
+        "Cennet Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Özbek 3",
+        "Tugay",
+        "Ulus 2",
+        "Ulus 3",
+        "Öztürk",
+        "Çatal",
+        "Nadide 1",
+        "Aliyurt",
+        "Hicran 1",
+        "Özbek",
+        "Yiğitli 1",
+        "Özbek 4",
+        "Ferda",
+        "Öztürk 1",
+        "Özbek 5",
+        "Yiğitli 2"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        },
+        {
+          "name": "Kalaba",
+          "lat": 40.1565078,
+          "lon": 33.0935766
+        },
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        },
+        {
+          "name": "Atatürk",
+          "lat": 40.1299151,
+          "lon": 33.0944316
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448521,
+      "identityKey": "3f931f444e00af576db4b6691c383a942f4fd653ad4536351439640f2535a183",
+      "sourcePath": "/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-22-13-448521",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-22-13-448521",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T22:13:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:29+00:00",
+      "durationMinutes": 119,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, BEYAZIT",
+      "neighborhoodName": "Beyazıt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beyazıt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beyazıt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beyazıt",
+          "lat": 40.1323446,
+          "lon": 33.0864482
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448520,
+      "identityKey": "16388567c8b48aa207bb9b1a44e663718f0ce5201d6b84b52e7fe220690225df",
+      "sourcePath": "/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-17-38-448520",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-17-38-448520",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T17:38:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:29+00:00",
+      "durationMinutes": 394,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL, KARACAKAYA",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil",
+        "Karacakaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karacakaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        },
+        {
+          "name": "Karacakaya",
+          "lat": 40.1457335,
+          "lon": 33.2292666
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445584,
+      "identityKey": "29668997f085b3e6a6f437dfa6e4a422dbf426d64f440a4493c7c96aa182368e",
+      "sourcePath": "/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-11-35-445584",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-11-35-445584",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:35:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 41,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445583,
+      "identityKey": "3954c7eb4f14217fa402961dbfe4d6d0a2ad06f5f38f6d3815615c396f16ff07",
+      "sourcePath": "/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-59-445583",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-59-445583",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:59:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 77,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445582,
+      "identityKey": "e6896f2f32404560571f6095b4f9c328c54b00400a2a9e37ec772ce30b8ccb93",
+      "sourcePath": "/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-09-10-445582",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-09-10-445582",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:10:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 186,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, TEBERİK",
+      "neighborhoodName": "Teberik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Teberik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Teberik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Teberik",
+          "lat": 40.0548424,
+          "lon": 33.067872
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445581,
+      "identityKey": "f961ec32c49c384ad61227a7220d3a2ecbeb7f8f7c060decbc16f2e0301dbfa3",
+      "sourcePath": "/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-05-50-445581",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/11-aralik-2026-akyurt-ankara-elektrik-kesintisi-05-50-445581",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T05:50:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 386,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, TEBERİK",
+      "neighborhoodName": "Teberik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Teberik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Teberik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Teberik",
+          "lat": 40.0548424,
+          "lon": 33.067872
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441233,
+      "identityKey": "8ce6c2def8a3b1e73ac9175d4a33e1dda981602102ab792fb284ce8924547750",
+      "sourcePath": "/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-11-35-441233",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-11-35-441233",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T11:35:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:00+00:00",
+      "durationMinutes": 40,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426655,
+      "identityKey": "aadf3b51666f84e601113e7b95a4af0868500b5af8414f2b5cf4517a58623cb8",
+      "sourcePath": "/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-30-426655",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-30-426655",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T12:00:00+00:00",
+      "endedAt": "2026-12-10T12:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Fatih",
+            "Bülbüller"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Fatih",
+        "Bülbüller"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441232,
+      "identityKey": "5a7aa892acf84b9255e7dc18a888a4bbe83bfa638496e0390c2a98ade970a4e2",
+      "sourcePath": "/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-20-441232",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-20-441232",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T10:20:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:00+00:00",
+      "durationMinutes": 115,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441231,
+      "identityKey": "a2291493e476330862f5e933961385da49007c5761b3e7af82e6924e136b58c5",
+      "sourcePath": "/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-11-441231",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/10-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-11-441231",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T10:11:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:00+00:00",
+      "durationMinutes": 124,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416757,
+      "identityKey": "bd586f0969307b2f8bc15b19f627f20650c48bdd5b2bd656fcac23d25eb449df",
+      "sourcePath": "/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-30-416757",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-30-416757",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Fatih"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Fatih"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436423,
+      "identityKey": "eea7382e8c038b19ded84a0bb29bb80d3b2230adfb0696111da720f44d74ce7d",
+      "sourcePath": "/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-05-436423",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-12-05-436423",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T12:05:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-09T12:15:57+00:00",
+      "durationMinutes": 11,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416755,
+      "identityKey": "2c5faa6181857eca089684774c172ca0dc4e0012e9297cf64716c014da89b7aa",
+      "sourcePath": "/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-30-416755",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-10-30-416755",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-09T12:00:00+00:00",
+      "endedAt": "2026-12-09T12:00:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AKYURT, AHMETADİL",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Şehit Ömer Halisdemir"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Şehit Ömer Halisdemir"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436422,
+      "identityKey": "81b74302a249a9e7e36cbf647a800f471263c5f5bbc20c4f6abcc97952d1ddc7",
+      "sourcePath": "/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-08-37-436422",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-08-37-436422",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T08:37:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-09T12:15:57+00:00",
+      "durationMinutes": 219,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, KOZAYAĞI",
+      "neighborhoodName": "Kozayağı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kozayağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kozayağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kozayağı",
+          "lat": 40.1348524,
+          "lon": 33.2588755
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436421,
+      "identityKey": "2371c12c130f9908ab0d53734cc7d67858f54734aa0e56c34cb94e247777c284",
+      "sourcePath": "/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-07-03-436421",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-07-03-436421",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:03:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-09T12:15:57+00:00",
+      "durationMinutes": 313,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, AHMETADİL, KOZAYAĞI, YILDIRIM",
+      "neighborhoodName": "Ahmetadil",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahmetadil",
+        "Kozayağı",
+        "Yıldırım"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahmetadil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kozayağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ahmetadil",
+          "lat": 40.1068361,
+          "lon": 33.2368546
+        },
+        {
+          "name": "Kozayağı",
+          "lat": 40.1348524,
+          "lon": 33.2588755
+        },
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436420,
+      "identityKey": "dff714efb3ff1f6241f68194d7538650b7c7aa2fa5dd873833555af577b01ea3",
+      "sourcePath": "/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-05-14-436420",
+      "sourceUrl": "https://kesintivar.com/ankara/akyurt/elektrik/9-aralik-2026-akyurt-ankara-elektrik-kesintisi-05-14-436420",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 966,
+      "districtName": "Akyurt",
+      "districtSlug": "akyurt",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T05:14:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-09T12:15:57+00:00",
+      "durationMinutes": 422,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AKYURT, YILDIRIM",
+      "neighborhoodName": "Yıldırım",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yıldırım"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yıldırım",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yıldırım",
+          "lat": 40.122443,
+          "lon": 33.0759373
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

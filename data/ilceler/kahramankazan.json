@@ -1,0 +1,2796 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 51,
+    "name": "Kahramankazan",
+    "slug": "kahramankazan",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 0,
+    "plannedCount": 10,
+    "completedCount": 20,
+    "electricCount": 30,
+    "waterCount": 0,
+    "totalCount": 30,
+    "neighborhoodCount": 52,
+    "neighborhoods": [
+      {
+        "name": "Ahi",
+        "slug": "ahi"
+      },
+      {
+        "name": "Akçaören",
+        "slug": "akcaoren"
+      },
+      {
+        "name": "Akıncı",
+        "slug": "akinci"
+      },
+      {
+        "name": "Akören",
+        "slug": "akoren"
+      },
+      {
+        "name": "Alpagut",
+        "slug": "alpagut"
+      },
+      {
+        "name": "Aşağıkaraören",
+        "slug": "asagikaraoren"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Aydın",
+        "slug": "aydin"
+      },
+      {
+        "name": "Balıkhisar",
+        "slug": "balikhisar"
+      },
+      {
+        "name": "Beşiktaş",
+        "slug": "besiktas"
+      },
+      {
+        "name": "Bitik",
+        "slug": "bitik"
+      },
+      {
+        "name": "Çalta",
+        "slug": "calta"
+      },
+      {
+        "name": "Ciğir",
+        "slug": "cigir"
+      },
+      {
+        "name": "Çimşit",
+        "slug": "cimsit"
+      },
+      {
+        "name": "Dağyaka",
+        "slug": "dagyaka"
+      },
+      {
+        "name": "Dutözü",
+        "slug": "dutozu"
+      },
+      {
+        "name": "Emirgazi",
+        "slug": "emirgazi"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Fethiye",
+        "slug": "fethiye"
+      },
+      {
+        "name": "Günbaşı",
+        "slug": "gunbasi"
+      },
+      {
+        "name": "Güvenç",
+        "slug": "guvenc"
+      },
+      {
+        "name": "İçören",
+        "slug": "icoren"
+      },
+      {
+        "name": "İmrendi",
+        "slug": "imrendi"
+      },
+      {
+        "name": "İnceğiz",
+        "slug": "incegiz"
+      },
+      {
+        "name": "İne",
+        "slug": "ine"
+      },
+      {
+        "name": "İymir",
+        "slug": "iymir"
+      },
+      {
+        "name": "Kahramankazan Merkez",
+        "slug": "kahramankazan-merkez"
+      },
+      {
+        "name": "Kanuni Sultan Süleyman",
+        "slug": "kanuni-sultan-suleyman"
+      },
+      {
+        "name": "Karalar",
+        "slug": "karalar"
+      },
+      {
+        "name": "Kayı",
+        "slug": "kayi"
+      },
+      {
+        "name": "Kılıçlar",
+        "slug": "kiliclar"
+      },
+      {
+        "name": "Kınık",
+        "slug": "kinik"
+      },
+      {
+        "name": "Kışla",
+        "slug": "kisla"
+      },
+      {
+        "name": "Kumpınar",
+        "slug": "kumpinar"
+      },
+      {
+        "name": "Örencik",
+        "slug": "orencik"
+      },
+      {
+        "name": "Orhaniye",
+        "slug": "orhaniye"
+      },
+      {
+        "name": "Peçenek",
+        "slug": "pecenek"
+      },
+      {
+        "name": "Sancar",
+        "slug": "sancar"
+      },
+      {
+        "name": "Saraç",
+        "slug": "sarac"
+      },
+      {
+        "name": "Saray",
+        "slug": "saray"
+      },
+      {
+        "name": "Sarıayak",
+        "slug": "sariayak"
+      },
+      {
+        "name": "Sarılar",
+        "slug": "sarilar"
+      },
+      {
+        "name": "Satıkadın",
+        "slug": "satikadin"
+      },
+      {
+        "name": "Soğucak",
+        "slug": "sogucak"
+      },
+      {
+        "name": "Tekke",
+        "slug": "tekke"
+      },
+      {
+        "name": "Uçarı",
+        "slug": "ucari"
+      },
+      {
+        "name": "Yakupderviş",
+        "slug": "yakupdervis"
+      },
+      {
+        "name": "Yassıören",
+        "slug": "yassioren"
+      },
+      {
+        "name": "Yavuz Sultan Selim",
+        "slug": "yavuz-sultan-selim"
+      },
+      {
+        "name": "Yayalar",
+        "slug": "yayalar"
+      },
+      {
+        "name": "Yazıbeyli",
+        "slug": "yazibeyli"
+      },
+      {
+        "name": "Yıldırımbeyazıt",
+        "slug": "yildirimbeyazit"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.5854597,
+            40.0534747
+          ],
+          [
+            32.5888882,
+            40.0456889
+          ],
+          [
+            32.587448,
+            40.0386235
+          ],
+          [
+            32.6098884,
+            40.0341449
+          ],
+          [
+            32.6306694,
+            40.0249922
+          ],
+          [
+            32.6347269,
+            40.0333052
+          ],
+          [
+            32.6552885,
+            40.033767
+          ],
+          [
+            32.6524921,
+            40.0417432
+          ],
+          [
+            32.6562755,
+            40.0458988
+          ],
+          [
+            32.6544112,
+            40.0483333
+          ],
+          [
+            32.6559465,
+            40.0505159
+          ],
+          [
+            32.6654871,
+            40.058574
+          ],
+          [
+            32.6857745,
+            40.0658759
+          ],
+          [
+            32.6862132,
+            40.068939
+          ],
+          [
+            32.7022238,
+            40.0832041
+          ],
+          [
+            32.7191118,
+            40.0890771
+          ],
+          [
+            32.7284331,
+            40.093901
+          ],
+          [
+            32.7287072,
+            40.0963338
+          ],
+          [
+            32.7411702,
+            40.0950495
+          ],
+          [
+            32.7431672,
+            40.1097544
+          ],
+          [
+            32.7478002,
+            40.1123658
+          ],
+          [
+            32.7528946,
+            40.1404905
+          ],
+          [
+            32.7718571,
+            40.1401938
+          ],
+          [
+            32.7768616,
+            40.1438855
+          ],
+          [
+            32.7790421,
+            40.1495395
+          ],
+          [
+            32.7848873,
+            40.1498656
+          ],
+          [
+            32.7854573,
+            40.1544009
+          ],
+          [
+            32.7821126,
+            40.1578792
+          ],
+          [
+            32.7839085,
+            40.1605239
+          ],
+          [
+            32.7835247,
+            40.1709573
+          ],
+          [
+            32.7864856,
+            40.171879
+          ],
+          [
+            32.7879667,
+            40.1780799
+          ],
+          [
+            32.7953443,
+            40.1803958
+          ],
+          [
+            32.7958617,
+            40.1865414
+          ],
+          [
+            32.8109992,
+            40.1871414
+          ],
+          [
+            32.8186781,
+            40.1938207
+          ],
+          [
+            32.8250424,
+            40.194781
+          ],
+          [
+            32.8243958,
+            40.1995062
+          ],
+          [
+            32.8181713,
+            40.2037649
+          ],
+          [
+            32.8154504,
+            40.209623
+          ],
+          [
+            32.8179311,
+            40.2167567
+          ],
+          [
+            32.8077396,
+            40.2267271
+          ],
+          [
+            32.8052996,
+            40.2328393
+          ],
+          [
+            32.8088441,
+            40.235032
+          ],
+          [
+            32.8047896,
+            40.2368235
+          ],
+          [
+            32.8447369,
+            40.2479423
+          ],
+          [
+            32.8441423,
+            40.2532199
+          ],
+          [
+            32.8371146,
+            40.2551045
+          ],
+          [
+            32.8376837,
+            40.2603961
+          ],
+          [
+            32.834468,
+            40.2619988
+          ],
+          [
+            32.8351575,
+            40.2642187
+          ],
+          [
+            32.8307171,
+            40.2646671
+          ],
+          [
+            32.8253113,
+            40.2699029
+          ],
+          [
+            32.8237671,
+            40.2791359
+          ],
+          [
+            32.8208899,
+            40.2827355
+          ],
+          [
+            32.8180195,
+            40.2854137
+          ],
+          [
+            32.8132203,
+            40.285759
+          ],
+          [
+            32.8112169,
+            40.2836145
+          ],
+          [
+            32.8085552,
+            40.2853483
+          ],
+          [
+            32.8124243,
+            40.2954518
+          ],
+          [
+            32.8160185,
+            40.2922364
+          ],
+          [
+            32.8253013,
+            40.2950516
+          ],
+          [
+            32.847732,
+            40.3038484
+          ],
+          [
+            32.8582252,
+            40.3127395
+          ],
+          [
+            32.8647295,
+            40.3121393
+          ],
+          [
+            32.8645888,
+            40.3169532
+          ],
+          [
+            32.85925,
+            40.3189983
+          ],
+          [
+            32.8726607,
+            40.3227031
+          ],
+          [
+            32.8733629,
+            40.3378093
+          ],
+          [
+            32.8616208,
+            40.338061
+          ],
+          [
+            32.8602178,
+            40.3353426
+          ],
+          [
+            32.8523209,
+            40.3366739
+          ],
+          [
+            32.8288476,
+            40.3327659
+          ],
+          [
+            32.8216552,
+            40.328618
+          ],
+          [
+            32.8202021,
+            40.322419
+          ],
+          [
+            32.8162516,
+            40.3185069
+          ],
+          [
+            32.8143964,
+            40.3204904
+          ],
+          [
+            32.8146836,
+            40.3185519
+          ],
+          [
+            32.8031183,
+            40.3185124
+          ],
+          [
+            32.7990046,
+            40.3196678
+          ],
+          [
+            32.8001678,
+            40.3218666
+          ],
+          [
+            32.7788305,
+            40.326576
+          ],
+          [
+            32.7733584,
+            40.3167441
+          ],
+          [
+            32.7683253,
+            40.3137434
+          ],
+          [
+            32.7521266,
+            40.3083959
+          ],
+          [
+            32.750168,
+            40.3092961
+          ],
+          [
+            32.7509082,
+            40.3134357
+          ],
+          [
+            32.7493385,
+            40.3131458
+          ],
+          [
+            32.7478107,
+            40.3101273
+          ],
+          [
+            32.7380337,
+            40.3077946
+          ],
+          [
+            32.7368076,
+            40.3049722
+          ],
+          [
+            32.7317712,
+            40.3061161
+          ],
+          [
+            32.7281589,
+            40.3040374
+          ],
+          [
+            32.7325829,
+            40.2993087
+          ],
+          [
+            32.7120342,
+            40.297438
+          ],
+          [
+            32.7089646,
+            40.2858859
+          ],
+          [
+            32.6858828,
+            40.2950676
+          ],
+          [
+            32.6688197,
+            40.2951623
+          ],
+          [
+            32.6673305,
+            40.296582
+          ],
+          [
+            32.6711155,
+            40.2984276
+          ],
+          [
+            32.669254,
+            40.3031598
+          ],
+          [
+            32.6740938,
+            40.3045793
+          ],
+          [
+            32.6760793,
+            40.3080808
+          ],
+          [
+            32.6745901,
+            40.3117714
+          ],
+          [
+            32.6603812,
+            40.32147
+          ],
+          [
+            32.6479096,
+            40.3242137
+          ],
+          [
+            32.6430078,
+            40.318395
+          ],
+          [
+            32.6345073,
+            40.3175434
+          ],
+          [
+            32.6304121,
+            40.3143736
+          ],
+          [
+            32.6201122,
+            40.3146575
+          ],
+          [
+            32.6103222,
+            40.3109531
+          ],
+          [
+            32.6092778,
+            40.3143277
+          ],
+          [
+            32.6051902,
+            40.3160538
+          ],
+          [
+            32.5963496,
+            40.3152685
+          ],
+          [
+            32.5831317,
+            40.3082654
+          ],
+          [
+            32.5832175,
+            40.3061709
+          ],
+          [
+            32.5645923,
+            40.3039454
+          ],
+          [
+            32.5633048,
+            40.3021126
+          ],
+          [
+            32.5511169,
+            40.3049273
+          ],
+          [
+            32.546482,
+            40.299036
+          ],
+          [
+            32.5399589,
+            40.2987742
+          ],
+          [
+            32.5365256,
+            40.301458
+          ],
+          [
+            32.5310325,
+            40.2973995
+          ],
+          [
+            32.5296592,
+            40.2803115
+          ],
+          [
+            32.5338649,
+            40.280246
+          ],
+          [
+            32.5415897,
+            40.2723225
+          ],
+          [
+            32.5451295,
+            40.26293
+          ],
+          [
+            32.5544987,
+            40.2597576
+          ],
+          [
+            32.5573663,
+            40.2514942
+          ],
+          [
+            32.564201,
+            40.2486632
+          ],
+          [
+            32.5468958,
+            40.2510407
+          ],
+          [
+            32.5286547,
+            40.2501845
+          ],
+          [
+            32.5144216,
+            40.2413444
+          ],
+          [
+            32.5200885,
+            40.2339046
+          ],
+          [
+            32.5233437,
+            40.2355507
+          ],
+          [
+            32.5308858,
+            40.2335079
+          ],
+          [
+            32.5436496,
+            40.2297097
+          ],
+          [
+            32.5478056,
+            40.2262373
+          ],
+          [
+            32.5418472,
+            40.2156196
+          ],
+          [
+            32.5460834,
+            40.2131337
+          ],
+          [
+            32.5391339,
+            40.2122464
+          ],
+          [
+            32.5396686,
+            40.2086392
+          ],
+          [
+            32.544788,
+            40.2066427
+          ],
+          [
+            32.5500527,
+            40.1989891
+          ],
+          [
+            32.5476662,
+            40.1913069
+          ],
+          [
+            32.5339782,
+            40.1900033
+          ],
+          [
+            32.5264625,
+            40.18551
+          ],
+          [
+            32.5396059,
+            40.1787972
+          ],
+          [
+            32.5283406,
+            40.1713345
+          ],
+          [
+            32.5260895,
+            40.1674781
+          ],
+          [
+            32.5274692,
+            40.1645648
+          ],
+          [
+            32.5159317,
+            40.1560362
+          ],
+          [
+            32.5116455,
+            40.1450105
+          ],
+          [
+            32.5236726,
+            40.1282286
+          ],
+          [
+            32.5300455,
+            40.1246518
+          ],
+          [
+            32.5327814,
+            40.1196966
+          ],
+          [
+            32.5392616,
+            40.1180311
+          ],
+          [
+            32.5540459,
+            40.1009471
+          ],
+          [
+            32.5576615,
+            40.0984358
+          ],
+          [
+            32.5611591,
+            40.1027607
+          ],
+          [
+            32.5678754,
+            40.0994453
+          ],
+          [
+            32.541976,
+            40.0688147
+          ],
+          [
+            32.5427484,
+            40.0670372
+          ],
+          [
+            32.5508058,
+            40.0576106
+          ],
+          [
+            32.5720983,
+            40.046917
+          ],
+          [
+            32.5800715,
+            40.0572788
+          ],
+          [
+            32.5854183,
+            40.0550415
+          ],
+          [
+            32.5854597,
+            40.0534747
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 448668,
+      "identityKey": "757f8def0473a8349108655fd64f4d493f8023088891172e9bca9d4c633d9b1d",
+      "sourcePath": "/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448668",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448668",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, ALPAGUT",
+      "neighborhoodName": "Alpagut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alpagut",
+        "Kılıçlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alpagut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kılıçlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kılıçlar Küme Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kılıçlar Küme Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alpagut",
+          "lat": 40.211289,
+          "lon": 32.724937
+        },
+        {
+          "name": "Kılıçlar",
+          "lat": 40.1735211,
+          "lon": 32.7686018
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448669,
+      "identityKey": "89df977e8de7d9c0e6f9e030612a24feca76b88994774b71282903be9065225b",
+      "sourcePath": "/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-45-448669",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-45-448669",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:45:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:45:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 360,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [
+            "1 Nolu Caddesi"
+          ],
+          "bulvarlar": [
+            "100. Yıl Bulvarı",
+            "Fatih Sultan Mehmet Bulvarı",
+            "Bekir Adıbelli Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1 Nolu Caddesi"
+      ],
+      "boulevards": [
+        "100. Yıl Bulvarı",
+        "Fatih Sultan Mehmet Bulvarı",
+        "Bekir Adıbelli Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448670,
+      "identityKey": "5525d401abee43e7a5a626cf35170071e61f22abf106e9caab9f3c5675d4d9d8",
+      "sourcePath": "/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-45-448670",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-45-448670",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:45:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:45:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 360,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448671,
+      "identityKey": "de03a3b9a2343562ad3e0c1b8a14f9db59432b6e46b33ec092ecfdd13d05b96f",
+      "sourcePath": "/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-448671",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/16-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-448671",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 360,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [
+            "2002- Sokak"
+          ],
+          "caddeler": [
+            "Gıdacılar Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2002- Sokak"
+      ],
+      "avenues": [
+        "Gıdacılar Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448667,
+      "identityKey": "ffb989383f8e782b2bb014037a9ffad86ba0118927f8bc61dafdd16e6734d6e4",
+      "sourcePath": "/ankara/kahramankazan/elektrik/15-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448667",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/15-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448667",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, ALPAGUT",
+      "neighborhoodName": "Alpagut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alpagut",
+        "Güvenç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alpagut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Güvenç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Alpagut",
+          "lat": 40.211289,
+          "lon": 32.724937
+        },
+        {
+          "name": "Güvenç",
+          "lat": 40.145016,
+          "lon": 32.7237277
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448673,
+      "identityKey": "55dfaee328c4592260a28daa99cafc01e0acd60ec0e371654c49013cbc2c8feb",
+      "sourcePath": "/ankara/kahramankazan/elektrik/15-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448673",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/15-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448673",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, DUTÖZÜ",
+      "neighborhoodName": "Dutözü",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dutözü",
+        "Fatih",
+        "Satıkadın"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dutözü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karadere",
+            "Yukarıkaraören",
+            "Yukarı Çeştepe",
+            "Yeşilöz",
+            "Esenler",
+            "Çeştepe"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [
+            "Serdaroğlu Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Satıkadın",
+          "sokaklar": [
+            "Iğdır Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Serdaroğlu Sokak",
+        "Iğdır Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Karadere",
+        "Yukarıkaraören",
+        "Yukarı Çeştepe",
+        "Yeşilöz",
+        "Esenler",
+        "Çeştepe"
+      ],
+      "coordinates": [
+        {
+          "name": "Dutözü",
+          "lat": 40.283329,
+          "lon": 32.677071
+        },
+        {
+          "name": "Fatih",
+          "lat": 40.2216432,
+          "lon": 32.6850739
+        },
+        {
+          "name": "Satıkadın",
+          "lat": 40.2062778,
+          "lon": 32.6829843
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448665,
+      "identityKey": "2c7794e4badca9a21eee8e5f5bf652226e7f0eba7a088ee42906499a3a0d5264",
+      "sourcePath": "/ankara/kahramankazan/elektrik/15-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-448665",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/15-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-448665",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, ÇİMŞİT",
+      "neighborhoodName": "Çimşit",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çimşit"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çimşit",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çimşit",
+          "lat": 40.156677,
+          "lon": 32.627243
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448555,
+      "identityKey": "aca016926f5dbc9b0eb0d382697ed3d88b48db73b1df89869b53f1766b41b478",
+      "sourcePath": "/ankara/kahramankazan/elektrik/14-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-30-448555",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/14-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-30-448555",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray",
+        "Akçaören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akçaören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Müsellim"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Müsellim"
+      ],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        },
+        {
+          "name": "Akçaören",
+          "lat": 40.2718204,
+          "lon": 32.728591
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448666,
+      "identityKey": "de3cdeee271c8ed8c270a75f25dc035cb6d50eaf26773dd0d3bc83fb99f10a8d",
+      "sourcePath": "/ankara/kahramankazan/elektrik/14-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448666",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/14-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448666",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, ALPAGUT",
+      "neighborhoodName": "Alpagut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alpagut",
+        "Kılıçlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alpagut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kılıçlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kılıçlar Küme Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kılıçlar Küme Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alpagut",
+          "lat": 40.211289,
+          "lon": 32.724937
+        },
+        {
+          "name": "Kılıçlar",
+          "lat": 40.1735211,
+          "lon": 32.7686018
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448672,
+      "identityKey": "b129b26b0a9e441fc2d71dd28b9036af2940b172f4d188dc1e0455e8e9a1b5b0",
+      "sourcePath": "/ankara/kahramankazan/elektrik/14-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448672",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/14-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-448672",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T13:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [
+            "133 Sokak"
+          ],
+          "caddeler": [
+            "130 Caddesi",
+            "128 Caddesi",
+            "Gökkuşağı Caddesi",
+            "125 Caddesi",
+            "4 Caddesi",
+            "186 Caddesi",
+            "19 Caddesi",
+            "1 Caddesi",
+            "189 Caddesi",
+            "3 Caddesi",
+            "Aksoy Caddesi",
+            "191 Caddesi",
+            "2 Caddesi",
+            "14 Caddesi",
+            "127 Caddesi",
+            "26 Caddesi",
+            "129 Caddesi",
+            "190 Caddesi"
+          ],
+          "bulvarlar": [
+            "Adnan Menderes Bulvarı",
+            "Bekir Adıbelli Bulvarı",
+            "Nazım Ercan Bulvarı",
+            "Fatih Sultan Mehmet Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "133 Sokak"
+      ],
+      "avenues": [
+        "130 Caddesi",
+        "128 Caddesi",
+        "Gökkuşağı Caddesi",
+        "125 Caddesi",
+        "4 Caddesi",
+        "186 Caddesi",
+        "19 Caddesi",
+        "1 Caddesi",
+        "189 Caddesi",
+        "3 Caddesi",
+        "Aksoy Caddesi",
+        "191 Caddesi",
+        "2 Caddesi",
+        "14 Caddesi",
+        "127 Caddesi",
+        "26 Caddesi",
+        "129 Caddesi",
+        "190 Caddesi"
+      ],
+      "boulevards": [
+        "Adnan Menderes Bulvarı",
+        "Bekir Adıbelli Bulvarı",
+        "Nazım Ercan Bulvarı",
+        "Fatih Sultan Mehmet Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450640,
+      "identityKey": "c2a06cc521ee0f76533a81b32b2720da5ba85561d47ce7c642925a313be232dd",
+      "sourcePath": "/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-12-09-450640",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-12-09-450640",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:09:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:41+00:00",
+      "durationMinutes": 5,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 40.203868,
+          "lon": 32.6792445
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450639,
+      "identityKey": "ac9bebc23235d68b5a3fc0ecb480956a30dff2ac971acf1ecb1a244d7580c798",
+      "sourcePath": "/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-52-450639",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-52-450639",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:52:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:41+00:00",
+      "durationMinutes": 22,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 40.203868,
+          "lon": 32.6792445
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450638,
+      "identityKey": "e8c7ec0a9cd219568f3c5383a1fc278fe07b478e952c5403537391bb2b0e53f6",
+      "sourcePath": "/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-48-450638",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-48-450638",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:48:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:41+00:00",
+      "durationMinutes": 86,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, PEÇENEK, SANCAR, SARAY",
+      "neighborhoodName": "Peçenek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Peçenek",
+        "Sancar",
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sancar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.223972,
+          "lon": 32.7960994
+        },
+        {
+          "name": "Sancar",
+          "lat": 40.21661,
+          "lon": 32.782311
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436532,
+      "identityKey": "2b824ef0c34364da94ca0418b8aafc22ddda18ffed6f501ca13946cca6bdbd1a",
+      "sourcePath": "/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-00-436532",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-00-436532",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [
+            "1016 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1016 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450637,
+      "identityKey": "e14c90ace3123bca61b873e6234651172eff51dc022b58403ea98440c4f7cd38",
+      "sourcePath": "/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-09-03-450637",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-09-03-450637",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T09:03:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:41+00:00",
+      "durationMinutes": 191,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450636,
+      "identityKey": "69fbf57fe24f4f9083fa132e1578f5a42480111893132304f7cc21d4ad0c74e6",
+      "sourcePath": "/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-450636",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/12-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-450636",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T12:13:41+00:00",
+      "durationMinutes": 344,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, KUMPINAR, YILDIRIMBEYAZIT",
+      "neighborhoodName": "Kumpınar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kumpınar",
+        "Yıldırımbeyazıt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kumpınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırımbeyazıt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kumpınar",
+          "lat": 40.1793202,
+          "lon": 32.6749149
+        },
+        {
+          "name": "Yıldırımbeyazıt",
+          "lat": 40.1823455,
+          "lon": 32.6877805
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448674,
+      "identityKey": "75fd78298c65a46ebc4cbe16710c09f9f07d62b223b37d4db6a74c364a824374",
+      "sourcePath": "/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-23-46-448674",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-23-46-448674",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T23:46:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:33+00:00",
+      "durationMinutes": 27,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, KAYI",
+      "neighborhoodName": "Kayı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kayı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kayı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kayı",
+          "lat": 40.2039547,
+          "lon": 32.6946042
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445637,
+      "identityKey": "884e4f8afbfeece5460cbc879eb23bba8fb39aff08cc840f1485fff835bdd6e1",
+      "sourcePath": "/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-18-445637",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-18-445637",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:18:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:43+00:00",
+      "durationMinutes": 58,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, SATIKADIN",
+      "neighborhoodName": "Satıkadın",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Satıkadın"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Satıkadın",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Satıkadın",
+          "lat": 40.2062778,
+          "lon": 32.6829843
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445636,
+      "identityKey": "18e7b8279baf12c01e6778768c006361e62a2da0ddd356f08e9744cd748ade79",
+      "sourcePath": "/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-19-445636",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-19-445636",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:19:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:43+00:00",
+      "durationMinutes": 117,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445635,
+      "identityKey": "c37c2c0c7cbd1c0ed0684add2e2dc33573ed0c8eaa2c1af098a517b03fedb1e1",
+      "sourcePath": "/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-01-445635",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-10-01-445635",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:01:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:43+00:00",
+      "durationMinutes": 135,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, DAĞYAKA",
+      "neighborhoodName": "Dağyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dağyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dağyaka",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Dağyaka",
+          "lat": 40.077416,
+          "lon": 32.657368
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431893,
+      "identityKey": "47595f0689a76ca33a66729cf0c38f77ac4efdcfb0235784542289fbc19a690b",
+      "sourcePath": "/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-431893",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-431893",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, DUTÖZÜ",
+      "neighborhoodName": "Dutözü",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dutözü"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dutözü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Dutözü",
+          "lat": 40.283329,
+          "lon": 32.677071
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445634,
+      "identityKey": "b7949b02832ba55a7b85e6d8d39fa554eef99026a7d9e066f8926c8fb267cbd3",
+      "sourcePath": "/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-05-04-445634",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/11-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-05-04-445634",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T05:04:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:43+00:00",
+      "durationMinutes": 432,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, DAĞYAKA",
+      "neighborhoodName": "Dağyaka",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dağyaka"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dağyaka",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Dağyaka",
+          "lat": 40.077416,
+          "lon": 32.657368
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441285,
+      "identityKey": "03e6cfea412667a70df38356c2673a596abf472a2752cb214c50f71ba2938756",
+      "sourcePath": "/ankara/kahramankazan/elektrik/10-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-12-06-441285",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/10-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-12-06-441285",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T12:06:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:02+00:00",
+      "durationMinutes": 9,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, SATIKADIN",
+      "neighborhoodName": "Satıkadın",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Satıkadın"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Satıkadın",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Satıkadın",
+          "lat": 40.2062778,
+          "lon": 32.6829843
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426751,
+      "identityKey": "535cd529e7be6342209ed9e28d814a19fccb6f208caf6f4b0d91ffdcd063696c",
+      "sourcePath": "/ankara/kahramankazan/elektrik/10-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-426751",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/10-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-06-30-426751",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T10:30:00+00:00",
+      "endedAt": "2026-12-10T10:30:00+00:00",
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [
+            "8 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "8 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436548,
+      "identityKey": "cfe8b916d3aedd92b468b2f670eca3e04ed8f1cd96848261f8f71ac3613d86f9",
+      "sourcePath": "/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-56-436548",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-56-436548",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:56:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 124,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 40.203868,
+          "lon": 32.6792445
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436547,
+      "identityKey": "362ef27ec3badf6e0359301e7ae77c0bd3f7849bdad139d91cd57a03aa382ee9",
+      "sourcePath": "/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-25-436547",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-25-436547",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:25:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 155,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436533,
+      "identityKey": "9b9971aa9a49b1f73b3fb160ad3ff45df98cfab2db191e3848d062b0b85035da",
+      "sourcePath": "/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-436533",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-436533",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, ALPAGUT",
+      "neighborhoodName": "Alpagut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alpagut",
+        "Kılıçlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alpagut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kılıçlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kılıçlar Küme Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kılıçlar Küme Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alpagut",
+          "lat": 40.211289,
+          "lon": 32.724937
+        },
+        {
+          "name": "Kılıçlar",
+          "lat": 40.1735211,
+          "lon": 32.7686018
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416913,
+      "identityKey": "da9411c8368f8a43295cd1ede85dc5fc16055be67bd06464bc210eec2352eca0",
+      "sourcePath": "/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-416913",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/9-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-07-00-416913",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:00:00+00:00",
+      "endedAt": "2026-12-09T14:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "KAHRAMANKAZAN, ALPAGUT",
+      "neighborhoodName": "Alpagut",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alpagut",
+        "Kılıçlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alpagut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kılıçlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kılıçlar Küme Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kılıçlar Küme Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Alpagut",
+          "lat": 40.211289,
+          "lon": 32.724937
+        },
+        {
+          "name": "Kılıçlar",
+          "lat": 40.1735211,
+          "lon": 32.7686018
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431911,
+      "identityKey": "0742b29b8e6560b05f9346d80dabe7bb8ac283d7b30838ab4328adbba2c624f5",
+      "sourcePath": "/ankara/kahramankazan/elektrik/8-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-12-01-431911",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/8-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-12-01-431911",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T12:01:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:00:00+00:00",
+      "endedAt": "2026-12-08T14:00:00+00:00",
+      "durationMinutes": 119,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, SARAY",
+      "neighborhoodName": "Saray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray",
+          "lat": 40.055534,
+          "lon": 32.630707
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431910,
+      "identityKey": "c88725df3d0000717b1ee1e4476d56a4a02556c53e828dbfbc27806889438b63",
+      "sourcePath": "/ankara/kahramankazan/elektrik/8-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-03-431910",
+      "sourceUrl": "https://kesintivar.com/ankara/kahramankazan/elektrik/8-aralik-2026-kahramankazan-ankara-elektrik-kesintisi-11-03-431910",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 51,
+      "districtName": "Kahramankazan",
+      "districtSlug": "kahramankazan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T11:03:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:00:00+00:00",
+      "endedAt": "2026-12-08T14:00:00+00:00",
+      "durationMinutes": 177,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "KAHRAMANKAZAN, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 40.203868,
+          "lon": 32.6792445
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

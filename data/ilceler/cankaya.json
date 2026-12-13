@@ -1,0 +1,5178 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 41,
+    "name": "Çankaya",
+    "slug": "cankaya",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 10,
+    "plannedCount": 27,
+    "completedCount": 20,
+    "electricCount": 57,
+    "waterCount": 0,
+    "totalCount": 57,
+    "neighborhoodCount": 128,
+    "neighborhoods": [
+      {
+        "name": "100.Yıl",
+        "slug": "100yil"
+      },
+      {
+        "name": "50.Yıl",
+        "slug": "50yil"
+      },
+      {
+        "name": "Ahlatlıbel",
+        "slug": "ahlatlibel"
+      },
+      {
+        "name": "Akarlar",
+        "slug": "akarlar"
+      },
+      {
+        "name": "Akpınar",
+        "slug": "akpinar"
+      },
+      {
+        "name": "Alacaatlı",
+        "slug": "alacaatli"
+      },
+      {
+        "name": "Anıttepe",
+        "slug": "anittepe"
+      },
+      {
+        "name": "Arka Topraklık",
+        "slug": "arka-topraklik"
+      },
+      {
+        "name": "Aşağı İmrahor",
+        "slug": "asagi-imrahor"
+      },
+      {
+        "name": "Aşağı Öveçler",
+        "slug": "asagi-ovecler"
+      },
+      {
+        "name": "Aşıkpaşa",
+        "slug": "asikpasa"
+      },
+      {
+        "name": "Ata",
+        "slug": "ata"
+      },
+      {
+        "name": "Aydınlar",
+        "slug": "aydinlar"
+      },
+      {
+        "name": "Ayrancı",
+        "slug": "ayranci"
+      },
+      {
+        "name": "Aziziye",
+        "slug": "aziziye"
+      },
+      {
+        "name": "Bademlidere",
+        "slug": "bademlidere"
+      },
+      {
+        "name": "Bağcılar",
+        "slug": "bagcilar"
+      },
+      {
+        "name": "Bahçelievler",
+        "slug": "bahcelievler"
+      },
+      {
+        "name": "Balgat",
+        "slug": "balgat"
+      },
+      {
+        "name": "Barbaros",
+        "slug": "barbaros"
+      },
+      {
+        "name": "Bayraktar",
+        "slug": "bayraktar"
+      },
+      {
+        "name": "Beytepe",
+        "slug": "beytepe"
+      },
+      {
+        "name": "Birlik",
+        "slug": "birlik"
+      },
+      {
+        "name": "Boztepe",
+        "slug": "boztepe"
+      },
+      {
+        "name": "Büyükesat",
+        "slug": "buyukesat"
+      },
+      {
+        "name": "Çamlıtepe",
+        "slug": "camlitepe"
+      },
+      {
+        "name": "Çankaya",
+        "slug": "cankaya"
+      },
+      {
+        "name": "Çavuşlu",
+        "slug": "cavuslu"
+      },
+      {
+        "name": "Çayyolu",
+        "slug": "cayyolu"
+      },
+      {
+        "name": "Cebeci",
+        "slug": "cebeci"
+      },
+      {
+        "name": "Cevizlidere",
+        "slug": "cevizlidere"
+      },
+      {
+        "name": "Çiğdem",
+        "slug": "cigdem"
+      },
+      {
+        "name": "Çukurambar",
+        "slug": "cukurambar"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Devlet",
+        "slug": "devlet"
+      },
+      {
+        "name": "Dilekler",
+        "slug": "dilekler"
+      },
+      {
+        "name": "Dodurga",
+        "slug": "dodurga"
+      },
+      {
+        "name": "Doğuş",
+        "slug": "dogus"
+      },
+      {
+        "name": "Dumlupınar",
+        "slug": "dumlupinar"
+      },
+      {
+        "name": "Ehlibeyt",
+        "slug": "ehlibeyt"
+      },
+      {
+        "name": "Emek",
+        "slug": "emek"
+      },
+      {
+        "name": "Ertuğrulgazi",
+        "slug": "ertugrulgazi"
+      },
+      {
+        "name": "Erzurum",
+        "slug": "erzurum"
+      },
+      {
+        "name": "Esatoğlu",
+        "slug": "esatoglu"
+      },
+      {
+        "name": "Eti",
+        "slug": "eti"
+      },
+      {
+        "name": "Evciler",
+        "slug": "evciler"
+      },
+      {
+        "name": "Fakülteler",
+        "slug": "fakulteler"
+      },
+      {
+        "name": "Fidanlık",
+        "slug": "fidanlik"
+      },
+      {
+        "name": "Gaziosmanpaşa",
+        "slug": "gaziosmanpasa"
+      },
+      {
+        "name": "Gökkuşağı",
+        "slug": "gokkusagi"
+      },
+      {
+        "name": "Göktürk",
+        "slug": "gokturk"
+      },
+      {
+        "name": "Gölbaşı",
+        "slug": "golbasi"
+      },
+      {
+        "name": "Güvenevler",
+        "slug": "guvenevler"
+      },
+      {
+        "name": "Güzeltepe",
+        "slug": "guzeltepe"
+      },
+      {
+        "name": "Harbiye",
+        "slug": "harbiye"
+      },
+      {
+        "name": "Hilal",
+        "slug": "hilal"
+      },
+      {
+        "name": "Huzur",
+        "slug": "huzur"
+      },
+      {
+        "name": "İleri",
+        "slug": "ileri"
+      },
+      {
+        "name": "İlkadım",
+        "slug": "ilkadim"
+      },
+      {
+        "name": "İlkbahar",
+        "slug": "ilkbahar"
+      },
+      {
+        "name": "İlker",
+        "slug": "ilker"
+      },
+      {
+        "name": "İncesu",
+        "slug": "incesu"
+      },
+      {
+        "name": "İşçi Blokları",
+        "slug": "isci-bloklari"
+      },
+      {
+        "name": "Karahasanlı",
+        "slug": "karahasanli"
+      },
+      {
+        "name": "Karapınar",
+        "slug": "karapinar"
+      },
+      {
+        "name": "Karataş",
+        "slug": "karatas"
+      },
+      {
+        "name": "Kavaklıdere",
+        "slug": "kavaklidere"
+      },
+      {
+        "name": "Kazım Özalp",
+        "slug": "kazim-ozalp"
+      },
+      {
+        "name": "Keklik Pınarı",
+        "slug": "keklik-pinari"
+      },
+      {
+        "name": "Keklikpınarı",
+        "slug": "keklikpinari"
+      },
+      {
+        "name": "Kırkkonaklar",
+        "slug": "kirkkonaklar"
+      },
+      {
+        "name": "Kızılay",
+        "slug": "kizilay"
+      },
+      {
+        "name": "Kızılırmak",
+        "slug": "kizilirmak"
+      },
+      {
+        "name": "Kocatepe",
+        "slug": "kocatepe"
+      },
+      {
+        "name": "Kömürcü",
+        "slug": "komurcu"
+      },
+      {
+        "name": "Konutkent",
+        "slug": "konutkent"
+      },
+      {
+        "name": "Korkutreis",
+        "slug": "korkutreis"
+      },
+      {
+        "name": "Koru",
+        "slug": "koru"
+      },
+      {
+        "name": "Küçükesat",
+        "slug": "kucukesat"
+      },
+      {
+        "name": "Kültür",
+        "slug": "kultur"
+      },
+      {
+        "name": "Malazgirt",
+        "slug": "malazgirt"
+      },
+      {
+        "name": "Maltepe",
+        "slug": "maltepe"
+      },
+      {
+        "name": "Mebusevleri",
+        "slug": "mebusevleri"
+      },
+      {
+        "name": "Meşrutiyet",
+        "slug": "mesrutiyet"
+      },
+      {
+        "name": "Metin Akkuş",
+        "slug": "metin-akkus"
+      },
+      {
+        "name": "Metin Oktay",
+        "slug": "metin-oktay"
+      },
+      {
+        "name": "Mimar Sinan",
+        "slug": "mimar-sinan"
+      },
+      {
+        "name": "Muhsin Ertuğrul",
+        "slug": "muhsin-ertugrul"
+      },
+      {
+        "name": "Murat",
+        "slug": "murat"
+      },
+      {
+        "name": "Mürsel Uluç",
+        "slug": "mursel-uluc"
+      },
+      {
+        "name": "Mustafa Kemal",
+        "slug": "mustafa-kemal"
+      },
+      {
+        "name": "Mutlukent",
+        "slug": "mutlukent"
+      },
+      {
+        "name": "Naci Çakır",
+        "slug": "naci-cakir"
+      },
+      {
+        "name": "Namık Kemal",
+        "slug": "namik-kemal"
+      },
+      {
+        "name": "Nasuh Akar",
+        "slug": "nasuh-akar"
+      },
+      {
+        "name": "Oğuzlar",
+        "slug": "oguzlar"
+      },
+      {
+        "name": "Ön Cebeci",
+        "slug": "on-cebeci"
+      },
+      {
+        "name": "Oran",
+        "slug": "oran"
+      },
+      {
+        "name": "Orta İmrahor",
+        "slug": "orta-imrahor"
+      },
+      {
+        "name": "Osman Temiz",
+        "slug": "osman-temiz"
+      },
+      {
+        "name": "Öveçler",
+        "slug": "ovecler"
+      },
+      {
+        "name": "Papazın Bağı",
+        "slug": "papazin-bagi"
+      },
+      {
+        "name": "Prof. Dr. Ahmet Taner Kışlalı",
+        "slug": "prof-dr-ahmet-taner-kislali"
+      },
+      {
+        "name": "Remzi Oğuz Arık",
+        "slug": "remzi-oguz-arik"
+      },
+      {
+        "name": "Sağlık",
+        "slug": "saglik"
+      },
+      {
+        "name": "Sancak",
+        "slug": "sancak"
+      },
+      {
+        "name": "Şehit Cengiz Karaca",
+        "slug": "sehit-cengiz-karaca"
+      },
+      {
+        "name": "Şehit Cevdet Özdemir",
+        "slug": "sehit-cevdet-ozdemir"
+      },
+      {
+        "name": "Seyranbağları",
+        "slug": "seyranbaglari"
+      },
+      {
+        "name": "Söğütözü",
+        "slug": "sogutozu"
+      },
+      {
+        "name": "Sokullu Mehmet Paşa",
+        "slug": "sokullu-mehmet-pasa"
+      },
+      {
+        "name": "Tınaztepe",
+        "slug": "tinaztepe"
+      },
+      {
+        "name": "Tohumlar",
+        "slug": "tohumlar"
+      },
+      {
+        "name": "Topraklık",
+        "slug": "topraklik"
+      },
+      {
+        "name": "Ümit",
+        "slug": "umit"
+      },
+      {
+        "name": "Umut",
+        "slug": "umut"
+      },
+      {
+        "name": "Üniversiteler",
+        "slug": "universiteler"
+      },
+      {
+        "name": "Yakupabdal",
+        "slug": "yakupabdal"
+      },
+      {
+        "name": "Yaşamkent",
+        "slug": "yasamkent"
+      },
+      {
+        "name": "Yayla",
+        "slug": "yayla"
+      },
+      {
+        "name": "Yenimahalle",
+        "slug": "yenimahalle"
+      },
+      {
+        "name": "Yeşilkent",
+        "slug": "yesilkent"
+      },
+      {
+        "name": "Yıldızevler",
+        "slug": "yildizevler"
+      },
+      {
+        "name": "Yücetepe",
+        "slug": "yucetepe"
+      },
+      {
+        "name": "Yukarı Bahçelievler",
+        "slug": "yukari-bahcelievler"
+      },
+      {
+        "name": "Yukarı Dikmen",
+        "slug": "yukari-dikmen"
+      },
+      {
+        "name": "Yukarı Öveçler",
+        "slug": "yukari-ovecler"
+      },
+      {
+        "name": "Zafertepe",
+        "slug": "zafertepe"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.8547794,
+            39.9291475
+          ],
+          [
+            32.8673957,
+            39.9288163
+          ],
+          [
+            32.873674,
+            39.9344063
+          ],
+          [
+            32.8849329,
+            39.9318937
+          ],
+          [
+            32.8825656,
+            39.9251671
+          ],
+          [
+            32.8854489,
+            39.9229394
+          ],
+          [
+            32.8761698,
+            39.9192953
+          ],
+          [
+            32.8806277,
+            39.9161088
+          ],
+          [
+            32.8781474,
+            39.9114437
+          ],
+          [
+            32.8852888,
+            39.9108419
+          ],
+          [
+            32.8978877,
+            39.901608
+          ],
+          [
+            32.9047421,
+            39.8998569
+          ],
+          [
+            32.9011782,
+            39.8951172
+          ],
+          [
+            32.907134,
+            39.8926279
+          ],
+          [
+            32.9043813,
+            39.8913951
+          ],
+          [
+            32.9058208,
+            39.8876021
+          ],
+          [
+            32.899211,
+            39.8812631
+          ],
+          [
+            32.9093994,
+            39.8736198
+          ],
+          [
+            32.9412281,
+            39.8734958
+          ],
+          [
+            32.9521769,
+            39.8447079
+          ],
+          [
+            32.9589763,
+            39.8424405
+          ],
+          [
+            32.9650462,
+            39.8445926
+          ],
+          [
+            32.9659259,
+            39.8474632
+          ],
+          [
+            32.9680395,
+            39.8458858
+          ],
+          [
+            32.9703891,
+            39.8428956
+          ],
+          [
+            32.967075,
+            39.8378812
+          ],
+          [
+            32.9852038,
+            39.8232835
+          ],
+          [
+            32.983873,
+            39.8199215
+          ],
+          [
+            32.9871214,
+            39.8175114
+          ],
+          [
+            32.9890896,
+            39.8101716
+          ],
+          [
+            32.9946808,
+            39.8090556
+          ],
+          [
+            32.984738,
+            39.7937259
+          ],
+          [
+            32.9939174,
+            39.7909954
+          ],
+          [
+            32.9952331,
+            39.7883477
+          ],
+          [
+            33.0004643,
+            39.7904973
+          ],
+          [
+            33.0037736,
+            39.7891821
+          ],
+          [
+            33.0043522,
+            39.7915103
+          ],
+          [
+            33.0259203,
+            39.7981802
+          ],
+          [
+            33.0273984,
+            39.8007762
+          ],
+          [
+            33.0281169,
+            39.797716
+          ],
+          [
+            33.0324484,
+            39.7955718
+          ],
+          [
+            33.0422448,
+            39.7956221
+          ],
+          [
+            33.0511991,
+            39.7913762
+          ],
+          [
+            33.057003,
+            39.7916878
+          ],
+          [
+            33.0607566,
+            39.7882523
+          ],
+          [
+            33.0671978,
+            39.7883906
+          ],
+          [
+            33.0810206,
+            39.794089
+          ],
+          [
+            33.0834182,
+            39.7791336
+          ],
+          [
+            33.0918055,
+            39.7751646
+          ],
+          [
+            33.0911783,
+            39.7722289
+          ],
+          [
+            33.1025156,
+            39.7611886
+          ],
+          [
+            33.1278903,
+            39.7632703
+          ],
+          [
+            33.1399235,
+            39.7563882
+          ],
+          [
+            33.14353,
+            39.7501169
+          ],
+          [
+            33.1382328,
+            39.7496631
+          ],
+          [
+            33.1324233,
+            39.7436656
+          ],
+          [
+            33.1203885,
+            39.7427312
+          ],
+          [
+            33.1154126,
+            39.7393828
+          ],
+          [
+            33.1132315,
+            39.7314713
+          ],
+          [
+            33.1160471,
+            39.7278629
+          ],
+          [
+            33.1137489,
+            39.7221422
+          ],
+          [
+            33.1026615,
+            39.7262721
+          ],
+          [
+            33.0747336,
+            39.7204784
+          ],
+          [
+            33.0582345,
+            39.7120573
+          ],
+          [
+            33.0706298,
+            39.7056121
+          ],
+          [
+            33.0704296,
+            39.703348
+          ],
+          [
+            33.0557955,
+            39.6937468
+          ],
+          [
+            33.0572893,
+            39.6919248
+          ],
+          [
+            33.0554386,
+            39.6891215
+          ],
+          [
+            33.0598421,
+            39.6834301
+          ],
+          [
+            33.0588312,
+            39.6791839
+          ],
+          [
+            33.0486592,
+            39.6760398
+          ],
+          [
+            33.0339292,
+            39.659758
+          ],
+          [
+            33.0311023,
+            39.6609354
+          ],
+          [
+            33.0277626,
+            39.6582726
+          ],
+          [
+            33.0248633,
+            39.6659924
+          ],
+          [
+            33.0190858,
+            39.665324
+          ],
+          [
+            33.014391,
+            39.6710718
+          ],
+          [
+            33.0054183,
+            39.6737194
+          ],
+          [
+            33.0013053,
+            39.6786621
+          ],
+          [
+            33.0025369,
+            39.6796234
+          ],
+          [
+            32.9718712,
+            39.6940474
+          ],
+          [
+            32.970597,
+            39.7062004
+          ],
+          [
+            32.9671409,
+            39.7041352
+          ],
+          [
+            32.9674019,
+            39.6996509
+          ],
+          [
+            32.9479104,
+            39.7114517
+          ],
+          [
+            32.9485814,
+            39.7140947
+          ],
+          [
+            32.9394781,
+            39.717576
+          ],
+          [
+            32.9406046,
+            39.7195528
+          ],
+          [
+            32.9348609,
+            39.728712
+          ],
+          [
+            32.9273128,
+            39.7277194
+          ],
+          [
+            32.9200289,
+            39.7315164
+          ],
+          [
+            32.908093,
+            39.7303778
+          ],
+          [
+            32.9032636,
+            39.7333666
+          ],
+          [
+            32.9049074,
+            39.7367723
+          ],
+          [
+            32.9013549,
+            39.7381054
+          ],
+          [
+            32.9063941,
+            39.7391207
+          ],
+          [
+            32.9100767,
+            39.7438628
+          ],
+          [
+            32.9174834,
+            39.746994
+          ],
+          [
+            32.9225497,
+            39.7608598
+          ],
+          [
+            32.9301757,
+            39.7615718
+          ],
+          [
+            32.9378727,
+            39.7705397
+          ],
+          [
+            32.9336788,
+            39.7749974
+          ],
+          [
+            32.9261567,
+            39.7779576
+          ],
+          [
+            32.9258372,
+            39.779822
+          ],
+          [
+            32.9303935,
+            39.78153
+          ],
+          [
+            32.9257272,
+            39.7829726
+          ],
+          [
+            32.9287712,
+            39.791043
+          ],
+          [
+            32.9193982,
+            39.7892714
+          ],
+          [
+            32.916511,
+            39.793279
+          ],
+          [
+            32.9054562,
+            39.7938084
+          ],
+          [
+            32.9018461,
+            39.7992971
+          ],
+          [
+            32.8935826,
+            39.801803
+          ],
+          [
+            32.8849759,
+            39.8097619
+          ],
+          [
+            32.8779737,
+            39.8100766
+          ],
+          [
+            32.8605205,
+            39.822354
+          ],
+          [
+            32.8543684,
+            39.8190923
+          ],
+          [
+            32.854536,
+            39.8147526
+          ],
+          [
+            32.8587835,
+            39.8090478
+          ],
+          [
+            32.8563823,
+            39.8077534
+          ],
+          [
+            32.8433908,
+            39.8202314
+          ],
+          [
+            32.8391551,
+            39.82108
+          ],
+          [
+            32.8358656,
+            39.8271761
+          ],
+          [
+            32.8283822,
+            39.8304599
+          ],
+          [
+            32.8318583,
+            39.8242596
+          ],
+          [
+            32.8234576,
+            39.8246881
+          ],
+          [
+            32.8194236,
+            39.8212602
+          ],
+          [
+            32.8205394,
+            39.8159203
+          ],
+          [
+            32.8022307,
+            39.8105511
+          ],
+          [
+            32.7969897,
+            39.8182153
+          ],
+          [
+            32.7960841,
+            39.8280586
+          ],
+          [
+            32.7749902,
+            39.8389358
+          ],
+          [
+            32.7658465,
+            39.8321904
+          ],
+          [
+            32.7649791,
+            39.8361458
+          ],
+          [
+            32.7626907,
+            39.8364642
+          ],
+          [
+            32.7399177,
+            39.8286044
+          ],
+          [
+            32.7339228,
+            39.8295
+          ],
+          [
+            32.7295591,
+            39.8339507
+          ],
+          [
+            32.7183423,
+            39.8338127
+          ],
+          [
+            32.7109229,
+            39.8316833
+          ],
+          [
+            32.7144165,
+            39.829328
+          ],
+          [
+            32.7141636,
+            39.8263879
+          ],
+          [
+            32.7070919,
+            39.8227424
+          ],
+          [
+            32.6940707,
+            39.8268297
+          ],
+          [
+            32.6873936,
+            39.8216084
+          ],
+          [
+            32.6826924,
+            39.8236592
+          ],
+          [
+            32.678324,
+            39.8191715
+          ],
+          [
+            32.6767828,
+            39.8077959
+          ],
+          [
+            32.6742872,
+            39.8080601
+          ],
+          [
+            32.6714038,
+            39.7999884
+          ],
+          [
+            32.6684992,
+            39.7979597
+          ],
+          [
+            32.6697195,
+            39.7967488
+          ],
+          [
+            32.6655048,
+            39.787413
+          ],
+          [
+            32.645347,
+            39.8026326
+          ],
+          [
+            32.6450171,
+            39.8365843
+          ],
+          [
+            32.6410782,
+            39.8418868
+          ],
+          [
+            32.6265211,
+            39.8522409
+          ],
+          [
+            32.6354756,
+            39.8578585
+          ],
+          [
+            32.6385831,
+            39.8647288
+          ],
+          [
+            32.6362772,
+            39.8660256
+          ],
+          [
+            32.6935377,
+            39.9037119
+          ],
+          [
+            32.7339995,
+            39.906593
+          ],
+          [
+            32.7327093,
+            39.9109465
+          ],
+          [
+            32.7357077,
+            39.9119246
+          ],
+          [
+            32.7887171,
+            39.9179971
+          ],
+          [
+            32.7992465,
+            39.922486
+          ],
+          [
+            32.8021176,
+            39.9153664
+          ],
+          [
+            32.8072869,
+            39.9110044
+          ],
+          [
+            32.8144862,
+            39.9127157
+          ],
+          [
+            32.8144395,
+            39.9231335
+          ],
+          [
+            32.8193489,
+            39.9314718
+          ],
+          [
+            32.8374008,
+            39.935034
+          ],
+          [
+            32.8393098,
+            39.9374826
+          ],
+          [
+            32.8541632,
+            39.9291837
+          ],
+          [
+            32.8547794,
+            39.9291475
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452209,
+      "identityKey": "c239ec17a6b00c193e12819a57ad06326ea9830bf33b690175e562f7da455ba4",
+      "sourcePath": "/ankara/cankaya/elektrik/13-aralik-2026-cankaya-ankara-elektrik-kesintisi-00-03-452209",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/13-aralik-2026-cankaya-ankara-elektrik-kesintisi-00-03-452209",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-13T00:03:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, GÜZELTEPE",
+      "neighborhoodName": "Güzeltepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güzeltepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güzeltepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Güzeltepe",
+          "lat": 39.8842146,
+          "lon": 32.848704
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452208,
+      "identityKey": "df8dde2d89d9534efce952f28cd62f0e697a3556654a364faa14da42d0586d3d",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-23-53-452208",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-23-53-452208",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:53:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, OSMAN TEMİZ",
+      "neighborhoodName": "Osman Temiz",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Osman Temiz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Osman Temiz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Osman Temiz",
+          "lat": 39.8753379,
+          "lon": 32.8364438
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452207,
+      "identityKey": "6681fc04064ae3cc02849910dec6a5176c179423338e577ecbaafec6342d096c",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-23-45-452207",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-23-45-452207",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:45:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, GÜZELTEPE, NACİ ÇAKIR, PROF. DR. AHMET TANER KIŞLALI, YILDIZEVLER, ÇANKAYA",
+      "neighborhoodName": "Güzeltepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güzeltepe",
+        "Naci Çakır",
+        "Yıldızevler",
+        "Çankaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güzeltepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Naci Çakır",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Prof",
+            "Dr Ahmet Taner Kışlalı"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldızevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çankaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Prof",
+        "Dr Ahmet Taner Kışlalı"
+      ],
+      "coordinates": [
+        {
+          "name": "Çankaya",
+          "lat": 39.8775767,
+          "lon": 32.8644628
+        },
+        {
+          "name": "Güzeltepe",
+          "lat": 39.8842146,
+          "lon": 32.848704
+        },
+        {
+          "name": "Yıldızevler",
+          "lat": 39.8764536,
+          "lon": 32.860692
+        },
+        {
+          "name": "Çankaya",
+          "lat": 39.8906596,
+          "lon": 32.8617668
+        },
+        {
+          "name": "Naci Çakır",
+          "lat": 39.8777962,
+          "lon": 32.839235
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452206,
+      "identityKey": "7ed7570d3fb97ad9b3a6cee9edc7ff2cf1f9bd33b69dbbe44de70a8fceb20501",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-22-01-452206",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-22-01-452206",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T22:01:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, PROF. DR. AHMET TANER KIŞLALI",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Prof",
+            "Dr Ahmet Taner Kışlalı"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Prof",
+        "Dr Ahmet Taner Kışlalı"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452205,
+      "identityKey": "e7a99f84174ee70bec15ff3e9349a7f38876e295ae41c5b39bffbeaee14f13c9",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-21-03-452205",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-21-03-452205",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T21:03:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, OĞUZLAR",
+      "neighborhoodName": "Oğuzlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Oğuzlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oğuzlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Oğuzlar",
+          "lat": 39.9009169,
+          "lon": 32.8169743
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452204,
+      "identityKey": "7e574d3f866f7780ceb700692f61aecd5be1e43898d4f06db1c48dd43ae74baa",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-19-58-452204",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-19-58-452204",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T19:58:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ÜNİVERSİTELER",
+      "neighborhoodName": "Üniversiteler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Üniversiteler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Üniversiteler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Üniversiteler",
+          "lat": 39.9008507,
+          "lon": 32.7667574
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452203,
+      "identityKey": "bf05a977d29af50e401e85d855a505cf3794b703207b934e2eb4cd19078d055d",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-18-53-452203",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-18-53-452203",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T18:53:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, DUMLUPINAR, ORAN, SANCAK, İLKBAHAR",
+      "neighborhoodName": "Dumlupınar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dumlupınar",
+        "Oran",
+        "Sancak",
+        "İlkbahar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dumlupınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Oran",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sancak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İlkbahar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İlkbahar",
+          "lat": 39.8621563,
+          "lon": 32.8585944
+        },
+        {
+          "name": "Sancak",
+          "lat": 39.8722704,
+          "lon": 32.8632382
+        },
+        {
+          "name": "Dumlupınar",
+          "lat": 39.8520647,
+          "lon": 32.852091
+        },
+        {
+          "name": "Or-An",
+          "lat": 39.8487849,
+          "lon": 32.8216012
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452202,
+      "identityKey": "342a7a73f335dd24f54670716d6c52256b84e27c575c14493f6233dc1b2e5cb6",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-15-28-452202",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-15-28-452202",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T15:28:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ETİ, KIZILAY, KORKUTREİS, MALTEPE, İLKBAHAR",
+      "neighborhoodName": "Eti",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Eti",
+        "Kızılay",
+        "Korkutreis",
+        "Maltepe",
+        "İlkbahar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Eti",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kızılay",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Korkutreis",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Maltepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İlkbahar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İlkbahar",
+          "lat": 39.8621563,
+          "lon": 32.8585944
+        },
+        {
+          "name": "Kızılay",
+          "lat": 39.9215522,
+          "lon": 32.8517202
+        },
+        {
+          "name": "Korkutreis",
+          "lat": 39.926101,
+          "lon": 32.8517951
+        },
+        {
+          "name": "Eti",
+          "lat": 39.9321048,
+          "lon": 32.8442957
+        },
+        {
+          "name": "Maltepe",
+          "lat": 39.9245796,
+          "lon": 32.845407
+        },
+        {
+          "name": "Kızılay",
+          "lat": 39.9206132,
+          "lon": 32.8540559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452201,
+      "identityKey": "768ed103558b983453c4aa33039087a6048d618c5e18bda2a58ba1ea3f1ce0b4",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-20-452201",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-20-452201",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T07:20:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, İLKBAHAR",
+      "neighborhoodName": "İlkbahar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İlkbahar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İlkbahar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İlkbahar",
+          "lat": 39.8621563,
+          "lon": 32.8585944
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452200,
+      "identityKey": "843536d78ddd5a15c67373153bce5df07940c987d7e4e5180e8d80dbe82d329d",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-05-18-452200",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-05-18-452200",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T05:18:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, BALGAT",
+      "neighborhoodName": "Balgat",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Balgat"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Balgat",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Balgat",
+          "lat": 39.8973784,
+          "lon": 32.8177389
+        },
+        {
+          "name": "Balgat",
+          "lat": 39.9060765,
+          "lon": 32.8168555
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448580,
+      "identityKey": "4e42c6ec2c38cfcf24c1fbea789ae7d062d1c4a64d8e2ee98af53a6eb2e92376",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-30-448580",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-30-448580",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T13:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T15:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, ÇUKURAMBAR",
+      "neighborhoodName": "Çukurambar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çukurambar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurambar",
+          "sokaklar": [
+            "1435 Sokak"
+          ],
+          "caddeler": [
+            "Zeki Ergezen Caddesi",
+            "1467 Caddesi",
+            "1424 Caddesi",
+            "Erol Yaşar Türkalp Caddesi",
+            "1438 Caddesi",
+            "Ufuk Üniversitesi Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1435 Sokak"
+      ],
+      "avenues": [
+        "Zeki Ergezen Caddesi",
+        "1467 Caddesi",
+        "1424 Caddesi",
+        "Erol Yaşar Türkalp Caddesi",
+        "1438 Caddesi",
+        "Ufuk Üniversitesi Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çukurambar",
+          "lat": 39.9031304,
+          "lon": 32.8028578
+        },
+        {
+          "name": "Çukurambar",
+          "lat": 39.8986797,
+          "lon": 32.8098082
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448569,
+      "identityKey": "5ebc7336134e8e4889de7eac33bc22635d381836aef62a2d380a6872e76c4ce6",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-00-448569",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-00-448569",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T13:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, ÇUKURAMBAR",
+      "neighborhoodName": "Çukurambar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çukurambar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurambar",
+          "sokaklar": [],
+          "caddeler": [
+            "Zeki Ergezen Caddesi",
+            "1469 Caddesi",
+            "Erol Yaşar Türkalp Caddesi",
+            "Öğretmenler Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Zeki Ergezen Caddesi",
+        "1469 Caddesi",
+        "Erol Yaşar Türkalp Caddesi",
+        "Öğretmenler Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çukurambar",
+          "lat": 39.9031304,
+          "lon": 32.8028578
+        },
+        {
+          "name": "Çukurambar",
+          "lat": 39.8986797,
+          "lon": 32.8098082
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448579,
+      "identityKey": "b71afe3727607b10119ca7b69fd8f58e45024953bbd03f86f935a0f16df44e45",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-00-448579",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-00-448579",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T13:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, İŞÇİ BLOKLARI",
+      "neighborhoodName": "İşçi Blokları",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İşçi Blokları"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İşçi Blokları",
+          "sokaklar": [
+            "1470 Sokak",
+            "1462 Sokak",
+            "1471 Sokak"
+          ],
+          "caddeler": [
+            "Budapeşte Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1470 Sokak",
+        "1462 Sokak",
+        "1471 Sokak"
+      ],
+      "avenues": [
+        "Budapeşte Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İşçi Blokları",
+          "lat": 39.8935146,
+          "lon": 32.7982283
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448558,
+      "identityKey": "c4512fc82930bdba268218c784d56fadab90a0f93389c0ad26737070aa6d9b03",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448558",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448558",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe",
+        "Alacaatlı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alacaatlı",
+          "sokaklar": [],
+          "caddeler": [
+            "4834 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "4834 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        },
+        {
+          "name": "Alacaatlı",
+          "lat": 39.8478748,
+          "lon": 32.6747922
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448568,
+      "identityKey": "eb4e576c8741a157bbee74541cbef9d68b081e8e97779d4df29a2fd52a6edb8a",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448568",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448568",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, ÇUKURAMBAR",
+      "neighborhoodName": "Çukurambar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çukurambar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurambar",
+          "sokaklar": [
+            "1433 Sokak",
+            "1465 Sokak"
+          ],
+          "caddeler": [
+            "Zeki Ergezen Caddesi",
+            "Meryem Atmaca Caddesi",
+            "Budapeşte Caddesi",
+            "Fatma Seher Erden Caddesi",
+            "Erol Yaşar Türkalp Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1433 Sokak",
+        "1465 Sokak"
+      ],
+      "avenues": [
+        "Zeki Ergezen Caddesi",
+        "Meryem Atmaca Caddesi",
+        "Budapeşte Caddesi",
+        "Fatma Seher Erden Caddesi",
+        "Erol Yaşar Türkalp Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çukurambar",
+          "lat": 39.9031304,
+          "lon": 32.8028578
+        },
+        {
+          "name": "Çukurambar",
+          "lat": 39.8986797,
+          "lon": 32.8098082
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448575,
+      "identityKey": "a28a75e28a76576cdd256da7531771f1be79b60de81c57362b36753fb17e81f7",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-30-448575",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-30-448575",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, ÇUKURAMBAR",
+      "neighborhoodName": "Çukurambar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çukurambar",
+        "Kızılırmak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurambar",
+          "sokaklar": [
+            "1458 Sokak"
+          ],
+          "caddeler": [
+            "Yücel Seçkiner Caddesi",
+            "Fatma Seher Erden Caddesi",
+            "Muhsin Yazıcıoğlu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kızılırmak",
+          "sokaklar": [
+            "1430 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1458 Sokak",
+        "1430 Sokak"
+      ],
+      "avenues": [
+        "Yücel Seçkiner Caddesi",
+        "Fatma Seher Erden Caddesi",
+        "Muhsin Yazıcıoğlu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çukurambar",
+          "lat": 39.9031304,
+          "lon": 32.8028578
+        },
+        {
+          "name": "Kızılırmak",
+          "lat": 39.9054617,
+          "lon": 32.8111203
+        },
+        {
+          "name": "Çukurambar",
+          "lat": 39.8986797,
+          "lon": 32.8098082
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448583,
+      "identityKey": "9992dcb3ddef7e2ae3f6177ad6f5a2b7a34f97724b0295511625d41a9a37cc19",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-00-448583",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-00-448583",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, YAKUPABDAL",
+      "neighborhoodName": "Yakupabdal",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yakupabdal"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yakupabdal",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yakupabdal",
+          "lat": 39.8333186,
+          "lon": 32.9468404
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448567,
+      "identityKey": "dcb8b68d2c8653d24a03cd1eaf91ed664015a595f2c6a22df5e98337c04857c8",
+      "sourcePath": "/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-00-448567",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/16-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-00-448567",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, KIZILIRMAK",
+      "neighborhoodName": "Kızılırmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kızılırmak",
+        "Çukurambar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kızılırmak",
+          "sokaklar": [],
+          "caddeler": [
+            "Budapeşte Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çukurambar",
+          "sokaklar": [
+            "1491 Sokak"
+          ],
+          "caddeler": [
+            "Zeki Ergezen Caddesi",
+            "1463 Caddesi",
+            "Meryem Atmaca Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1491 Sokak"
+      ],
+      "avenues": [
+        "Budapeşte Caddesi",
+        "Zeki Ergezen Caddesi",
+        "1463 Caddesi",
+        "Meryem Atmaca Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çukurambar",
+          "lat": 39.9031304,
+          "lon": 32.8028578
+        },
+        {
+          "name": "Kızılırmak",
+          "lat": 39.9054617,
+          "lon": 32.8111203
+        },
+        {
+          "name": "Çukurambar",
+          "lat": 39.8986797,
+          "lon": 32.8098082
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448577,
+      "identityKey": "e14444fe719fc3cf60e31ef306e98b341717ff775d6f0e44d39cb199f3200ae8",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-00-448577",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-00-448577",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T13:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "488 Sokak",
+            "457 Sokak",
+            "487 Sokak",
+            "486 Sokak",
+            "458 Sokak"
+          ],
+          "caddeler": [
+            "495 Caddesi",
+            "459 Caddesi",
+            "448 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "488 Sokak",
+        "457 Sokak",
+        "487 Sokak",
+        "486 Sokak",
+        "458 Sokak"
+      ],
+      "avenues": [
+        "495 Caddesi",
+        "459 Caddesi",
+        "448 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448564,
+      "identityKey": "c93a198efbb19d7fb152d8203059b47e3279ceb421c0cde371ec5b0ba5e99b0f",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-30-448564",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-30-448564",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, GÜVENEVLER",
+      "neighborhoodName": "Güvenevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güvenevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güvenevler",
+          "sokaklar": [
+            "Kıbrıs Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kıbrıs Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Güvenevler",
+          "lat": 39.8965969,
+          "lon": 32.8552076
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448576,
+      "identityKey": "7d744e9b4c9d6cbddf6b736f01a18d4cf6288501e0fb58ff333b8785e73d0df6",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448576",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448576",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik",
+        "İlkbahar",
+        "Kırkkonaklar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "285 Sokak",
+            "476 Sokak",
+            "481 Sokak",
+            "485 Sokak",
+            "Şehit Sadık Erişen Sokak",
+            "480 Sokak"
+          ],
+          "caddeler": [
+            "482 Caddesi",
+            "484 Caddesi",
+            "448 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İlkbahar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Güneypark Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kırkkonaklar",
+          "sokaklar": [
+            "299 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "285 Sokak",
+        "476 Sokak",
+        "481 Sokak",
+        "485 Sokak",
+        "Şehit Sadık Erişen Sokak",
+        "480 Sokak",
+        "299 Sokak"
+      ],
+      "avenues": [
+        "482 Caddesi",
+        "484 Caddesi",
+        "448 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Güneypark Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        },
+        {
+          "name": "Kırkkonaklar",
+          "lat": 39.8916442,
+          "lon": 32.8860421
+        },
+        {
+          "name": "İlkbahar",
+          "lat": 39.8621563,
+          "lon": 32.8585944
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448563,
+      "identityKey": "2ca29047b5641e8fc5543e1786cee87a9fa4cd1c81959514648b7bcb947c9530",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-448563",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-448563",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "438 Sokak",
+            "397 Sokak",
+            "471 Sokak",
+            "468 Sokak",
+            "405 Sokak",
+            "399 Sokak",
+            "396 Sokak",
+            "404 Sokak",
+            "470 Sokak",
+            "400 Sokak",
+            "403 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Kurbani Akboğa Caddesi",
+            "465 Caddesi",
+            "426 Caddesi",
+            "428 Caddesi",
+            "398 Caddesi",
+            "393 Caddesi",
+            "391 Caddesi",
+            "401 Caddesi",
+            "435 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "438 Sokak",
+        "397 Sokak",
+        "471 Sokak",
+        "468 Sokak",
+        "405 Sokak",
+        "399 Sokak",
+        "396 Sokak",
+        "404 Sokak",
+        "470 Sokak",
+        "400 Sokak",
+        "403 Sokak"
+      ],
+      "avenues": [
+        "Şehit Kurbani Akboğa Caddesi",
+        "465 Caddesi",
+        "426 Caddesi",
+        "428 Caddesi",
+        "398 Caddesi",
+        "393 Caddesi",
+        "391 Caddesi",
+        "401 Caddesi",
+        "435 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448565,
+      "identityKey": "8e21ec7632e01b5a0b3e44f6509cc8c55ec9f43b0f3ef48a48e3c9fd2ad05bbf",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-09-30-448565",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-09-30-448565",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T09:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T10:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, ANITTEPE",
+      "neighborhoodName": "Anıttepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Anıttepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Anıttepe",
+          "sokaklar": [
+            "Kubilay Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kubilay Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Anıttepe",
+          "lat": 39.9314478,
+          "lon": 32.840637
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448566,
+      "identityKey": "7de5773afff783cbc0c9171a33472906de7e259bfbf0b7e5c7fdbf18d6fe3ba2",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448566",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448566",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T08:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, SANCAK",
+      "neighborhoodName": "Sancak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sancak",
+        "Hilal"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sancak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Turan Güneş Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hilal",
+          "sokaklar": [
+            "675 Sokak",
+            "699 Sokak",
+            "676 Sokak",
+            "697 Sokak"
+          ],
+          "caddeler": [
+            "Rabindranath Tagore Caddesi",
+            "677 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "675 Sokak",
+        "699 Sokak",
+        "676 Sokak",
+        "697 Sokak"
+      ],
+      "avenues": [
+        "Rabindranath Tagore Caddesi",
+        "677 Caddesi"
+      ],
+      "boulevards": [
+        "Turan Güneş Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hilâl",
+          "lat": 39.8688676,
+          "lon": 32.8560354
+        },
+        {
+          "name": "Sancak",
+          "lat": 39.8722704,
+          "lon": 32.8632382
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448581,
+      "identityKey": "9013b0af6a06d4c15a930b10b177a010891fc8e7699084dd50b0e5bf049fe28f",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448581",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448581",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, YAKUPABDAL",
+      "neighborhoodName": "Yakupabdal",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yakupabdal"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yakupabdal",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yakupabdal",
+          "lat": 39.8333186,
+          "lon": 32.9468404
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448574,
+      "identityKey": "d1373268ec617920bb2296ab092a4a7deae3cc90c734d721f63f0a331b81deaa",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448574",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448574",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T08:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "474 Sokak",
+            "473 Sokak",
+            "469 Sokak",
+            "476 Sokak",
+            "475 Sokak",
+            "471 Sokak",
+            "472 Sokak"
+          ],
+          "caddeler": [
+            "393 Caddesi",
+            "467 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "474 Sokak",
+        "473 Sokak",
+        "469 Sokak",
+        "476 Sokak",
+        "475 Sokak",
+        "471 Sokak",
+        "472 Sokak"
+      ],
+      "avenues": [
+        "393 Caddesi",
+        "467 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448557,
+      "identityKey": "e9fcf632529fa3b800326a3d7747682fb5cc07116594a17a799fc590a5744ebe",
+      "sourcePath": "/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-15-448557",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/15-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-15-448557",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Beytepe Köyü Yolu"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Beytepe Köyü Yolu"
+      ],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448573,
+      "identityKey": "31785e6920ff5b6c9e97bb0bda262155113dc790ab4dddc19b337806f9f5dd2c",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-00-448573",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-13-00-448573",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T13:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [],
+          "caddeler": [
+            "435 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "435 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448561,
+      "identityKey": "1b327b25f67a5ce20e198ea265125c428eeacbe2e68831edb4ef48732f4fd647",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-30-448561",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-30-448561",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [],
+          "caddeler": [
+            "446 Caddesi",
+            "445 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "446 Caddesi",
+        "445 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448572,
+      "identityKey": "d46010e3c8352119b1ff22a8aa1310b1e4b834128bb86410c0b001c0990936b0",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448572",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-30-448572",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [],
+          "caddeler": [
+            "429 Caddesi",
+            "451 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "429 Caddesi",
+        "451 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448560,
+      "identityKey": "856d42931274f83c7efb927624426c8a3831dc55b223527249c38b1bd834c451",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-448560",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-448560",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "490 Sokak",
+            "492 Sokak",
+            "489 Sokak"
+          ],
+          "caddeler": [
+            "446 Caddesi",
+            "491 Caddesi",
+            "494 Caddesi",
+            "451 Caddesi",
+            "450 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "490 Sokak",
+        "492 Sokak",
+        "489 Sokak"
+      ],
+      "avenues": [
+        "446 Caddesi",
+        "491 Caddesi",
+        "494 Caddesi",
+        "451 Caddesi",
+        "450 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448584,
+      "identityKey": "f78266d8b6b499d3c137108a9e73943c69384e4a8c29603dd362076590b02052",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-09-00-448584",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-09-00-448584",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T09:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T10:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [
+            "1689 Sokak",
+            "1694 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1689 Sokak",
+        "1694 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448585,
+      "identityKey": "bdc0c1b9be46d52051968b0c707cf8a8ab9ebc6a5983cb3ff48d62f6125b7461",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-00-448585",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-07-00-448585",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T08:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [
+            "5403 Sokak",
+            "5399 Sokak"
+          ],
+          "caddeler": [
+            "5404 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "5403 Sokak",
+        "5399 Sokak"
+      ],
+      "avenues": [
+        "5404 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448571,
+      "identityKey": "03dd9b7e00d3d0e50b48dfea0f1aa71b806f4514ee57b3cd26d479b3cfbfdab2",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448571",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448571",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T08:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik",
+        "Kırkkonaklar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "389 Sokak",
+            "498 Sokak"
+          ],
+          "caddeler": [
+            "450 Caddesi",
+            "Doğukent Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kırkkonaklar",
+          "sokaklar": [
+            "374 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "389 Sokak",
+        "498 Sokak",
+        "374 Sokak"
+      ],
+      "avenues": [
+        "450 Caddesi",
+        "Doğukent Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        },
+        {
+          "name": "Kırkkonaklar",
+          "lat": 39.8916442,
+          "lon": 32.8860421
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448562,
+      "identityKey": "34887244591b265bfc804a8318bc3cb076b243fa691f96fea62812b5df1d792b",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448562",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-448562",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, AŞAĞI İMRAHOR",
+      "neighborhoodName": "Aşağı İmrahor",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aşağı İmrahor",
+        "İlkbahar",
+        "Yeşilkent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aşağı İmrahor",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İlkbahar",
+          "sokaklar": [
+            "604- Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşilkent",
+          "sokaklar": [
+            "568 Sokak",
+            "569 Sokak",
+            "560 Sokak",
+            "567 Sokak",
+            "558 Sokak",
+            "559 Sokak",
+            "561 Sokak",
+            "562 Sokak",
+            "565 Sokak",
+            "564 Sokak",
+            "563 Sokak",
+            "557 Sokak",
+            "566 Sokak"
+          ],
+          "caddeler": [
+            "555 Caddesi",
+            "554 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "604- Sokak",
+        "568 Sokak",
+        "569 Sokak",
+        "560 Sokak",
+        "567 Sokak",
+        "558 Sokak",
+        "559 Sokak",
+        "561 Sokak",
+        "562 Sokak",
+        "565 Sokak",
+        "564 Sokak",
+        "563 Sokak",
+        "557 Sokak",
+        "566 Sokak"
+      ],
+      "avenues": [
+        "555 Caddesi",
+        "554 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İlkbahar",
+          "lat": 39.8621563,
+          "lon": 32.8585944
+        },
+        {
+          "name": "Yeşilkent",
+          "lat": 39.8621809,
+          "lon": 32.8744525
+        },
+        {
+          "name": "Aşağı İmrahor",
+          "lat": 39.9012444,
+          "lon": 32.89695
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448556,
+      "identityKey": "cd00176ffc01015d253536e9ced1ff85b0035bc8d27e93340dc639ff53ec122b",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-15-448556",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-15-448556",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:15:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, İŞÇİ BLOKLARI",
+      "neighborhoodName": "İşçi Blokları",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İşçi Blokları"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İşçi Blokları",
+          "sokaklar": [
+            "1498 Sokak"
+          ],
+          "caddeler": [
+            "1489 Caddesi",
+            "1487 Caddesi",
+            "Hasan Celal Güzel Caddesi",
+            "1500 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1498 Sokak"
+      ],
+      "avenues": [
+        "1489 Caddesi",
+        "1487 Caddesi",
+        "Hasan Celal Güzel Caddesi",
+        "1500 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "İşçi Blokları",
+          "lat": 39.8935146,
+          "lon": 32.7982283
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448559,
+      "identityKey": "74c879942480ed1dd001406567c585cca88878769d9010f28367b2f6d4f8b963",
+      "sourcePath": "/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-448559",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/14-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-448559",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T08:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [],
+          "caddeler": [
+            "Katar Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Katar Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 436448,
+      "identityKey": "be85b6986a5cb0b4b7fe0687332952c8ef49ee73278351552eb50e0736a33157",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-30-436448",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-30-436448",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [],
+          "caddeler": [
+            "5314 Caddesi"
+          ],
+          "bulvarlar": [
+            "Kanuni Sultan Süleyman Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "5314 Caddesi"
+      ],
+      "boulevards": [
+        "Kanuni Sultan Süleyman Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450627,
+      "identityKey": "c036d1fef817c8627a6937335b60e7edb99566a45cca26b9e387cb78e4496dcc",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-11-450627",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-12-11-450627",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:11:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 139,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, PROF. DR. AHMET TANER KIŞLALI",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Prof",
+            "Dr Ahmet Taner Kışlalı"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Prof",
+        "Dr Ahmet Taner Kışlalı"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450625,
+      "identityKey": "8c0c532cda614be79f3d28b75d020a9633544ae0971604a4822dce8ef5055b75",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-46-450625",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-46-450625",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:46:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 164,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ÜMİT",
+      "neighborhoodName": "Ümit",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ümit"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ümit",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ümit",
+          "lat": 39.8944452,
+          "lon": 32.6985364
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450626,
+      "identityKey": "0b22cc089d332a449d126178d0af56982eb1c69f677984b5745f95cd7f82e500",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-43-450626",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-43-450626",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:43:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 167,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ÇAVUŞLU",
+      "neighborhoodName": "Çavuşlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çavuşlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çavuşlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çavuşlu",
+          "lat": 39.6915865,
+          "lon": 33.0113345
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450624,
+      "identityKey": "180c63b8073e8224300ab5bca25adf3bd52041baf4ddc3d202eb7d6493d136f0",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-38-450624",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-38-450624",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:38:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 172,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, BEYTEPE, PROF. DR. AHMET TANER KIŞLALI",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Prof",
+            "Dr Ahmet Taner Kışlalı"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Prof",
+        "Dr Ahmet Taner Kışlalı"
+      ],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450623,
+      "identityKey": "ca8b26130afcb1587b9dc3b9e0e26f59769dfa6e03e32ee013ba32161d24c977",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-35-450623",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-35-450623",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:35:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 175,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, DODURGA",
+      "neighborhoodName": "Dodurga",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dodurga"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dodurga",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Dodurga",
+          "lat": 39.8166479,
+          "lon": 32.6544007
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450621,
+      "identityKey": "5e4682b8532c78299654c2b560c4afa9209dcf5aea25cdcd120a0bda3a05c45d",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-28-450621",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-28-450621",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:28:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 182,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, KIZILAY, KORKUTREİS",
+      "neighborhoodName": "Kızılay",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kızılay",
+        "Korkutreis"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kızılay",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Korkutreis",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kızılay",
+          "lat": 39.9215522,
+          "lon": 32.8517202
+        },
+        {
+          "name": "Korkutreis",
+          "lat": 39.926101,
+          "lon": 32.8517951
+        },
+        {
+          "name": "Kızılay",
+          "lat": 39.9206132,
+          "lon": 32.8540559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450622,
+      "identityKey": "6d37b914a7a293545a5075751a8951e8293d6f8d89f49caf4dcda7f4af9052f8",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-26-450622",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-26-450622",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:26:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 184,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ALACAATLI, MÜRSEL ULUÇ",
+      "neighborhoodName": "Alacaatlı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alacaatlı",
+        "Mürsel Uluç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alacaatlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Mürsel Uluç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Alacaatlı",
+          "lat": 39.8478748,
+          "lon": 32.6747922
+        },
+        {
+          "name": "Mürsel Uluç",
+          "lat": 39.8638847,
+          "lon": 32.8330298
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450620,
+      "identityKey": "c83acd8b58a5f48c68755bfa8b11526d004ff9d4fe98099946cd8fd9fc57d45d",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-22-450620",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-22-450620",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:22:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 188,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ETİ, KIZILAY, KORKUTREİS, MALTEPE",
+      "neighborhoodName": "Eti",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Eti",
+        "Kızılay",
+        "Korkutreis",
+        "Maltepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Eti",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kızılay",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Korkutreis",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Maltepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kızılay",
+          "lat": 39.9215522,
+          "lon": 32.8517202
+        },
+        {
+          "name": "Korkutreis",
+          "lat": 39.926101,
+          "lon": 32.8517951
+        },
+        {
+          "name": "Eti",
+          "lat": 39.9321048,
+          "lon": 32.8442957
+        },
+        {
+          "name": "Maltepe",
+          "lat": 39.9245796,
+          "lon": 32.845407
+        },
+        {
+          "name": "Kızılay",
+          "lat": 39.9206132,
+          "lon": 32.8540559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450619,
+      "identityKey": "a95ef527b8d5b02865fc3638a3176b6c35ca7b035cd9aeab59bc6bc4fb81fb24",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-05-450619",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-11-05-450619",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:05:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 205,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, NACİ ÇAKIR",
+      "neighborhoodName": "Naci Çakır",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Naci Çakır"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Naci Çakır",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Naci Çakır",
+          "lat": 39.8777962,
+          "lon": 32.839235
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450618,
+      "identityKey": "cc3e7cee7d126f0f7d3553529fc214af37fd57813ff9aa7e3767c75845049109",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-53-450618",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-53-450618",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:53:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 217,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, MEŞRUTİYET",
+      "neighborhoodName": "Meşrutiyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Meşrutiyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Meşrutiyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Meşrutiyet",
+          "lat": 39.9176167,
+          "lon": 32.855373
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436450,
+      "identityKey": "24afacfd8a3665304f4ead830cadb190fe2c370580f711d171e59581bc9891a3",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-436450",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-436450",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
+      "endedAt": "2026-12-12T12:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [
+            "Göktaşı Sokak",
+            "1666 Sokak",
+            "Yeniay Sokak"
+          ],
+          "caddeler": [
+            "Uhud Caddesi",
+            "Gündönümü Caddesi",
+            "Piri Reis Caddesi",
+            "Hafsa Sultan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Göktaşı Sokak",
+        "1666 Sokak",
+        "Yeniay Sokak"
+      ],
+      "avenues": [
+        "Uhud Caddesi",
+        "Gündönümü Caddesi",
+        "Piri Reis Caddesi",
+        "Hafsa Sultan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436447,
+      "identityKey": "6eab02f285d7e12e3b8d827afa395809112769552ffa29f09d82d29cf9dfb58a",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-436447",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-10-00-436447",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
+      "endedAt": "2026-12-12T12:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "411 Sokak",
+            "408 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Kurbani Akboğa Caddesi",
+            "414 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "411 Sokak",
+        "408 Sokak"
+      ],
+      "avenues": [
+        "Şehit Kurbani Akboğa Caddesi",
+        "414 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450617,
+      "identityKey": "b01eeb93bfc23d8db4a929fbdbef56592e5e1b9816194f35b224c35c3c743978",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-09-30-450617",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-09-30-450617",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T09:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, ALACAATLI",
+      "neighborhoodName": "Alacaatlı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Alacaatlı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Alacaatlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Alacaatlı",
+          "lat": 39.8478748,
+          "lon": 32.6747922
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436451,
+      "identityKey": "e043dfc9af5ea5ac2db7494e7bf5589269937e2961b7067f41cd3e7ff05028d8",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-436451",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-436451",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, YEŞİLKENT",
+      "neighborhoodName": "Yeşilkent",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilkent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilkent",
+          "sokaklar": [
+            "568 Sokak",
+            "559 Sokak",
+            "565 Sokak",
+            "569 Sokak",
+            "567 Sokak",
+            "561 Sokak",
+            "562 Sokak",
+            "564 Sokak",
+            "563 Sokak",
+            "566 Sokak"
+          ],
+          "caddeler": [
+            "554 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "568 Sokak",
+        "559 Sokak",
+        "565 Sokak",
+        "569 Sokak",
+        "567 Sokak",
+        "561 Sokak",
+        "562 Sokak",
+        "564 Sokak",
+        "563 Sokak",
+        "566 Sokak"
+      ],
+      "avenues": [
+        "554 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeşilkent",
+          "lat": 39.8621809,
+          "lon": 32.8744525
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450615,
+      "identityKey": "0bc0d26c4434532cdca785761633165775ff5263ee791d2985bdfc7c20a1f8f9",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-450615",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-30-450615",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, YEŞİLKENT",
+      "neighborhoodName": "Yeşilkent",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilkent"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilkent",
+          "sokaklar": [
+            "568 Sokak",
+            "559 Sokak",
+            "565 Sokak",
+            "569 Sokak",
+            "567 Sokak",
+            "561 Sokak",
+            "562 Sokak",
+            "564 Sokak",
+            "563 Sokak",
+            "566 Sokak"
+          ],
+          "caddeler": [
+            "554 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "568 Sokak",
+        "559 Sokak",
+        "565 Sokak",
+        "569 Sokak",
+        "567 Sokak",
+        "561 Sokak",
+        "562 Sokak",
+        "564 Sokak",
+        "563 Sokak",
+        "566 Sokak"
+      ],
+      "avenues": [
+        "554 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeşilkent",
+          "lat": 39.8621809,
+          "lon": 32.8744525
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436449,
+      "identityKey": "8e535aada2a16d43d9439278a138d04d6c61f6767569324cab67f5e428dd2340",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-436449",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-436449",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T08:30:00+00:00",
+      "endedAt": "2026-12-12T08:30:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BEYTEPE",
+      "neighborhoodName": "Beytepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beytepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beytepe",
+          "sokaklar": [
+            "5365 Sokak",
+            "5423 Sokak"
+          ],
+          "caddeler": [
+            "5398 Caddesi"
+          ],
+          "bulvarlar": [
+            "Kanuni Sultan Süleyman Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "5365 Sokak",
+        "5423 Sokak"
+      ],
+      "avenues": [
+        "5398 Caddesi"
+      ],
+      "boulevards": [
+        "Kanuni Sultan Süleyman Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beytepe",
+          "lat": 39.8564127,
+          "lon": 32.7405291
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436446,
+      "identityKey": "3aba01ac064a08fab591d4724defe3f85f2af88d08c62b51489c961ff41542a2",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-436446",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-436446",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T08:30:00+00:00",
+      "endedAt": "2026-12-12T08:30:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, BİRLİK",
+      "neighborhoodName": "Birlik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Birlik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Birlik",
+          "sokaklar": [
+            "488 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "488 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Birlik",
+          "lat": 39.8793835,
+          "lon": 32.8801712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436452,
+      "identityKey": "cf453af7ae74c843feaf85bab83d7fd2befbfeb8e01e6d5160285fd828f499cf",
+      "sourcePath": "/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-436452",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/12-aralik-2026-cankaya-ankara-elektrik-kesintisi-06-00-436452",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T10:30:00+00:00",
+      "endedAt": "2026-12-12T10:30:00+00:00",
+      "durationMinutes": 270,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇANKAYA, AHLATLIBEL",
+      "neighborhoodName": "Ahlatlıbel",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahlatlıbel"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahlatlıbel",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "İncek Yolu"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "İncek Yolu"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahlatlıbel",
+          "lat": 39.8349738,
+          "lon": 32.7447417
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448592,
+      "identityKey": "5e62569224d095085c96dfa2d2ecfc4cf71169ae39da7876eab134ad2f1b356f",
+      "sourcePath": "/ankara/cankaya/elektrik/11-aralik-2026-cankaya-ankara-elektrik-kesintisi-23-48-448592",
+      "sourceUrl": "https://kesintivar.com/ankara/cankaya/elektrik/11-aralik-2026-cankaya-ankara-elektrik-kesintisi-23-48-448592",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 41,
+      "districtName": "Çankaya",
+      "districtSlug": "cankaya",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T23:48:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:31+00:00",
+      "durationMinutes": 25,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇANKAYA, KIZILAY, KORKUTREİS",
+      "neighborhoodName": "Kızılay",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kızılay",
+        "Korkutreis"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kızılay",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Korkutreis",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kızılay",
+          "lat": 39.9215522,
+          "lon": 32.8517202
+        },
+        {
+          "name": "Korkutreis",
+          "lat": 39.926101,
+          "lon": 32.8517951
+        },
+        {
+          "name": "Kızılay",
+          "lat": 39.9206132,
+          "lon": 32.8540559
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

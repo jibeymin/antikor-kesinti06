@@ -1,0 +1,3123 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 46,
+    "name": "Pursaklar",
+    "slug": "pursaklar",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 2,
+    "plannedCount": 6,
+    "completedCount": 21,
+    "electricCount": 27,
+    "waterCount": 2,
+    "totalCount": 29,
+    "neighborhoodCount": 24,
+    "neighborhoods": [
+      {
+        "name": "Abadan",
+        "slug": "abadan"
+      },
+      {
+        "name": "Altınova",
+        "slug": "altinova"
+      },
+      {
+        "name": "Ayyıldız",
+        "slug": "ayyildiz"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Karacaören",
+        "slug": "karacaoren"
+      },
+      {
+        "name": "Karaköy",
+        "slug": "karakoy"
+      },
+      {
+        "name": "Karşıyaka",
+        "slug": "karsiyaka"
+      },
+      {
+        "name": "Kösrelikkızığı",
+        "slug": "kosrelikkizigi"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Mimar Sinan",
+        "slug": "mimar-sinan"
+      },
+      {
+        "name": "Peçenek",
+        "slug": "pecenek"
+      },
+      {
+        "name": "Pursaklar Merkez",
+        "slug": "pursaklar-merkez"
+      },
+      {
+        "name": "Saray",
+        "slug": "saray"
+      },
+      {
+        "name": "Saray Cumhuriyet",
+        "slug": "saray-cumhuriyet"
+      },
+      {
+        "name": "Saray Fatih",
+        "slug": "saray-fatih"
+      },
+      {
+        "name": "Saray Gümüşoluk",
+        "slug": "saray-gumusoluk"
+      },
+      {
+        "name": "Saray Osmangazi",
+        "slug": "saray-osmangazi"
+      },
+      {
+        "name": "Sirkeli Yeşilova",
+        "slug": "sirkeli-yesilova"
+      },
+      {
+        "name": "Sirkeli Yeşilyurt",
+        "slug": "sirkeli-yesilyurt"
+      },
+      {
+        "name": "Tevfik İleri",
+        "slug": "tevfik-ileri"
+      },
+      {
+        "name": "Yeni Karaköy",
+        "slug": "yeni-karakoy"
+      },
+      {
+        "name": "Yıldırım Beyazıt",
+        "slug": "yildirim-beyazit"
+      },
+      {
+        "name": "Yunus Emre",
+        "slug": "yunus-emre"
+      },
+      {
+        "name": "Yuva",
+        "slug": "yuva"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.9661396,
+            40.0706725
+          ],
+          [
+            32.9631412,
+            40.0729923
+          ],
+          [
+            32.95408,
+            40.0736695
+          ],
+          [
+            32.9574264,
+            40.0834019
+          ],
+          [
+            32.9614342,
+            40.0834644
+          ],
+          [
+            32.9656476,
+            40.0871166
+          ],
+          [
+            32.9670798,
+            40.0927771
+          ],
+          [
+            32.9635487,
+            40.0989567
+          ],
+          [
+            32.9576519,
+            40.0970849
+          ],
+          [
+            32.9515004,
+            40.1021757
+          ],
+          [
+            32.9447199,
+            40.1029594
+          ],
+          [
+            32.9375746,
+            40.1073795
+          ],
+          [
+            32.9237999,
+            40.1084984
+          ],
+          [
+            32.921473,
+            40.1119768
+          ],
+          [
+            32.9289248,
+            40.1130306
+          ],
+          [
+            32.9304941,
+            40.1206819
+          ],
+          [
+            32.9260483,
+            40.1192708
+          ],
+          [
+            32.9254396,
+            40.1222714
+          ],
+          [
+            32.9206061,
+            40.1229739
+          ],
+          [
+            32.9196549,
+            40.1276746
+          ],
+          [
+            32.9146873,
+            40.1274154
+          ],
+          [
+            32.911398,
+            40.1300399
+          ],
+          [
+            32.9120795,
+            40.1356248
+          ],
+          [
+            32.9081154,
+            40.1360437
+          ],
+          [
+            32.9125153,
+            40.1394452
+          ],
+          [
+            32.9102948,
+            40.1457266
+          ],
+          [
+            32.9135749,
+            40.147177
+          ],
+          [
+            32.9133626,
+            40.1492657
+          ],
+          [
+            32.9095655,
+            40.1501009
+          ],
+          [
+            32.907008,
+            40.1550102
+          ],
+          [
+            32.8908069,
+            40.1670365
+          ],
+          [
+            32.8780317,
+            40.1725798
+          ],
+          [
+            32.8759056,
+            40.1772635
+          ],
+          [
+            32.8793017,
+            40.1845795
+          ],
+          [
+            32.8685706,
+            40.1935685
+          ],
+          [
+            32.8666198,
+            40.198511
+          ],
+          [
+            32.8534233,
+            40.1983389
+          ],
+          [
+            32.8440898,
+            40.2015856
+          ],
+          [
+            32.839347,
+            40.197427
+          ],
+          [
+            32.8387472,
+            40.1744085
+          ],
+          [
+            32.8430669,
+            40.1694985
+          ],
+          [
+            32.8422319,
+            40.1662771
+          ],
+          [
+            32.8363246,
+            40.1657054
+          ],
+          [
+            32.8319998,
+            40.1616457
+          ],
+          [
+            32.8160081,
+            40.1561428
+          ],
+          [
+            32.8198877,
+            40.1520944
+          ],
+          [
+            32.8190061,
+            40.1477975
+          ],
+          [
+            32.8160202,
+            40.1484645
+          ],
+          [
+            32.812053,
+            40.1452576
+          ],
+          [
+            32.8051715,
+            40.1334502
+          ],
+          [
+            32.8072954,
+            40.12713
+          ],
+          [
+            32.7973077,
+            40.1193772
+          ],
+          [
+            32.7986236,
+            40.1172763
+          ],
+          [
+            32.8036509,
+            40.117506
+          ],
+          [
+            32.802832,
+            40.113601
+          ],
+          [
+            32.8093446,
+            40.1080687
+          ],
+          [
+            32.80775,
+            40.1068083
+          ],
+          [
+            32.8132484,
+            40.104617
+          ],
+          [
+            32.8139662,
+            40.1002785
+          ],
+          [
+            32.821628,
+            40.0969749
+          ],
+          [
+            32.8274782,
+            40.0974085
+          ],
+          [
+            32.8279924,
+            40.0933813
+          ],
+          [
+            32.8651853,
+            40.1018227
+          ],
+          [
+            32.8751265,
+            40.0920363
+          ],
+          [
+            32.8802616,
+            40.0914524
+          ],
+          [
+            32.882364,
+            40.0843351
+          ],
+          [
+            32.8802616,
+            40.075843
+          ],
+          [
+            32.8849778,
+            40.0702285
+          ],
+          [
+            32.8782397,
+            40.0598217
+          ],
+          [
+            32.8886258,
+            40.0600528
+          ],
+          [
+            32.8898494,
+            40.0580715
+          ],
+          [
+            32.8855467,
+            40.0558438
+          ],
+          [
+            32.886367,
+            40.0517209
+          ],
+          [
+            32.8754768,
+            40.047741
+          ],
+          [
+            32.8775393,
+            40.0425136
+          ],
+          [
+            32.8766081,
+            40.0366765
+          ],
+          [
+            32.8732099,
+            40.0339365
+          ],
+          [
+            32.8747212,
+            40.0304966
+          ],
+          [
+            32.8820808,
+            40.0287724
+          ],
+          [
+            32.8877336,
+            40.0212269
+          ],
+          [
+            32.8882644,
+            40.0237903
+          ],
+          [
+            32.8962076,
+            40.0228637
+          ],
+          [
+            32.897359,
+            40.0173072
+          ],
+          [
+            32.9144773,
+            40.0156315
+          ],
+          [
+            32.9080522,
+            40.0223184
+          ],
+          [
+            32.9121816,
+            40.0258568
+          ],
+          [
+            32.9090176,
+            40.0311556
+          ],
+          [
+            32.9095684,
+            40.0350771
+          ],
+          [
+            32.906303,
+            40.0371805
+          ],
+          [
+            32.9150537,
+            40.0420719
+          ],
+          [
+            32.9214367,
+            40.0402108
+          ],
+          [
+            32.9229539,
+            40.0416507
+          ],
+          [
+            32.9201752,
+            40.0428001
+          ],
+          [
+            32.9259483,
+            40.044946
+          ],
+          [
+            32.9274352,
+            40.0493241
+          ],
+          [
+            32.9587638,
+            40.0508039
+          ],
+          [
+            32.9602345,
+            40.0445676
+          ],
+          [
+            32.9661151,
+            40.0431031
+          ],
+          [
+            32.968299,
+            40.0401895
+          ],
+          [
+            32.9742905,
+            40.0443031
+          ],
+          [
+            32.9814127,
+            40.0399235
+          ],
+          [
+            32.9853617,
+            40.0464355
+          ],
+          [
+            32.983212,
+            40.0500283
+          ],
+          [
+            32.9860633,
+            40.0594941
+          ],
+          [
+            32.9833417,
+            40.0597669
+          ],
+          [
+            32.9879086,
+            40.0759727
+          ],
+          [
+            32.9793366,
+            40.07239
+          ],
+          [
+            32.9724124,
+            40.0763944
+          ],
+          [
+            32.9661396,
+            40.0706725
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452225,
+      "identityKey": "bda6afb564cabf702caf6d32e77cacab06465b3e4fe0bc56ae3db726bcabb626",
+      "sourcePath": "/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-23-52-452225",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-23-52-452225",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:52:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, FATİH",
+      "neighborhoodName": "Fatih",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.0400593,
+          "lon": 32.9014983
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452224,
+      "identityKey": "9b7ad013e34fa73d7afba5fb1f8f4b39817ec474f6366779d997d2ade88e3bce",
+      "sourcePath": "/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-22-33-452224",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-22-33-452224",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T22:33:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448720,
+      "identityKey": "6d482900ac7383a43ccf0deca1599a9274353cfe6e13416cd34b1d2fabf6bab0",
+      "sourcePath": "/ankara/pursaklar/elektrik/16-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-448720",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/16-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-448720",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, FATİH",
+      "neighborhoodName": "Fatih",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fatih",
+        "Yunus Emre",
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [
+            "Gülyaz Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Hünkar Sokak",
+            "Ümit Sokak",
+            "Uçak Sokak"
+          ],
+          "caddeler": [
+            "Şehit Salim Akgül Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Hünkar Sokak",
+        "Ümit Sokak",
+        "Uçak Sokak"
+      ],
+      "avenues": [
+        "Gülyaz Caddesi",
+        "Şehit Salim Akgül Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.0400593,
+          "lon": 32.9014983
+        },
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448718,
+      "identityKey": "9cd80ba5d9d6810b507b3e0fe1c740eec365f449ab932f5d8844d1ef604c2813",
+      "sourcePath": "/ankara/pursaklar/elektrik/16-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-448718",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/16-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-448718",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yıldırım Beyazıt",
+        "Saray",
+        "Yunus Emre"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Dede Korkut Sokak",
+            "Güller Sokak",
+            "Gülşen Sokak",
+            "Şahin Sokak",
+            "Ümit Sokak",
+            "Bergama Sokak",
+            "Adnan Kahveci Sokak",
+            "Barbaros Hayrettin Sokak",
+            "Keklik Sokak",
+            "Şinasi Sokak",
+            "Güngör Sokak",
+            "Şen Sokak",
+            "Havuz Sokak",
+            "Kalender Sokak",
+            "Hünkar Sokak",
+            "Güzelsu Sokak"
+          ],
+          "caddeler": [
+            "Gülyaz Caddesi",
+            "Hoca Ahmet Yesevi Caddesi",
+            "Şehit Salim Akgül Caddesi"
+          ],
+          "bulvarlar": [
+            "Alparslan Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım Beyazıt",
+          "sokaklar": [
+            "Papatya Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Dede Korkut Sokak",
+        "Güller Sokak",
+        "Gülşen Sokak",
+        "Şahin Sokak",
+        "Ümit Sokak",
+        "Bergama Sokak",
+        "Adnan Kahveci Sokak",
+        "Barbaros Hayrettin Sokak",
+        "Keklik Sokak",
+        "Şinasi Sokak",
+        "Güngör Sokak",
+        "Şen Sokak",
+        "Havuz Sokak",
+        "Kalender Sokak",
+        "Hünkar Sokak",
+        "Güzelsu Sokak",
+        "Papatya Sokak"
+      ],
+      "avenues": [
+        "Gülyaz Caddesi",
+        "Hoca Ahmet Yesevi Caddesi",
+        "Şehit Salim Akgül Caddesi"
+      ],
+      "boulevards": [
+        "Alparslan Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Yıldırım Beyazıt",
+          "lat": 40.0685484,
+          "lon": 32.9661267
+        },
+        {
+          "name": "Saray",
+          "lat": 40.0732589,
+          "lon": 32.9234245
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448719,
+      "identityKey": "14d0718fa953252151236bdeab29311b5a9aa7295ac520f8194dc9cced7fade4",
+      "sourcePath": "/ankara/pursaklar/elektrik/15-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-448719",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/15-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-448719",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Sun Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Sun Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448540,
+      "identityKey": "71cf53e36954fd428a525280b45bd6447363ce220eaa44e829203023820c0079",
+      "sourcePath": "/ankara/pursaklar/elektrik/15-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-448540",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/15-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-448540",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yunus Emre",
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Kurs Sokak",
+            "Saygın Sokak",
+            "Aydın Sokak",
+            "Sarmaşık Sokak",
+            "Gencay Sokak",
+            "Sun Sokak",
+            "Hızır Sokak",
+            "Gündüz Sokak",
+            "Öztürk Sokak",
+            "Gümüş Sokak"
+          ],
+          "caddeler": [
+            "Belediye Caddesi",
+            "Orhangazi Caddesi",
+            "Alaattin Keykubat Caddesi",
+            "Cumhuriyet Caddesi",
+            "Atatürk Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [
+            "Doğan Sokak",
+            "Bereket Sokak",
+            "Camcı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1368"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kurs Sokak",
+        "Saygın Sokak",
+        "Aydın Sokak",
+        "Sarmaşık Sokak",
+        "Gencay Sokak",
+        "Sun Sokak",
+        "Hızır Sokak",
+        "Gündüz Sokak",
+        "Öztürk Sokak",
+        "Gümüş Sokak",
+        "Doğan Sokak",
+        "Bereket Sokak",
+        "Camcı Sokak"
+      ],
+      "avenues": [
+        "Belediye Caddesi",
+        "Orhangazi Caddesi",
+        "Alaattin Keykubat Caddesi",
+        "Cumhuriyet Caddesi",
+        "Atatürk Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [
+        "1368"
+      ],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448717,
+      "identityKey": "1250d1bf09cd334882500ec8f66eeb0a766335468690bd68c79858388ef92961",
+      "sourcePath": "/ankara/pursaklar/elektrik/14-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-448717",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/14-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-448717",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yıldırım Beyazıt",
+        "Saray",
+        "Yunus Emre"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Dede Korkut Sokak",
+            "Güller Sokak",
+            "Gülşen Sokak",
+            "Şahin Sokak",
+            "Ümit Sokak",
+            "Bergama Sokak",
+            "Adnan Kahveci Sokak",
+            "Barbaros Hayrettin Sokak",
+            "Keklik Sokak",
+            "Şinasi Sokak",
+            "Güngör Sokak",
+            "Şen Sokak",
+            "Havuz Sokak",
+            "Kalender Sokak",
+            "Hünkar Sokak",
+            "Güzelsu Sokak"
+          ],
+          "caddeler": [
+            "Gülyaz Caddesi",
+            "Hoca Ahmet Yesevi Caddesi",
+            "Şehit Salim Akgül Caddesi"
+          ],
+          "bulvarlar": [
+            "Alparslan Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım Beyazıt",
+          "sokaklar": [
+            "Papatya Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Dede Korkut Sokak",
+        "Güller Sokak",
+        "Gülşen Sokak",
+        "Şahin Sokak",
+        "Ümit Sokak",
+        "Bergama Sokak",
+        "Adnan Kahveci Sokak",
+        "Barbaros Hayrettin Sokak",
+        "Keklik Sokak",
+        "Şinasi Sokak",
+        "Güngör Sokak",
+        "Şen Sokak",
+        "Havuz Sokak",
+        "Kalender Sokak",
+        "Hünkar Sokak",
+        "Güzelsu Sokak",
+        "Papatya Sokak"
+      ],
+      "avenues": [
+        "Gülyaz Caddesi",
+        "Hoca Ahmet Yesevi Caddesi",
+        "Şehit Salim Akgül Caddesi"
+      ],
+      "boulevards": [
+        "Alparslan Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Yıldırım Beyazıt",
+          "lat": 40.0685484,
+          "lon": 32.9661267
+        },
+        {
+          "name": "Saray",
+          "lat": 40.0732589,
+          "lon": 32.9234245
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441334,
+      "identityKey": "c1fab6b879775d843f7f88c83823c02f82d6dc59c3a4a9646a0050ce09f3435f",
+      "sourcePath": "/ankara/pursaklar/elektrik/13-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-15-441334",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/13-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-15-441334",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T07:15:00+00:00",
+      "estimatedEndAt": "2026-12-13T15:15:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, ALTINOVA",
+      "neighborhoodName": "Altınova",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınova",
+        "Karaköy",
+        "Yeni Karaköy",
+        "Saray Osmangazi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınova",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Karaköy",
+          "sokaklar": [],
+          "caddeler": [
+            "Atakent Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saray Osmangazi",
+          "sokaklar": [
+            "Halkapınar Sokak"
+          ],
+          "caddeler": [
+            "Gazi Magosa Caddesi",
+            "Sütçü İmam Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Halkapınar Sokak"
+      ],
+      "avenues": [
+        "Atakent Caddesi",
+        "Gazi Magosa Caddesi",
+        "Sütçü İmam Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Karaköy",
+          "lat": 40.0559892,
+          "lon": 32.9539466
+        },
+        {
+          "name": "Karaköy",
+          "lat": 40.1632531,
+          "lon": 32.8827211
+        },
+        {
+          "name": "Altınova",
+          "lat": 40.0655165,
+          "lon": 32.9691099
+        },
+        {
+          "name": "Saray Osmangazi",
+          "lat": 40.0670721,
+          "lon": 32.9289235
+        },
+        {
+          "name": "Altınova",
+          "lat": 40.0633015,
+          "lon": 32.9745255
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 451428,
+      "identityKey": null,
+      "sourcePath": "/ankara/pursaklar/su/12-aralik-2026-pursaklar-ankara-su-kesintisi-20-05-451428",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/su/12-aralik-2026-pursaklar-ankara-su-kesintisi-20-05-451428",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "su",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T20:05:00+00:00",
+      "estimatedEndAt": "2026-12-12T23:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 175,
+      "cause": "Pursaklar İlçesi Fatih Mahallesi Ulubatlı Hasan Sokak içerisinde oluşan arıza nedeniyle su kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "rawArea": "PURSAKLAR / Fatih Mahallesi bir kısmı",
+      "neighborhoodName": "Fatih",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.0400593,
+          "lon": 32.9014983
+        }
+      ],
+      "provider": {
+        "name": "ASKİ",
+        "attribution": "ASKİ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T21:01:04+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 451361,
+      "identityKey": null,
+      "sourcePath": "/ankara/pursaklar/su/12-aralik-2026-pursaklar-ankara-su-kesintisi-20-05-451361",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/su/12-aralik-2026-pursaklar-ankara-su-kesintisi-20-05-451361",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "su",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T20:05:00+00:00",
+      "estimatedEndAt": "2026-12-12T23:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 175,
+      "cause": "Pursaklar İlçesi Fatih Mahallesi Ulubatlı Hasan Sokak içerisinde oluşan arıza sebebiyle içme suyu kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz. Arıza Kaynaklı",
+      "rawArea": "Pursaklar, Fatih Mahallesi bir kısmı",
+      "neighborhoodName": "Fatih",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.0400593,
+          "lon": 32.9014983
+        }
+      ],
+      "provider": {
+        "name": "Su İdaresi (Ulusal)",
+        "attribution": "ASKİ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T20:35:36+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450674,
+      "identityKey": "7f804da83a67bec9f40ea0fbb5e280df6e52c26b2cd9bcb2334436809e3bf0ba",
+      "sourcePath": "/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-56-450674",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-56-450674",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:56:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 154,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, SARAY CUMHURİYET",
+      "neighborhoodName": "Saray Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray Cumhuriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray Cumhuriyet",
+          "lat": 40.073594,
+          "lon": 32.9354818
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436554,
+      "identityKey": "1b69e9a44feed067712ca6176556880b12fc381681de311a84a88f98012e901c",
+      "sourcePath": "/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-436554",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-436554",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T15:00:00+00:00",
+      "endedAt": "2026-12-12T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Sun Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Sun Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450601,
+      "identityKey": "6acdbbca822ca4215664cf3478bc832f67f5f6297a70534a39e6823c60c10803",
+      "sourcePath": "/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-450601",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-450601",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yunus Emre",
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Kurs Sokak",
+            "Saygın Sokak",
+            "Aydın Sokak",
+            "Sarmaşık Sokak",
+            "Gencay Sokak",
+            "Sun Sokak",
+            "Hızır Sokak",
+            "Gündüz Sokak",
+            "Öztürk Sokak",
+            "Gümüş Sokak"
+          ],
+          "caddeler": [
+            "Belediye Caddesi",
+            "Orhangazi Caddesi",
+            "Alaattin Keykubat Caddesi",
+            "Cumhuriyet Caddesi",
+            "Atatürk Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [
+            "Doğan Sokak",
+            "Bereket Sokak",
+            "Camcı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1368"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kurs Sokak",
+        "Saygın Sokak",
+        "Aydın Sokak",
+        "Sarmaşık Sokak",
+        "Gencay Sokak",
+        "Sun Sokak",
+        "Hızır Sokak",
+        "Gündüz Sokak",
+        "Öztürk Sokak",
+        "Gümüş Sokak",
+        "Doğan Sokak",
+        "Bereket Sokak",
+        "Camcı Sokak"
+      ],
+      "avenues": [
+        "Belediye Caddesi",
+        "Orhangazi Caddesi",
+        "Alaattin Keykubat Caddesi",
+        "Cumhuriyet Caddesi",
+        "Atatürk Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [
+        "1368"
+      ],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436424,
+      "identityKey": "3e2f95be5c65e81ec8d69974a05f1f4b8e076dc270d735b0ed2be141fb89bf2a",
+      "sourcePath": "/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-436424",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/12-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-436424",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yunus Emre",
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Kurs Sokak",
+            "Saygın Sokak",
+            "Aydın Sokak",
+            "Sarmaşık Sokak",
+            "Gencay Sokak",
+            "Sun Sokak",
+            "Hızır Sokak",
+            "Gündüz Sokak",
+            "Öztürk Sokak",
+            "Gümüş Sokak"
+          ],
+          "caddeler": [
+            "Belediye Caddesi",
+            "Orhangazi Caddesi",
+            "Alaattin Keykubat Caddesi",
+            "Cumhuriyet Caddesi",
+            "Atatürk Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [
+            "Doğan Sokak",
+            "Bereket Sokak",
+            "Camcı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1368"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kurs Sokak",
+        "Saygın Sokak",
+        "Aydın Sokak",
+        "Sarmaşık Sokak",
+        "Gencay Sokak",
+        "Sun Sokak",
+        "Hızır Sokak",
+        "Gündüz Sokak",
+        "Öztürk Sokak",
+        "Gümüş Sokak",
+        "Doğan Sokak",
+        "Bereket Sokak",
+        "Camcı Sokak"
+      ],
+      "avenues": [
+        "Belediye Caddesi",
+        "Orhangazi Caddesi",
+        "Alaattin Keykubat Caddesi",
+        "Cumhuriyet Caddesi",
+        "Atatürk Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [
+        "1368"
+      ],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445665,
+      "identityKey": "1485570ccb09e4b25af17a5bf9c3f1e74345a694b44e9d47b4e318754bb66b75",
+      "sourcePath": "/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-44-445665",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-44-445665",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:44:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 32,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, SARAY CUMHURİYET",
+      "neighborhoodName": "Saray Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray Cumhuriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray Cumhuriyet",
+          "lat": 40.073594,
+          "lon": 32.9354818
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445664,
+      "identityKey": "4a75c966c58c1eb77f8f0f327f2dfc74bc5f858636e57b0128f1d6a6089ec32f",
+      "sourcePath": "/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-09-43-445664",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-09-43-445664",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:43:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 153,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, MİMAR SİNAN",
+      "neighborhoodName": "Mimar Sinan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445663,
+      "identityKey": "b8cf34fcaaab0733fc8b8ce2e03d109000b15abaae167684555b30abfcd72a2a",
+      "sourcePath": "/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-29-445663",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-29-445663",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:29:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 287,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, SARAY OSMANGAZİ, YENİ KARAKÖY",
+      "neighborhoodName": "Saray Osmangazi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray Osmangazi",
+        "Yeni Karaköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray Osmangazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Karaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Karaköy",
+          "lat": 40.0559892,
+          "lon": 32.9539466
+        },
+        {
+          "name": "Saray Osmangazi",
+          "lat": 40.0670721,
+          "lon": 32.9289235
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431773,
+      "identityKey": "403b99241e20ca8987458979e011621e1c1d7efbddd755fe86bcd8b4c5b8c688",
+      "sourcePath": "/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-00-431773",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/11-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-00-431773",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:00:00+00:00",
+      "endedAt": "2026-12-11T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, SİRKELİ YEŞİLOVA",
+      "neighborhoodName": "Sirkeli Yeşilova",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sirkeli Yeşilova",
+        "Sirkeli Yeşilyurt",
+        "Fatih",
+        "Yıldırım Beyazıt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sirkeli Yeşilova",
+          "sokaklar": [
+            "Güler Sokak",
+            "210 Sokak",
+            "Karacaoğlan Sokak",
+            "Celal Atik Sokak",
+            "Selçuk Sokak",
+            "Karyağdı Sokak",
+            "Peyami Safa Sokak",
+            "Dağıstan Sokak",
+            "Müzdelife Sokak",
+            "Hıra Sokak",
+            "315 Sokak",
+            "Gazi Necdet Özkan Sokak",
+            "Ünal Sokak",
+            "Plevne Sokak",
+            "Alparslan.. Sokak",
+            "Piri Reis Sokak",
+            "Tunalı Sokak",
+            "Kuvayi Milliye Sokak",
+            "Cevher Dudayev Sokak",
+            "Serüven Sokak"
+          ],
+          "caddeler": [
+            "Hacı Bayram Velı Caddesi",
+            "Bağlum Caddesi",
+            "Akşemsettin Caddesi",
+            "Serhat Caddesi",
+            "Kıbrıs Caddesi",
+            "Merve Caddesi",
+            "Mevlana Caddesi",
+            "Çayıryolu Caddesi",
+            "13 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kızılca",
+            "Ağılcık",
+            "Çayır Yolu",
+            "Yeşilyurt Mah"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Sirkeli Yeşilyurt",
+          "sokaklar": [
+            "2 Sokak",
+            "90 Sokak",
+            "Veysel Karani Sokak",
+            "Hızır Reis Sokak",
+            "318 Sokak",
+            "80 Sokak",
+            "87 Sokak",
+            "6 Sokak",
+            "Sefa Sokak",
+            "91 Sokak",
+            "317 Sokak",
+            "11. Sokak"
+          ],
+          "caddeler": [
+            "Turgut Özal Caddesi",
+            "7 Caddesi",
+            "Fatih Sultan Mehmet Caddesi",
+            "5 Caddesi",
+            "9. Caddesi",
+            "1 Caddesi",
+            "3 Caddesi",
+            "12 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [
+            "Cihangir Sokak"
+          ],
+          "caddeler": [
+            "Aşık Veysel Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım Beyazıt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Güler Sokak",
+        "210 Sokak",
+        "Karacaoğlan Sokak",
+        "Celal Atik Sokak",
+        "Selçuk Sokak",
+        "Karyağdı Sokak",
+        "Peyami Safa Sokak",
+        "Dağıstan Sokak",
+        "Müzdelife Sokak",
+        "Hıra Sokak",
+        "315 Sokak",
+        "Gazi Necdet Özkan Sokak",
+        "Ünal Sokak",
+        "Plevne Sokak",
+        "Alparslan.. Sokak",
+        "Piri Reis Sokak",
+        "Tunalı Sokak",
+        "Kuvayi Milliye Sokak",
+        "Cevher Dudayev Sokak",
+        "Serüven Sokak",
+        "2 Sokak",
+        "90 Sokak",
+        "Veysel Karani Sokak",
+        "Hızır Reis Sokak",
+        "318 Sokak",
+        "80 Sokak",
+        "87 Sokak",
+        "6 Sokak",
+        "Sefa Sokak",
+        "91 Sokak",
+        "317 Sokak",
+        "11. Sokak",
+        "Cihangir Sokak"
+      ],
+      "avenues": [
+        "Hacı Bayram Velı Caddesi",
+        "Bağlum Caddesi",
+        "Akşemsettin Caddesi",
+        "Serhat Caddesi",
+        "Kıbrıs Caddesi",
+        "Merve Caddesi",
+        "Mevlana Caddesi",
+        "Çayıryolu Caddesi",
+        "13 Caddesi",
+        "Turgut Özal Caddesi",
+        "7 Caddesi",
+        "Fatih Sultan Mehmet Caddesi",
+        "5 Caddesi",
+        "9. Caddesi",
+        "1 Caddesi",
+        "3 Caddesi",
+        "12 Caddesi",
+        "Aşık Veysel Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Kızılca",
+        "Ağılcık",
+        "Çayır Yolu",
+        "Yeşilyurt Mah"
+      ],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.0400593,
+          "lon": 32.9014983
+        },
+        {
+          "name": "Sirkeli Yeşilova",
+          "lat": 40.1328284,
+          "lon": 32.8501022
+        },
+        {
+          "name": "Sirkeli Yeşilyurt",
+          "lat": 40.1472626,
+          "lon": 32.8489976
+        },
+        {
+          "name": "Yıldırım Beyazıt",
+          "lat": 40.0685484,
+          "lon": 32.9661267
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443396,
+      "identityKey": "d50225ef0256e7fe7c981fb0ce15b11924f907c0d01b53b27cd54676a7db8131",
+      "sourcePath": "/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-16-23-443396",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-16-23-443396",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T16:23:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 1193,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, TEVFİK İLERİ",
+      "neighborhoodName": "Tevfik İleri",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tevfik İleri"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tevfik İleri",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tevfik İleri",
+          "lat": 40.0453988,
+          "lon": 32.9137692
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441336,
+      "identityKey": "b6f19dffb6618e7eca4556c4a4f59124cceb58d4990e43f0059b29ae6ba32798",
+      "sourcePath": "/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-10-11-441336",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-10-11-441336",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T10:11:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
+      "endedAt": "2026-12-10T14:30:00+00:00",
+      "durationMinutes": 259,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, YUVA",
+      "neighborhoodName": "Yuva",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yuva"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yuva",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yuva",
+          "lat": 40.1715227,
+          "lon": 32.862579
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426809,
+      "identityKey": "bc1f3e3a514793d47bc34693abc27ec7fec4552b63fb89d556607914dac3240b",
+      "sourcePath": "/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-426809",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-426809",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T15:00:00+00:00",
+      "endedAt": "2026-12-10T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Sun Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Sun Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441335,
+      "identityKey": "5ee25279ee0a55458cb1a3bb08090e870f105ebc7eac45ff498723109398e929",
+      "sourcePath": "/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-441335",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-00-441335",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T15:00:00+00:00",
+      "endedAt": "2026-12-10T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Sun Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Sun Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426665,
+      "identityKey": "e434118b3f95675eaf657dd2f52ed0fe5f3f247136b204169897238423a3e454",
+      "sourcePath": "/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-426665",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-426665",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
+      "endedAt": "2026-12-10T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yunus Emre",
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Kurs Sokak",
+            "Saygın Sokak",
+            "Aydın Sokak",
+            "Sarmaşık Sokak",
+            "Gencay Sokak",
+            "Sun Sokak",
+            "Hızır Sokak",
+            "Gündüz Sokak",
+            "Öztürk Sokak",
+            "Gümüş Sokak"
+          ],
+          "caddeler": [
+            "Belediye Caddesi",
+            "Orhangazi Caddesi",
+            "Alaattin Keykubat Caddesi",
+            "Cumhuriyet Caddesi",
+            "Atatürk Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [
+            "Doğan Sokak",
+            "Bereket Sokak",
+            "Camcı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1368"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kurs Sokak",
+        "Saygın Sokak",
+        "Aydın Sokak",
+        "Sarmaşık Sokak",
+        "Gencay Sokak",
+        "Sun Sokak",
+        "Hızır Sokak",
+        "Gündüz Sokak",
+        "Öztürk Sokak",
+        "Gümüş Sokak",
+        "Doğan Sokak",
+        "Bereket Sokak",
+        "Camcı Sokak"
+      ],
+      "avenues": [
+        "Belediye Caddesi",
+        "Orhangazi Caddesi",
+        "Alaattin Keykubat Caddesi",
+        "Cumhuriyet Caddesi",
+        "Atatürk Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [
+        "1368"
+      ],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441236,
+      "identityKey": "9688a42a56cc0321cc4d5b32b3f6793dc1b62b82690eac143fb1f83643cf670c",
+      "sourcePath": "/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-441236",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/10-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-441236",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
+      "endedAt": "2026-12-10T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yunus Emre",
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Kurs Sokak",
+            "Saygın Sokak",
+            "Aydın Sokak",
+            "Sarmaşık Sokak",
+            "Gencay Sokak",
+            "Sun Sokak",
+            "Hızır Sokak",
+            "Gündüz Sokak",
+            "Öztürk Sokak",
+            "Gümüş Sokak"
+          ],
+          "caddeler": [
+            "Belediye Caddesi",
+            "Orhangazi Caddesi",
+            "Alaattin Keykubat Caddesi",
+            "Cumhuriyet Caddesi",
+            "Atatürk Caddesi"
+          ],
+          "bulvarlar": [
+            "Özal Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [
+            "Doğan Sokak",
+            "Bereket Sokak",
+            "Camcı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1368"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Kurs Sokak",
+        "Saygın Sokak",
+        "Aydın Sokak",
+        "Sarmaşık Sokak",
+        "Gencay Sokak",
+        "Sun Sokak",
+        "Hızır Sokak",
+        "Gündüz Sokak",
+        "Öztürk Sokak",
+        "Gümüş Sokak",
+        "Doğan Sokak",
+        "Bereket Sokak",
+        "Camcı Sokak"
+      ],
+      "avenues": [
+        "Belediye Caddesi",
+        "Orhangazi Caddesi",
+        "Alaattin Keykubat Caddesi",
+        "Cumhuriyet Caddesi",
+        "Atatürk Caddesi"
+      ],
+      "boulevards": [
+        "Özal Bulvarı"
+      ],
+      "places": [
+        "1368"
+      ],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436559,
+      "identityKey": "65193b5e306cd41220ed4829d78c45ad616c2f1dc581d2cd72d01c3165e1ecb4",
+      "sourcePath": "/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-20-436559",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-20-436559",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:20:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:30:00+00:00",
+      "endedAt": "2026-12-09T14:30:00+00:00",
+      "durationMinutes": 190,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, SARAY FATİH",
+      "neighborhoodName": "Saray Fatih",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray Fatih",
+          "lat": 40.0786967,
+          "lon": 32.9204739
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436557,
+      "identityKey": "de5d2b990b68cf26650cacb6f157462051b626714678114b0b6bd6b60b66a0d4",
+      "sourcePath": "/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-18-436557",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-18-436557",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:18:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:30:00+00:00",
+      "endedAt": "2026-12-09T14:30:00+00:00",
+      "durationMinutes": 192,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, TEVFİK İLERİ",
+      "neighborhoodName": "Tevfik İleri",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tevfik İleri"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tevfik İleri",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tevfik İleri",
+          "lat": 40.0453988,
+          "lon": 32.9137692
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436558,
+      "identityKey": "aaef6c691ce07fb35c6c46aad7bafd6bf2877cf9e45b091ef590c3ddf146f8f9",
+      "sourcePath": "/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-16-436558",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-11-16-436558",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:16:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:30:00+00:00",
+      "endedAt": "2026-12-09T14:30:00+00:00",
+      "durationMinutes": 194,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, SARAY CUMHURİYET, SARAY OSMANGAZİ",
+      "neighborhoodName": "Saray Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Saray Cumhuriyet",
+        "Saray Osmangazi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Saray Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saray Osmangazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Saray Cumhuriyet",
+          "lat": 40.073594,
+          "lon": 32.9354818
+        },
+        {
+          "name": "Saray Osmangazi",
+          "lat": 40.0670721,
+          "lon": 32.9289235
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 439063,
+      "identityKey": "9dbeb850b69970e544a021b083d5c4b340da2c5921c64beedb092941867caeae",
+      "sourcePath": "/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-59-439063",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-07-59-439063",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:59:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T00:11:57+00:00",
+      "durationMinutes": 973,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "PURSAKLAR, MİMAR SİNAN",
+      "neighborhoodName": "Mimar Sinan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Mimar Sinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Mimar Sinan",
+          "lat": 40.032216,
+          "lon": 32.8860111
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T00:10:01+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417030,
+      "identityKey": "a2c6c5ead023d42f83c36d529eeaf4ab7ffe1988af25777be59e0f61d9630b8d",
+      "sourcePath": "/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-417030",
+      "sourceUrl": "https://kesintivar.com/ankara/pursaklar/elektrik/9-aralik-2026-pursaklar-ankara-elektrik-kesintisi-06-30-417030",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 46,
+      "districtName": "Pursaklar",
+      "districtSlug": "pursaklar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-09T14:30:00+00:00",
+      "endedAt": "2026-12-09T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "PURSAKLAR, MERKEZ",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Yıldırım Beyazıt",
+        "Saray",
+        "Yunus Emre"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Dede Korkut Sokak",
+            "Güller Sokak",
+            "Gülşen Sokak",
+            "Şahin Sokak",
+            "Ümit Sokak",
+            "Bergama Sokak",
+            "Adnan Kahveci Sokak",
+            "Barbaros Hayrettin Sokak",
+            "Keklik Sokak",
+            "Şinasi Sokak",
+            "Güngör Sokak",
+            "Şen Sokak",
+            "Havuz Sokak",
+            "Kalender Sokak",
+            "Hünkar Sokak",
+            "Güzelsu Sokak"
+          ],
+          "caddeler": [
+            "Gülyaz Caddesi",
+            "Hoca Ahmet Yesevi Caddesi",
+            "Şehit Salim Akgül Caddesi"
+          ],
+          "bulvarlar": [
+            "Alparslan Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldırım Beyazıt",
+          "sokaklar": [
+            "Papatya Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Saray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yunus Emre",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Dede Korkut Sokak",
+        "Güller Sokak",
+        "Gülşen Sokak",
+        "Şahin Sokak",
+        "Ümit Sokak",
+        "Bergama Sokak",
+        "Adnan Kahveci Sokak",
+        "Barbaros Hayrettin Sokak",
+        "Keklik Sokak",
+        "Şinasi Sokak",
+        "Güngör Sokak",
+        "Şen Sokak",
+        "Havuz Sokak",
+        "Kalender Sokak",
+        "Hünkar Sokak",
+        "Güzelsu Sokak",
+        "Papatya Sokak"
+      ],
+      "avenues": [
+        "Gülyaz Caddesi",
+        "Hoca Ahmet Yesevi Caddesi",
+        "Şehit Salim Akgül Caddesi"
+      ],
+      "boulevards": [
+        "Alparslan Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yunus Emre",
+          "lat": 40.0324196,
+          "lon": 32.8971405
+        },
+        {
+          "name": "Merkez",
+          "lat": 40.0371641,
+          "lon": 32.8970859
+        },
+        {
+          "name": "Yıldırım Beyazıt",
+          "lat": 40.0685484,
+          "lon": 32.9661267
+        },
+        {
+          "name": "Saray",
+          "lat": 40.0732589,
+          "lon": 32.9234245
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

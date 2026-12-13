@@ -1,0 +1,3769 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 40,
+    "name": "Altındağ",
+    "slug": "altindag",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 2,
+    "plannedCount": 20,
+    "completedCount": 20,
+    "electricCount": 42,
+    "waterCount": 0,
+    "totalCount": 42,
+    "neighborhoodCount": 36,
+    "neighborhoods": [
+      {
+        "name": "Akdere",
+        "slug": "akdere"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Atıfbey",
+        "slug": "atifbey"
+      },
+      {
+        "name": "Aydıncık",
+        "slug": "aydincik"
+      },
+      {
+        "name": "Aydınlıkevler",
+        "slug": "aydinlikevler"
+      },
+      {
+        "name": "Baraj",
+        "slug": "baraj"
+      },
+      {
+        "name": "Başpınar",
+        "slug": "baspinar"
+      },
+      {
+        "name": "Battalgazi",
+        "slug": "battalgazi"
+      },
+      {
+        "name": "Beşikkaya",
+        "slug": "besikkaya"
+      },
+      {
+        "name": "Çinçin",
+        "slug": "cincin"
+      },
+      {
+        "name": "Doğantepe",
+        "slug": "dogantepe"
+      },
+      {
+        "name": "Feridun Çelik",
+        "slug": "feridun-celik"
+      },
+      {
+        "name": "Gicik",
+        "slug": "gicik"
+      },
+      {
+        "name": "Gültepe",
+        "slug": "gultepe"
+      },
+      {
+        "name": "Güneşevler",
+        "slug": "gunesevler"
+      },
+      {
+        "name": "Hacettepe",
+        "slug": "hacettepe"
+      },
+      {
+        "name": "Hacı Bayram",
+        "slug": "haci-bayram"
+      },
+      {
+        "name": "Hacıbayram",
+        "slug": "hacibayram"
+      },
+      {
+        "name": "Hamamönü",
+        "slug": "hamamonu"
+      },
+      {
+        "name": "Kale",
+        "slug": "kale"
+      },
+      {
+        "name": "Karacaören",
+        "slug": "karacaoren"
+      },
+      {
+        "name": "Karapürçek",
+        "slug": "karapurcek"
+      },
+      {
+        "name": "Kavaklı",
+        "slug": "kavakli"
+      },
+      {
+        "name": "Konutkent",
+        "slug": "konutkent"
+      },
+      {
+        "name": "Önder",
+        "slug": "onder"
+      },
+      {
+        "name": "Örnek",
+        "slug": "ornek"
+      },
+      {
+        "name": "Peçenek",
+        "slug": "pecenek"
+      },
+      {
+        "name": "Samanpazarı",
+        "slug": "samanpazari"
+      },
+      {
+        "name": "Şentepe",
+        "slug": "sentepe"
+      },
+      {
+        "name": "Solfasol",
+        "slug": "solfasol"
+      },
+      {
+        "name": "Tatlar",
+        "slug": "tatlar"
+      },
+      {
+        "name": "Ulubatlı Hasan",
+        "slug": "ulubatli-hasan"
+      },
+      {
+        "name": "Ulubey",
+        "slug": "ulubey"
+      },
+      {
+        "name": "Ulucanlar",
+        "slug": "ulucanlar"
+      },
+      {
+        "name": "Yıldıztepe",
+        "slug": "yildiztepe"
+      },
+      {
+        "name": "Zübeyde Hanım",
+        "slug": "zubeyde-hanim"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.1158723,
+            40.0297331
+          ],
+          [
+            33.0855938,
+            40.0236519
+          ],
+          [
+            33.0781556,
+            40.0389495
+          ],
+          [
+            33.0696798,
+            40.0472042
+          ],
+          [
+            33.0553246,
+            40.0491671
+          ],
+          [
+            33.0531681,
+            40.0518937
+          ],
+          [
+            33.0437919,
+            40.0473023
+          ],
+          [
+            33.043016,
+            40.044573
+          ],
+          [
+            33.0292237,
+            40.0460074
+          ],
+          [
+            33.0267084,
+            40.0410041
+          ],
+          [
+            33.0196479,
+            40.0376081
+          ],
+          [
+            33.0109208,
+            40.0428315
+          ],
+          [
+            33.0039133,
+            40.0435065
+          ],
+          [
+            32.9997575,
+            40.0476561
+          ],
+          [
+            32.9841111,
+            40.0463633
+          ],
+          [
+            32.9814127,
+            40.0399235
+          ],
+          [
+            32.9742905,
+            40.0443031
+          ],
+          [
+            32.968299,
+            40.0401895
+          ],
+          [
+            32.9661151,
+            40.0431031
+          ],
+          [
+            32.9602345,
+            40.0445676
+          ],
+          [
+            32.9587638,
+            40.0508039
+          ],
+          [
+            32.9274352,
+            40.0493241
+          ],
+          [
+            32.9259483,
+            40.044946
+          ],
+          [
+            32.9201752,
+            40.0428001
+          ],
+          [
+            32.9229539,
+            40.0416507
+          ],
+          [
+            32.9214367,
+            40.0402108
+          ],
+          [
+            32.9150537,
+            40.0420719
+          ],
+          [
+            32.906303,
+            40.0371805
+          ],
+          [
+            32.9095684,
+            40.0350771
+          ],
+          [
+            32.9090176,
+            40.0311556
+          ],
+          [
+            32.9121816,
+            40.0258568
+          ],
+          [
+            32.9080522,
+            40.0223184
+          ],
+          [
+            32.9144773,
+            40.0156315
+          ],
+          [
+            32.897359,
+            40.0173072
+          ],
+          [
+            32.8969461,
+            40.0078872
+          ],
+          [
+            32.8993386,
+            40.0041123
+          ],
+          [
+            32.8970429,
+            39.9972826
+          ],
+          [
+            32.9003473,
+            39.9926064
+          ],
+          [
+            32.8953229,
+            39.9848195
+          ],
+          [
+            32.8869916,
+            39.9829106
+          ],
+          [
+            32.8843749,
+            39.9746995
+          ],
+          [
+            32.877386,
+            39.9710346
+          ],
+          [
+            32.8654701,
+            39.9592639
+          ],
+          [
+            32.8501515,
+            39.9579622
+          ],
+          [
+            32.8470621,
+            39.9604849
+          ],
+          [
+            32.8429862,
+            39.9595978
+          ],
+          [
+            32.8391898,
+            39.9558411
+          ],
+          [
+            32.8319098,
+            39.9536704
+          ],
+          [
+            32.8353924,
+            39.9511388
+          ],
+          [
+            32.8307381,
+            39.9459484
+          ],
+          [
+            32.8506467,
+            39.9298193
+          ],
+          [
+            32.8673957,
+            39.9288163
+          ],
+          [
+            32.8720888,
+            39.9340875
+          ],
+          [
+            32.8759537,
+            39.9345273
+          ],
+          [
+            32.880049,
+            39.9415856
+          ],
+          [
+            32.8893827,
+            39.9433157
+          ],
+          [
+            32.8980813,
+            39.955857
+          ],
+          [
+            32.9104663,
+            39.9517943
+          ],
+          [
+            32.9105142,
+            39.9560427
+          ],
+          [
+            32.9165734,
+            39.9541038
+          ],
+          [
+            32.9247142,
+            39.959564
+          ],
+          [
+            32.9444953,
+            39.9640915
+          ],
+          [
+            32.9624687,
+            39.9721959
+          ],
+          [
+            32.9613469,
+            39.9648047
+          ],
+          [
+            32.9727686,
+            39.9540798
+          ],
+          [
+            32.9696015,
+            39.9523947
+          ],
+          [
+            32.9706493,
+            39.9498012
+          ],
+          [
+            32.9753118,
+            39.9504907
+          ],
+          [
+            32.9804455,
+            39.9475122
+          ],
+          [
+            32.9855197,
+            39.9511028
+          ],
+          [
+            32.9838251,
+            39.95162
+          ],
+          [
+            32.9888506,
+            39.9611658
+          ],
+          [
+            32.9995726,
+            39.9677507
+          ],
+          [
+            33.0052761,
+            39.9678576
+          ],
+          [
+            33.0055433,
+            39.9708113
+          ],
+          [
+            33.0163068,
+            39.9754033
+          ],
+          [
+            33.0151587,
+            39.977337
+          ],
+          [
+            33.0189043,
+            39.9802711
+          ],
+          [
+            33.0269948,
+            39.9799155
+          ],
+          [
+            33.0686526,
+            39.9904343
+          ],
+          [
+            33.0732549,
+            39.9906862
+          ],
+          [
+            33.0776142,
+            39.9751477
+          ],
+          [
+            33.0850742,
+            39.9731213
+          ],
+          [
+            33.0786795,
+            39.9692423
+          ],
+          [
+            33.0830105,
+            39.9627325
+          ],
+          [
+            33.0916975,
+            39.9630485
+          ],
+          [
+            33.089621,
+            39.9714624
+          ],
+          [
+            33.0913469,
+            39.9791459
+          ],
+          [
+            33.0970001,
+            39.9866564
+          ],
+          [
+            33.0929041,
+            39.9876804
+          ],
+          [
+            33.1107282,
+            39.9998194
+          ],
+          [
+            33.1096732,
+            40.0056381
+          ],
+          [
+            33.1134281,
+            40.0095314
+          ],
+          [
+            33.1087532,
+            40.0191066
+          ],
+          [
+            33.113,
+            40.0209087
+          ],
+          [
+            33.1115013,
+            40.024645
+          ],
+          [
+            33.1170273,
+            40.0288025
+          ],
+          [
+            33.1158723,
+            40.0297331
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 452198,
+      "identityKey": "c84ed8c1914d706df586087ad6b0e7b6cc585cbcc7c90b88ec73ed54821987ed",
+      "sourcePath": "/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-23-04-452198",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-23-04-452198",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T23:04:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, TATLAR",
+      "neighborhoodName": "Tatlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tatlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tatlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tatlar",
+          "lat": 39.993812,
+          "lon": 32.9953601
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 452197,
+      "identityKey": "733aed398b24965f8350c17cd64efd8cc5a8d41c221eb8264860950eaea520e6",
+      "sourcePath": "/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-15-28-452197",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-15-28-452197",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T15:28:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, GÜNEŞEVLER",
+      "neighborhoodName": "Güneşevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneşevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güneşevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Güneşevler",
+          "lat": 39.9715887,
+          "lon": 32.8866238
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448534,
+      "identityKey": "64e1e6bcba40f706b95b3c19b87b0a41d32490e594cfd05d915a2b15d9218c0a",
+      "sourcePath": "/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448534",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448534",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek",
+        "Başpınar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "378 Sokak",
+            "357 Sokak",
+            "387 Sokak",
+            "389 Sokak",
+            "416 Sokak",
+            "411 Sokak",
+            "412 Sokak",
+            "415 Sokak",
+            "410 Sokak",
+            "404 Sokak",
+            "403 Sokak",
+            "380 Sokak",
+            "402 Sokak",
+            "439 Sokak",
+            "409 Sokak"
+          ],
+          "caddeler": [
+            "373 Caddesi",
+            "Şehit Celalettin İbiş Caddesi",
+            "Şehit Savaş Batu Caddesi",
+            "1420 Caddesi",
+            "400 Caddesi",
+            "386 Caddesi",
+            "388 Caddesi",
+            "381 Caddesi",
+            "Şehit Ali Rıza Altın Caddesi",
+            "372 Caddesi",
+            "Şehit Harun Aydın Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Başpınar",
+          "sokaklar": [],
+          "caddeler": [
+            "1699 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "378 Sokak",
+        "357 Sokak",
+        "387 Sokak",
+        "389 Sokak",
+        "416 Sokak",
+        "411 Sokak",
+        "412 Sokak",
+        "415 Sokak",
+        "410 Sokak",
+        "404 Sokak",
+        "403 Sokak",
+        "380 Sokak",
+        "402 Sokak",
+        "439 Sokak",
+        "409 Sokak"
+      ],
+      "avenues": [
+        "373 Caddesi",
+        "Şehit Celalettin İbiş Caddesi",
+        "Şehit Savaş Batu Caddesi",
+        "1420 Caddesi",
+        "400 Caddesi",
+        "386 Caddesi",
+        "388 Caddesi",
+        "381 Caddesi",
+        "Şehit Ali Rıza Altın Caddesi",
+        "372 Caddesi",
+        "Şehit Harun Aydın Caddesi",
+        "1699 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        },
+        {
+          "name": "Başpınar",
+          "lat": 39.9712363,
+          "lon": 32.9222911
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448533,
+      "identityKey": "15790d61875362888af013eba191288448fe618dd890be6b3924f442315bb9ff",
+      "sourcePath": "/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448533",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448533",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek",
+        "Doğantepe",
+        "Yıldıztepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "387 Sokak",
+            "380 Sokak",
+            "375 Sokak",
+            "384 Sokak",
+            "378 Sokak",
+            "377 Sokak",
+            "383 Sokak",
+            "376 Sokak",
+            "379 Sokak",
+            "385 Sokak"
+          ],
+          "caddeler": [
+            "388 Caddesi",
+            "372 Caddesi",
+            "Yeşil Kuşak Caddesi",
+            "381 Caddesi",
+            "Şehit Onur Doğan Caddesi",
+            "Şehit Harun Aydın Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "1-",
+            "1711"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Doğantepe",
+          "sokaklar": [],
+          "caddeler": [
+            "1315 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldıztepe",
+          "sokaklar": [
+            "Bedir Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "387 Sokak",
+        "380 Sokak",
+        "375 Sokak",
+        "384 Sokak",
+        "378 Sokak",
+        "377 Sokak",
+        "383 Sokak",
+        "376 Sokak",
+        "379 Sokak",
+        "385 Sokak",
+        "Bedir Sokak"
+      ],
+      "avenues": [
+        "388 Caddesi",
+        "372 Caddesi",
+        "Yeşil Kuşak Caddesi",
+        "381 Caddesi",
+        "Şehit Onur Doğan Caddesi",
+        "Şehit Harun Aydın Caddesi",
+        "1315 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "1-",
+        "1711"
+      ],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        },
+        {
+          "name": "Doğantepe",
+          "lat": 39.9733877,
+          "lon": 32.9107338
+        },
+        {
+          "name": "Yıldıztepe",
+          "lat": 39.9744275,
+          "lon": 32.90475
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448537,
+      "identityKey": "bcb6754e8ad6708232dc50b903d03c9db5b9ca0649c8f960f725838d63677b25",
+      "sourcePath": "/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-08-00-448537",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-08-00-448537",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek",
+        "Aydınlıkevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "486 Sokak",
+            "476 Sokak",
+            "475 Sokak",
+            "472 Sokak",
+            "474 Sokak",
+            "477 Sokak",
+            "471 Sokak"
+          ],
+          "caddeler": [
+            "478 Caddesi",
+            "473 Caddesi",
+            "Şehit Harun Aydın Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aydınlıkevler",
+          "sokaklar": [
+            "Çağdaş Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Köseler"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "486 Sokak",
+        "476 Sokak",
+        "475 Sokak",
+        "472 Sokak",
+        "474 Sokak",
+        "477 Sokak",
+        "471 Sokak",
+        "Çağdaş Sokak"
+      ],
+      "avenues": [
+        "478 Caddesi",
+        "473 Caddesi",
+        "Şehit Harun Aydın Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Köseler"
+      ],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        },
+        {
+          "name": "Aydınlıkevler",
+          "lat": 39.9627386,
+          "lon": 32.8748794
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448531,
+      "identityKey": "ed771286d83ad31fc92fe1732e95f4ba7570078daeb38656c53cec2cc7cc3595",
+      "sourcePath": "/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-06-00-448531",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/16-aralik-2026-altindag-ankara-elektrik-kesintisi-06-00-448531",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "504 Sokak",
+            "502 Sokak",
+            "445 Sokak",
+            "482 Sokak",
+            "503 Sokak",
+            "498 Sokak",
+            "481 Sokak",
+            "448 Sokak",
+            "499 Sokak",
+            "446 Sokak",
+            "505 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Eyüp Öksüz Caddesi",
+            "Şehit Harun Aydın Caddesi",
+            "Şehit Ali Rıza Altın Caddesi",
+            "Şehit Bülent Yalçınkaya Caddesi",
+            "480 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "504 Sokak",
+        "502 Sokak",
+        "445 Sokak",
+        "482 Sokak",
+        "503 Sokak",
+        "498 Sokak",
+        "481 Sokak",
+        "448 Sokak",
+        "499 Sokak",
+        "446 Sokak",
+        "505 Sokak"
+      ],
+      "avenues": [
+        "Şehit Eyüp Öksüz Caddesi",
+        "Şehit Harun Aydın Caddesi",
+        "Şehit Ali Rıza Altın Caddesi",
+        "Şehit Bülent Yalçınkaya Caddesi",
+        "480 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448536,
+      "identityKey": "0e82833912dc9632935b1f2a9dcf5e899916330dae3cb46896d5cb24be576c6c",
+      "sourcePath": "/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448536",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448536",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "354 Sokak",
+            "333 Sokak",
+            "393 Sokak",
+            "362 Sokak",
+            "355 Sokak",
+            "357 Sokak",
+            "356 Sokak",
+            "392 Sokak",
+            "351 Sokak",
+            "347 Sokak",
+            "302 Sokak",
+            "363 Sokak",
+            "364 Sokak",
+            "368 Sokak"
+          ],
+          "caddeler": [
+            "348 Caddesi",
+            "Şehit Harun Aydın Caddesi",
+            "358 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "354 Sokak",
+        "333 Sokak",
+        "393 Sokak",
+        "362 Sokak",
+        "355 Sokak",
+        "357 Sokak",
+        "356 Sokak",
+        "392 Sokak",
+        "351 Sokak",
+        "347 Sokak",
+        "302 Sokak",
+        "363 Sokak",
+        "364 Sokak",
+        "368 Sokak"
+      ],
+      "avenues": [
+        "348 Caddesi",
+        "Şehit Harun Aydın Caddesi",
+        "358 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448532,
+      "identityKey": "853a80fb3849db1b7294805fb8859e0403042dccc5783125aa49cce0179d6a02",
+      "sourcePath": "/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448532",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448532",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "394 Sokak",
+            "365 Sokak",
+            "360 Sokak",
+            "362 Sokak",
+            "363 Sokak",
+            "368 Sokak",
+            "302 Sokak",
+            "364 Sokak"
+          ],
+          "caddeler": [
+            "358 Caddesi",
+            "Şehit Harun Aydın Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "394 Sokak",
+        "365 Sokak",
+        "360 Sokak",
+        "362 Sokak",
+        "363 Sokak",
+        "368 Sokak",
+        "302 Sokak",
+        "364 Sokak"
+      ],
+      "avenues": [
+        "358 Caddesi",
+        "Şehit Harun Aydın Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448530,
+      "identityKey": "49b0117f20d59ac96ac8309678926a2ef8fd23e395a13bfca7ed8cb587bace77",
+      "sourcePath": "/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-08-00-448530",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-08-00-448530",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "284 Sokak",
+            "465 Sokak",
+            "293 Sokak",
+            "288 Sokak",
+            "291 Sokak",
+            "290 Sokak",
+            "292 Sokak",
+            "346 Sokak",
+            "283 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Serdar Koçak Caddesi",
+            "281 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "284 Sokak",
+        "465 Sokak",
+        "293 Sokak",
+        "288 Sokak",
+        "291 Sokak",
+        "290 Sokak",
+        "292 Sokak",
+        "346 Sokak",
+        "283 Sokak"
+      ],
+      "avenues": [
+        "Şehit Serdar Koçak Caddesi",
+        "281 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448539,
+      "identityKey": "b086a05eb7b980d6639349b26752bd2d74315f718de202752a632e0094f45377",
+      "sourcePath": "/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-06-30-448539",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-06-30-448539",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-15T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, AYDINLIKEVLER",
+      "neighborhoodName": "Aydınlıkevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aydınlıkevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aydınlıkevler",
+          "sokaklar": [
+            "Erda Sokak",
+            "Ulutan Sokak",
+            "Harman Sokak"
+          ],
+          "caddeler": [
+            "Malazgirt Caddesi",
+            "Altınpark Caddesi"
+          ],
+          "bulvarlar": [
+            "Şehit Ömer Halisdemir Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Erda Sokak",
+        "Ulutan Sokak",
+        "Harman Sokak"
+      ],
+      "avenues": [
+        "Malazgirt Caddesi",
+        "Altınpark Caddesi"
+      ],
+      "boulevards": [
+        "Şehit Ömer Halisdemir Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aydınlıkevler",
+          "lat": 39.9627386,
+          "lon": 32.8748794
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448535,
+      "identityKey": "6dbe55def7694dfcca7c5a9c7c761cfef56b1bfe0adc8b360b4bd060af1155eb",
+      "sourcePath": "/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-06-00-448535",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/15-aralik-2026-altindag-ankara-elektrik-kesintisi-06-00-448535",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-15T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-15T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek",
+        "Karacaören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "347 Sokak",
+            "326 Sokak",
+            "355 Sokak",
+            "343 Sokak",
+            "345 Sokak",
+            "354 Sokak",
+            "346 Sokak"
+          ],
+          "caddeler": [
+            "311 Caddesi",
+            "339 Caddesi",
+            "348 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Kazım Karabekir Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karacaören",
+          "sokaklar": [],
+          "caddeler": [
+            "1637 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "347 Sokak",
+        "326 Sokak",
+        "355 Sokak",
+        "343 Sokak",
+        "345 Sokak",
+        "354 Sokak",
+        "346 Sokak"
+      ],
+      "avenues": [
+        "311 Caddesi",
+        "339 Caddesi",
+        "348 Caddesi",
+        "Kazım Karabekir Caddesi",
+        "1637 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        },
+        {
+          "name": "Karacaören",
+          "lat": 40.0329033,
+          "lon": 32.9209737
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448525,
+      "identityKey": "77e9e356c607174bca9cf73dcb87aacc59b505c24b4d1a07b44512b036dc0b9e",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448525",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448525",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, DOĞANTEPE",
+      "neighborhoodName": "Doğantepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Doğantepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Doğantepe",
+          "sokaklar": [
+            "1384 Sokak",
+            "1371 Sokak",
+            "1369 Sokak",
+            "1368 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Hacı Osman Dugan Caddesi",
+            "1366 Caddesi",
+            "1367 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [
+            "3 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1384 Sokak",
+        "1371 Sokak",
+        "1369 Sokak",
+        "1368 Sokak",
+        "3 Sokak"
+      ],
+      "avenues": [
+        "Şehit Hacı Osman Dugan Caddesi",
+        "1366 Caddesi",
+        "1367 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Doğantepe",
+          "lat": 39.9733877,
+          "lon": 32.9107338
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448527,
+      "identityKey": "c91213177bfc0d196cb9c624594e6ca5f68b4a3b29e53ca4904369757e04bdec",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448527",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-12-30-448527",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T12:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "422 Sokak",
+            "434 Sokak",
+            "429 Sokak",
+            "418 Sokak",
+            "420 Sokak",
+            "416 Sokak",
+            "415 Sokak",
+            "428 Sokak",
+            "430 Sokak",
+            "435 Sokak",
+            "436 Sokak",
+            "419 Sokak",
+            "423 Sokak"
+          ],
+          "caddeler": [
+            "1420 Caddesi",
+            "400 Caddesi",
+            "Şehit Savaş Batu Caddesi",
+            "Şehit Ali Rıza Altın Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "422 Sokak",
+        "434 Sokak",
+        "429 Sokak",
+        "418 Sokak",
+        "420 Sokak",
+        "416 Sokak",
+        "415 Sokak",
+        "428 Sokak",
+        "430 Sokak",
+        "435 Sokak",
+        "436 Sokak",
+        "419 Sokak",
+        "423 Sokak"
+      ],
+      "avenues": [
+        "1420 Caddesi",
+        "400 Caddesi",
+        "Şehit Savaş Batu Caddesi",
+        "Şehit Ali Rıza Altın Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448529,
+      "identityKey": "53fc687d49402621af696dd1ad6ffc910257c9c3ca62f7cb183b28a9f460d1bd",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448529",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448529",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek",
+        "Aydınlıkevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "494 Sokak",
+            "497 Sokak",
+            "521 Sokak",
+            "492 Sokak",
+            "520 Sokak",
+            "438 Sokak"
+          ],
+          "caddeler": [
+            "514 Caddesi",
+            "Şehit Harun Aydın Caddesi",
+            "Şehit Bülent Yalçınkaya Caddesi",
+            "519 Caddesi",
+            "495 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aydınlıkevler",
+          "sokaklar": [
+            "Çağdaş Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "494 Sokak",
+        "497 Sokak",
+        "521 Sokak",
+        "492 Sokak",
+        "520 Sokak",
+        "438 Sokak",
+        "Çağdaş Sokak"
+      ],
+      "avenues": [
+        "514 Caddesi",
+        "Şehit Harun Aydın Caddesi",
+        "Şehit Bülent Yalçınkaya Caddesi",
+        "519 Caddesi",
+        "495 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        },
+        {
+          "name": "Aydınlıkevler",
+          "lat": 39.9627386,
+          "lon": 32.8748794
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448524,
+      "identityKey": "c51b623507f474ec15d67c0116815934cd668be560de987c064d55279d893335",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448524",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-10-30-448524",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T10:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T11:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, FERİDUN ÇELİK",
+      "neighborhoodName": "Feridun Çelik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Feridun Çelik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Feridun Çelik",
+          "sokaklar": [
+            "1722 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Kazım Yalçın Caddesi",
+            "1727 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1722 Sokak"
+      ],
+      "avenues": [
+        "Şehit Kazım Yalçın Caddesi",
+        "1727 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Feridun Çelik",
+          "lat": 39.976301,
+          "lon": 32.939114
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448522,
+      "identityKey": "173cf63c34b895ebbd37cdc8b3def8425f481d9e061809695a7d9e304e4b5e3f",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-08-30-448522",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-08-30-448522",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T08:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, FERİDUN ÇELİK",
+      "neighborhoodName": "Feridun Çelik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Feridun Çelik",
+        "Başpınar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Feridun Çelik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Başpınar",
+          "sokaklar": [
+            "1674 Sokak"
+          ],
+          "caddeler": [
+            "Şehit İsmail Başaran Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1674 Sokak"
+      ],
+      "avenues": [
+        "Şehit İsmail Başaran Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Başpınar",
+          "lat": 39.9712363,
+          "lon": 32.9222911
+        },
+        {
+          "name": "Feridun Çelik",
+          "lat": 39.976301,
+          "lon": 32.939114
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448528,
+      "identityKey": "57d990763109b9c806c4f774230a50e67ffc2bb24051cb124745a1660ebdc039",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-08-00-448528",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-08-00-448528",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T08:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "328 Sokak",
+            "329 Sokak",
+            "324 Sokak",
+            "326 Sokak",
+            "334 Sokak",
+            "333 Sokak",
+            "337 Sokak",
+            "332 Sokak"
+          ],
+          "caddeler": [
+            "339 Caddesi",
+            "Yeşil Kuşak Caddesi",
+            "331 Caddesi",
+            "Şehit Celalettin İbiş Caddesi",
+            "327 Caddesi",
+            "Şehit Onur Doğan Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "328 Sokak",
+        "329 Sokak",
+        "324 Sokak",
+        "326 Sokak",
+        "334 Sokak",
+        "333 Sokak",
+        "337 Sokak",
+        "332 Sokak"
+      ],
+      "avenues": [
+        "339 Caddesi",
+        "Yeşil Kuşak Caddesi",
+        "331 Caddesi",
+        "Şehit Celalettin İbiş Caddesi",
+        "327 Caddesi",
+        "Şehit Onur Doğan Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448523,
+      "identityKey": "2603467dd1b033af304ae8a24302d46f5d6256aff89aaa1e2ad41ab3e1c7c09f",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-06-30-448523",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-06-30-448523",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 60,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, BEŞİKKAYA",
+      "neighborhoodName": "Beşikkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Beşikkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Beşikkaya",
+          "sokaklar": [
+            "1903 Sokak",
+            "1904 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "1903 Sokak",
+        "1904 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Beşikkaya",
+          "lat": 39.9700956,
+          "lon": 32.9476632
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448538,
+      "identityKey": "ca39f1bc6d48b93e11cd6f3134e237150663909e5251f19cc7ab62d3f4328cbf",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-06-30-448538",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-06-30-448538",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-14T14:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, AYDINLIKEVLER",
+      "neighborhoodName": "Aydınlıkevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aydınlıkevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aydınlıkevler",
+          "sokaklar": [
+            "Erda Sokak",
+            "Ulutan Sokak",
+            "Harman Sokak"
+          ],
+          "caddeler": [
+            "Malazgirt Caddesi",
+            "Altınpark Caddesi"
+          ],
+          "bulvarlar": [
+            "Şehit Ömer Halisdemir Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Erda Sokak",
+        "Ulutan Sokak",
+        "Harman Sokak"
+      ],
+      "avenues": [
+        "Malazgirt Caddesi",
+        "Altınpark Caddesi"
+      ],
+      "boulevards": [
+        "Şehit Ömer Halisdemir Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aydınlıkevler",
+          "lat": 39.9627386,
+          "lon": 32.8748794
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448526,
+      "identityKey": "ff2365b2a71dcce4410e876243ab419f9778ba044f4302a6c22f240a7a262845",
+      "sourcePath": "/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-06-00-448526",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/14-aralik-2026-altindag-ankara-elektrik-kesintisi-06-00-448526",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARAPÜRÇEK",
+      "neighborhoodName": "Karapürçek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapürçek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapürçek",
+          "sokaklar": [
+            "343 Sokak",
+            "359 Sokak",
+            "345 Sokak",
+            "349 Sokak",
+            "360 Sokak",
+            "361 Sokak",
+            "362 Sokak",
+            "352 Sokak",
+            "351 Sokak"
+          ],
+          "caddeler": [
+            "Şehit Serdar Koçak Caddesi",
+            "342 Caddesi",
+            "348 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "343 Sokak",
+        "359 Sokak",
+        "345 Sokak",
+        "349 Sokak",
+        "360 Sokak",
+        "361 Sokak",
+        "362 Sokak",
+        "352 Sokak",
+        "351 Sokak"
+      ],
+      "avenues": [
+        "Şehit Serdar Koçak Caddesi",
+        "342 Caddesi",
+        "348 Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karapürçek",
+          "lat": 39.9664273,
+          "lon": 32.9688971
+        },
+        {
+          "name": "Karapürçek",
+          "lat": 39.9715113,
+          "lon": 32.9691378
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441235,
+      "identityKey": "a3a90b2ac3aa0a3915133aa2d4431149f4e79e68b3613e6c4d1a4ada050b51f2",
+      "sourcePath": "/ankara/altindag/elektrik/13-aralik-2026-altindag-ankara-elektrik-kesintisi-11-00-441235",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/13-aralik-2026-altindag-ankara-elektrik-kesintisi-11-00-441235",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, DOĞANTEPE",
+      "neighborhoodName": "Doğantepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Doğantepe",
+        "Hacı Bayram",
+        "Kale"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Doğantepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hacı Bayram",
+          "sokaklar": [],
+          "caddeler": [
+            "Fırat Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Birecik",
+            "Şehit Barış Kırıcı",
+            "Ali Suavi",
+            "Tok",
+            "Celal Bayar"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kale",
+          "sokaklar": [
+            "Arı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Arı Sokak"
+      ],
+      "avenues": [
+        "Fırat Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Birecik",
+        "Şehit Barış Kırıcı",
+        "Ali Suavi",
+        "Tok",
+        "Celal Bayar"
+      ],
+      "coordinates": [
+        {
+          "name": "Doğantepe",
+          "lat": 39.9733877,
+          "lon": 32.9107338
+        },
+        {
+          "name": "Hacı Bayram",
+          "lat": 39.9432395,
+          "lon": 32.8568726
+        },
+        {
+          "name": "Kale",
+          "lat": 39.937551,
+          "lon": 32.8634745
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441234,
+      "identityKey": "49bc57ca7e5b3e04f09588502ad19bf576a779ff99f699b9b3c07c74b2e9c674",
+      "sourcePath": "/ankara/altindag/elektrik/13-aralik-2026-altindag-ankara-elektrik-kesintisi-07-00-441234",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/13-aralik-2026-altindag-ankara-elektrik-kesintisi-07-00-441234",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALTINDAĞ, KARACAÖREN",
+      "neighborhoodName": "Karacaören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacaören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacaören",
+          "sokaklar": [],
+          "caddeler": [
+            "1414 Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Yeşilyurt Küme Evleri",
+            "Toki",
+            "Karacaörenmah Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Hacı Bayram Veli Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Yeni Karaköy"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "1414 Caddesi",
+        "Hacı Bayram Veli Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Yeşilyurt Küme Evleri",
+        "Toki",
+        "Karacaörenmah Küme Evleri",
+        "Yeni Karaköy"
+      ],
+      "coordinates": [
+        {
+          "name": "Karacaören",
+          "lat": 40.0329033,
+          "lon": 32.9209737
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450605,
+      "identityKey": "d165734bc610dd02f02e7881a9483d32e1079a0346131ed35e614266df813c08",
+      "sourcePath": "/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-11-41-450605",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-11-41-450605",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:41:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 169,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, ALTINPARK, ÖNDER",
+      "neighborhoodName": "Önder",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Önder"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Altınpark Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Önder",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Altınpark Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Önder",
+          "lat": 39.9586286,
+          "lon": 32.9203219
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450604,
+      "identityKey": "cc00d8975cc966b8655e2b2412852e96e41b6a954264eb7d3b09f5c36af7a770",
+      "sourcePath": "/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-11-22-450604",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-11-22-450604",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T11:22:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 188,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, GÜNEŞEVLER",
+      "neighborhoodName": "Güneşevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneşevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güneşevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Güneşevler",
+          "lat": 39.9715887,
+          "lon": 32.8866238
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450603,
+      "identityKey": "c7aa460c334e9f04f1daa21f0d3e08a8ddad4d863e553883c0ef2c559136cfd0",
+      "sourcePath": "/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-09-48-450603",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/12-aralik-2026-altindag-ankara-elektrik-kesintisi-09-48-450603",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T09:48:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 282,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, HACETTEPE",
+      "neighborhoodName": "Hacettepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hacettepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hacettepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hacettepe",
+          "lat": 39.9307097,
+          "lon": 32.8636859
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448546,
+      "identityKey": "1b926e28c65731f3150cb4cbe587b69cd66e4d18bc79aef77a1354b76428f71a",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-23-33-448546",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-23-33-448546",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T23:33:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:30+00:00",
+      "durationMinutes": 40,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, KARACAÖREN",
+      "neighborhoodName": "Karacaören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacaören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacaören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karacaören",
+          "lat": 40.0329033,
+          "lon": 32.9209737
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448545,
+      "identityKey": "9604940973e8fa655496b3b0f1863e2647903bd9ea671f1f300964ef4056f23e",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-22-47-448545",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-22-47-448545",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T22:47:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:30+00:00",
+      "durationMinutes": 86,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, HACI BAYRAM",
+      "neighborhoodName": "Hacı Bayram",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hacı Bayram"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hacı Bayram",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hacı Bayram",
+          "lat": 39.9432395,
+          "lon": 32.8568726
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448544,
+      "identityKey": "2dcfaabb4bb41fbd4d05f9b7c375e437d0b09cbc70a1571a78b1a47c53e4ba08",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-17-04-448544",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-17-04-448544",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T17:04:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:30+00:00",
+      "durationMinutes": 429,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, AYDINCIK, KAVAKLI, PEÇENEK",
+      "neighborhoodName": "Aydıncık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aydıncık",
+        "Kavaklı",
+        "Peçenek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aydıncık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kavaklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aydıncık",
+          "lat": 40.0361728,
+          "lon": 33.0654919
+        },
+        {
+          "name": "Kavaklı",
+          "lat": 40.0021256,
+          "lon": 33.0465882
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.0144288,
+          "lon": 33.0037836
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 448543,
+      "identityKey": "b7d135163c7967b42a8ac5b14fe4d0d9dc5d80cc606aac07740d535ec2bc6579",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-14-50-448543",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-14-50-448543",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T14:50:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-12T00:12:30+00:00",
+      "durationMinutes": 563,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, AYDINCIK, KAVAKLI, PEÇENEK",
+      "neighborhoodName": "Aydıncık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aydıncık",
+        "Kavaklı",
+        "Peçenek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aydıncık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kavaklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Peçenek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aydıncık",
+          "lat": 40.0361728,
+          "lon": 33.0654919
+        },
+        {
+          "name": "Kavaklı",
+          "lat": 40.0021256,
+          "lon": 33.0465882
+        },
+        {
+          "name": "Peçenek",
+          "lat": 40.0144288,
+          "lon": 33.0037836
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445592,
+      "identityKey": "901b03843608a2185b066a6b26f60581a9e00801142425e13cad0f96ec5022b9",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-11-53-445592",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-11-53-445592",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:53:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 23,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, DOĞU, YILDIZTEPE",
+      "neighborhoodName": "Yıldıztepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yıldıztepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yıldıztepe",
+          "sokaklar": [],
+          "caddeler": [
+            "Doğu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Doğu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yıldıztepe",
+          "lat": 39.9744275,
+          "lon": 32.90475
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445591,
+      "identityKey": "a3a74a1fb90d2df00349202e1068d4ddd9c62616a6ca114b7a46ea2ec2914386",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-11-01-445591",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-11-01-445591",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:01:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 75,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, KARACAÖREN",
+      "neighborhoodName": "Karacaören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacaören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacaören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karacaören",
+          "lat": 40.0329033,
+          "lon": 32.9209737
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450602,
+      "identityKey": "b622d13f64010ffd20462f5ea8bb7cb3eff8ff7bf336615b41e471b373a0deb7",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-10-03-450602",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-10-03-450602",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:03:00+00:00",
+      "estimatedEndAt": "2026-12-11T14:30:00+00:00",
+      "endedAt": "2026-12-11T14:30:00+00:00",
+      "durationMinutes": 267,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, AYDINCIK, KAVAKLI",
+      "neighborhoodName": "Aydıncık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aydıncık",
+        "Hacı Bayram",
+        "Kavaklı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aydıncık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hacı Bayram",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kavaklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aydıncık",
+          "lat": 40.0361728,
+          "lon": 33.0654919
+        },
+        {
+          "name": "Kavaklı",
+          "lat": 40.0021256,
+          "lon": 33.0465882
+        },
+        {
+          "name": "Hacı Bayram",
+          "lat": 39.9432395,
+          "lon": 32.8568726
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445589,
+      "identityKey": "d76f0055b28fdaeb4e968c320fc53d545d3ea3b8a16fbf68056b8f2558a1b571",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-09-39-445589",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-09-39-445589",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:39:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 157,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, ANAFARTALAR, GÜLTEPE, GÜNEŞEVLER, HACETTEPE, HACI BAYRAM, KALE, SAKARYA",
+      "neighborhoodName": "Hacettepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hacettepe",
+        "Gültepe",
+        "Güneşevler",
+        "Hacı Bayram",
+        "Kale"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hacettepe",
+          "sokaklar": [],
+          "caddeler": [
+            "Anafartalar Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Gültepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Güneşevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hacı Bayram",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kale",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Sakarya"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Anafartalar Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sakarya"
+      ],
+      "coordinates": [
+        {
+          "name": "Hacettepe",
+          "lat": 39.9307097,
+          "lon": 32.8636859
+        },
+        {
+          "name": "Gültepe",
+          "lat": 39.9487494,
+          "lon": 32.8849449
+        },
+        {
+          "name": "Güneşevler",
+          "lat": 39.9715887,
+          "lon": 32.8866238
+        },
+        {
+          "name": "Hacı Bayram",
+          "lat": 39.9432395,
+          "lon": 32.8568726
+        },
+        {
+          "name": "Kale",
+          "lat": 39.937551,
+          "lon": 32.8634745
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445588,
+      "identityKey": "767405dd604f71e87660667c194a9bc06ceecbd4a9e8597242b36cb02d58844a",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-09-16-445588",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-09-16-445588",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T09:16:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, GÜNEŞEVLER",
+      "neighborhoodName": "Güneşevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Güneşevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Güneşevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Güneşevler",
+          "lat": 39.9715887,
+          "lon": 32.8866238
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445587,
+      "identityKey": "ea043e79132fbd0926f4f64f8802c271fae5a78274bbde57629a76c180477f89",
+      "sourcePath": "/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-07-29-445587",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/11-aralik-2026-altindag-ankara-elektrik-kesintisi-07-29-445587",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:29:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 287,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, KARACAÖREN, SOLFASOL",
+      "neighborhoodName": "Karacaören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacaören",
+        "Solfasol"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacaören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Solfasol",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Solfasol",
+          "lat": 39.9798282,
+          "lon": 32.9077874
+        },
+        {
+          "name": "Karacaören",
+          "lat": 40.0329033,
+          "lon": 32.9209737
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443368,
+      "identityKey": "f1ce86371211713dbd2bfe319225501bc1dd231f016ab8e972529c19cf7c4fab",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-23-28-443368",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-23-28-443368",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T23:28:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T00:12:45+00:00",
+      "durationMinutes": 45,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, ULUBEY, ÖNDER",
+      "neighborhoodName": "Ulubey",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ulubey",
+        "Önder"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ulubey",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Önder",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ulubey",
+          "lat": 39.962508,
+          "lon": 32.9079628
+        },
+        {
+          "name": "Önder",
+          "lat": 39.9586286,
+          "lon": 32.9203219
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443369,
+      "identityKey": "8176d4219c51129cb44022c0d69dd35fe9644923e8e8abda3668a53cc3b99f40",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-22-56-443369",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-22-56-443369",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T22:56:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T00:12:45+00:00",
+      "durationMinutes": 77,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, AYDINLIKEVLER",
+      "neighborhoodName": "Aydınlıkevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aydınlıkevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aydınlıkevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aydınlıkevler",
+          "lat": 39.9627386,
+          "lon": 32.8748794
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443367,
+      "identityKey": "bcc31638ebf9f39d0fca79b46e6af8e7f47a4898de2b855c95e0aff5a115b23f",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-22-39-443367",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-22-39-443367",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T22:39:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T00:12:45+00:00",
+      "durationMinutes": 94,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, ZÜBEYDE HANIM",
+      "neighborhoodName": "Zübeyde Hanım",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Zübeyde Hanım"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Zübeyde Hanım",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Zübeyde Hanım",
+          "lat": 39.9527403,
+          "lon": 32.8470761
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443366,
+      "identityKey": "cb90a83688dee5f79f10238b2819aad9927a47d846e17657224694a233f3c704",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-22-19-443366",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-22-19-443366",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T22:19:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T00:12:45+00:00",
+      "durationMinutes": 114,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, HACI BAYRAM",
+      "neighborhoodName": "Hacı Bayram",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hacı Bayram"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hacı Bayram",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Hacı Bayram",
+          "lat": 39.9432395,
+          "lon": 32.8568726
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443365,
+      "identityKey": "c6887fa3193b1f47b1eddcbf70fbde2581da97b664546f083a29ccf3aba12340",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-16-23-443365",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-16-23-443365",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T16:23:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 1193,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, KARACAÖREN",
+      "neighborhoodName": "Karacaören",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karacaören"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karacaören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karacaören",
+          "lat": 40.0329033,
+          "lon": 32.9209737
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441245,
+      "identityKey": "3a44a5fb898d73f8ef1491e836bcf0624329d48ef5749388635af8dfb61f49d0",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-12-06-441245",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-12-06-441245",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T12:06:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
+      "endedAt": "2026-12-10T14:30:00+00:00",
+      "durationMinutes": 144,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, ÖNDER",
+      "neighborhoodName": "Önder",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Önder"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Önder",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Önder",
+          "lat": 39.9586286,
+          "lon": 32.9203219
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441244,
+      "identityKey": "362d73f8597d2d9570bb4c57528d058d5152f4e0ec27cdbabc02a664469d44ca",
+      "sourcePath": "/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-11-35-441244",
+      "sourceUrl": "https://kesintivar.com/ankara/altindag/elektrik/10-aralik-2026-altindag-ankara-elektrik-kesintisi-11-35-441244",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 40,
+      "districtName": "Altındağ",
+      "districtSlug": "altindag",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T11:35:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
+      "endedAt": "2026-12-10T14:30:00+00:00",
+      "durationMinutes": 175,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ALTINDAĞ, YILDIZTEPE",
+      "neighborhoodName": "Yıldıztepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yıldıztepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yıldıztepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yıldıztepe",
+          "lat": 39.9744275,
+          "lon": 32.90475
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

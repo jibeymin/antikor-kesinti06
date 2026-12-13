@@ -1,0 +1,2358 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 55,
+    "name": "Şereflikoçhisar",
+    "slug": "sereflikochisar",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 20,
+    "electricCount": 20,
+    "waterCount": 0,
+    "totalCount": 20,
+    "neighborhoodCount": 67,
+    "neighborhoods": [
+      {
+        "name": "Acıkuyu",
+        "slug": "acikuyu"
+      },
+      {
+        "name": "Acıöz",
+        "slug": "acioz"
+      },
+      {
+        "name": "Akarca",
+        "slug": "akarca"
+      },
+      {
+        "name": "Akin",
+        "slug": "akin"
+      },
+      {
+        "name": "Akseki",
+        "slug": "akseki"
+      },
+      {
+        "name": "Aktaş",
+        "slug": "aktas"
+      },
+      {
+        "name": "Aliuşağı",
+        "slug": "aliusagi"
+      },
+      {
+        "name": "Bağobası",
+        "slug": "bagobasi"
+      },
+      {
+        "name": "Balıkhisar",
+        "slug": "balikhisar"
+      },
+      {
+        "name": "Baltalı",
+        "slug": "baltali"
+      },
+      {
+        "name": "Boğaziçi",
+        "slug": "bogazici"
+      },
+      {
+        "name": "Büyükdamlacık",
+        "slug": "buyukdamlacik"
+      },
+      {
+        "name": "Büyükkışla",
+        "slug": "buyukkisla"
+      },
+      {
+        "name": "Çalören",
+        "slug": "caloren"
+      },
+      {
+        "name": "Çatçat",
+        "slug": "catcat"
+      },
+      {
+        "name": "Çavuşköy",
+        "slug": "cavuskoy"
+      },
+      {
+        "name": "Çayırönü",
+        "slug": "cayironu"
+      },
+      {
+        "name": "Cıngıl",
+        "slug": "cingil"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Deliller",
+        "slug": "deliller"
+      },
+      {
+        "name": "Devekovan",
+        "slug": "devekovan"
+      },
+      {
+        "name": "Doğankaya",
+        "slug": "dogankaya"
+      },
+      {
+        "name": "Ekici",
+        "slug": "ekici"
+      },
+      {
+        "name": "Eley",
+        "slug": "eley"
+      },
+      {
+        "name": "Emek",
+        "slug": "emek"
+      },
+      {
+        "name": "Fadıllı",
+        "slug": "fadilli"
+      },
+      {
+        "name": "Geçitli",
+        "slug": "gecitli"
+      },
+      {
+        "name": "Gülhüyük",
+        "slug": "gulhuyuk"
+      },
+      {
+        "name": "Hacıbektaşlı",
+        "slug": "hacibektasli"
+      },
+      {
+        "name": "Hacıenbiya",
+        "slug": "hacienbiya"
+      },
+      {
+        "name": "Hamzalı",
+        "slug": "hamzali"
+      },
+      {
+        "name": "Haydarlı",
+        "slug": "haydarli"
+      },
+      {
+        "name": "Hürriyet",
+        "slug": "hurriyet"
+      },
+      {
+        "name": "İstiklal",
+        "slug": "istiklal"
+      },
+      {
+        "name": "Kacarlı",
+        "slug": "kacarli"
+      },
+      {
+        "name": "Kadıncık",
+        "slug": "kadincik"
+      },
+      {
+        "name": "Kadıobası",
+        "slug": "kadiobasi"
+      },
+      {
+        "name": "Kale",
+        "slug": "kale"
+      },
+      {
+        "name": "Karabük",
+        "slug": "karabuk"
+      },
+      {
+        "name": "Karacaşar",
+        "slug": "karacasar"
+      },
+      {
+        "name": "Karamollauşağı",
+        "slug": "karamollausagi"
+      },
+      {
+        "name": "Karandere",
+        "slug": "karandere"
+      },
+      {
+        "name": "Küçükdamlacık",
+        "slug": "kucukdamlacik"
+      },
+      {
+        "name": "Mehmet Akif Ersoy",
+        "slug": "mehmet-akif-ersoy"
+      },
+      {
+        "name": "Mustafacık",
+        "slug": "mustafacik"
+      },
+      {
+        "name": "Musular",
+        "slug": "musular"
+      },
+      {
+        "name": "Odunboğazı",
+        "slug": "odunbogazi"
+      },
+      {
+        "name": "Palazobası",
+        "slug": "palazobasi"
+      },
+      {
+        "name": "Parlasan",
+        "slug": "parlasan"
+      },
+      {
+        "name": "Sadıklı",
+        "slug": "sadikli"
+      },
+      {
+        "name": "Sanayi",
+        "slug": "sanayi"
+      },
+      {
+        "name": "Şanlıkışla",
+        "slug": "sanlikisla"
+      },
+      {
+        "name": "Sarıkaya",
+        "slug": "sarikaya"
+      },
+      {
+        "name": "Şekerköy",
+        "slug": "sekerkoy"
+      },
+      {
+        "name": "Şereflidavutlu",
+        "slug": "sereflidavutlu"
+      },
+      {
+        "name": "Şereflikoçhisar Merkez",
+        "slug": "sereflikochisar-merkez"
+      },
+      {
+        "name": "Şeyh Kuyusu",
+        "slug": "seyh-kuyusu"
+      },
+      {
+        "name": "Şeyhli",
+        "slug": "seyhli"
+      },
+      {
+        "name": "Seymenli",
+        "slug": "seymenli"
+      },
+      {
+        "name": "Tuzla",
+        "slug": "tuzla"
+      },
+      {
+        "name": "Üzengilik",
+        "slug": "uzengilik"
+      },
+      {
+        "name": "Yalnızpınar",
+        "slug": "yalnizpinar"
+      },
+      {
+        "name": "Yazısöğüt",
+        "slug": "yazisogut"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      },
+      {
+        "name": "Yeşilova",
+        "slug": "yesilova"
+      },
+      {
+        "name": "Yeşilyurt",
+        "slug": "yesilyurt"
+      },
+      {
+        "name": "Yusufkuyusu",
+        "slug": "yusufkuyusu"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.647604,
+            39.0603496
+          ],
+          [
+            33.6462564,
+            39.0546317
+          ],
+          [
+            33.6570085,
+            39.0461757
+          ],
+          [
+            33.6709499,
+            39.0398155
+          ],
+          [
+            33.6685079,
+            39.0340567
+          ],
+          [
+            33.6774731,
+            39.0265395
+          ],
+          [
+            33.6835778,
+            39.0132985
+          ],
+          [
+            33.6976862,
+            39.00863
+          ],
+          [
+            33.7001538,
+            39.002127
+          ],
+          [
+            33.704896,
+            39.0002093
+          ],
+          [
+            33.7057865,
+            38.9942808
+          ],
+          [
+            33.7027824,
+            38.9872928
+          ],
+          [
+            33.7041342,
+            38.9837401
+          ],
+          [
+            33.7015808,
+            38.9808795
+          ],
+          [
+            33.6806703,
+            38.9788445
+          ],
+          [
+            33.6741686,
+            38.9717632
+          ],
+          [
+            33.6771727,
+            38.9705203
+          ],
+          [
+            33.6765396,
+            38.9687686
+          ],
+          [
+            33.6675811,
+            38.963872
+          ],
+          [
+            33.6686325,
+            38.9616696
+          ],
+          [
+            33.6606502,
+            38.959926
+          ],
+          [
+            33.6559832,
+            38.9536438
+          ],
+          [
+            33.6582684,
+            38.9499226
+          ],
+          [
+            33.6633003,
+            38.9522671
+          ],
+          [
+            33.66418,
+            38.9493635
+          ],
+          [
+            33.6677098,
+            38.9510823
+          ],
+          [
+            33.6852944,
+            38.9394754
+          ],
+          [
+            33.6916566,
+            38.9455253
+          ],
+          [
+            33.6945855,
+            38.9453668
+          ],
+          [
+            33.6966991,
+            38.9438731
+          ],
+          [
+            33.6952615,
+            38.9398926
+          ],
+          [
+            33.6981153,
+            38.9340426
+          ],
+          [
+            33.7229848,
+            38.941136
+          ],
+          [
+            33.7346578,
+            38.9412862
+          ],
+          [
+            33.7355697,
+            38.9344766
+          ],
+          [
+            33.7412667,
+            38.9332414
+          ],
+          [
+            33.737812,
+            38.9265979
+          ],
+          [
+            33.742876,
+            38.9214563
+          ],
+          [
+            33.7481117,
+            38.9197868
+          ],
+          [
+            33.7597417,
+            38.9232592
+          ],
+          [
+            33.7703418,
+            38.9143442
+          ],
+          [
+            33.7863921,
+            38.9100699
+          ],
+          [
+            33.7856196,
+            38.8999175
+          ],
+          [
+            33.7886237,
+            38.8939055
+          ],
+          [
+            33.7959193,
+            38.8856882
+          ],
+          [
+            33.7995242,
+            38.8860891
+          ],
+          [
+            33.8030433,
+            38.8828153
+          ],
+          [
+            33.7995242,
+            38.8736613
+          ],
+          [
+            33.7986659,
+            38.8576223
+          ],
+          [
+            33.7880229,
+            38.8512725
+          ],
+          [
+            33.7845897,
+            38.851473
+          ],
+          [
+            33.7855338,
+            38.8496682
+          ],
+          [
+            33.7778949,
+            38.8409779
+          ],
+          [
+            33.7776374,
+            38.8385043
+          ],
+          [
+            33.7853622,
+            38.8351615
+          ],
+          [
+            33.783903,
+            38.8308156
+          ],
+          [
+            33.7752341,
+            38.8242628
+          ],
+          [
+            33.7670802,
+            38.8215211
+          ],
+          [
+            33.7655567,
+            38.809684
+          ],
+          [
+            33.768668,
+            38.807828
+          ],
+          [
+            33.769505,
+            38.8030623
+          ],
+          [
+            33.7787747,
+            38.7980289
+          ],
+          [
+            33.7760066,
+            38.7955036
+          ],
+          [
+            33.7777232,
+            38.7936974
+          ],
+          [
+            33.7684535,
+            38.7911553
+          ],
+          [
+            33.7703418,
+            38.7887468
+          ],
+          [
+            33.7650203,
+            38.7874757
+          ],
+          [
+            33.7615871,
+            38.7833945
+          ],
+          [
+            33.7627029,
+            38.780116
+          ],
+          [
+            33.7598704,
+            38.7809858
+          ],
+          [
+            33.7549781,
+            38.7756329
+          ],
+          [
+            33.7525748,
+            38.7760344
+          ],
+          [
+            33.7542914,
+            38.7714841
+          ],
+          [
+            33.7491416,
+            38.7700119
+          ],
+          [
+            33.7466525,
+            38.765662
+          ],
+          [
+            33.7477683,
+            38.7641228
+          ],
+          [
+            33.751459,
+            38.7663312
+          ],
+          [
+            33.7517165,
+            38.7640558
+          ],
+          [
+            33.7397861,
+            38.7591702
+          ],
+          [
+            33.7379836,
+            38.7552881
+          ],
+          [
+            33.7397002,
+            38.7499333
+          ],
+          [
+            33.7318896,
+            38.7443772
+          ],
+          [
+            33.7345504,
+            38.7404944
+          ],
+          [
+            33.7293147,
+            38.7413647
+          ],
+          [
+            33.7251948,
+            38.737147
+          ],
+          [
+            33.7216758,
+            38.7376826
+          ],
+          [
+            33.721075,
+            38.7400927
+          ],
+          [
+            33.7016772,
+            38.7224834
+          ],
+          [
+            33.6966991,
+            38.7222825
+          ],
+          [
+            33.670349,
+            38.7110987
+          ],
+          [
+            33.6696624,
+            38.7075489
+          ],
+          [
+            33.6631393,
+            38.7078168
+          ],
+          [
+            33.654127,
+            38.7032622
+          ],
+          [
+            33.6532413,
+            38.6923719
+          ],
+          [
+            33.6436035,
+            38.6887577
+          ],
+          [
+            33.6238785,
+            38.6947093
+          ],
+          [
+            33.6169356,
+            38.6908184
+          ],
+          [
+            33.5551667,
+            38.6757357
+          ],
+          [
+            33.3593413,
+            38.6728587
+          ],
+          [
+            33.3488272,
+            38.7236888
+          ],
+          [
+            33.3679008,
+            38.8525636
+          ],
+          [
+            33.3551356,
+            38.86875
+          ],
+          [
+            33.3658217,
+            38.9150789
+          ],
+          [
+            33.3872794,
+            38.9453919
+          ],
+          [
+            33.3890927,
+            38.971513
+          ],
+          [
+            33.3868933,
+            38.9858084
+          ],
+          [
+            33.3770935,
+            39.0078648
+          ],
+          [
+            33.3630538,
+            39.0279606
+          ],
+          [
+            33.3470571,
+            39.0435278
+          ],
+          [
+            33.3195698,
+            39.0595499
+          ],
+          [
+            33.3162546,
+            39.0747104
+          ],
+          [
+            33.2968676,
+            39.0817647
+          ],
+          [
+            33.294636,
+            39.0758348
+          ],
+          [
+            33.2870078,
+            39.079158
+          ],
+          [
+            33.2827914,
+            39.0756182
+          ],
+          [
+            33.2739723,
+            39.0745022
+          ],
+          [
+            33.2723629,
+            39.0758598
+          ],
+          [
+            33.2741439,
+            39.0775589
+          ],
+          [
+            33.2689083,
+            39.0799575
+          ],
+          [
+            33.2673097,
+            39.077259
+          ],
+          [
+            33.2586622,
+            39.0802823
+          ],
+          [
+            33.2596385,
+            39.082939
+          ],
+          [
+            33.2415604,
+            39.0848461
+          ],
+          [
+            33.2414961,
+            39.0865367
+          ],
+          [
+            33.2359949,
+            39.0851647
+          ],
+          [
+            33.2231712,
+            39.0998846
+          ],
+          [
+            33.2147872,
+            39.1192028
+          ],
+          [
+            33.1864357,
+            39.1229941
+          ],
+          [
+            33.1519532,
+            39.1458546
+          ],
+          [
+            33.1481552,
+            39.1553312
+          ],
+          [
+            33.1457949,
+            39.1549298
+          ],
+          [
+            33.1432253,
+            39.1631262
+          ],
+          [
+            33.1394112,
+            39.1667447
+          ],
+          [
+            33.1391966,
+            39.1714194
+          ],
+          [
+            33.1313485,
+            39.1721596
+          ],
+          [
+            33.1332153,
+            39.176102
+          ],
+          [
+            33.1304687,
+            39.1764555
+          ],
+          [
+            33.1314504,
+            39.1781106
+          ],
+          [
+            33.1444967,
+            39.1871047
+          ],
+          [
+            33.139202,
+            39.1993195
+          ],
+          [
+            33.1386334,
+            39.2067729
+          ],
+          [
+            33.1411761,
+            39.2077165
+          ],
+          [
+            33.1366378,
+            39.2072966
+          ],
+          [
+            33.127647,
+            39.223402
+          ],
+          [
+            33.1246966,
+            39.2339526
+          ],
+          [
+            33.1214887,
+            39.2333003
+          ],
+          [
+            33.1213743,
+            39.2477495
+          ],
+          [
+            33.1243157,
+            39.246529
+          ],
+          [
+            33.1235486,
+            39.2499937
+          ],
+          [
+            33.127191,
+            39.2487038
+          ],
+          [
+            33.1266061,
+            39.2525522
+          ],
+          [
+            33.1622154,
+            39.2368486
+          ],
+          [
+            33.1740814,
+            39.2416932
+          ],
+          [
+            33.1769729,
+            39.2391006
+          ],
+          [
+            33.1854661,
+            39.2400926
+          ],
+          [
+            33.1992044,
+            39.2357384
+          ],
+          [
+            33.1928354,
+            39.2537446
+          ],
+          [
+            33.1955358,
+            39.261246
+          ],
+          [
+            33.2119952,
+            39.2553843
+          ],
+          [
+            33.2136439,
+            39.2514643
+          ],
+          [
+            33.2412814,
+            39.2493374
+          ],
+          [
+            33.2469462,
+            39.2476092
+          ],
+          [
+            33.2470321,
+            39.2456151
+          ],
+          [
+            33.2517528,
+            39.2497362
+          ],
+          [
+            33.2587051,
+            39.2507332
+          ],
+          [
+            33.2625674,
+            39.2549204
+          ],
+          [
+            33.2623958,
+            39.2640251
+          ],
+          [
+            33.2648849,
+            39.269607
+          ],
+          [
+            33.2707213,
+            39.2675471
+          ],
+          [
+            33.2836818,
+            39.2741253
+          ],
+          [
+            33.2924365,
+            39.2734609
+          ],
+          [
+            33.2924365,
+            39.2756535
+          ],
+          [
+            33.2938956,
+            39.2729957
+          ],
+          [
+            33.2999038,
+            39.276783
+          ],
+          [
+            33.3053969,
+            39.2740588
+          ],
+          [
+            33.3186149,
+            39.2789755
+          ],
+          [
+            33.3209323,
+            39.2788426
+          ],
+          [
+            33.3210181,
+            39.27273
+          ],
+          [
+            33.3236789,
+            39.2707366
+          ],
+          [
+            33.336811,
+            39.2719326
+          ],
+          [
+            33.3379268,
+            39.264889
+          ],
+          [
+            33.348484,
+            39.2618986
+          ],
+          [
+            33.3767222,
+            39.2476757
+          ],
+          [
+            33.3896827,
+            39.2356438
+          ],
+          [
+            33.3929443,
+            39.2354443
+          ],
+          [
+            33.394575,
+            39.2291949
+          ],
+          [
+            33.3976649,
+            39.2293944
+          ],
+          [
+            33.405218,
+            39.2239423
+          ],
+          [
+            33.402214,
+            39.2197532
+          ],
+          [
+            33.405218,
+            39.2146994
+          ],
+          [
+            33.4185218,
+            39.2091797
+          ],
+          [
+            33.433113,
+            39.1981389
+          ],
+          [
+            33.4484767,
+            39.2032604
+          ],
+          [
+            33.4506225,
+            39.1978728
+          ],
+          [
+            33.4539699,
+            39.2007995
+          ],
+          [
+            33.4860705,
+            39.207916
+          ],
+          [
+            33.4948253,
+            39.2181573
+          ],
+          [
+            33.5451742,
+            39.2243847
+          ],
+          [
+            33.5584567,
+            39.2083192
+          ],
+          [
+            33.6561373,
+            39.158611
+          ],
+          [
+            33.6488055,
+            39.1566873
+          ],
+          [
+            33.6459731,
+            39.1524943
+          ],
+          [
+            33.6492991,
+            39.149083
+          ],
+          [
+            33.647325,
+            39.1469862
+          ],
+          [
+            33.6491918,
+            39.1374336
+          ],
+          [
+            33.6430335,
+            39.1293279
+          ],
+          [
+            33.6449218,
+            39.1269309
+          ],
+          [
+            33.6436558,
+            39.1231356
+          ],
+          [
+            33.6401367,
+            39.122503
+          ],
+          [
+            33.638062,
+            39.1190155
+          ],
+          [
+            33.6395573,
+            39.1111323
+          ],
+          [
+            33.6444282,
+            39.108102
+          ],
+          [
+            33.6404156,
+            39.1056377
+          ],
+          [
+            33.6422181,
+            39.1047885
+          ],
+          [
+            33.6383343,
+            39.0988106
+          ],
+          [
+            33.6442137,
+            39.0979113
+          ],
+          [
+            33.6418962,
+            39.0940645
+          ],
+          [
+            33.6432695,
+            39.0852376
+          ],
+          [
+            33.6395359,
+            39.0722283
+          ],
+          [
+            33.6453724,
+            39.0678469
+          ],
+          [
+            33.6456299,
+            39.0622324
+          ],
+          [
+            33.647604,
+            39.0603496
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 450683,
+      "identityKey": "ca2908a7a4156d2bf0199aa7a9f846288363b547f4fd908bc517ca3fc10539ce",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-02-450683",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-02-450683",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:02:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 268,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, TUZLA",
+      "neighborhoodName": "Tuzla",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tuzla"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tuzla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450682,
+      "identityKey": "c774b3bdadfda28a3f8ab6b3d51b2fb42b3335b95b737bb5973c19f5820bf38d",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-09-20-450682",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-09-20-450682",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T09:20:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 310,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, AKİN",
+      "neighborhoodName": "Akin",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akin"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akin",
+          "lat": 39.1249287,
+          "lon": 33.2574055
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450681,
+      "identityKey": "71e30162c3ee3337c3200f0f4f445c2d0b84724770f17907c2c5aacafcbda695",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-06-30-450681",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-06-30-450681",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, KARANDERE",
+      "neighborhoodName": "Karandere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karandere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karandere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karandere",
+          "lat": 38.856373,
+          "lon": 33.626072
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436560,
+      "identityKey": "1735accb594587eaf414e138a93f22cedc6f1989ad9e358a49df11c4d8fb4776",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-06-30-436560",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/12-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-06-30-436560",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:30:00+00:00",
+      "endedAt": "2026-12-12T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, KARANDERE",
+      "neighborhoodName": "Karandere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karandere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karandere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karandere",
+          "lat": 38.856373,
+          "lon": 33.626072
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445673,
+      "identityKey": "86ed7f3ba202b6e1edd77efa8ee3900ad5c9decd42a4afc1b98c93ecb72f53cb",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/11-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-01-445673",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/11-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-01-445673",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:01:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 75,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, EKİCİ, KALE, YENİ",
+      "neighborhoodName": "Ekici",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ekici",
+        "Kale",
+        "Yeni"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ekici",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kale",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni",
+          "lat": 38.9396673,
+          "lon": 33.5411954
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445672,
+      "identityKey": "d7c6d6d3dbdc6d45ee2b03ecd701b7d0dac1b0fc8ef602b8c6ea927bff091a8b",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/11-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-15-445672",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/11-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-15-445672",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T10:15:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:44+00:00",
+      "durationMinutes": 121,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, AKSEKİ",
+      "neighborhoodName": "Akseki",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akseki"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akseki",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441345,
+      "identityKey": "21a936a2055b927c1039c8da91d6e33353a4cc0ea4046d8a1d3f873b0446f47c",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/10-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-12-441345",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/10-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-12-441345",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T11:12:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:04+00:00",
+      "durationMinutes": 63,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, EMEK, ŞEYH KUYUSU",
+      "neighborhoodName": "Emek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Emek",
+        "Şeyh Kuyusu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Emek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şeyh Kuyusu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436561,
+      "identityKey": "5f8ac66e9c562cdbb094331fe34c8f8c39461aabe5379de6390f7f0ecc18476d",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/9-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-15-436561",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/9-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-15-436561",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T11:15:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-09T12:16:01+00:00",
+      "durationMinutes": 61,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, MUSTAFACIK",
+      "neighborhoodName": "Mustafacık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Mustafacık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mustafacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431876,
+      "identityKey": "1aafb704d0ed427132fa25bb05386d8fa04d7392cb672bd8bbeaad2e6105223e",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-12-00-431876",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-12-00-431876",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T12:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T12:40:00+00:00",
+      "endedAt": "2026-12-08T12:40:00+00:00",
+      "durationMinutes": 40,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR",
+      "neighborhoodName": "Sarıkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sarıkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sarıkaya",
+          "sokaklar": [
+            "Hatay Sokak",
+            "Şereflioğlu Sokak"
+          ],
+          "caddeler": [
+            "İncirlik Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Hatay Sokak",
+        "Şereflioğlu Sokak"
+      ],
+      "avenues": [
+        "İncirlik Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417044,
+      "identityKey": "dfde946f062b7fa6125d41cbb852540f3eeded0e45a14acb80fd44023a495c9a",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-12-00-417044",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-12-00-417044",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T12:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T12:40:00+00:00",
+      "endedAt": "2026-12-08T12:40:00+00:00",
+      "durationMinutes": 40,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, ŞEYH KUYUSU",
+      "neighborhoodName": "Şeyh Kuyusu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyh Kuyusu",
+        "Sarıkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyh Kuyusu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sarıkaya",
+          "sokaklar": [
+            "Hatay Sokak",
+            "Şereflioğlu Sokak"
+          ],
+          "caddeler": [
+            "İncirlik Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Hatay Sokak",
+        "Şereflioğlu Sokak"
+      ],
+      "avenues": [
+        "İncirlik Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431877,
+      "identityKey": "21e64f179907abce36dacf67b357e69e423bc918af151f098b4f6e27bd1e0731",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-17-431877",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-17-431877",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T11:17:00+00:00",
+      "estimatedEndAt": "2026-12-08T12:40:00+00:00",
+      "endedAt": "2026-12-08T12:40:00+00:00",
+      "durationMinutes": 83,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, EKİCİ, KALE, YENİ",
+      "neighborhoodName": "Ekici",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ekici",
+        "Kale",
+        "Yeni"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ekici",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kale",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni",
+          "lat": 38.9396673,
+          "lon": 33.5411954
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417043,
+      "identityKey": "bdf751155860d4fc22cdae2ddbd1d17be30f31ac7d7305fe5a7f878d42f81374",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-00-417043",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/8-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-00-417043",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T11:40:00+00:00",
+      "endedAt": "2026-12-08T11:40:00+00:00",
+      "durationMinutes": 40,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, ŞEYH KUYUSU",
+      "neighborhoodName": "Şeyh Kuyusu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyh Kuyusu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyh Kuyusu",
+          "sokaklar": [],
+          "caddeler": [
+            "Osman Bey Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Osman Bey Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426797,
+      "identityKey": "0e4b6b2aae692a47125bf9bac57a72ff38d1bcb683aee7563aa97cc6445e1f87",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/7-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-18-426797",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/7-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-18-426797",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T11:18:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-07T12:12:40+00:00",
+      "durationMinutes": 55,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, TUZLA",
+      "neighborhoodName": "Tuzla",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tuzla"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tuzla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 423203,
+      "identityKey": "0e9fd6368abbc87291628c13a89211b3d685953c5c6a4685c6b140a70e26ffb0",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/6-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-13-423203",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/6-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-13-423203",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-06T10:13:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-06T12:12:26+00:00",
+      "durationMinutes": 119,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, EMEK",
+      "neighborhoodName": "Emek",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Emek"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Emek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-06T12:10:51+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 420893,
+      "identityKey": "b6230fa21ceff5ab77ee96c0a6b61ab8f2563a540fc3887a7a34681c4901950e",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/5-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-12-06-420893",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/5-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-12-06-420893",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T12:06:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-05T12:15:12+00:00",
+      "durationMinutes": 9,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, AKARCA, MUSTAFACIK",
+      "neighborhoodName": "Akarca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akarca",
+        "Mustafacık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akarca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Mustafacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akarca",
+          "lat": 39.1737245,
+          "lon": 33.2177028
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-05T12:13:23+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 420892,
+      "identityKey": "c26a199698cf430f40afea4a7e420172adbbd436902860e4966ccc7d73580147",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/5-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-51-420892",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/5-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-10-51-420892",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T10:51:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-05T12:15:12+00:00",
+      "durationMinutes": 84,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, AKARCA, KARAMOLLAUŞAĞI",
+      "neighborhoodName": "Akarca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akarca",
+        "Karamollauşağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akarca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karamollauşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akarca",
+          "lat": 39.1737245,
+          "lon": 33.2177028
+        },
+        {
+          "name": "Karamollauşağı",
+          "lat": 38.8403929,
+          "lon": 33.5247373
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-05T12:13:23+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 420891,
+      "identityKey": "658cb2dbf93dab8064c0f353ee864be0bb6e21f1484e411f0e8eb062b03d88ee",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/5-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-06-28-420891",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/5-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-06-28-420891",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T06:28:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-06T12:12:26+00:00",
+      "durationMinutes": 1784,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, CUMHURİYET, EMEK, KARAMOLLAUŞAĞI, MUSTAFACIK, ÇAVUŞKÖY, İSTİKLAL",
+      "neighborhoodName": "Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Cumhuriyet",
+        "Emek",
+        "Karamollauşağı",
+        "Mustafacık",
+        "Çavuşköy",
+        "İstiklal"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Emek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karamollauşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Mustafacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çavuşköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İstiklal",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Karamollauşağı",
+          "lat": 38.8403929,
+          "lon": 33.5247373
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-05T12:13:23+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417045,
+      "identityKey": "44381bf2ec5b17fbebcabad5f84efdd11e3f335e8dfbf868f744c18be7ab87e6",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/4-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-55-417045",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/4-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-55-417045",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T11:55:00+00:00",
+      "estimatedEndAt": "2026-12-04T12:45:00+00:00",
+      "endedAt": "2026-12-04T12:45:00+00:00",
+      "durationMinutes": 50,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR",
+      "neighborhoodName": "Sarıkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sarıkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sarıkaya",
+          "sokaklar": [
+            "Hatay Sokak",
+            "Şereflioğlu Sokak"
+          ],
+          "caddeler": [
+            "İncirlik Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Hatay Sokak",
+        "Şereflioğlu Sokak"
+      ],
+      "avenues": [
+        "İncirlik Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 408437,
+      "identityKey": "69d36487c6d6fa76786eb5ce98fbefff8e5c43794b439822b68d929752fcee50",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/4-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-55-408437",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/4-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-55-408437",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T11:55:00+00:00",
+      "estimatedEndAt": "2026-12-04T12:45:00+00:00",
+      "endedAt": "2026-12-04T12:45:00+00:00",
+      "durationMinutes": 50,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, ŞEYH KUYUSU",
+      "neighborhoodName": "Şeyh Kuyusu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyh Kuyusu",
+        "Sarıkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyh Kuyusu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sarıkaya",
+          "sokaklar": [
+            "Hatay Sokak",
+            "Şereflioğlu Sokak"
+          ],
+          "caddeler": [
+            "İncirlik Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Hatay Sokak",
+        "Şereflioğlu Sokak"
+      ],
+      "avenues": [
+        "İncirlik Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T00:14:19+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 408436,
+      "identityKey": "903a3e887669083ebccf966d5cf611b2b221bf82dbb4aa7c9b350ae2f6d852c0",
+      "sourcePath": "/ankara/sereflikochisar/elektrik/4-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-00-408436",
+      "sourceUrl": "https://kesintivar.com/ankara/sereflikochisar/elektrik/4-aralik-2026-sereflikochisar-ankara-elektrik-kesintisi-11-00-408436",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 55,
+      "districtName": "Şereflikoçhisar",
+      "districtSlug": "sereflikochisar",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-04T11:45:00+00:00",
+      "endedAt": "2026-12-04T11:45:00+00:00",
+      "durationMinutes": 45,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ŞEREFLİKOÇHİSAR, ŞEYH KUYUSU",
+      "neighborhoodName": "Şeyh Kuyusu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyh Kuyusu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyh Kuyusu",
+          "sokaklar": [],
+          "caddeler": [
+            "Osman Bey Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Osman Bey Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T00:14:19+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

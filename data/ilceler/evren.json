@@ -1,0 +1,2009 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 57,
+    "name": "Evren",
+    "slug": "evren",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 1,
+    "plannedCount": 0,
+    "completedCount": 20,
+    "electricCount": 21,
+    "waterCount": 0,
+    "totalCount": 21,
+    "neighborhoodCount": 14,
+    "neighborhoods": [
+      {
+        "name": "Altınbaşak",
+        "slug": "altinbasak"
+      },
+      {
+        "name": "Çatalpınar",
+        "slug": "catalpinar"
+      },
+      {
+        "name": "Cebirli",
+        "slug": "cebirli"
+      },
+      {
+        "name": "Demirayak",
+        "slug": "demirayak"
+      },
+      {
+        "name": "Esentepe",
+        "slug": "esentepe"
+      },
+      {
+        "name": "Eskitorunobası",
+        "slug": "eskitorunobasi"
+      },
+      {
+        "name": "Evren Merkez",
+        "slug": "evren-merkez"
+      },
+      {
+        "name": "İbrahimbeyli",
+        "slug": "ibrahimbeyli"
+      },
+      {
+        "name": "İnebeyli",
+        "slug": "inebeyli"
+      },
+      {
+        "name": "Modern",
+        "slug": "modern"
+      },
+      {
+        "name": "Şerafettin Yılmaz",
+        "slug": "serafettin-yilmaz"
+      },
+      {
+        "name": "Solakuşağı",
+        "slug": "solakusagi"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      },
+      {
+        "name": "Yusufuşağı",
+        "slug": "yusufusagi"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            33.647604,
+            39.0603496
+          ],
+          [
+            33.6462564,
+            39.0546317
+          ],
+          [
+            33.6570085,
+            39.0461757
+          ],
+          [
+            33.6709499,
+            39.0398155
+          ],
+          [
+            33.6685079,
+            39.0340567
+          ],
+          [
+            33.6774731,
+            39.0265395
+          ],
+          [
+            33.6835778,
+            39.0132985
+          ],
+          [
+            33.6976862,
+            39.00863
+          ],
+          [
+            33.7001538,
+            39.002127
+          ],
+          [
+            33.704896,
+            39.0002093
+          ],
+          [
+            33.7057865,
+            38.9942808
+          ],
+          [
+            33.7027824,
+            38.9872928
+          ],
+          [
+            33.7041342,
+            38.9837401
+          ],
+          [
+            33.7015808,
+            38.9808795
+          ],
+          [
+            33.6806703,
+            38.9788445
+          ],
+          [
+            33.6741686,
+            38.9717632
+          ],
+          [
+            33.6771727,
+            38.9705203
+          ],
+          [
+            33.6765396,
+            38.9687686
+          ],
+          [
+            33.6675811,
+            38.963872
+          ],
+          [
+            33.6686325,
+            38.9616696
+          ],
+          [
+            33.6606502,
+            38.959926
+          ],
+          [
+            33.6560905,
+            38.952726
+          ],
+          [
+            33.6582684,
+            38.9499226
+          ],
+          [
+            33.6633003,
+            38.9522671
+          ],
+          [
+            33.66418,
+            38.9493635
+          ],
+          [
+            33.6677098,
+            38.9510823
+          ],
+          [
+            33.6736214,
+            38.9485625
+          ],
+          [
+            33.6852944,
+            38.9394754
+          ],
+          [
+            33.6916566,
+            38.9455253
+          ],
+          [
+            33.6945855,
+            38.9453668
+          ],
+          [
+            33.6966991,
+            38.9438731
+          ],
+          [
+            33.6952615,
+            38.9398926
+          ],
+          [
+            33.6981153,
+            38.9340426
+          ],
+          [
+            33.7229848,
+            38.941136
+          ],
+          [
+            33.7346578,
+            38.9412862
+          ],
+          [
+            33.7355697,
+            38.9344766
+          ],
+          [
+            33.7385523,
+            38.9334417
+          ],
+          [
+            33.7466955,
+            38.9372556
+          ],
+          [
+            33.7472534,
+            38.9398092
+          ],
+          [
+            33.7364817,
+            38.9524423
+          ],
+          [
+            33.7398398,
+            38.9594255
+          ],
+          [
+            33.7387884,
+            38.9628459
+          ],
+          [
+            33.7341106,
+            38.9627458
+          ],
+          [
+            33.7302267,
+            38.9588415
+          ],
+          [
+            33.727051,
+            38.9627958
+          ],
+          [
+            33.7291968,
+            38.9649064
+          ],
+          [
+            33.7242334,
+            38.9655185
+          ],
+          [
+            33.7305164,
+            38.9706496
+          ],
+          [
+            33.7314445,
+            38.9728726
+          ],
+          [
+            33.7290037,
+            38.974057
+          ],
+          [
+            33.731702,
+            38.9739736
+          ],
+          [
+            33.7253183,
+            38.9801956
+          ],
+          [
+            33.7294811,
+            38.9790071
+          ],
+          [
+            33.7293523,
+            38.9809046
+          ],
+          [
+            33.7232476,
+            38.9809588
+          ],
+          [
+            33.7240416,
+            38.9848743
+          ],
+          [
+            33.7262732,
+            38.9839695
+          ],
+          [
+            33.7318683,
+            38.9905534
+          ],
+          [
+            33.7350869,
+            38.9889773
+          ],
+          [
+            33.7373614,
+            38.9925839
+          ],
+          [
+            33.7524462,
+            38.9863463
+          ],
+          [
+            33.775202,
+            38.988306
+          ],
+          [
+            33.7814087,
+            38.9861628
+          ],
+          [
+            33.7908393,
+            38.9757418
+          ],
+          [
+            33.7938273,
+            38.9604892
+          ],
+          [
+            33.7996209,
+            38.9623162
+          ],
+          [
+            33.8062459,
+            38.9668459
+          ],
+          [
+            33.8080913,
+            38.9726724
+          ],
+          [
+            33.8192975,
+            38.9842238
+          ],
+          [
+            33.8160467,
+            38.9882685
+          ],
+          [
+            33.8169801,
+            38.9936805
+          ],
+          [
+            33.8199091,
+            38.9957109
+          ],
+          [
+            33.8232779,
+            39.0046157
+          ],
+          [
+            33.8287604,
+            39.0039529
+          ],
+          [
+            33.8314319,
+            39.0058955
+          ],
+          [
+            33.8322473,
+            39.0075129
+          ],
+          [
+            33.8291413,
+            39.0074879
+          ],
+          [
+            33.8300478,
+            39.0101557
+          ],
+          [
+            33.8371557,
+            39.0126691
+          ],
+          [
+            33.8345325,
+            39.0161078
+          ],
+          [
+            33.8402402,
+            39.0160328
+          ],
+          [
+            33.8437378,
+            39.0250267
+          ],
+          [
+            33.8490701,
+            39.0284856
+          ],
+          [
+            33.8523853,
+            39.0278105
+          ],
+          [
+            33.8492203,
+            39.0296441
+          ],
+          [
+            33.8507438,
+            39.0310109
+          ],
+          [
+            33.8576853,
+            39.0270187
+          ],
+          [
+            33.8661504,
+            39.0313776
+          ],
+          [
+            33.8686073,
+            39.0288023
+          ],
+          [
+            33.8719118,
+            39.0364113
+          ],
+          [
+            33.8697338,
+            39.0392197
+          ],
+          [
+            33.8732462,
+            39.0445459
+          ],
+          [
+            33.8641585,
+            39.0624843
+          ],
+          [
+            33.8467177,
+            39.0680724
+          ],
+          [
+            33.823471,
+            39.067847
+          ],
+          [
+            33.8022057,
+            39.0637404
+          ],
+          [
+            33.7756953,
+            39.0692109
+          ],
+          [
+            33.7579396,
+            39.0764487
+          ],
+          [
+            33.7455901,
+            39.1015468
+          ],
+          [
+            33.7075812,
+            39.1203209
+          ],
+          [
+            33.6816376,
+            39.1431606
+          ],
+          [
+            33.6561373,
+            39.158611
+          ],
+          [
+            33.6488055,
+            39.1566873
+          ],
+          [
+            33.6459731,
+            39.1524943
+          ],
+          [
+            33.6492991,
+            39.149083
+          ],
+          [
+            33.647325,
+            39.1469862
+          ],
+          [
+            33.6491918,
+            39.1374336
+          ],
+          [
+            33.6430335,
+            39.1293279
+          ],
+          [
+            33.6449218,
+            39.1269309
+          ],
+          [
+            33.6436558,
+            39.1231356
+          ],
+          [
+            33.6401367,
+            39.122503
+          ],
+          [
+            33.638062,
+            39.1190155
+          ],
+          [
+            33.6395573,
+            39.1111323
+          ],
+          [
+            33.6444282,
+            39.108102
+          ],
+          [
+            33.6404156,
+            39.1056377
+          ],
+          [
+            33.6422181,
+            39.1047885
+          ],
+          [
+            33.6383343,
+            39.0988106
+          ],
+          [
+            33.6442137,
+            39.0979113
+          ],
+          [
+            33.6418962,
+            39.0940645
+          ],
+          [
+            33.6432695,
+            39.0852376
+          ],
+          [
+            33.6395359,
+            39.0722283
+          ],
+          [
+            33.6453724,
+            39.0678469
+          ],
+          [
+            33.6456299,
+            39.0622324
+          ],
+          [
+            33.647604,
+            39.0603496
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 450633,
+      "identityKey": "61f6f35f2712766c92799a8029d77c5dfe34c9e6e5a42924004320b3e1832e9c",
+      "sourcePath": "/ankara/evren/elektrik/12-aralik-2026-evren-ankara-elektrik-kesintisi-11-24-450633",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/12-aralik-2026-evren-ankara-elektrik-kesintisi-11-24-450633",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-12T11:24:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK, ESENTEPE, MODERN, YENİ, ŞERAFETTİN YILMAZ",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak",
+        "Esentepe",
+        "Modern",
+        "Yeni",
+        "Şerafettin Yılmaz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Esentepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Modern",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şerafettin Yılmaz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        },
+        {
+          "name": "Yeni",
+          "lat": 39.0248059,
+          "lon": 33.8043952
+        },
+        {
+          "name": "Şerafettin Yılmaz",
+          "lat": 39.0203174,
+          "lon": 33.8022708
+        },
+        {
+          "name": "Modern",
+          "lat": 39.0332195,
+          "lon": 33.8041162
+        },
+        {
+          "name": "Esentepe",
+          "lat": 39.0141488,
+          "lon": 33.8021421
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 416906,
+      "identityKey": "16222bd0cb8dea156836758d7ae72657aead4cf03b2808955174047b1dff2fbf",
+      "sourcePath": "/ankara/evren/elektrik/4-aralik-2026-evren-ankara-elektrik-kesintisi-08-10-416906",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/4-aralik-2026-evren-ankara-elektrik-kesintisi-08-10-416906",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T08:10:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:54+00:00",
+      "durationMinutes": 246,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK, YUSUFUŞAĞI",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak",
+        "Yusufuşağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yusufuşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        },
+        {
+          "name": "Yusufuşağı",
+          "lat": 39.0689576,
+          "lon": 33.6903867
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416905,
+      "identityKey": "628642b52cc6f3824904660148c771a2578793d8c3a1384f49116ca69394d56e",
+      "sourcePath": "/ankara/evren/elektrik/4-aralik-2026-evren-ankara-elektrik-kesintisi-08-09-416905",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/4-aralik-2026-evren-ankara-elektrik-kesintisi-08-09-416905",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T08:09:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:54+00:00",
+      "durationMinutes": 247,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK, CEBİRLİ, YUSUFUŞAĞI",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak",
+        "Cebirli",
+        "Yusufuşağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Cebirli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yusufuşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        },
+        {
+          "name": "Cebirli",
+          "lat": 39.0902935,
+          "lon": 33.6628175
+        },
+        {
+          "name": "Yusufuşağı",
+          "lat": 39.0689576,
+          "lon": 33.6903867
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416904,
+      "identityKey": "c15638a62555e93275898aba7af8ea1a3fcc150f4bb50692848bddabb08ec7de",
+      "sourcePath": "/ankara/evren/elektrik/4-aralik-2026-evren-ankara-elektrik-kesintisi-07-09-416904",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/4-aralik-2026-evren-ankara-elektrik-kesintisi-07-09-416904",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T07:09:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:54+00:00",
+      "durationMinutes": 307,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416903,
+      "identityKey": "ba1b90bbbed6bf651c186aac0a03068ac5516f3f042e67c8f546fcf2dcfed0ec",
+      "sourcePath": "/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-39-416903",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-39-416903",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T07:39:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:54+00:00",
+      "durationMinutes": 1717,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [
+        "Altınbaşak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416902,
+      "identityKey": "0a4be7343ff26216865d77c39ef22ce12029cb6b9179df71bea2a7c8d7399c55",
+      "sourcePath": "/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-34-416902",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-34-416902",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T07:34:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:54+00:00",
+      "durationMinutes": 1722,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [
+        "Altınbaşak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 413223,
+      "identityKey": "4167218b945fdf723958e7766a2e57308b4130be26feb4f6fefb6164fa57aef1",
+      "sourcePath": "/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-20-413223",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-20-413223",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T07:20:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-03T12:15:50+00:00",
+      "durationMinutes": 296,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T12:13:49+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416901,
+      "identityKey": "585200f3847e9d2d0454765ea9a9e40739ec13e66db04b9ad0c8029a4e8874e9",
+      "sourcePath": "/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-04-416901",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-07-04-416901",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T07:04:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:54+00:00",
+      "durationMinutes": 1752,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [
+        "Altınbaşak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 413221,
+      "identityKey": "8780fc1fd49d8f75febcd0bb94c06e865ea42ff1a03ff000fe23ba5b75537e62",
+      "sourcePath": "/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-06-59-413221",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/3-aralik-2026-evren-ankara-elektrik-kesintisi-06-59-413221",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T06:59:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-03T12:15:50+00:00",
+      "durationMinutes": 317,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T12:13:49+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 387550,
+      "identityKey": "a37f3b4527235d50ff63aa7a507079ffce775bc4cb5792734e985b85217c5115",
+      "sourcePath": "/ankara/evren/elektrik/28-kasim-2026-evren-ankara-elektrik-kesintisi-06-45-387550",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/28-kasim-2026-evren-ankara-elektrik-kesintisi-06-45-387550",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-28T06:45:00+00:00",
+      "estimatedEndAt": "2026-11-28T13:15:00+00:00",
+      "endedAt": "2026-11-28T13:15:00+00:00",
+      "durationMinutes": 390,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ALAPLI, TEPEKÖY",
+      "neighborhoodName": "Gazi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Gazi",
+        "Fatih",
+        "Kazım Karabekir",
+        "Cumhuriyet",
+        "İstiklal",
+        "Yıldıztepe",
+        "Sağlık",
+        "Mimar Sinan",
+        "Bayır",
+        "İnönü",
+        "Karaçam",
+        "Yeni",
+        "Fevzi Çakmak",
+        "Karaağaç",
+        "Mehmet Akif Ersoy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kazım Karabekir",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İstiklal",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yıldıztepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sağlık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Mimar Sinan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bayır",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İnönü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karaçam",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fevzi Çakmak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karaağaç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Mehmet Akif Ersoy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Cumhuriyet",
+          "lat": 39.5832328,
+          "lon": 32.1466362
+        },
+        {
+          "name": "Gazi",
+          "lat": 39.586475,
+          "lon": 32.1407096
+        },
+        {
+          "name": "Yeni",
+          "lat": 39.5780662,
+          "lon": 32.1470097
+        },
+        {
+          "name": "Fatih",
+          "lat": 39.5775119,
+          "lon": 32.129141
+        },
+        {
+          "name": "İstiklal",
+          "lat": 39.576255,
+          "lon": 32.1576046
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-25T12:14:27+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 359934,
+      "identityKey": "f512679d88ae22f6ef7d738d6f5920dea43371e3278269cf8b3296dfa57732c8",
+      "sourcePath": "/ankara/evren/elektrik/20-kasim-2026-evren-ankara-elektrik-kesintisi-06-30-359934",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/20-kasim-2026-evren-ankara-elektrik-kesintisi-06-30-359934",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-20T06:30:00+00:00",
+      "estimatedEndAt": "2026-11-20T11:30:00+00:00",
+      "endedAt": "2026-11-20T11:30:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "EVREN, İNEBEYLİ",
+      "neighborhoodName": "İnebeyli",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "İnebeyli",
+        "Cebirli"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İnebeyli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hamidiye",
+            "Şereflidavutlu",
+            "Geçitli"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Cebirli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hamidiye",
+        "Şereflidavutlu",
+        "Geçitli"
+      ],
+      "coordinates": [
+        {
+          "name": "İnebeyli",
+          "lat": 39.0855775,
+          "lon": 33.6797531
+        },
+        {
+          "name": "Cebirli",
+          "lat": 39.0902935,
+          "lon": 33.6628175
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-17T12:13:56+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 366871,
+      "identityKey": "b2cad10fdcb4fe93fba3c6d5754d1a0a60704818cc1c0b107a53dbdb08d87b97",
+      "sourcePath": "/ankara/evren/elektrik/19-kasim-2026-evren-ankara-elektrik-kesintisi-05-23-366871",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/19-kasim-2026-evren-ankara-elektrik-kesintisi-05-23-366871",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-19T05:23:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-11-20T12:16:25+00:00",
+      "durationMinutes": 1853,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-19T12:15:32+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 359935,
+      "identityKey": "fd7e01140885d82557ac98a6ac5b510b169f25db7abea8256ee4e2fea5ddfd93",
+      "sourcePath": "/ankara/evren/elektrik/17-kasim-2026-evren-ankara-elektrik-kesintisi-06-00-359935",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/17-kasim-2026-evren-ankara-elektrik-kesintisi-06-00-359935",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-17T06:00:00+00:00",
+      "estimatedEndAt": "2026-11-17T13:00:00+00:00",
+      "endedAt": "2026-11-17T13:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Seymenli",
+            "Fadıllı"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Seymenli",
+        "Fadıllı"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-17T12:13:56+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 356154,
+      "identityKey": "60de06b18eff902572db373a0c4b3f2919dea1f840a8c030ca7c0847dc5bf2fc",
+      "sourcePath": "/ankara/evren/elektrik/17-kasim-2026-evren-ankara-elektrik-kesintisi-06-00-356154",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/17-kasim-2026-evren-ankara-elektrik-kesintisi-06-00-356154",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-17T06:00:00+00:00",
+      "estimatedEndAt": "2026-11-17T13:00:00+00:00",
+      "endedAt": "2026-11-17T13:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Seymenli",
+            "Fadıllı"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Seymenli",
+        "Fadıllı"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-16T12:13:44+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 356155,
+      "identityKey": "e7dd4f27b27b1c6ccc9535b5151989f6fb17646d20e3bb830b041cc3aa78d0dc",
+      "sourcePath": "/ankara/evren/elektrik/16-kasim-2026-evren-ankara-elektrik-kesintisi-10-43-356155",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/16-kasim-2026-evren-ankara-elektrik-kesintisi-10-43-356155",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-16T10:43:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-11-16T12:15:34+00:00",
+      "durationMinutes": 93,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ESKİTORUNOBASI",
+      "neighborhoodName": "Eskitorunobası",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Eskitorunobası"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Eskitorunobası",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-16T12:13:44+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 353990,
+      "identityKey": "cd8a786b980d40f5313dd4cd498469a18b84ebcef0de5460d023ff2ed2132027",
+      "sourcePath": "/ankara/evren/elektrik/15-kasim-2026-evren-ankara-elektrik-kesintisi-13-13-353990",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/15-kasim-2026-evren-ankara-elektrik-kesintisi-13-13-353990",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-15T13:13:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-11-16T00:14:08+00:00",
+      "durationMinutes": 661,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK, CEBİRLİ, YUSUFUŞAĞI, İNEBEYLİ",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak",
+        "Cebirli",
+        "Yusufuşağı",
+        "İnebeyli"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Cebirli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yusufuşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İnebeyli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        },
+        {
+          "name": "İnebeyli",
+          "lat": 39.0855775,
+          "lon": 33.6797531
+        },
+        {
+          "name": "Cebirli",
+          "lat": 39.0902935,
+          "lon": 33.6628175
+        },
+        {
+          "name": "Yusufuşağı",
+          "lat": 39.0689576,
+          "lon": 33.6903867
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-16T00:12:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 350880,
+      "identityKey": "b272bacf16d770e17258435813402d9cb1247ed8698d855f6aee02d288e535f3",
+      "sourcePath": "/ankara/evren/elektrik/14-kasim-2026-evren-ankara-elektrik-kesintisi-08-20-350880",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/14-kasim-2026-evren-ankara-elektrik-kesintisi-08-20-350880",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-14T08:20:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-11-14T12:15:43+00:00",
+      "durationMinutes": 236,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-14T12:13:39+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 347146,
+      "identityKey": "019b9e85b2448687579ccad5486b1d38bc40f7e1e24141d4191aa08c2d1978aa",
+      "sourcePath": "/ankara/evren/elektrik/13-kasim-2026-evren-ankara-elektrik-kesintisi-11-07-347146",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/13-kasim-2026-evren-ankara-elektrik-kesintisi-11-07-347146",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-13T11:07:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-11-13T12:15:12+00:00",
+      "durationMinutes": 68,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-13T12:13:37+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 325605,
+      "identityKey": "1b6d3008fda22a68b1d88ae6e05b831d85f232b1019fef6ddfee1758fe12304c",
+      "sourcePath": "/ankara/evren/elektrik/7-kasim-2026-evren-ankara-elektrik-kesintisi-06-30-325605",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/7-kasim-2026-evren-ankara-elektrik-kesintisi-06-30-325605",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-07T06:30:00+00:00",
+      "estimatedEndAt": "2026-11-07T14:30:00+00:00",
+      "endedAt": "2026-11-07T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çayırönü",
+            "Kadıobası",
+            "Seymenli",
+            "Bağobası",
+            "Fadıllı",
+            "Cıngıl"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çayırönü",
+        "Kadıobası",
+        "Seymenli",
+        "Bağobası",
+        "Fadıllı",
+        "Cıngıl"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-07T12:13:37+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 321347,
+      "identityKey": "396c7f71558c07bdb930103ffce1c5ca7e5e68deab7de7ed0a1d2d4b24f89cfb",
+      "sourcePath": "/ankara/evren/elektrik/7-kasim-2026-evren-ankara-elektrik-kesintisi-06-30-321347",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/7-kasim-2026-evren-ankara-elektrik-kesintisi-06-30-321347",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-07T06:30:00+00:00",
+      "estimatedEndAt": "2026-11-07T14:30:00+00:00",
+      "endedAt": "2026-11-07T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "EVREN",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çayırönü",
+            "Kadıobası",
+            "Seymenli",
+            "Bağobası",
+            "Fadıllı",
+            "Cıngıl"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çayırönü",
+        "Kadıobası",
+        "Seymenli",
+        "Bağobası",
+        "Fadıllı",
+        "Cıngıl"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-06T12:13:55+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 326799,
+      "identityKey": "3c4a31794c549c386e3ee19262ac529a807ef0857290f55d73199592757a40ab",
+      "sourcePath": "/ankara/evren/elektrik/7-kasim-2026-evren-ankara-elektrik-kesintisi-04-56-326799",
+      "sourceUrl": "https://kesintivar.com/ankara/evren/elektrik/7-kasim-2026-evren-ankara-elektrik-kesintisi-04-56-326799",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 57,
+      "districtName": "Evren",
+      "districtSlug": "evren",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-07T04:56:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-11-08T12:18:40+00:00",
+      "durationMinutes": 1883,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "EVREN, ALTINBAŞAK, CEBİRLİ, YUSUFUŞAĞI, İNEBEYLİ",
+      "neighborhoodName": "Altınbaşak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Altınbaşak",
+        "Cebirli",
+        "Yusufuşağı",
+        "İnebeyli"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Altınbaşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Cebirli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yusufuşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İnebeyli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altınbaşak",
+          "lat": 39.0566249,
+          "lon": 33.6951773
+        },
+        {
+          "name": "İnebeyli",
+          "lat": 39.0855775,
+          "lon": 33.6797531
+        },
+        {
+          "name": "Cebirli",
+          "lat": 39.0902935,
+          "lon": 33.6628175
+        },
+        {
+          "name": "Yusufuşağı",
+          "lat": 39.0689576,
+          "lon": 33.6903867
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-08T00:13:52+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

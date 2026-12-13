@@ -1,0 +1,2915 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 59,
+    "name": "Ayaş",
+    "slug": "ayas",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 0,
+    "plannedCount": 2,
+    "completedCount": 20,
+    "electricCount": 22,
+    "waterCount": 0,
+    "totalCount": 22,
+    "neighborhoodCount": 36,
+    "neighborhoods": [
+      {
+        "name": "Akkaya",
+        "slug": "akkaya"
+      },
+      {
+        "name": "Aşağıçavundur",
+        "slug": "asagicavundur"
+      },
+      {
+        "name": "Ayaş Merkez",
+        "slug": "ayas-merkez"
+      },
+      {
+        "name": "Başayaş",
+        "slug": "basayas"
+      },
+      {
+        "name": "Başbereket",
+        "slug": "basbereket"
+      },
+      {
+        "name": "Bayat",
+        "slug": "bayat"
+      },
+      {
+        "name": "Bayram",
+        "slug": "bayram"
+      },
+      {
+        "name": "Camiatik",
+        "slug": "camiatik"
+      },
+      {
+        "name": "Çanıllı Çiğdemci",
+        "slug": "canilli-cigdemci"
+      },
+      {
+        "name": "Çanıllı Uluyol",
+        "slug": "canilli-uluyol"
+      },
+      {
+        "name": "Dervişimam",
+        "slug": "dervisimam"
+      },
+      {
+        "name": "Emine Tevfika Ayaşlı",
+        "slug": "emine-tevfika-ayasli"
+      },
+      {
+        "name": "Evci",
+        "slug": "evci"
+      },
+      {
+        "name": "Ferahfaki",
+        "slug": "ferahfaki"
+      },
+      {
+        "name": "Feruz",
+        "slug": "feruz"
+      },
+      {
+        "name": "Gençali",
+        "slug": "gencali"
+      },
+      {
+        "name": "Gökçebağ",
+        "slug": "gokcebag"
+      },
+      {
+        "name": "Gökler",
+        "slug": "gokler"
+      },
+      {
+        "name": "Hacımemi",
+        "slug": "hacimemi"
+      },
+      {
+        "name": "Hacırecep",
+        "slug": "hacirecep"
+      },
+      {
+        "name": "Hacıveli",
+        "slug": "haciveli"
+      },
+      {
+        "name": "İlhanköy",
+        "slug": "ilhankoy"
+      },
+      {
+        "name": "Ilıca",
+        "slug": "ilica"
+      },
+      {
+        "name": "Oltan",
+        "slug": "oltan"
+      },
+      {
+        "name": "Ömeroğlu",
+        "slug": "omeroglu"
+      },
+      {
+        "name": "Ortabereket",
+        "slug": "ortabereket"
+      },
+      {
+        "name": "Pınaryaka",
+        "slug": "pinaryaka"
+      },
+      {
+        "name": "Şeyhmuhittin",
+        "slug": "seyhmuhittin"
+      },
+      {
+        "name": "Sinanlı Cuma",
+        "slug": "sinanli-cuma"
+      },
+      {
+        "name": "Sinanlı Hocasinan",
+        "slug": "sinanli-hocasinan"
+      },
+      {
+        "name": "Sinanlı Mahkeme",
+        "slug": "sinanli-mahkeme"
+      },
+      {
+        "name": "Tekke",
+        "slug": "tekke"
+      },
+      {
+        "name": "Uğurçayırı",
+        "slug": "ugurcayiri"
+      },
+      {
+        "name": "Ulupınar",
+        "slug": "ulupinar"
+      },
+      {
+        "name": "Yağmurdede",
+        "slug": "yagmurdede"
+      },
+      {
+        "name": "Yukarıçavundur",
+        "slug": "yukaricavundur"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            32.4187352,
+            40.0395075
+          ],
+          [
+            32.411862,
+            40.0353283
+          ],
+          [
+            32.419458,
+            40.0162105
+          ],
+          [
+            32.4074364,
+            40.0025528
+          ],
+          [
+            32.4098074,
+            39.9919994
+          ],
+          [
+            32.3953521,
+            39.983357
+          ],
+          [
+            32.3881889,
+            39.9825427
+          ],
+          [
+            32.400881,
+            39.9777285
+          ],
+          [
+            32.4171567,
+            39.9788466
+          ],
+          [
+            32.430439,
+            39.9838861
+          ],
+          [
+            32.4519074,
+            39.972261
+          ],
+          [
+            32.4421227,
+            39.9655144
+          ],
+          [
+            32.4514139,
+            39.9569662
+          ],
+          [
+            32.4626255,
+            39.9617195
+          ],
+          [
+            32.4847772,
+            39.9498932
+          ],
+          [
+            32.4752426,
+            39.9453201
+          ],
+          [
+            32.4721312,
+            39.9191832
+          ],
+          [
+            32.4664825,
+            39.9071685
+          ],
+          [
+            32.4620783,
+            39.9025267
+          ],
+          [
+            32.4565422,
+            39.9048724
+          ],
+          [
+            32.4522829,
+            39.9027572
+          ],
+          [
+            32.4483776,
+            39.8925589
+          ],
+          [
+            32.4549222,
+            39.8854134
+          ],
+          [
+            32.4497938,
+            39.875476
+          ],
+          [
+            32.4376823,
+            39.872384
+          ],
+          [
+            32.4332178,
+            39.8751714
+          ],
+          [
+            32.4319303,
+            39.883948
+          ],
+          [
+            32.4195385,
+            39.8862161
+          ],
+          [
+            32.415027,
+            39.8892702
+          ],
+          [
+            32.4095768,
+            39.8875744
+          ],
+          [
+            32.4011064,
+            39.8994361
+          ],
+          [
+            32.3818535,
+            39.8926206
+          ],
+          [
+            32.3828942,
+            39.8887681
+          ],
+          [
+            32.3804748,
+            39.8913817
+          ],
+          [
+            32.3750406,
+            39.8895831
+          ],
+          [
+            32.3770362,
+            39.881544
+          ],
+          [
+            32.3733938,
+            39.8665171
+          ],
+          [
+            32.3697352,
+            39.8664595
+          ],
+          [
+            32.3695958,
+            39.8638737
+          ],
+          [
+            32.3646068,
+            39.8611313
+          ],
+          [
+            32.363255,
+            39.8638819
+          ],
+          [
+            32.3550582,
+            39.8614608
+          ],
+          [
+            32.3479557,
+            39.8533731
+          ],
+          [
+            32.3644781,
+            39.835712
+          ],
+          [
+            32.3595643,
+            39.833158
+          ],
+          [
+            32.3656583,
+            39.8280827
+          ],
+          [
+            32.3653793,
+            39.8236498
+          ],
+          [
+            32.3599505,
+            39.8191342
+          ],
+          [
+            32.3602445,
+            39.8096075
+          ],
+          [
+            32.3424843,
+            39.7989892
+          ],
+          [
+            32.3349779,
+            39.802029
+          ],
+          [
+            32.3390507,
+            39.8073987
+          ],
+          [
+            32.3325062,
+            39.8103822
+          ],
+          [
+            32.323221,
+            39.8305414
+          ],
+          [
+            32.3233437,
+            39.8363052
+          ],
+          [
+            32.3125505,
+            39.8443454
+          ],
+          [
+            32.2929168,
+            39.8470308
+          ],
+          [
+            32.2895694,
+            39.8444937
+          ],
+          [
+            32.2802353,
+            39.8493207
+          ],
+          [
+            32.2747676,
+            39.8485809
+          ],
+          [
+            32.2712875,
+            39.8497655
+          ],
+          [
+            32.2704077,
+            39.8546744
+          ],
+          [
+            32.2617602,
+            39.8557287
+          ],
+          [
+            32.2535419,
+            39.8641784
+          ],
+          [
+            32.2372341,
+            39.8590725
+          ],
+          [
+            32.2287154,
+            39.8634702
+          ],
+          [
+            32.2262276,
+            39.8687489
+          ],
+          [
+            32.2216129,
+            39.8655454
+          ],
+          [
+            32.214918,
+            39.8669454
+          ],
+          [
+            32.210133,
+            39.8714085
+          ],
+          [
+            32.1902847,
+            39.8693004
+          ],
+          [
+            32.1886968,
+            39.871886
+          ],
+          [
+            32.1906709,
+            39.8757889
+          ],
+          [
+            32.1775389,
+            39.8756078
+          ],
+          [
+            32.1725392,
+            39.8836105
+          ],
+          [
+            32.1742129,
+            39.8900646
+          ],
+          [
+            32.1695994,
+            39.8922214
+          ],
+          [
+            32.1603964,
+            39.891887
+          ],
+          [
+            32.1572967,
+            39.8966606
+          ],
+          [
+            32.1497438,
+            39.8980366
+          ],
+          [
+            32.1583676,
+            39.9091395
+          ],
+          [
+            32.1639343,
+            39.909598
+          ],
+          [
+            32.1527122,
+            39.911234
+          ],
+          [
+            32.1407603,
+            39.9204669
+          ],
+          [
+            32.1375846,
+            39.9273125
+          ],
+          [
+            32.140417,
+            39.9399488
+          ],
+          [
+            32.1118252,
+            39.9574741
+          ],
+          [
+            32.0987575,
+            39.9484252
+          ],
+          [
+            32.096323,
+            39.9437712
+          ],
+          [
+            32.0743591,
+            39.9381383
+          ],
+          [
+            32.0589663,
+            39.9382913
+          ],
+          [
+            32.0454231,
+            39.931662
+          ],
+          [
+            32.0403386,
+            39.9226593
+          ],
+          [
+            32.0499791,
+            39.9145132
+          ],
+          [
+            32.0435825,
+            39.904654
+          ],
+          [
+            32.035892,
+            39.8980569
+          ],
+          [
+            32.0399741,
+            39.8720148
+          ],
+          [
+            32.0332495,
+            39.860151
+          ],
+          [
+            32.0241375,
+            39.8548478
+          ],
+          [
+            32.0238459,
+            39.8513488
+          ],
+          [
+            32.0167932,
+            39.8509296
+          ],
+          [
+            32.0009019,
+            39.8588389
+          ],
+          [
+            31.9890745,
+            39.8609346
+          ],
+          [
+            31.9768462,
+            39.851039
+          ],
+          [
+            31.9713607,
+            39.8377901
+          ],
+          [
+            31.9676248,
+            39.8346921
+          ],
+          [
+            31.9629413,
+            39.8353299
+          ],
+          [
+            31.9489908,
+            39.8593491
+          ],
+          [
+            31.9502027,
+            39.8713041
+          ],
+          [
+            31.9547222,
+            39.8768715
+          ],
+          [
+            31.9537746,
+            39.8815095
+          ],
+          [
+            31.9578203,
+            39.8890907
+          ],
+          [
+            31.9541937,
+            39.9010365
+          ],
+          [
+            31.959014,
+            39.9117249
+          ],
+          [
+            31.9629777,
+            39.9143583
+          ],
+          [
+            31.9601712,
+            39.9159985
+          ],
+          [
+            31.9615745,
+            39.917748
+          ],
+          [
+            31.9587133,
+            39.9181671
+          ],
+          [
+            31.959506,
+            39.9221126
+          ],
+          [
+            31.9637978,
+            39.9252836
+          ],
+          [
+            31.9614013,
+            39.9263041
+          ],
+          [
+            31.9628228,
+            39.9333295
+          ],
+          [
+            31.9593693,
+            39.9361087
+          ],
+          [
+            31.9598796,
+            39.941667
+          ],
+          [
+            31.960481,
+            39.9440179
+          ],
+          [
+            31.9647454,
+            39.9445464
+          ],
+          [
+            31.9654562,
+            39.9486832
+          ],
+          [
+            31.9565628,
+            39.9690759
+          ],
+          [
+            31.9777209,
+            39.9661054
+          ],
+          [
+            31.9967468,
+            39.9715361
+          ],
+          [
+            32.0005738,
+            39.9688936
+          ],
+          [
+            32.0306343,
+            39.9743324
+          ],
+          [
+            32.0376415,
+            39.9848943
+          ],
+          [
+            32.0380154,
+            39.9944602
+          ],
+          [
+            32.0780073,
+            40.0388172
+          ],
+          [
+            32.0867384,
+            40.0705287
+          ],
+          [
+            32.0808291,
+            40.0731539
+          ],
+          [
+            32.0897448,
+            40.0916976
+          ],
+          [
+            32.0965683,
+            40.0927236
+          ],
+          [
+            32.0956886,
+            40.090253
+          ],
+          [
+            32.0982849,
+            40.0889562
+          ],
+          [
+            32.1012461,
+            40.0907045
+          ],
+          [
+            32.103349,
+            40.0872078
+          ],
+          [
+            32.1054518,
+            40.0922475
+          ],
+          [
+            32.109164,
+            40.093175
+          ],
+          [
+            32.1103656,
+            40.0986902
+          ],
+          [
+            32.1149361,
+            40.1011605
+          ],
+          [
+            32.11264,
+            40.1041886
+          ],
+          [
+            32.1282613,
+            40.1102363
+          ],
+          [
+            32.140224,
+            40.1042543
+          ],
+          [
+            32.1477449,
+            40.1055426
+          ],
+          [
+            32.1488929,
+            40.1094158
+          ],
+          [
+            32.1501481,
+            40.1047384
+          ],
+          [
+            32.1594608,
+            40.105994
+          ],
+          [
+            32.1611881,
+            40.1040655
+          ],
+          [
+            32.1597934,
+            40.1027853
+          ],
+          [
+            32.1617138,
+            40.1042132
+          ],
+          [
+            32.1613169,
+            40.1023832
+          ],
+          [
+            32.1642029,
+            40.1023504
+          ],
+          [
+            32.1633661,
+            40.097927
+          ],
+          [
+            32.1664774,
+            40.097533
+          ],
+          [
+            32.1677971,
+            40.0939055
+          ],
+          [
+            32.1527016,
+            40.0717746
+          ],
+          [
+            32.147423,
+            40.0765281
+          ],
+          [
+            32.1315014,
+            40.0747958
+          ],
+          [
+            32.1270811,
+            40.0819954
+          ],
+          [
+            32.1242916,
+            40.0816178
+          ],
+          [
+            32.1191311,
+            40.0688271
+          ],
+          [
+            32.1138847,
+            40.0648367
+          ],
+          [
+            32.1176183,
+            40.0620202
+          ],
+          [
+            32.1162021,
+            40.0516732
+          ],
+          [
+            32.1194958,
+            40.0386059
+          ],
+          [
+            32.0888599,
+            40.0091673
+          ],
+          [
+            32.0712375,
+            40.001205
+          ],
+          [
+            32.0507099,
+            39.9955378
+          ],
+          [
+            32.0429777,
+            39.9889746
+          ],
+          [
+            32.054286,
+            39.9777778
+          ],
+          [
+            32.0372194,
+            39.977247
+          ],
+          [
+            32.0356821,
+            39.9735684
+          ],
+          [
+            32.0421194,
+            39.959935
+          ],
+          [
+            32.0582771,
+            39.9468747
+          ],
+          [
+            32.070583,
+            39.9486925
+          ],
+          [
+            32.076001,
+            39.9469899
+          ],
+          [
+            32.0834039,
+            39.9494081
+          ],
+          [
+            32.0830607,
+            39.9582245
+          ],
+          [
+            32.1198818,
+            39.9713566
+          ],
+          [
+            32.1591454,
+            40.0200267
+          ],
+          [
+            32.1557271,
+            40.0301366
+          ],
+          [
+            32.1789229,
+            40.0316317
+          ],
+          [
+            32.1930098,
+            40.0441419
+          ],
+          [
+            32.196043,
+            40.0500508
+          ],
+          [
+            32.193675,
+            40.0518375
+          ],
+          [
+            32.193868,
+            40.0561079
+          ],
+          [
+            32.2021072,
+            40.0533083
+          ],
+          [
+            32.2138764,
+            40.0587319
+          ],
+          [
+            32.2040578,
+            40.0631161
+          ],
+          [
+            32.2201538,
+            40.0738189
+          ],
+          [
+            32.2261727,
+            40.0739256
+          ],
+          [
+            32.240839,
+            40.0855826
+          ],
+          [
+            32.2329211,
+            40.0876839
+          ],
+          [
+            32.2318267,
+            40.0928467
+          ],
+          [
+            32.2386073,
+            40.0990842
+          ],
+          [
+            32.2385215,
+            40.1066341
+          ],
+          [
+            32.2465037,
+            40.1095881
+          ],
+          [
+            32.2434138,
+            40.1216657
+          ],
+          [
+            32.2466754,
+            40.1269817
+          ],
+          [
+            32.2556876,
+            40.1274411
+          ],
+          [
+            32.2671889,
+            40.1240284
+          ],
+          [
+            32.2710513,
+            40.1154302
+          ],
+          [
+            32.2857284,
+            40.118187
+          ],
+          [
+            32.2972297,
+            40.109982
+          ],
+          [
+            32.2992896,
+            40.1107697
+          ],
+          [
+            32.3009204,
+            40.1227814
+          ],
+          [
+            32.3071002,
+            40.1191716
+          ],
+          [
+            32.3084735,
+            40.1206812
+          ],
+          [
+            32.3065852,
+            40.1238971
+          ],
+          [
+            32.3003195,
+            40.1253411
+          ],
+          [
+            32.304611,
+            40.1328224
+          ],
+          [
+            32.3085592,
+            40.1349223
+          ],
+          [
+            32.3055097,
+            40.1502731
+          ],
+          [
+            32.3070125,
+            40.1544849
+          ],
+          [
+            32.3187849,
+            40.1580264
+          ],
+          [
+            32.3261739,
+            40.1669273
+          ],
+          [
+            32.3325469,
+            40.1691285
+          ],
+          [
+            32.3364644,
+            40.173582
+          ],
+          [
+            32.3458678,
+            40.1732974
+          ],
+          [
+            32.3621177,
+            40.1842013
+          ],
+          [
+            32.3719833,
+            40.1860758
+          ],
+          [
+            32.3672641,
+            40.1964902
+          ],
+          [
+            32.3684346,
+            40.2042388
+          ],
+          [
+            32.3828357,
+            40.209779
+          ],
+          [
+            32.3969396,
+            40.208233
+          ],
+          [
+            32.4039874,
+            40.2112598
+          ],
+          [
+            32.4191041,
+            40.2124536
+          ],
+          [
+            32.4260954,
+            40.2167633
+          ],
+          [
+            32.4380307,
+            40.2190903
+          ],
+          [
+            32.4561615,
+            40.2302578
+          ],
+          [
+            32.4570786,
+            40.2366062
+          ],
+          [
+            32.4747762,
+            40.2404263
+          ],
+          [
+            32.4696952,
+            40.25209
+          ],
+          [
+            32.4759882,
+            40.2512888
+          ],
+          [
+            32.478634,
+            40.2532845
+          ],
+          [
+            32.4838557,
+            40.2513697
+          ],
+          [
+            32.4895496,
+            40.2451778
+          ],
+          [
+            32.4930201,
+            40.2469002
+          ],
+          [
+            32.4974524,
+            40.2444472
+          ],
+          [
+            32.5003231,
+            40.2458549
+          ],
+          [
+            32.5018971,
+            40.2429728
+          ],
+          [
+            32.5062112,
+            40.2449599
+          ],
+          [
+            32.5090598,
+            40.2395055
+          ],
+          [
+            32.516585,
+            40.2406765
+          ],
+          [
+            32.5166365,
+            40.2362898
+          ],
+          [
+            32.5200885,
+            40.2339046
+          ],
+          [
+            32.5233437,
+            40.2355507
+          ],
+          [
+            32.5436496,
+            40.2297097
+          ],
+          [
+            32.5478056,
+            40.2262373
+          ],
+          [
+            32.5418472,
+            40.2156196
+          ],
+          [
+            32.5460834,
+            40.2131337
+          ],
+          [
+            32.5391339,
+            40.2122464
+          ],
+          [
+            32.5396686,
+            40.2086392
+          ],
+          [
+            32.544788,
+            40.2066427
+          ],
+          [
+            32.5500527,
+            40.1989891
+          ],
+          [
+            32.5490096,
+            40.1925273
+          ],
+          [
+            32.5339782,
+            40.1900033
+          ],
+          [
+            32.5264625,
+            40.18551
+          ],
+          [
+            32.5396059,
+            40.1787972
+          ],
+          [
+            32.5283406,
+            40.1713345
+          ],
+          [
+            32.5260895,
+            40.1674781
+          ],
+          [
+            32.5274692,
+            40.1645648
+          ],
+          [
+            32.5232212,
+            40.1599865
+          ],
+          [
+            32.5159317,
+            40.1560362
+          ],
+          [
+            32.510857,
+            40.1573605
+          ],
+          [
+            32.5019789,
+            40.1545725
+          ],
+          [
+            32.4885141,
+            40.1456952
+          ],
+          [
+            32.4870168,
+            40.1404339
+          ],
+          [
+            32.4748027,
+            40.1260957
+          ],
+          [
+            32.4639773,
+            40.1041353
+          ],
+          [
+            32.4589455,
+            40.1003029
+          ],
+          [
+            32.4636662,
+            40.0966303
+          ],
+          [
+            32.4581033,
+            40.0929534
+          ],
+          [
+            32.4599808,
+            40.0888495
+          ],
+          [
+            32.4579155,
+            40.0880533
+          ],
+          [
+            32.458452,
+            40.0856277
+          ],
+          [
+            32.4565101,
+            40.0840558
+          ],
+          [
+            32.4530768,
+            40.0857878
+          ],
+          [
+            32.4490106,
+            40.0817122
+          ],
+          [
+            32.4423571,
+            40.0837432
+          ],
+          [
+            32.4346125,
+            40.0796148
+          ],
+          [
+            32.4340171,
+            40.0826028
+          ],
+          [
+            32.43038,
+            40.0836823
+          ],
+          [
+            32.4177843,
+            40.0815398
+          ],
+          [
+            32.4127579,
+            40.0731046
+          ],
+          [
+            32.4146301,
+            40.073002
+          ],
+          [
+            32.4139005,
+            40.0704281
+          ],
+          [
+            32.4058807,
+            40.0669017
+          ],
+          [
+            32.4064466,
+            40.0627572
+          ],
+          [
+            32.3998873,
+            40.0598401
+          ],
+          [
+            32.4049186,
+            40.0546045
+          ],
+          [
+            32.4040353,
+            40.0514145
+          ],
+          [
+            32.4079353,
+            40.0454314
+          ],
+          [
+            32.4102366,
+            40.0476243
+          ],
+          [
+            32.4264813,
+            40.047336
+          ],
+          [
+            32.4216219,
+            40.0433486
+          ],
+          [
+            32.4187352,
+            40.0395075
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 448508,
+      "identityKey": "f914a48c6897d110f7172fdc8a3e87cb890334ec55a1cdabe5caffe1949ca21f",
+      "sourcePath": "/ankara/ayas/elektrik/16-aralik-2026-ayas-ankara-elektrik-kesintisi-11-00-448508",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/16-aralik-2026-ayas-ankara-elektrik-kesintisi-11-00-448508",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T11:00:00+00:00",
+      "estimatedEndAt": "2026-12-16T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, SİNANLI HOCASİNAN",
+      "neighborhoodName": "Sinanlı Hocasinan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sinanlı Hocasinan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sinanlı Hocasinan",
+          "sokaklar": [],
+          "caddeler": [
+            "Mevlana Caddesi",
+            "Ertekin Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Kağnı Yolu Küme Evleri",
+            "Avşar Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Polatlı Yolu"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Mevlana Caddesi",
+        "Ertekin Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Kağnı Yolu Küme Evleri",
+        "Avşar Küme Evleri",
+        "Polatlı Yolu"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 448507,
+      "identityKey": "8115896457a9588acc26f0544e7e4fc2aa30efc637f216f80791e4764c9fdc91",
+      "sourcePath": "/ankara/ayas/elektrik/16-aralik-2026-ayas-ankara-elektrik-kesintisi-06-30-448507",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/16-aralik-2026-ayas-ankara-elektrik-kesintisi-06-30-448507",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-16T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-16T09:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, ÖMEROĞLU",
+      "neighborhoodName": "Ömeroğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ömeroğlu",
+        "Hacımemi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ömeroğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "İnkılap"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hacımemi",
+          "sokaklar": [
+            "Karadere Sokak"
+          ],
+          "caddeler": [
+            "Agah Top Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Yukarı Karadere Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Karadere Sokak"
+      ],
+      "avenues": [
+        "Agah Top Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "İnkılap",
+        "Yukarı Karadere Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Ömeroğlu",
+          "lat": 40.0163072,
+          "lon": 32.3315393
+        },
+        {
+          "name": "Hacımemi",
+          "lat": 40.0166844,
+          "lon": 32.3332837
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 445580,
+      "identityKey": "8ce84d589eac7674aeab2c0603c388da18f0e73d953fcf30fa38629fa7c6d6e6",
+      "sourcePath": "/ankara/ayas/elektrik/11-aralik-2026-ayas-ankara-elektrik-kesintisi-11-43-445580",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/11-aralik-2026-ayas-ankara-elektrik-kesintisi-11-43-445580",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:43:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 33,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, DERVİŞİMAM, HACIVELİ, ÇANILLI ULUYOL, ÇANILLI ÇİĞDEMCİ",
+      "neighborhoodName": "Dervişimam",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dervişimam",
+        "Hacıveli",
+        "Çanıllı Uluyol",
+        "Çanıllı Çiğdemci"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dervişimam",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hacıveli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çanıllı Uluyol",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çanıllı Çiğdemci",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Dervişimam",
+          "lat": 40.0153349,
+          "lon": 32.3340774
+        },
+        {
+          "name": "Hacıveli",
+          "lat": 40.0216662,
+          "lon": 32.331968
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445579,
+      "identityKey": "2e523571a227ca397b2066af23e966e0427568a76669f9d1182122eae115573f",
+      "sourcePath": "/ankara/ayas/elektrik/11-aralik-2026-ayas-ankara-elektrik-kesintisi-11-38-445579",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/11-aralik-2026-ayas-ankara-elektrik-kesintisi-11-38-445579",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T11:38:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:41+00:00",
+      "durationMinutes": 38,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, TEKKE",
+      "neighborhoodName": "Tekke",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tekke"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tekke",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tekke",
+          "lat": 39.918594,
+          "lon": 32.366943
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 443362,
+      "identityKey": "b6df8d14cd8e6fc19bf2f7f03dca99b87140400f4500a324441de1730620df16",
+      "sourcePath": "/ankara/ayas/elektrik/10-aralik-2026-ayas-ankara-elektrik-kesintisi-22-37-443362",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/10-aralik-2026-ayas-ankara-elektrik-kesintisi-22-37-443362",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T22:37:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T00:12:45+00:00",
+      "durationMinutes": 96,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, EMİNE TEVFİKA AYAŞLI",
+      "neighborhoodName": "Emine Tevfika Ayaşlı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Emine Tevfika Ayaşlı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Emine Tevfika Ayaşlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Emine Tevfika Ayaşlı",
+          "lat": 40.029363,
+          "lon": 32.3068683
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T00:11:11+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441228,
+      "identityKey": "7eb4a1816632bd00151d71d05137acc662759898b405aee74a5174cb5c5cf45a",
+      "sourcePath": "/ankara/ayas/elektrik/10-aralik-2026-ayas-ankara-elektrik-kesintisi-11-12-441228",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/10-aralik-2026-ayas-ankara-elektrik-kesintisi-11-12-441228",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T11:12:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:00+00:00",
+      "durationMinutes": 63,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, AKKAYA",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426649,
+      "identityKey": "19731d9093662f79f668ce58cc53584cc3839859ea63fe795d4521250e4984e9",
+      "sourcePath": "/ankara/ayas/elektrik/10-aralik-2026-ayas-ankara-elektrik-kesintisi-06-30-426649",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/10-aralik-2026-ayas-ankara-elektrik-kesintisi-06-30-426649",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
+      "endedAt": "2026-12-10T14:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, BAŞAYAŞ",
+      "neighborhoodName": "Başayaş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Başayaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Başayaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Başayaş",
+          "lat": 40.0303255,
+          "lon": 32.3792303
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 434281,
+      "identityKey": "8691d110dec207529b3fb82dc41b70b65d37d58c74153bf93176dcf97bed35cd",
+      "sourcePath": "/ankara/ayas/elektrik/8-aralik-2026-ayas-ankara-elektrik-kesintisi-20-07-434281",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/8-aralik-2026-ayas-ankara-elektrik-kesintisi-20-07-434281",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T20:07:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-09T00:12:41+00:00",
+      "durationMinutes": 246,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, CAMİATİK, ŞEYHMUHİTTİN",
+      "neighborhoodName": "Camiatik",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Camiatik",
+        "Şeyhmuhittin"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Camiatik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şeyhmuhittin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Şeyhmuhittin",
+          "lat": 40.0133803,
+          "lon": 32.331165
+        },
+        {
+          "name": "Camiatik",
+          "lat": 40.0149986,
+          "lon": 32.3314436
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T00:11:01+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 424489,
+      "identityKey": "25c4c1eff21f265c3d52a92cc80e40c51250772853f66d2e304f37a8b8448e3f",
+      "sourcePath": "/ankara/ayas/elektrik/6-aralik-2026-ayas-ankara-elektrik-kesintisi-18-28-424489",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/6-aralik-2026-ayas-ankara-elektrik-kesintisi-18-28-424489",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-06T18:28:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-07T00:10:51+00:00",
+      "durationMinutes": 343,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, BAŞBEREKET",
+      "neighborhoodName": "Başbereket",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Başbereket"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Başbereket",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Başbereket",
+          "lat": 40.0998748,
+          "lon": 32.4022712
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T00:08:57+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 420825,
+      "identityKey": "6dcd269013968272f93531a20e1c38e12a8c68a412e9f2e4059ee0d82fe02b5a",
+      "sourcePath": "/ankara/ayas/elektrik/5-aralik-2026-ayas-ankara-elektrik-kesintisi-11-26-420825",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/5-aralik-2026-ayas-ankara-elektrik-kesintisi-11-26-420825",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T11:26:00+00:00",
+      "estimatedEndAt": "2026-12-05T14:00:00+00:00",
+      "endedAt": "2026-12-05T14:00:00+00:00",
+      "durationMinutes": 154,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, BAŞAYAŞ",
+      "neighborhoodName": "Başayaş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Başayaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Başayaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Başayaş",
+          "lat": 40.0303255,
+          "lon": 32.3792303
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-05T12:13:23+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416747,
+      "identityKey": "a1eb9981ddf23f5d6d7f48d926a34e27718a177ca17ac87bc36e882f721a0c22",
+      "sourcePath": "/ankara/ayas/elektrik/4-aralik-2026-ayas-ankara-elektrik-kesintisi-11-32-416747",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/4-aralik-2026-ayas-ankara-elektrik-kesintisi-11-32-416747",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T11:32:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:50+00:00",
+      "durationMinutes": 44,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, BAŞAYAŞ",
+      "neighborhoodName": "Başayaş",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Başayaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Başayaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Başayaş",
+          "lat": 40.0303255,
+          "lon": 32.3792303
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416746,
+      "identityKey": "21687d1f599d3c655e26ac37ea31142f9b7538d38af37ed8aa427c0aa5f86465",
+      "sourcePath": "/ankara/ayas/elektrik/4-aralik-2026-ayas-ankara-elektrik-kesintisi-10-49-416746",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/4-aralik-2026-ayas-ankara-elektrik-kesintisi-10-49-416746",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T10:49:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:50+00:00",
+      "durationMinutes": 87,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, DERVİŞİMAM",
+      "neighborhoodName": "Dervişimam",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Dervişimam"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Dervişimam",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Dervişimam",
+          "lat": 40.0153349,
+          "lon": 32.3340774
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 416745,
+      "identityKey": "9f1dcfedd8bb2603ceeb58786cd766f6a270779b1a75f9c4a7ce923b73032114",
+      "sourcePath": "/ankara/ayas/elektrik/3-aralik-2026-ayas-ankara-elektrik-kesintisi-07-04-416745",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/3-aralik-2026-ayas-ankara-elektrik-kesintisi-07-04-416745",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T07:04:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-04T12:15:50+00:00",
+      "durationMinutes": 1752,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, TEKKE",
+      "neighborhoodName": "Tekke",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tekke"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tekke",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tekke",
+          "lat": 39.918594,
+          "lon": 32.366943
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 407265,
+      "identityKey": "cee5c6a4369bdd77fefde4bb0da7d2da22f0a0ddca88073f8aff4cd7cd28dd32",
+      "sourcePath": "/ankara/ayas/elektrik/1-aralik-2026-ayas-ankara-elektrik-kesintisi-11-34-407265",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/1-aralik-2026-ayas-ankara-elektrik-kesintisi-11-34-407265",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T11:34:00+00:00",
+      "estimatedEndAt": "2026-12-01T14:00:00+00:00",
+      "endedAt": "2026-12-01T14:00:00+00:00",
+      "durationMinutes": 146,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, AKKAYA, GÖKLER, SİNANLI CUMA, TEKKE, ŞEYHMUHİTTİN",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya",
+        "Gökler",
+        "Sinanlı Cuma",
+        "Tekke",
+        "Şeyhmuhittin"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Gökler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sinanlı Cuma",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tekke",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Şeyhmuhittin",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Gökler",
+          "lat": 39.9454432,
+          "lon": 32.3927858
+        },
+        {
+          "name": "Tekke",
+          "lat": 39.918594,
+          "lon": 32.366943
+        },
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        },
+        {
+          "name": "Şeyhmuhittin",
+          "lat": 40.0133803,
+          "lon": 32.331165
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T12:12:31+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 407264,
+      "identityKey": "c74f3e59a394f9f039cd2ace9fbc3c6d3b03b8dc10a7396b9ded94a1483c9669",
+      "sourcePath": "/ankara/ayas/elektrik/1-aralik-2026-ayas-ankara-elektrik-kesintisi-11-30-407264",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/1-aralik-2026-ayas-ankara-elektrik-kesintisi-11-30-407264",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T11:30:00+00:00",
+      "estimatedEndAt": "2026-12-01T14:00:00+00:00",
+      "endedAt": "2026-12-01T14:00:00+00:00",
+      "durationMinutes": 150,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, AKKAYA",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T12:12:31+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 398374,
+      "identityKey": "b9ca9ec089206777754510412bc5a72702ee912829f1fd751d0cfbf14e94c4a0",
+      "sourcePath": "/ankara/ayas/elektrik/28-kasim-2026-ayas-ankara-elektrik-kesintisi-06-00-398374",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/28-kasim-2026-ayas-ankara-elektrik-kesintisi-06-00-398374",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-28T06:00:00+00:00",
+      "estimatedEndAt": "2026-11-28T14:00:00+00:00",
+      "endedAt": "2026-11-28T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, FERAHFAKİ",
+      "neighborhoodName": "Ferahfaki",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ferahfaki"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ferahfaki",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Ankara Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Ankara Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ferahfaki",
+          "lat": 40.0154488,
+          "lon": 32.3286345
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-28T12:30:47+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 389036,
+      "identityKey": "8a6290c85c9b8b51dcc2a80b7eedc6a81796abeb20765d2b5c1e50311d740f92",
+      "sourcePath": "/ankara/ayas/elektrik/28-kasim-2026-ayas-ankara-elektrik-kesintisi-06-00-389036",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/28-kasim-2026-ayas-ankara-elektrik-kesintisi-06-00-389036",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-28T06:00:00+00:00",
+      "estimatedEndAt": "2026-11-28T07:30:00+00:00",
+      "endedAt": "2026-11-28T07:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, AKKAYA",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya",
+        "Sinanlı Mahkeme"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "140",
+            "1.tbmm",
+            "137",
+            "139"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Sinanlı Mahkeme",
+          "sokaklar": [
+            "126 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "126 Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "140",
+        "1.tbmm",
+        "137",
+        "139"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T00:11:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 389037,
+      "identityKey": "a7a64dd48f8ffdacfd226935f34618c74bce6866fecbec65061ff867d7244ba7",
+      "sourcePath": "/ankara/ayas/elektrik/28-kasim-2026-ayas-ankara-elektrik-kesintisi-06-00-389037",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/28-kasim-2026-ayas-ankara-elektrik-kesintisi-06-00-389037",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-28T06:00:00+00:00",
+      "estimatedEndAt": "2026-11-28T14:00:00+00:00",
+      "endedAt": "2026-11-28T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, FERAHFAKİ",
+      "neighborhoodName": "Ferahfaki",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ferahfaki"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ferahfaki",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Ankara Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Ankara Caddesi"
+      ],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Ferahfaki",
+          "lat": 40.0154488,
+          "lon": 32.3286345
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T00:11:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 384010,
+      "identityKey": "91baa245223b7388261e9ac70b933a10488aaa1a56a6d3cdb44778e9ef7dc948",
+      "sourcePath": "/ankara/ayas/elektrik/27-kasim-2026-ayas-ankara-elektrik-kesintisi-07-00-384010",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/27-kasim-2026-ayas-ankara-elektrik-kesintisi-07-00-384010",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-27T07:00:00+00:00",
+      "estimatedEndAt": "2026-11-27T15:00:00+00:00",
+      "endedAt": "2026-11-27T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, AKKAYA",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çevre Yolu",
+            "4571",
+            "Yapracık Mah",
+            "Eskişehir Devlet Yolu",
+            "Dumlupınar",
+            "4405",
+            "Piyale Paşa",
+            "4396",
+            "4407",
+            "4394",
+            "4397",
+            "4403",
+            "4404",
+            "4556",
+            "Atabey",
+            "4566",
+            "4572",
+            "4406",
+            "4399",
+            "4574",
+            "4569",
+            "İmam Gazali",
+            "Aşağı Yurtçu",
+            "4576",
+            "4567",
+            "4393",
+            "Yukarı Yurtçu",
+            "4398",
+            "Ali Semerkandi",
+            "4413",
+            "Ada",
+            "Çiçektepe"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çevre Yolu",
+        "4571",
+        "Yapracık Mah",
+        "Eskişehir Devlet Yolu",
+        "Dumlupınar",
+        "4405",
+        "Piyale Paşa",
+        "4396",
+        "4407",
+        "4394",
+        "4397",
+        "4403",
+        "4404",
+        "4556",
+        "Atabey",
+        "4566",
+        "4572",
+        "4406",
+        "4399",
+        "4574",
+        "4569",
+        "İmam Gazali",
+        "Aşağı Yurtçu",
+        "4576",
+        "4567",
+        "4393",
+        "Yukarı Yurtçu",
+        "4398",
+        "Ali Semerkandi",
+        "4413",
+        "Ada",
+        "Çiçektepe"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-24T12:13:41+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 394391,
+      "identityKey": "8eefe2c525286dcd30cd7fbcc98b76e9a912b7a806ce82592a31033bcca9fc45",
+      "sourcePath": "/ankara/ayas/elektrik/27-kasim-2026-ayas-ankara-elektrik-kesintisi-07-00-394391",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/27-kasim-2026-ayas-ankara-elektrik-kesintisi-07-00-394391",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-27T07:00:00+00:00",
+      "estimatedEndAt": "2026-11-27T15:00:00+00:00",
+      "endedAt": "2026-11-27T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "AYAŞ, AKKAYA",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çevre Yolu",
+            "4571",
+            "Yapracık Mah",
+            "Eskişehir Devlet Yolu",
+            "Dumlupınar",
+            "4405",
+            "Piyale Paşa",
+            "4396",
+            "4407",
+            "4394",
+            "4397",
+            "4403",
+            "4404",
+            "4556",
+            "Atabey",
+            "4566",
+            "4572",
+            "4406",
+            "4399",
+            "4574",
+            "4569",
+            "İmam Gazali",
+            "Aşağı Yurtçu",
+            "4576",
+            "4567",
+            "4393",
+            "Yukarı Yurtçu",
+            "4398",
+            "Ali Semerkandi",
+            "4413",
+            "Ada",
+            "Çiçektepe"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çevre Yolu",
+        "4571",
+        "Yapracık Mah",
+        "Eskişehir Devlet Yolu",
+        "Dumlupınar",
+        "4405",
+        "Piyale Paşa",
+        "4396",
+        "4407",
+        "4394",
+        "4397",
+        "4403",
+        "4404",
+        "4556",
+        "Atabey",
+        "4566",
+        "4572",
+        "4406",
+        "4399",
+        "4574",
+        "4569",
+        "İmam Gazali",
+        "Aşağı Yurtçu",
+        "4576",
+        "4567",
+        "4393",
+        "Yukarı Yurtçu",
+        "4398",
+        "Ali Semerkandi",
+        "4413",
+        "Ada",
+        "Çiçektepe"
+      ],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-27T12:12:21+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 390910,
+      "identityKey": "b496274620ca4ba3a8bc5674e91dd5bc62f45381f9bd6a69718b7c87887491b1",
+      "sourcePath": "/ankara/ayas/elektrik/26-kasim-2026-ayas-ankara-elektrik-kesintisi-11-57-390910",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/26-kasim-2026-ayas-ankara-elektrik-kesintisi-11-57-390910",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-26T11:57:00+00:00",
+      "estimatedEndAt": "2026-11-26T14:00:00+00:00",
+      "endedAt": "2026-11-26T14:00:00+00:00",
+      "durationMinutes": 123,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, BAYRAM",
+      "neighborhoodName": "Bayram",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bayram"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bayram",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Bayram",
+          "lat": 40.078362,
+          "lon": 32.323785
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 390909,
+      "identityKey": "6714d616f4ea39b81e7650ff9acd0b17097b66d737a9d87bbcc262aa3008f3c7",
+      "sourcePath": "/ankara/ayas/elektrik/26-kasim-2026-ayas-ankara-elektrik-kesintisi-05-42-390909",
+      "sourceUrl": "https://kesintivar.com/ankara/ayas/elektrik/26-kasim-2026-ayas-ankara-elektrik-kesintisi-05-42-390909",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 59,
+      "districtName": "Ayaş",
+      "districtSlug": "ayas",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-26T05:42:00+00:00",
+      "estimatedEndAt": "2026-11-26T14:00:00+00:00",
+      "endedAt": "2026-11-26T14:00:00+00:00",
+      "durationMinutes": 498,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "AYAŞ, AKKAYA",
+      "neighborhoodName": "Akkaya",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Akkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akkaya",
+          "lat": 40.0851615,
+          "lon": 32.1177973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}

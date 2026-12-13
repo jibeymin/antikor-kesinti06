@@ -1,0 +1,4413 @@
+{
+  "meta": {
+    "province": "Ankara",
+    "provinceSlug": "ankara",
+    "source": "https://kesintivar.com/ankara",
+    "syncedAt": "2026-12-13T00:44:56.856Z",
+    "syncDurationMs": 61277,
+    "detailEnrichedCount": 262,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 53,
+    "name": "Nallıhan",
+    "slug": "nallihan",
+    "lastCheckedAt": "2026-12-13 00:12:24",
+    "activeCount": 0,
+    "plannedCount": 2,
+    "completedCount": 20,
+    "electricCount": 22,
+    "waterCount": 0,
+    "totalCount": 22,
+    "neighborhoodCount": 85,
+    "neighborhoods": [
+      {
+        "name": "100.Yıl",
+        "slug": "100yil"
+      },
+      {
+        "name": "Akdere",
+        "slug": "akdere"
+      },
+      {
+        "name": "Aksu",
+        "slug": "aksu"
+      },
+      {
+        "name": "Alan",
+        "slug": "alan"
+      },
+      {
+        "name": "Aliağa",
+        "slug": "aliaga"
+      },
+      {
+        "name": "Aliefe",
+        "slug": "aliefe"
+      },
+      {
+        "name": "Alpağut",
+        "slug": "alpagut"
+      },
+      {
+        "name": "Arkutça",
+        "slug": "arkutca"
+      },
+      {
+        "name": "Aşağıbağdere",
+        "slug": "asagibagdere"
+      },
+      {
+        "name": "Aşağıbağlıca",
+        "slug": "asagibaglica"
+      },
+      {
+        "name": "Aşağıkavacık",
+        "slug": "asagikavacik"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Atça",
+        "slug": "atca"
+      },
+      {
+        "name": "Aydoğmuş",
+        "slug": "aydogmus"
+      },
+      {
+        "name": "Belenalan",
+        "slug": "belenalan"
+      },
+      {
+        "name": "Belenören",
+        "slug": "belenoren"
+      },
+      {
+        "name": "Beyalan",
+        "slug": "beyalan"
+      },
+      {
+        "name": "Beycik",
+        "slug": "beycik"
+      },
+      {
+        "name": "Beydili",
+        "slug": "beydili"
+      },
+      {
+        "name": "Bozyaka",
+        "slug": "bozyaka"
+      },
+      {
+        "name": "Çalıcaalan",
+        "slug": "calicaalan"
+      },
+      {
+        "name": "Çamalan",
+        "slug": "camalan"
+      },
+      {
+        "name": "Çayırhan",
+        "slug": "cayirhan"
+      },
+      {
+        "name": "Cendere",
+        "slug": "cendere"
+      },
+      {
+        "name": "Çiller",
+        "slug": "ciller"
+      },
+      {
+        "name": "Çive",
+        "slug": "cive"
+      },
+      {
+        "name": "Çulhalar",
+        "slug": "culhalar"
+      },
+      {
+        "name": "Danişment",
+        "slug": "danisment"
+      },
+      {
+        "name": "Davutoğlan",
+        "slug": "davutoglan"
+      },
+      {
+        "name": "Demirköy",
+        "slug": "demirkoy"
+      },
+      {
+        "name": "Dereköy",
+        "slug": "derekoy"
+      },
+      {
+        "name": "Doğandere",
+        "slug": "dogandere"
+      },
+      {
+        "name": "Döğmeci",
+        "slug": "dogmeci"
+      },
+      {
+        "name": "Eğri",
+        "slug": "egri"
+      },
+      {
+        "name": "Emremsultan",
+        "slug": "emremsultan"
+      },
+      {
+        "name": "Epçeler",
+        "slug": "epceler"
+      },
+      {
+        "name": "Ericek",
+        "slug": "ericek"
+      },
+      {
+        "name": "Eymir",
+        "slug": "eymir"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Gökçeöz",
+        "slug": "gokceoz"
+      },
+      {
+        "name": "Güzelöz",
+        "slug": "guzeloz"
+      },
+      {
+        "name": "Hacıbey",
+        "slug": "hacibey"
+      },
+      {
+        "name": "Hacıhasanlar",
+        "slug": "hacihasanlar"
+      },
+      {
+        "name": "Hıdırlar",
+        "slug": "hidirlar"
+      },
+      {
+        "name": "İslamalan",
+        "slug": "islamalan"
+      },
+      {
+        "name": "Kabaca",
+        "slug": "kabaca"
+      },
+      {
+        "name": "Kadıköy",
+        "slug": "kadikoy"
+      },
+      {
+        "name": "Karacasu",
+        "slug": "karacasu"
+      },
+      {
+        "name": "Karahisar",
+        "slug": "karahisar"
+      },
+      {
+        "name": "Karahisargölcük",
+        "slug": "karahisargolcuk"
+      },
+      {
+        "name": "Karahisarkozlu",
+        "slug": "karahisarkozlu"
+      },
+      {
+        "name": "Karaköy",
+        "slug": "karakoy"
+      },
+      {
+        "name": "Kavakköy",
+        "slug": "kavakkoy"
+      },
+      {
+        "name": "Kulu",
+        "slug": "kulu"
+      },
+      {
+        "name": "Kuruca",
+        "slug": "kuruca"
+      },
+      {
+        "name": "Kuzucular",
+        "slug": "kuzucular"
+      },
+      {
+        "name": "Meyildere",
+        "slug": "meyildere"
+      },
+      {
+        "name": "Meyilhacılar",
+        "slug": "meyilhacilar"
+      },
+      {
+        "name": "Nallıdere",
+        "slug": "nallidere"
+      },
+      {
+        "name": "Nallıgölcük",
+        "slug": "nalligolcuk"
+      },
+      {
+        "name": "Nallıhan Merkez",
+        "slug": "nallihan-merkez"
+      },
+      {
+        "name": "Nasuhpaşa",
+        "slug": "nasuhpasa"
+      },
+      {
+        "name": "Nebioğlu",
+        "slug": "nebioglu"
+      },
+      {
+        "name": "Ömerşeyhler",
+        "slug": "omerseyhler"
+      },
+      {
+        "name": "Osmanköy",
+        "slug": "osmankoy"
+      },
+      {
+        "name": "Öşürler",
+        "slug": "osurler"
+      },
+      {
+        "name": "Ozan",
+        "slug": "ozan"
+      },
+      {
+        "name": "Sarıkaya",
+        "slug": "sarikaya"
+      },
+      {
+        "name": "Sarıyar",
+        "slug": "sariyar"
+      },
+      {
+        "name": "Sobran",
+        "slug": "sobran"
+      },
+      {
+        "name": "Soğukkuyu",
+        "slug": "sogukkuyu"
+      },
+      {
+        "name": "Subaşı",
+        "slug": "subasi"
+      },
+      {
+        "name": "Tekirler",
+        "slug": "tekirler"
+      },
+      {
+        "name": "Tekke",
+        "slug": "tekke"
+      },
+      {
+        "name": "Tepe",
+        "slug": "tepe"
+      },
+      {
+        "name": "Uluhan",
+        "slug": "uluhan"
+      },
+      {
+        "name": "Uluköy",
+        "slug": "ulukoy"
+      },
+      {
+        "name": "Uzunöz",
+        "slug": "uzunoz"
+      },
+      {
+        "name": "Yakapınar",
+        "slug": "yakapinar"
+      },
+      {
+        "name": "Yazı",
+        "slug": "yazi"
+      },
+      {
+        "name": "Yenice",
+        "slug": "yenice"
+      },
+      {
+        "name": "Yeşilyurt",
+        "slug": "yesilyurt"
+      },
+      {
+        "name": "Yukarıbağdere",
+        "slug": "yukaribagdere"
+      },
+      {
+        "name": "Yukarıbağlıca",
+        "slug": "yukaribaglica"
+      },
+      {
+        "name": "Yukarıkavacık",
+        "slug": "yukarikavacik"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            30.909141,
+            40.1826578
+          ],
+          [
+            30.912781,
+            40.179529
+          ],
+          [
+            30.925484,
+            40.177595
+          ],
+          [
+            30.943294,
+            40.180709
+          ],
+          [
+            30.950093,
+            40.192681
+          ],
+          [
+            30.949388,
+            40.208852
+          ],
+          [
+            30.95472,
+            40.212129
+          ],
+          [
+            30.959773,
+            40.211458
+          ],
+          [
+            30.966167,
+            40.214178
+          ],
+          [
+            30.98166,
+            40.21113
+          ],
+          [
+            31.0443377,
+            40.2174384
+          ],
+          [
+            31.0515046,
+            40.2213051
+          ],
+          [
+            31.0635209,
+            40.2220588
+          ],
+          [
+            31.073327,
+            40.2290216
+          ],
+          [
+            31.0694861,
+            40.2309219
+          ],
+          [
+            31.0652375,
+            40.2391779
+          ],
+          [
+            31.0702693,
+            40.2466794
+          ],
+          [
+            31.0764599,
+            40.2500859
+          ],
+          [
+            31.071911,
+            40.257816
+          ],
+          [
+            31.074271,
+            40.261385
+          ],
+          [
+            31.065777,
+            40.261796
+          ],
+          [
+            31.06694,
+            40.268465
+          ],
+          [
+            31.055818,
+            40.269343
+          ],
+          [
+            31.060967,
+            40.276055
+          ],
+          [
+            31.05453,
+            40.280442
+          ],
+          [
+            31.060667,
+            40.306204
+          ],
+          [
+            31.066148,
+            40.311621
+          ],
+          [
+            31.058618,
+            40.318451
+          ],
+          [
+            31.064916,
+            40.32178
+          ],
+          [
+            31.067405,
+            40.326917
+          ],
+          [
+            31.068134,
+            40.330385
+          ],
+          [
+            31.062577,
+            40.334163
+          ],
+          [
+            31.06719,
+            40.336502
+          ],
+          [
+            31.065345,
+            40.338694
+          ],
+          [
+            31.069078,
+            40.349619
+          ],
+          [
+            31.11238,
+            40.356421
+          ],
+          [
+            31.167355,
+            40.35024
+          ],
+          [
+            31.182418,
+            40.350142
+          ],
+          [
+            31.2000346,
+            40.353576
+          ],
+          [
+            31.2007963,
+            40.349267
+          ],
+          [
+            31.2046801,
+            40.347231
+          ],
+          [
+            31.2026202,
+            40.343764
+          ],
+          [
+            31.205163,
+            40.340199
+          ],
+          [
+            31.22087,
+            40.338399
+          ],
+          [
+            31.226578,
+            40.335521
+          ],
+          [
+            31.239784,
+            40.33987
+          ],
+          [
+            31.250739,
+            40.338792
+          ],
+          [
+            31.264858,
+            40.342913
+          ],
+          [
+            31.278248,
+            40.342619
+          ],
+          [
+            31.281198,
+            40.336747
+          ],
+          [
+            31.312065,
+            40.330286
+          ],
+          [
+            31.313943,
+            40.343167
+          ],
+          [
+            31.32421,
+            40.353805
+          ],
+          [
+            31.337385,
+            40.353314
+          ],
+          [
+            31.339016,
+            40.345334
+          ],
+          [
+            31.345565,
+            40.341461
+          ],
+          [
+            31.3728326,
+            40.3501097
+          ],
+          [
+            31.3826159,
+            40.3626416
+          ],
+          [
+            31.3793671,
+            40.3705064
+          ],
+          [
+            31.3856563,
+            40.3716146
+          ],
+          [
+            31.3949454,
+            40.3680296
+          ],
+          [
+            31.4088821,
+            40.3706208
+          ],
+          [
+            31.4267454,
+            40.3646462
+          ],
+          [
+            31.4361945,
+            40.3655847
+          ],
+          [
+            31.4376889,
+            40.3617941
+          ],
+          [
+            31.4481536,
+            40.3611655
+          ],
+          [
+            31.4466676,
+            40.3541144
+          ],
+          [
+            31.4408576,
+            40.3447404
+          ],
+          [
+            31.4451607,
+            40.3424494
+          ],
+          [
+            31.4471518,
+            40.332045
+          ],
+          [
+            31.4498534,
+            40.3322895
+          ],
+          [
+            31.4485144,
+            40.3278328
+          ],
+          [
+            31.4361359,
+            40.3236111
+          ],
+          [
+            31.440058,
+            40.3274692
+          ],
+          [
+            31.4380716,
+            40.3304215
+          ],
+          [
+            31.41695,
+            40.3177376
+          ],
+          [
+            31.4010769,
+            40.3112681
+          ],
+          [
+            31.4033184,
+            40.3041425
+          ],
+          [
+            31.4194193,
+            40.2886794
+          ],
+          [
+            31.4295974,
+            40.2882512
+          ],
+          [
+            31.4767976,
+            40.3023748
+          ],
+          [
+            31.4894284,
+            40.3045733
+          ],
+          [
+            31.4962973,
+            40.3025388
+          ],
+          [
+            31.5096008,
+            40.307842
+          ],
+          [
+            31.5168904,
+            40.3048532
+          ],
+          [
+            31.5221025,
+            40.2978917
+          ],
+          [
+            31.5376476,
+            40.297509
+          ],
+          [
+            31.5461946,
+            40.2939188
+          ],
+          [
+            31.5517894,
+            40.2856998
+          ],
+          [
+            31.5888206,
+            40.2728154
+          ],
+          [
+            31.590315,
+            40.2692435
+          ],
+          [
+            31.6044568,
+            40.2728701
+          ],
+          [
+            31.639374,
+            40.2887797
+          ],
+          [
+            31.6541901,
+            40.3003337
+          ],
+          [
+            31.6971016,
+            40.311947
+          ],
+          [
+            31.6989898,
+            40.3053527
+          ],
+          [
+            31.6934108,
+            40.3047963
+          ],
+          [
+            31.6935645,
+            40.3020032
+          ],
+          [
+            31.6875314,
+            40.3021126
+          ],
+          [
+            31.6871023,
+            40.2981195
+          ],
+          [
+            31.6931533,
+            40.2940607
+          ],
+          [
+            31.6936254,
+            40.289969
+          ],
+          [
+            31.6971874,
+            40.286499
+          ],
+          [
+            31.6971445,
+            40.2817847
+          ],
+          [
+            31.6887331,
+            40.2745818
+          ],
+          [
+            31.6910934,
+            40.2728136
+          ],
+          [
+            31.6889906,
+            40.2722243
+          ],
+          [
+            31.6904926,
+            40.2684259
+          ],
+          [
+            31.69384,
+            40.265839
+          ],
+          [
+            31.6918659,
+            40.2603373
+          ],
+          [
+            31.6940975,
+            40.2528045
+          ],
+          [
+            31.6885185,
+            40.2515926
+          ],
+          [
+            31.689248,
+            40.2479241
+          ],
+          [
+            31.683712,
+            40.2471052
+          ],
+          [
+            31.6831111,
+            40.2448123
+          ],
+          [
+            31.6780471,
+            40.2477931
+          ],
+          [
+            31.6772317,
+            40.2441244
+          ],
+          [
+            31.6804075,
+            40.243371
+          ],
+          [
+            31.6803646,
+            40.2414055
+          ],
+          [
+            31.673069,
+            40.2396038
+          ],
+          [
+            31.6750431,
+            40.237933
+          ],
+          [
+            31.6737985,
+            40.2354759
+          ],
+          [
+            31.6696786,
+            40.2379658
+          ],
+          [
+            31.6671466,
+            40.2366226
+          ],
+          [
+            31.6731548,
+            40.2307581
+          ],
+          [
+            31.6660308,
+            40.2252864
+          ],
+          [
+            31.6731977,
+            40.2220097
+          ],
+          [
+            31.6670608,
+            40.2178152
+          ],
+          [
+            31.6650438,
+            40.2121786
+          ],
+          [
+            31.6756439,
+            40.2028377
+          ],
+          [
+            31.6634157,
+            40.1908094
+          ],
+          [
+            31.6646576,
+            40.1809636
+          ],
+          [
+            31.6575605,
+            40.1760985
+          ],
+          [
+            31.6689652,
+            40.176035
+          ],
+          [
+            31.6689545,
+            40.1786335
+          ],
+          [
+            31.6750082,
+            40.1815947
+          ],
+          [
+            31.6835618,
+            40.1789942
+          ],
+          [
+            31.6859114,
+            40.1708068
+          ],
+          [
+            31.6914904,
+            40.1664452
+          ],
+          [
+            31.6884327,
+            40.1606731
+          ],
+          [
+            31.700685,
+            40.1605624
+          ],
+          [
+            31.7047673,
+            40.1582911
+          ],
+          [
+            31.7054647,
+            40.1538591
+          ],
+          [
+            31.7148042,
+            40.1546709
+          ],
+          [
+            31.721912,
+            40.1672118
+          ],
+          [
+            31.726799,
+            40.1510791
+          ],
+          [
+            31.7222714,
+            40.136579
+          ],
+          [
+            31.7344272,
+            40.1188515
+          ],
+          [
+            31.7362189,
+            40.1089563
+          ],
+          [
+            31.733644,
+            40.1004301
+          ],
+          [
+            31.7484176,
+            40.1030726
+          ],
+          [
+            31.7552411,
+            40.1075285
+          ],
+          [
+            31.7612171,
+            40.1077664
+          ],
+          [
+            31.7671199,
+            40.1042199
+          ],
+          [
+            31.7407714,
+            40.0816729
+          ],
+          [
+            31.734897,
+            40.0786082
+          ],
+          [
+            31.7240542,
+            40.0807529
+          ],
+          [
+            31.7296743,
+            40.0763094
+          ],
+          [
+            31.722996,
+            40.0691535
+          ],
+          [
+            31.72398,
+            40.0555864
+          ],
+          [
+            31.7193306,
+            40.0488773
+          ],
+          [
+            31.7332069,
+            40.0373736
+          ],
+          [
+            31.7366177,
+            40.0278117
+          ],
+          [
+            31.7272848,
+            40.021364
+          ],
+          [
+            31.7024097,
+            40.0216106
+          ],
+          [
+            31.6716823,
+            40.0068857
+          ],
+          [
+            31.6591511,
+            40.0087265
+          ],
+          [
+            31.6569195,
+            40.0122764
+          ],
+          [
+            31.6663855,
+            40.0294414
+          ],
+          [
+            31.6691666,
+            40.0416563
+          ],
+          [
+            31.6752623,
+            40.0477111
+          ],
+          [
+            31.6690935,
+            40.0521317
+          ],
+          [
+            31.6595192,
+            40.0481687
+          ],
+          [
+            31.6562328,
+            40.041458
+          ],
+          [
+            31.6400966,
+            40.0294977
+          ],
+          [
+            31.6130486,
+            40.0222163
+          ],
+          [
+            31.5966606,
+            40.0216603
+          ],
+          [
+            31.5563259,
+            40.0355438
+          ],
+          [
+            31.5346966,
+            40.0369895
+          ],
+          [
+            31.5247154,
+            40.0338743
+          ],
+          [
+            31.5115223,
+            40.0206904
+          ],
+          [
+            31.5049935,
+            40.0205533
+          ],
+          [
+            31.4960728,
+            40.023451
+          ],
+          [
+            31.4823398,
+            40.0352809
+          ],
+          [
+            31.4734135,
+            40.0385667
+          ],
+          [
+            31.4701519,
+            40.0442178
+          ],
+          [
+            31.4631138,
+            40.0450062
+          ],
+          [
+            31.4589939,
+            40.0397495
+          ],
+          [
+            31.4583073,
+            40.0312064
+          ],
+          [
+            31.4459476,
+            40.0281832
+          ],
+          [
+            31.4383945,
+            40.022005
+          ],
+          [
+            31.4231167,
+            40.0201646
+          ],
+          [
+            31.4188251,
+            40.023451
+          ],
+          [
+            31.4116154,
+            40.0233196
+          ],
+          [
+            31.4014873,
+            40.0168779
+          ],
+          [
+            31.3961658,
+            40.0288405
+          ],
+          [
+            31.3886127,
+            40.0321265
+          ],
+          [
+            31.3882694,
+            40.0350181
+          ],
+          [
+            31.4044189,
+            40.0498254
+          ],
+          [
+            31.4028739,
+            40.0546872
+          ],
+          [
+            31.3921022,
+            40.06372
+          ],
+          [
+            31.3821887,
+            40.063096
+          ],
+          [
+            31.3722324,
+            40.0580049
+          ],
+          [
+            31.3463973,
+            40.0508766
+          ],
+          [
+            31.3409471,
+            40.0469345
+          ],
+          [
+            31.3255405,
+            40.0554099
+          ],
+          [
+            31.3012075,
+            40.0622748
+          ],
+          [
+            31.2896632,
+            40.0591545
+          ],
+          [
+            31.2676047,
+            40.0631617
+          ],
+          [
+            31.2370061,
+            40.0618807
+          ],
+          [
+            31.2085532,
+            40.055607
+          ],
+          [
+            31.2025451,
+            40.0470002
+          ],
+          [
+            31.1884688,
+            40.046606
+          ],
+          [
+            31.1596297,
+            40.0511395
+          ],
+          [
+            31.1502742,
+            40.0640156
+          ],
+          [
+            31.1391162,
+            40.0661833
+          ],
+          [
+            31.1232375,
+            40.0650009
+          ],
+          [
+            31.1204909,
+            40.0657235
+          ],
+          [
+            31.1197185,
+            40.0705841
+          ],
+          [
+            31.1154269,
+            40.0716351
+          ],
+          [
+            31.1112641,
+            40.0685808
+          ],
+          [
+            31.1101272,
+            40.0621438
+          ],
+          [
+            31.1010141,
+            40.0540292
+          ],
+          [
+            31.0955142,
+            40.0541945
+          ],
+          [
+            31.0906218,
+            40.0591216
+          ],
+          [
+            31.0810946,
+            40.0514351
+          ],
+          [
+            31.076374,
+            40.0505153
+          ],
+          [
+            31.0485648,
+            40.0537346
+          ],
+          [
+            31.0191249,
+            40.043025
+          ],
+          [
+            31.0021466,
+            40.0313565
+          ],
+          [
+            30.9811234,
+            40.0331186
+          ],
+          [
+            30.9683668,
+            40.0312785
+          ],
+          [
+            30.9548377,
+            40.0342194
+          ],
+          [
+            30.9381007,
+            40.0294218
+          ],
+          [
+            30.9289168,
+            40.0361909
+          ],
+          [
+            30.911579,
+            40.0378338
+          ],
+          [
+            30.9027385,
+            40.0454561
+          ],
+          [
+            30.8985149,
+            40.0527239
+          ],
+          [
+            30.8849715,
+            40.0472959
+          ],
+          [
+            30.8707501,
+            40.0602268
+          ],
+          [
+            30.8544763,
+            40.0637885
+          ],
+          [
+            30.8501653,
+            40.0723484
+          ],
+          [
+            30.8512551,
+            40.0786468
+          ],
+          [
+            30.8442109,
+            40.0897212
+          ],
+          [
+            30.8358578,
+            40.0962682
+          ],
+          [
+            30.84601,
+            40.100143
+          ],
+          [
+            30.8484521,
+            40.105355
+          ],
+          [
+            30.8343831,
+            40.1442268
+          ],
+          [
+            30.8403242,
+            40.1486188
+          ],
+          [
+            30.8447708,
+            40.1605009
+          ],
+          [
+            30.8586401,
+            40.1667598
+          ],
+          [
+            30.8617738,
+            40.1722189
+          ],
+          [
+            30.8678424,
+            40.1726016
+          ],
+          [
+            30.8701933,
+            40.1769025
+          ],
+          [
+            30.8749224,
+            40.1787886
+          ],
+          [
+            30.8889367,
+            40.1771576
+          ],
+          [
+            30.8954336,
+            40.1842285
+          ],
+          [
+            30.9066231,
+            40.183536
+          ],
+          [
+            30.909141,
+            40.1826578
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 448708,
+      "identityKey": "eaeda93384475b0272a02ee37959f7bee1b147943beac0f44303669372c886b5",
+      "sourcePath": "/ankara/nallihan/elektrik/14-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-448708",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/14-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-448708",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-14T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-14T15:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, SARIYAR",
+      "neighborhoodName": "Sarıyar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sarıyar",
+        "Nasuhpaşa",
+        "Fatih",
+        "Çayırhan",
+        "Aliağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sarıyar",
+          "sokaklar": [
+            "Gülveren 4 Sokak",
+            "Gülveren 1 Sokak",
+            "Menekşe Sokak",
+            "Pınarbaşı Sokak",
+            "Gülveren 2 Sokak",
+            "Baraj 1 Sokak",
+            "Gölbaşı 1 Sokak",
+            "Gölbaşı 2- Sokak",
+            "Gölbaşı 3- Sokak",
+            "Gonca Sokak",
+            "Serçe Sokak",
+            "Bahar Sokak"
+          ],
+          "caddeler": [
+            "Göbet Caddesi",
+            "Baraj Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Cumhuriyet Alanı Küme Evleri",
+            "Bağlar 2 Küme Evleri",
+            "Bağlar 1 Küme Evleri",
+            "Evcik Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Nasuhpaşa",
+          "sokaklar": [
+            "Çıkmaz Sokak",
+            "Selvi Sokak"
+          ],
+          "caddeler": [
+            "Sakarya Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [
+            "Gazi Caddesi",
+            "Zafer Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Hürriyet Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aliağa",
+          "sokaklar": [
+            "Okul Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Gülveren 4 Sokak",
+        "Gülveren 1 Sokak",
+        "Menekşe Sokak",
+        "Pınarbaşı Sokak",
+        "Gülveren 2 Sokak",
+        "Baraj 1 Sokak",
+        "Gölbaşı 1 Sokak",
+        "Gölbaşı 2- Sokak",
+        "Gölbaşı 3- Sokak",
+        "Gonca Sokak",
+        "Serçe Sokak",
+        "Bahar Sokak",
+        "Çıkmaz Sokak",
+        "Selvi Sokak",
+        "Okul Sokak"
+      ],
+      "avenues": [
+        "Göbet Caddesi",
+        "Baraj Caddesi",
+        "Sakarya Caddesi",
+        "Gazi Caddesi",
+        "Zafer Caddesi"
+      ],
+      "boulevards": [
+        "Hürriyet Bulvarı"
+      ],
+      "places": [
+        "Cumhuriyet Alanı Küme Evleri",
+        "Bağlar 2 Küme Evleri",
+        "Bağlar 1 Küme Evleri",
+        "Evcik Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        },
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Sarıyar",
+          "lat": 40.0440841,
+          "lon": 31.431129
+        },
+        {
+          "name": "Aliağa",
+          "lat": 40.1852669,
+          "lon": 31.3536501
+        },
+        {
+          "name": "Nasuhpaşa",
+          "lat": 40.1847751,
+          "lon": 31.3494443
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T00:10:18+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 441246,
+      "identityKey": "9297919155a2addf9bbf95100875630f16deb7853ace326a9fa578a7fae0ec4a",
+      "sourcePath": "/ankara/nallihan/elektrik/13-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-30-441246",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/13-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-30-441246",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-13T07:30:00+00:00",
+      "estimatedEndAt": "2026-12-13T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 270,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, EĞRİ",
+      "neighborhoodName": "Eğri",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Eğri",
+        "Akdere",
+        "Çive",
+        "Ozan",
+        "Alan",
+        "Yukarıbağdere",
+        "Aksu",
+        "Tepe",
+        "İslamalan",
+        "Aliefe",
+        "Yukarıkavacık",
+        "Aşağıkavacık",
+        "Aşağıbağlıca",
+        "Epçeler",
+        "Soğukkuyu",
+        "Öşürler",
+        "Kulu",
+        "Meyildere",
+        "Meyilhacılar",
+        "Aşağıbağdere",
+        "Karahisargölcük",
+        "Yukarıbağlıca",
+        "Belenalan",
+        "Ericek",
+        "Karahisar",
+        "Cendere",
+        "Kuruca",
+        "Demirköy",
+        "Tekke",
+        "Subaşı",
+        "Kavakköy",
+        "Osmanköy",
+        "Beydili"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Eğri",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çive",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Çive",
+            "Karaağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dibekören",
+            "Kırşeyhler"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ozan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Solaklar Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Oyma Ağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Aksu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Tepe",
+            "Yukarı Tepe"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "İslamalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aliefe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıkavacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıkavacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karakaya Küme Evleri",
+            "Saçak Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıbağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Epçeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mürküt Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Soğukkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Öşürler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kulu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyildere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyilhacılar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisargölcük",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Belenalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ericek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Cendere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuruca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Demirköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tekke",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Subaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kavakköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Osmanköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beydili",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşağı Çive",
+        "Karaağaç Küme Evleri",
+        "Dibekören",
+        "Kırşeyhler",
+        "Solaklar Küme Evleri",
+        "Oyma Ağaç Küme Evleri",
+        "Aşağı Tepe",
+        "Yukarı Tepe",
+        "Karakaya Küme Evleri",
+        "Saçak Küme Evleri",
+        "Mürküt Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Aşağıkavacık",
+          "lat": 40.1755954,
+          "lon": 31.2205294
+        },
+        {
+          "name": "Alan",
+          "lat": 40.1107173,
+          "lon": 31.2153008
+        },
+        {
+          "name": "Demirköy",
+          "lat": 40.1628515,
+          "lon": 31.0820683
+        },
+        {
+          "name": "Akdere",
+          "lat": 40.196226,
+          "lon": 31.3395384
+        },
+        {
+          "name": "Eğri",
+          "lat": 40.0636826,
+          "lon": 30.99953
+        },
+        {
+          "name": "Kuruca",
+          "lat": 40.0834825,
+          "lon": 31.0687363
+        },
+        {
+          "name": "Osmanköy",
+          "lat": 40.072195,
+          "lon": 30.9753964
+        },
+        {
+          "name": "Soğukkuyu",
+          "lat": 40.0892194,
+          "lon": 31.0375846
+        },
+        {
+          "name": "Belenalan",
+          "lat": 40.117809,
+          "lon": 31.043324
+        },
+        {
+          "name": "Beydili",
+          "lat": 40.158394,
+          "lon": 31.003635
+        },
+        {
+          "name": "Ericek",
+          "lat": 40.2061528,
+          "lon": 30.9704863
+        },
+        {
+          "name": "Ozan",
+          "lat": 40.14962,
+          "lon": 30.92594
+        },
+        {
+          "name": "Öşürler",
+          "lat": 40.1081249,
+          "lon": 31.0772311
+        },
+        {
+          "name": "Aksu",
+          "lat": 40.2214224,
+          "lon": 31.21088
+        },
+        {
+          "name": "Aliefe",
+          "lat": 40.194084,
+          "lon": 31.189508
+        },
+        {
+          "name": "Cendere",
+          "lat": 40.1941294,
+          "lon": 31.1232761
+        },
+        {
+          "name": "Epçeler",
+          "lat": 40.2386997,
+          "lon": 31.0963418
+        },
+        {
+          "name": "Karahisar",
+          "lat": 40.1793164,
+          "lon": 31.1185466
+        },
+        {
+          "name": "Kulu",
+          "lat": 40.1122353,
+          "lon": 31.1734898
+        },
+        {
+          "name": "Meyildere",
+          "lat": 40.1678995,
+          "lon": 31.1738188
+        },
+        {
+          "name": "Meyilhacılar",
+          "lat": 40.1918179,
+          "lon": 31.1666423
+        },
+        {
+          "name": "Subaşı",
+          "lat": 40.1903281,
+          "lon": 31.0927977
+        },
+        {
+          "name": "Tepe",
+          "lat": 40.088589,
+          "lon": 31.170919
+        },
+        {
+          "name": "Çive",
+          "lat": 40.2044391,
+          "lon": 31.059312
+        },
+        {
+          "name": "İslamalan",
+          "lat": 40.231792,
+          "lon": 31.131523
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+    },
+    {
+      "id": 450663,
+      "identityKey": "ebbab37211bcde10f48043187f76a6ea8bda500a866f992f8e8e8e3aad80185c",
+      "sourcePath": "/ankara/nallihan/elektrik/12-aralik-2026-nallihan-ankara-elektrik-kesintisi-10-27-450663",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/12-aralik-2026-nallihan-ankara-elektrik-kesintisi-10-27-450663",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T10:27:00+00:00",
+      "estimatedEndAt": "2026-12-12T15:00:00+00:00",
+      "endedAt": "2026-12-12T15:00:00+00:00",
+      "durationMinutes": 273,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, BELENALAN, BEYDİLİ",
+      "neighborhoodName": "Belenalan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Belenalan",
+        "Beydili"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Belenalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beydili",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Belenalan",
+          "lat": 40.117809,
+          "lon": 31.043324
+        },
+        {
+          "name": "Beydili",
+          "lat": 40.158394,
+          "lon": 31.003635
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450662,
+      "identityKey": "d798c56be5572293c22a28650a8a3801800aac8cb0ae2eaf56925270d6530fd7",
+      "sourcePath": "/ankara/nallihan/elektrik/12-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-450662",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/12-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-450662",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T15:00:00+00:00",
+      "endedAt": "2026-12-12T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, SARIYAR",
+      "neighborhoodName": "Sarıyar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sarıyar",
+        "Aliağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sarıyar",
+          "sokaklar": [
+            "Bahar Sokak",
+            "Pınarbaşı Sokak",
+            "Baraj 1 Sokak",
+            "Gölbaşı 1 Sokak",
+            "Gölbaşı 2- Sokak",
+            "Gölbaşı 3- Sokak",
+            "Serçe Sokak"
+          ],
+          "caddeler": [
+            "Baraj Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Evcik Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Aliağa",
+          "sokaklar": [
+            "Okul Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Bahar Sokak",
+        "Pınarbaşı Sokak",
+        "Baraj 1 Sokak",
+        "Gölbaşı 1 Sokak",
+        "Gölbaşı 2- Sokak",
+        "Gölbaşı 3- Sokak",
+        "Serçe Sokak",
+        "Okul Sokak"
+      ],
+      "avenues": [
+        "Baraj Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Evcik Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Sarıyar",
+          "lat": 40.0440841,
+          "lon": 31.431129
+        },
+        {
+          "name": "Aliağa",
+          "lat": 40.1852669,
+          "lon": 31.3536501
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436523,
+      "identityKey": "29256ae3b556b2a6a00e5170de4c259bb9d6496c29b09321d2ea19daf9cbe3c5",
+      "sourcePath": "/ankara/nallihan/elektrik/12-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-436523",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/12-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-436523",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T15:00:00+00:00",
+      "endedAt": "2026-12-12T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, SARIYAR",
+      "neighborhoodName": "Sarıyar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sarıyar",
+        "Aliağa"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sarıyar",
+          "sokaklar": [
+            "Bahar Sokak",
+            "Pınarbaşı Sokak",
+            "Baraj 1 Sokak",
+            "Gölbaşı 1 Sokak",
+            "Gölbaşı 2- Sokak",
+            "Gölbaşı 3- Sokak",
+            "Serçe Sokak"
+          ],
+          "caddeler": [
+            "Baraj Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Evcik Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Aliağa",
+          "sokaklar": [
+            "Okul Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Bahar Sokak",
+        "Pınarbaşı Sokak",
+        "Baraj 1 Sokak",
+        "Gölbaşı 1 Sokak",
+        "Gölbaşı 2- Sokak",
+        "Gölbaşı 3- Sokak",
+        "Serçe Sokak",
+        "Okul Sokak"
+      ],
+      "avenues": [
+        "Baraj Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Evcik Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Sarıyar",
+          "lat": 40.0440841,
+          "lon": 31.431129
+        },
+        {
+          "name": "Aliağa",
+          "lat": 40.1852669,
+          "lon": 31.3536501
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 445652,
+      "identityKey": "4335a4db1c5d901a9215ce24d6b70dddb4f27f6adaf7be9ad0dd9fb066338cc1",
+      "sourcePath": "/ankara/nallihan/elektrik/11-aralik-2026-nallihan-ankara-elektrik-kesintisi-12-13-445652",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/11-aralik-2026-nallihan-ankara-elektrik-kesintisi-12-13-445652",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T12:13:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-11T12:15:43+00:00",
+      "durationMinutes": 3,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, ALİAĞA, AŞAĞIBAĞLICA, FATİH, YUKARIBAĞLICA",
+      "neighborhoodName": "Aliağa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aliağa",
+        "Aşağıbağlıca",
+        "Fatih",
+        "Yukarıbağlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aliağa",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıbağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Aliağa",
+          "lat": 40.1852669,
+          "lon": 31.3536501
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-11T12:13:34+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431867,
+      "identityKey": "836a9ec3f8482a54eec083350ffed9f990e2342d4209c6a3fdc0dc16e6051f63",
+      "sourcePath": "/ankara/nallihan/elektrik/11-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-431867",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/11-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-431867",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T15:00:00+00:00",
+      "endedAt": "2026-12-11T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, SARIYAR",
+      "neighborhoodName": "Sarıyar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sarıyar",
+        "Nasuhpaşa",
+        "Fatih",
+        "Çayırhan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sarıyar",
+          "sokaklar": [
+            "Gülveren 4 Sokak",
+            "Gülveren 1 Sokak",
+            "Bahar Sokak",
+            "Gülveren 2 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Cumhuriyet Alanı Küme Evleri",
+            "Bağlar 2 Küme Evleri",
+            "Bağlar 1 Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "100"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Nasuhpaşa",
+          "sokaklar": [
+            "Çıkmaz Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [
+            "Zafer Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Hürriyet Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Gülveren 4 Sokak",
+        "Gülveren 1 Sokak",
+        "Bahar Sokak",
+        "Gülveren 2 Sokak",
+        "Çıkmaz Sokak"
+      ],
+      "avenues": [
+        "Zafer Caddesi"
+      ],
+      "boulevards": [
+        "Hürriyet Bulvarı"
+      ],
+      "places": [
+        "Cumhuriyet Alanı Küme Evleri",
+        "Bağlar 2 Küme Evleri",
+        "Bağlar 1 Küme Evleri",
+        "100"
+      ],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        },
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Sarıyar",
+          "lat": 40.0440841,
+          "lon": 31.431129
+        },
+        {
+          "name": "Nasuhpaşa",
+          "lat": 40.1847751,
+          "lon": 31.3494443
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441313,
+      "identityKey": "99bc73e837af27bdcea9ca588e1b77fc2d19387760a58efe8c7e8e8a494e6263",
+      "sourcePath": "/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-10-01-441313",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-10-01-441313",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T10:01:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:03+00:00",
+      "durationMinutes": 134,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, ÇALICAALAN",
+      "neighborhoodName": "Çalıcaalan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çalıcaalan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çalıcaalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çalıcaalan",
+          "lat": 40.306267,
+          "lon": 31.18878
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441312,
+      "identityKey": "1f97ae917b64637a42cfdb2f59ba30bb5e0b40e60220e2a57cad03d67bbcde97",
+      "sourcePath": "/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-19-441312",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-19-441312",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T07:19:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:03+00:00",
+      "durationMinutes": 296,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, ULUKÖY",
+      "neighborhoodName": "Uluköy",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Uluköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Uluköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Uluköy",
+          "lat": 40.159329,
+          "lon": 31.658403
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426786,
+      "identityKey": "7d2f010d02e0cb431c458e3c0b64abd3ac17e33feda361b1490a1999ba113d08",
+      "sourcePath": "/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-426786",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-426786",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T12:00:00+00:00",
+      "endedAt": "2026-12-10T12:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, AKSU",
+      "neighborhoodName": "Aksu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aksu",
+        "Alan",
+        "Aliefe",
+        "Aşağıbağdere",
+        "Aşağıbağlıca",
+        "Aşağıkavacık",
+        "Belenalan",
+        "Beydili",
+        "Cendere",
+        "Çive",
+        "Demirköy",
+        "Epçeler",
+        "Ericek",
+        "İslamalan",
+        "Karahisar",
+        "Karahisargölcük",
+        "Kulu",
+        "Kuruca",
+        "Meyildere",
+        "Meyilhacılar",
+        "Ozan",
+        "Öşürler",
+        "Soğukkuyu",
+        "Subaşı",
+        "Tekke",
+        "Tepe",
+        "Yukarıbağdere",
+        "Yukarıbağlıca",
+        "Yukarıkavacık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aksu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Alan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Solaklar Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Aliefe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıbağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Aşağıkavacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karakaya Küme Evleri",
+            "Saçak Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Belenalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beydili",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Cendere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çive",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Çive",
+            "Karaağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Demirköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Epçeler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mürküt Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ericek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "İslamalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisargölcük",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kulu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuruca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyildere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyilhacılar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ozan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Öşürler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Soğukkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Subaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tekke",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Tepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşağı Tepe",
+            "Yukarı Tepe"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Oyma Ağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıkavacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Solaklar Küme Evleri",
+        "Karakaya Küme Evleri",
+        "Saçak Küme Evleri",
+        "Aşağı Çive",
+        "Karaağaç Küme Evleri",
+        "Mürküt Küme Evleri",
+        "Aşağı Tepe",
+        "Yukarı Tepe",
+        "Oyma Ağaç Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Aşağıkavacık",
+          "lat": 40.1755954,
+          "lon": 31.2205294
+        },
+        {
+          "name": "Alan",
+          "lat": 40.1107173,
+          "lon": 31.2153008
+        },
+        {
+          "name": "Demirköy",
+          "lat": 40.1628515,
+          "lon": 31.0820683
+        },
+        {
+          "name": "Kuruca",
+          "lat": 40.0834825,
+          "lon": 31.0687363
+        },
+        {
+          "name": "Soğukkuyu",
+          "lat": 40.0892194,
+          "lon": 31.0375846
+        },
+        {
+          "name": "Belenalan",
+          "lat": 40.117809,
+          "lon": 31.043324
+        },
+        {
+          "name": "Beydili",
+          "lat": 40.158394,
+          "lon": 31.003635
+        },
+        {
+          "name": "Ericek",
+          "lat": 40.2061528,
+          "lon": 30.9704863
+        },
+        {
+          "name": "Ozan",
+          "lat": 40.14962,
+          "lon": 30.92594
+        },
+        {
+          "name": "Öşürler",
+          "lat": 40.1081249,
+          "lon": 31.0772311
+        },
+        {
+          "name": "Aksu",
+          "lat": 40.2214224,
+          "lon": 31.21088
+        },
+        {
+          "name": "Aliefe",
+          "lat": 40.194084,
+          "lon": 31.189508
+        },
+        {
+          "name": "Cendere",
+          "lat": 40.1941294,
+          "lon": 31.1232761
+        },
+        {
+          "name": "Epçeler",
+          "lat": 40.2386997,
+          "lon": 31.0963418
+        },
+        {
+          "name": "Karahisar",
+          "lat": 40.1793164,
+          "lon": 31.1185466
+        },
+        {
+          "name": "Kulu",
+          "lat": 40.1122353,
+          "lon": 31.1734898
+        },
+        {
+          "name": "Meyildere",
+          "lat": 40.1678995,
+          "lon": 31.1738188
+        },
+        {
+          "name": "Meyilhacılar",
+          "lat": 40.1918179,
+          "lon": 31.1666423
+        },
+        {
+          "name": "Subaşı",
+          "lat": 40.1903281,
+          "lon": 31.0927977
+        },
+        {
+          "name": "Tepe",
+          "lat": 40.088589,
+          "lon": 31.170919
+        },
+        {
+          "name": "Çive",
+          "lat": 40.2044391,
+          "lon": 31.059312
+        },
+        {
+          "name": "İslamalan",
+          "lat": 40.231792,
+          "lon": 31.131523
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441311,
+      "identityKey": "659f85e4209319d298cd8332c7dcffb415d4f7fbe77d45529879c765d9c5b7ee",
+      "sourcePath": "/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-05-34-441311",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/10-aralik-2026-nallihan-ankara-elektrik-kesintisi-05-34-441311",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T05:34:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-10T12:15:03+00:00",
+      "durationMinutes": 401,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, ÇAYIRHAN",
+      "neighborhoodName": "Çayırhan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çayırhan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 436413,
+      "identityKey": "f96ee478ea401f76692783c6357c22938794985156ecfc0763842d1a62e498d1",
+      "sourcePath": "/ankara/nallihan/elektrik/9-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-436413",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/9-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-436413",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T15:00:00+00:00",
+      "endedAt": "2026-12-09T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN",
+      "neighborhoodName": "Nasuhpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Nasuhpaşa",
+        "Sarıyar",
+        "Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dibekören"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Nasuhpaşa",
+          "sokaklar": [
+            "Çıkmaz Sokak",
+            "Selvi Sokak"
+          ],
+          "caddeler": [
+            "Sakarya Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sarıyar",
+          "sokaklar": [
+            "Menekşe Sokak",
+            "Baraj 1 Sokak",
+            "Gonca Sokak",
+            "Bahar Sokak"
+          ],
+          "caddeler": [
+            "Göbet Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Evcik Küme Evleri",
+            "Cumhuriyet Alanı Küme Evleri",
+            "Bağlar 1 Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [
+            "Gazi Caddesi",
+            "Zafer Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çıkmaz Sokak",
+        "Selvi Sokak",
+        "Menekşe Sokak",
+        "Baraj 1 Sokak",
+        "Gonca Sokak",
+        "Bahar Sokak"
+      ],
+      "avenues": [
+        "Sakarya Caddesi",
+        "Göbet Caddesi",
+        "Gazi Caddesi",
+        "Zafer Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Dibekören",
+        "Evcik Küme Evleri",
+        "Cumhuriyet Alanı Küme Evleri",
+        "Bağlar 1 Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Sarıyar",
+          "lat": 40.0440841,
+          "lon": 31.431129
+        },
+        {
+          "name": "Nasuhpaşa",
+          "lat": 40.1847751,
+          "lon": 31.3494443
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-09T12:14:07+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431753,
+      "identityKey": "e0712462ea88df51f7a2ddd1eb816691dd469ecc27c7cf74313f8fed11beb077",
+      "sourcePath": "/ankara/nallihan/elektrik/9-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-431753",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/9-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-431753",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T15:00:00+00:00",
+      "endedAt": "2026-12-09T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN",
+      "neighborhoodName": "Nasuhpaşa",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Nasuhpaşa",
+        "Çayırhan",
+        "Sarıyar",
+        "Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yeşilağaç",
+            "Dibekören"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Nasuhpaşa",
+          "sokaklar": [
+            "Çıkmaz Sokak",
+            "Selvi Sokak"
+          ],
+          "caddeler": [
+            "Sakarya Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sarıyar",
+          "sokaklar": [
+            "Menekşe Sokak",
+            "Baraj 1 Sokak",
+            "Gonca Sokak",
+            "Bahar Sokak"
+          ],
+          "caddeler": [
+            "Göbet Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Evcik Küme Evleri",
+            "Cumhuriyet Alanı Küme Evleri",
+            "Bağlar 1 Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [
+            "Gazi Caddesi",
+            "Zafer Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dibekören"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çıkmaz Sokak",
+        "Selvi Sokak",
+        "Menekşe Sokak",
+        "Baraj 1 Sokak",
+        "Gonca Sokak",
+        "Bahar Sokak"
+      ],
+      "avenues": [
+        "Sakarya Caddesi",
+        "Göbet Caddesi",
+        "Gazi Caddesi",
+        "Zafer Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Yeşilağaç",
+        "Dibekören",
+        "Evcik Küme Evleri",
+        "Cumhuriyet Alanı Küme Evleri",
+        "Bağlar 1 Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        },
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Sarıyar",
+          "lat": 40.0440841,
+          "lon": 31.431129
+        },
+        {
+          "name": "Nasuhpaşa",
+          "lat": 40.1847751,
+          "lon": 31.3494443
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417019,
+      "identityKey": "bad8527eba1c10a66957d174ae046b66ad067940f11dca1a23b0b5b750e84c35",
+      "sourcePath": "/ankara/nallihan/elektrik/9-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-30-417019",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/9-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-30-417019",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-09T10:30:00+00:00",
+      "endedAt": "2026-12-09T10:30:00+00:00",
+      "durationMinutes": 240,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, ÇAYIRHAN",
+      "neighborhoodName": "Çayırhan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çayırhan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417017,
+      "identityKey": "9643154122ae3e0ac890f96217b5b74a55aa610fa4d32634c64b794b27eb5211",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417017",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417017",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T15:00:00+00:00",
+      "endedAt": "2026-12-08T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, HACIBEY",
+      "neighborhoodName": "Hacıbey",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hacıbey",
+        "Emremsultan",
+        "Meyildere",
+        "Nallıdere",
+        "Ömerşeyhler",
+        "Fatih",
+        "Nasuhpaşa",
+        "Karahisarkozlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hacıbey",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Emremsultan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyildere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Nallıdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Nallıdere Yaylası Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ömerşeyhler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Taşlı Küme Küme Evleri",
+            "Yayla Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Sinekcek Küme Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Nasuhpaşa",
+          "sokaklar": [],
+          "caddeler": [
+            "Ank.-İst Devlet Yolu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Nallıdere Yolu Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisarkozlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Ank.-İst Devlet Yolu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Nallıdere Yaylası Küme Evleri",
+        "Taşlı Küme Küme Evleri",
+        "Yayla Küme Evleri",
+        "Sinekcek Küme Küme Evleri",
+        "Nallıdere Yolu Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Emremsultan",
+          "lat": 40.0745825,
+          "lon": 31.3962096
+        },
+        {
+          "name": "Nallıdere",
+          "lat": 40.130154,
+          "lon": 31.338596
+        },
+        {
+          "name": "Ömerşeyhler",
+          "lat": 40.1127524,
+          "lon": 31.310794
+        },
+        {
+          "name": "Meyildere",
+          "lat": 40.1678995,
+          "lon": 31.1738188
+        },
+        {
+          "name": "Hacıbey",
+          "lat": 40.1921843,
+          "lon": 31.3527917
+        },
+        {
+          "name": "Nasuhpaşa",
+          "lat": 40.1847751,
+          "lon": 31.3494443
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417013,
+      "identityKey": "6b654d4863310cd802891ccabd060fcfb775d7e11872b9f22329693e8fc6a504",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417013",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417013",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T12:00:00+00:00",
+      "endedAt": "2026-12-08T12:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, AŞAĞIBAĞDERE",
+      "neighborhoodName": "Aşağıbağdere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aşağıbağdere",
+        "Demirköy",
+        "Karahisar",
+        "Karahisargölcük",
+        "Kuruca",
+        "Öşürler",
+        "Yukarıbağdere",
+        "Belenalan",
+        "Beydili",
+        "Soğukkuyu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aşağıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Demirköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisargölcük",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuruca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Öşürler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Oyma Ağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Belenalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beydili",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Soğukkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Oyma Ağaç Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Demirköy",
+          "lat": 40.1628515,
+          "lon": 31.0820683
+        },
+        {
+          "name": "Kuruca",
+          "lat": 40.0834825,
+          "lon": 31.0687363
+        },
+        {
+          "name": "Soğukkuyu",
+          "lat": 40.0892194,
+          "lon": 31.0375846
+        },
+        {
+          "name": "Belenalan",
+          "lat": 40.117809,
+          "lon": 31.043324
+        },
+        {
+          "name": "Beydili",
+          "lat": 40.158394,
+          "lon": 31.003635
+        },
+        {
+          "name": "Öşürler",
+          "lat": 40.1081249,
+          "lon": 31.0772311
+        },
+        {
+          "name": "Karahisar",
+          "lat": 40.1793164,
+          "lon": 31.1185466
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431869,
+      "identityKey": "fca711c3286ae457eb3ab3d36691057a0d32f3b4f23f7463ad9ec579be384ca1",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-431869",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-431869",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T15:00:00+00:00",
+      "endedAt": "2026-12-08T15:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, HACIBEY",
+      "neighborhoodName": "Hacıbey",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hacıbey",
+        "Emremsultan",
+        "Meyildere",
+        "Nallıdere",
+        "Ömerşeyhler",
+        "Fatih",
+        "Nasuhpaşa",
+        "Karahisarkozlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hacıbey",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Emremsultan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyildere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Nallıdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Nallıdere Yaylası Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ömerşeyhler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Taşlı Küme Küme Evleri",
+            "Yayla Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Sinekcek Küme Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Nasuhpaşa",
+          "sokaklar": [],
+          "caddeler": [
+            "Ank.-İst Devlet Yolu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Nallıdere Yolu Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisarkozlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Ank.-İst Devlet Yolu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Nallıdere Yaylası Küme Evleri",
+        "Taşlı Küme Küme Evleri",
+        "Yayla Küme Evleri",
+        "Sinekcek Küme Küme Evleri",
+        "Nallıdere Yolu Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Fatih",
+          "lat": 40.1727159,
+          "lon": 31.3373726
+        },
+        {
+          "name": "Emremsultan",
+          "lat": 40.0745825,
+          "lon": 31.3962096
+        },
+        {
+          "name": "Nallıdere",
+          "lat": 40.130154,
+          "lon": 31.338596
+        },
+        {
+          "name": "Ömerşeyhler",
+          "lat": 40.1127524,
+          "lon": 31.310794
+        },
+        {
+          "name": "Meyildere",
+          "lat": 40.1678995,
+          "lon": 31.1738188
+        },
+        {
+          "name": "Hacıbey",
+          "lat": 40.1921843,
+          "lon": 31.3527917
+        },
+        {
+          "name": "Nasuhpaşa",
+          "lat": 40.1847751,
+          "lon": 31.3494443
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417014,
+      "identityKey": "ca075b840ef86644e1fc5fd027cb6c0ad4d86672023e744713f00e1e43e1b645",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-30-417014",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-30-417014",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:30:00+00:00",
+      "endedAt": "2026-12-08T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, SOBRAN",
+      "neighborhoodName": "Sobran",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sobran",
+        "Kuruca",
+        "Karacasu",
+        "Eymir",
+        "Akdere",
+        "Nallıdere",
+        "Emremsultan",
+        "Çayırhan",
+        "Atça",
+        "Yeşilyurt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sobran",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Sobran Küme Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuruca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karacasu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Eymir",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Zaimoğlu Küme Evleri",
+            "Eskiköy Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Akdere",
+          "sokaklar": [],
+          "caddeler": [
+            "Ank.-İst Devlet Yolu Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Nallıdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Emremsultan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Atça",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşilyurt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Ank.-İst Devlet Yolu Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Sobran Küme Küme Evleri",
+        "Zaimoğlu Küme Evleri",
+        "Eskiköy Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        },
+        {
+          "name": "Atça",
+          "lat": 40.196377,
+          "lon": 31.544664
+        },
+        {
+          "name": "Yeşilyurt",
+          "lat": 40.222912,
+          "lon": 31.523291
+        },
+        {
+          "name": "Emremsultan",
+          "lat": 40.0745825,
+          "lon": 31.3962096
+        },
+        {
+          "name": "Akdere",
+          "lat": 40.196226,
+          "lon": 31.3395384
+        },
+        {
+          "name": "Kuruca",
+          "lat": 40.0834825,
+          "lon": 31.0687363
+        },
+        {
+          "name": "Eymir",
+          "lat": 40.176369,
+          "lon": 31.468021
+        },
+        {
+          "name": "Karacasu",
+          "lat": 40.3023014,
+          "lon": 31.2388627
+        },
+        {
+          "name": "Nallıdere",
+          "lat": 40.130154,
+          "lon": 31.338596
+        },
+        {
+          "name": "Sobran",
+          "lat": 40.1934129,
+          "lon": 31.3905255
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431868,
+      "identityKey": "29c6b5dbd4aaa6229aab4933e6d607cd8d9242d561cad1e3d38bbb1960ad277f",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-00-431868",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-00-431868",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:00:00+00:00",
+      "endedAt": "2026-12-08T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, ÇAYIRHAN",
+      "neighborhoodName": "Çayırhan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çayırhan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417015,
+      "identityKey": "985274e90b2b96076713e460ef1bc7205256030017f8d0df49701b4e6b15d3ce",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-00-417015",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-06-00-417015",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:00:00+00:00",
+      "endedAt": "2026-12-08T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, ÇAYIRHAN",
+      "neighborhoodName": "Çayırhan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çayırhan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çayırhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çayırhan",
+          "lat": 40.0980254,
+          "lon": 31.6723993
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426789,
+      "identityKey": "33ad2a3b7b19232e7a9ed96d66fea72fd4426252e1f029568c88628b6b572692",
+      "sourcePath": "/ankara/nallihan/elektrik/7-aralik-2026-nallihan-ankara-elektrik-kesintisi-12-09-426789",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/7-aralik-2026-nallihan-ankara-elektrik-kesintisi-12-09-426789",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T12:09:00+00:00",
+      "estimatedEndAt": "2026-12-07T15:00:00+00:00",
+      "endedAt": "2026-12-07T15:00:00+00:00",
+      "durationMinutes": 171,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, DANİŞMENT, DEREKÖY",
+      "neighborhoodName": "Danişment",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Danişment",
+        "Dereköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Danişment",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Dereköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Danişment",
+          "lat": 40.3312458,
+          "lon": 31.4116023
+        },
+        {
+          "name": "Dereköy",
+          "lat": 40.2734706,
+          "lon": 31.3322973
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 426788,
+      "identityKey": "aa7bfb09bc9344f130675e166835b3f9c3e7f44aedaa2edd72c3eacb0229adc2",
+      "sourcePath": "/ankara/nallihan/elektrik/7-aralik-2026-nallihan-ankara-elektrik-kesintisi-08-46-426788",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/7-aralik-2026-nallihan-ankara-elektrik-kesintisi-08-46-426788",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-07T08:46:00+00:00",
+      "estimatedEndAt": "2026-12-07T15:00:00+00:00",
+      "endedAt": "2026-12-07T15:00:00+00:00",
+      "durationMinutes": 374,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, 100.YIL, AKDERE",
+      "neighborhoodName": "100.Yıl",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "100.Yıl",
+        "Akdere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "100.Yıl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Akdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Akdere",
+          "lat": 40.196226,
+          "lon": 31.3395384
+        },
+        {
+          "name": "100.Yıl",
+          "lat": 40.1912581,
+          "lon": 31.340919
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T12:10:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    }
+  ]
+}
