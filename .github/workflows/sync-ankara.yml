@@ -15,7 +15,9 @@ concurrency:
 
 jobs:
   sync:
-    runs-on: ubuntu-latest
+    # Varsayılan olarak ubuntu-latest çalışır; repo Variables altında SYNC_RUNNER=self-hosted
+    # tanımlanırsa kendi Türkiye IP'li runner'ınızda çalışır.
+    runs-on: ${{ vars.SYNC_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Depoyu indir
         uses: actions/checkout@v4
@@ -30,7 +32,9 @@ jobs:
         run: npm ci
 
       - name: Ankara ve 25 ilçe kesintilerini çek
-        run: npm run sync
+        env:
+          KESINTIVAR_BASE_URL: ${{ vars.KESINTIVAR_BASE_URL || 'https://kesintivar.com' }}
+        run: npm run sync:ci
 
       - name: Değişiklikleri GitHub'a commit ve push et
         run: |

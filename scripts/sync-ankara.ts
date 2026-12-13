@@ -1,6 +1,9 @@
 import { promises as fs } from "fs";
 import path from "path";
-import { scrapeAnkaraOutages } from "../src/lib/scraper/kesintivar";
+import {
+  scrapeAnkaraOutages,
+  UpstreamBlockedError,
+} from "../src/lib/scraper/kesintivar";
 import type { AnkaraDataset } from "../src/types/outage";
 
 const DATA_DIR = path.join(process.cwd(), "data");
@@ -18,19 +21,53 @@ async function readExistingMaster(): Promise<AnkaraDataset | null> {
   }
 }
 
+async function appendGitHubSummary(markdown: string): Promise<void> {
+  const summaryPath = process.env.GITHUB_STEP_SUMMARY;
+  if (!summaryPath) return;
+  try {
+    await fs.appendFile(summaryPath, markdown + "\n", "utf8");
+  } catch {
+    // yoksay
+  }
+}
+
 async function main() {
   const args = new Set(process.argv.slice(2));
   const fetchDetails = !args.has("--no-details");
+  const allowBlocked = args.has("--allow-blocked");
 
   await fs.mkdir(DISTRICTS_DIR, { recursive: true });
   const existing = await readExistingMaster();
 
-  const { dataset, districtFiles } = await scrapeAnkaraOutages({
-    fetchDetails,
-    existingOutages: existing?.outages ?? [],
-    concurrency: 5,
-    onProgress: (msg) => console.log(`[sync-ankara] ${msg}`),
-  });
+  let result;
+  try {
+    result = await scrapeAnkaraOutages({
+      fetchDetails,
+      existingOutages: existing?.outages ?? [],
+      concurrency: 5,
+      onProgress: (msg) => console.log(`[sync-ankara] ${msg}`),
+    });
+  } catch (err) {
+    if (err instanceof UpstreamBlockedError && allowBlocked) {
+      const notice = [
+        "### Kaynak Erişim Uyarısı (HTTP " + err.status + ")",
+        "",
+        `- **Sebep:** \`kesintivar.com\` Cloudflare koruması GitHub Actions'ın bulut/datacenter IP adresinden gelen isteği (${err.status}) engelledi.`,
+        "- **Mevcut Veri:** Repodaki mevcut `data/` dosyaları korundu, üzerine yazılmadı.",
+        "- **Çözüm:** Veriyi Türkiye IP'li bilgisayarınızdan `npm run sync:push` komutuyla güncelleyebilir veya repoya `self-hosted` bir runner ekleyip `SYNC_RUNNER=self-hosted` tanımlayabilirsiniz.",
+      ].join("\n");
+
+      console.warn("[sync-ankara] UYARI:", err.message);
+      console.warn(
+        "[sync-ankara] --allow-blocked aktif olduğu için mevcut data/ dosyaları korundu."
+      );
+      await appendGitHubSummary(notice);
+      return;
+    }
+    throw err;
+  }
+
+  const { dataset, districtFiles } = result;
 
   await fs.writeFile(
     MASTER_FILE,

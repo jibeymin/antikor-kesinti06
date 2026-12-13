@@ -57,7 +57,18 @@ npm run dev
 
 GitHub reposu oluşturup pushladıktan sonra:
 1. GitHub Repo Settings -> Actions -> General -> **Workflow permissions** ayarını `Read and write permissions` yapın.
-2. Vercel Dashboard -> **Add New Project** ile GitHub reposunu bağlayın ve Deploy edin.
-3. Beyza için arayüz ve tasarım planı dokümanları:
+2. **Önemli (Cloudflare HTTP 403 Notu):** `kesintivar.com` Cloudflare koruması GitHub Actions'ın (`ubuntu-latest`) bulut/datacenter IP adreslerini `HTTP 403` ile engelleyebilir. Bu durumda:
+   - İş akışı `--allow-blocked` ile mevcut `data/` dosyalarını korur ve Summary ekranında uyarı gösterir.
+   - Veriyi kendi Türkiye IP'li bilgisayarınızdan tek komutla çekip GitHub'a göndermek için:
+     ```bash
+     npm run sync:push
+     ```
+   - İsterseniz Windows'ta her 30 dakikada otomatik çalışacak görev kurabilirsiniz:
+     ```powershell
+     powershell -ExecutionPolicy Bypass -File scripts/sync-and-push.ps1 -InstallSchedule
+     ```
+   - Veya Türkiye IP'li bir sunucuya GitHub **self-hosted runner** kurup Repo Settings -> Variables altına `SYNC_RUNNER=self-hosted` ekleyebilirsiniz.
+3. Vercel Dashboard -> **Add New Project** ile GitHub reposunu bağlayın ve Deploy edin.
+4. Beyza için arayüz ve tasarım planı dokümanları:
    - [BEYZA_TASARIM_PLANI.md](./BEYZA_TASARIM_PLANI.md) — Faz bazlı tasarım planı, renk/buton tokenları, sayfa mimarisi ve Git akışı
    - [BEYZA_GUIDE.md](./BEYZA_GUIDE.md) — Hızlı başlangıç ve bileşen kullanım rehberi

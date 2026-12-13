@@ -12,9 +12,23 @@ import type {
   ServiceType,
 } from "@/types/outage";
 
-const BASE_URL = "https://kesintivar.com";
+const BASE_URL = (process.env.KESINTIVAR_BASE_URL || "https://kesintivar.com").replace(/\/+$/, "");
 const USER_AGENT =
   "AntikorAnkaraKesintiBot/1.0 (+https://github.com/antikor-ankara; public-outage-aggregator)";
+
+export class UpstreamBlockedError extends Error {
+  readonly status: number;
+  readonly url: string;
+
+  constructor(status: number, url: string) {
+    super(
+      `HTTP ${status} (${url}) — Kaynak site bulut/datacenter IP adresini veya bot isteğini engelledi.`
+    );
+    this.name = "UpstreamBlockedError";
+    this.status = status;
+    this.url = url;
+  }
+}
 
 interface RawInitialData<T = Record<string, unknown>> {
   component?: string;
@@ -146,11 +160,17 @@ async function fetchTextWithRetry(
         cache: "no-store",
       });
       if (!response.ok) {
+        if (response.status === 403 || response.status === 429) {
+          throw new UpstreamBlockedError(response.status, url);
+        }
         throw new Error(`HTTP ${response.status} for ${url}`);
       }
       return await response.text();
     } catch (err) {
       lastError = err;
+      if (err instanceof UpstreamBlockedError) {
+        throw err;
+      }
       if (attempt < retries) {
         await sleep(350 * attempt);
       }
