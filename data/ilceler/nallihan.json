@@ -3,18 +3,18 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 53,
     "name": "Nallıhan",
     "slug": "nallihan",
-    "lastCheckedAt": "2026-12-13 00:12:24",
-    "activeCount": 0,
-    "plannedCount": 2,
+    "lastCheckedAt": "2026-12-13 21:08:04",
+    "activeCount": 1,
+    "plannedCount": 1,
     "completedCount": 20,
     "electricCount": 22,
     "waterCount": 0,
@@ -1408,6 +1408,73 @@
   },
   "outages": [
     {
+      "id": 453764,
+      "identityKey": "9d0225ba7c4e27191bb55ba50bc6aa60a5ce51d3ac69fa1261e0127d5fbbf9ef",
+      "sourcePath": "/ankara/nallihan/elektrik/13-aralik-2026-nallihan-ankara-elektrik-kesintisi-11-00-453764",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/13-aralik-2026-nallihan-ankara-elektrik-kesintisi-11-00-453764",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "aktif",
+      "startsAt": "2026-12-13T11:00:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": null,
+      "durationMinutes": null,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "NALLIHAN, ALİEFE, MEYİLHACILAR",
+      "neighborhoodName": "Aliefe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aliefe",
+        "Meyilhacılar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aliefe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Meyilhacılar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Aliefe",
+          "lat": 40.194084,
+          "lon": 31.189508
+        },
+        {
+          "name": "Meyilhacılar",
+          "lat": 40.1918179,
+          "lon": 31.1666423
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
       "id": 448708,
       "identityKey": "eaeda93384475b0272a02ee37959f7bee1b147943beac0f44303669372c886b5",
       "sourcePath": "/ankara/nallihan/elektrik/14-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-448708",
@@ -1576,7 +1643,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 441246,
@@ -1589,10 +1656,10 @@
       "districtName": "Nallıhan",
       "districtSlug": "nallihan",
       "serviceType": "elektrik",
-      "status": "planli",
+      "status": "tamamlandi",
       "startsAt": "2026-12-13T07:30:00+00:00",
       "estimatedEndAt": "2026-12-13T12:00:00+00:00",
-      "endedAt": null,
+      "endedAt": "2026-12-13T12:00:00+00:00",
       "durationMinutes": 270,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
       "rawArea": "NALLIHAN, EĞRİ",
@@ -2075,7 +2142,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 450663,
@@ -2138,7 +2205,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2232,7 +2299,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2326,7 +2393,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -2411,7 +2478,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2546,7 +2613,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -2599,7 +2666,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -2652,7 +2719,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -3087,7 +3154,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-07T12:10:38+00:00",
@@ -3140,7 +3207,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -3267,7 +3334,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -3420,7 +3487,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -3473,7 +3540,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -3638,175 +3705,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-04T12:13:50+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 417013,
-      "identityKey": "6b654d4863310cd802891ccabd060fcfb775d7e11872b9f22329693e8fc6a504",
-      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417013",
-      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417013",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 53,
-      "districtName": "Nallıhan",
-      "districtSlug": "nallihan",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-08T07:00:00+00:00",
-      "estimatedEndAt": "2026-12-08T12:00:00+00:00",
-      "endedAt": "2026-12-08T12:00:00+00:00",
-      "durationMinutes": 300,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "NALLIHAN, AŞAĞIBAĞDERE",
-      "neighborhoodName": "Aşağıbağdere",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Aşağıbağdere",
-        "Demirköy",
-        "Karahisar",
-        "Karahisargölcük",
-        "Kuruca",
-        "Öşürler",
-        "Yukarıbağdere",
-        "Belenalan",
-        "Beydili",
-        "Soğukkuyu"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Aşağıbağdere",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Demirköy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Karahisar",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Karahisargölcük",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kuruca",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Öşürler",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yukarıbağdere",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Oyma Ağaç Küme Evleri"
-          ],
-          "koy": false
-        },
-        {
-          "mahalle": "Belenalan",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Beydili",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Soğukkuyu",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [
-        "Oyma Ağaç Küme Evleri"
-      ],
-      "coordinates": [
-        {
-          "name": "Demirköy",
-          "lat": 40.1628515,
-          "lon": 31.0820683
-        },
-        {
-          "name": "Kuruca",
-          "lat": 40.0834825,
-          "lon": 31.0687363
-        },
-        {
-          "name": "Soğukkuyu",
-          "lat": 40.0892194,
-          "lon": 31.0375846
-        },
-        {
-          "name": "Belenalan",
-          "lat": 40.117809,
-          "lon": 31.043324
-        },
-        {
-          "name": "Beydili",
-          "lat": 40.158394,
-          "lon": 31.003635
-        },
-        {
-          "name": "Öşürler",
-          "lat": 40.1081249,
-          "lon": 31.0772311
-        },
-        {
-          "name": "Karahisar",
-          "lat": 40.1793164,
-          "lon": 31.1185466
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -3971,10 +3870,178 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 417013,
+      "identityKey": "6b654d4863310cd802891ccabd060fcfb775d7e11872b9f22329693e8fc6a504",
+      "sourcePath": "/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417013",
+      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/8-aralik-2026-nallihan-ankara-elektrik-kesintisi-07-00-417013",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 53,
+      "districtName": "Nallıhan",
+      "districtSlug": "nallihan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T12:00:00+00:00",
+      "endedAt": "2026-12-08T12:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "NALLIHAN, AŞAĞIBAĞDERE",
+      "neighborhoodName": "Aşağıbağdere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aşağıbağdere",
+        "Demirköy",
+        "Karahisar",
+        "Karahisargölcük",
+        "Kuruca",
+        "Öşürler",
+        "Yukarıbağdere",
+        "Belenalan",
+        "Beydili",
+        "Soğukkuyu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aşağıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Demirköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Karahisargölcük",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuruca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Öşürler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarıbağdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Oyma Ağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Belenalan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beydili",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Soğukkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Oyma Ağaç Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Demirköy",
+          "lat": 40.1628515,
+          "lon": 31.0820683
+        },
+        {
+          "name": "Kuruca",
+          "lat": 40.0834825,
+          "lon": 31.0687363
+        },
+        {
+          "name": "Soğukkuyu",
+          "lat": 40.0892194,
+          "lon": 31.0375846
+        },
+        {
+          "name": "Belenalan",
+          "lat": 40.117809,
+          "lon": 31.043324
+        },
+        {
+          "name": "Beydili",
+          "lat": 40.158394,
+          "lon": 31.003635
+        },
+        {
+          "name": "Öşürler",
+          "lat": 40.1081249,
+          "lon": 31.0772311
+        },
+        {
+          "name": "Karahisar",
+          "lat": 40.1793164,
+          "lon": 31.1185466
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:13:50+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
@@ -4163,7 +4230,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -4216,7 +4283,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -4269,7 +4336,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -4336,74 +4403,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-07T12:10:38+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 426788,
-      "identityKey": "aa7bfb09bc9344f130675e166835b3f9c3e7f44aedaa2edd72c3eacb0229adc2",
-      "sourcePath": "/ankara/nallihan/elektrik/7-aralik-2026-nallihan-ankara-elektrik-kesintisi-08-46-426788",
-      "sourceUrl": "https://kesintivar.com/ankara/nallihan/elektrik/7-aralik-2026-nallihan-ankara-elektrik-kesintisi-08-46-426788",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 53,
-      "districtName": "Nallıhan",
-      "districtSlug": "nallihan",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-07T08:46:00+00:00",
-      "estimatedEndAt": "2026-12-07T15:00:00+00:00",
-      "endedAt": "2026-12-07T15:00:00+00:00",
-      "durationMinutes": 374,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "NALLIHAN, 100.YIL, AKDERE",
-      "neighborhoodName": "100.Yıl",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "100.Yıl",
-        "Akdere"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "100.Yıl",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Akdere",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Akdere",
-          "lat": 40.196226,
-          "lon": 31.3395384
-        },
-        {
-          "name": "100.Yıl",
-          "lat": 40.1912581,
-          "lon": 31.340919
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-07T12:10:38+00:00",

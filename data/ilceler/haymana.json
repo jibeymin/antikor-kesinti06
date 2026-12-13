@@ -3,16 +3,16 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 50,
     "name": "Haymana",
     "slug": "haymana",
-    "lastCheckedAt": "2026-12-13 00:12:24",
+    "lastCheckedAt": "2026-12-13 21:08:04",
     "activeCount": 0,
     "plannedCount": 3,
     "completedCount": 20,
@@ -1805,7 +1805,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448660,
@@ -1895,7 +1895,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448661,
@@ -1966,7 +1966,60 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453750,
+      "identityKey": "4ddff755ae5f937abf147649d2d5c7384bdd4a7f0e0d45843ccc008c8301c113",
+      "sourcePath": "/ankara/haymana/elektrik/13-aralik-2026-haymana-ankara-elektrik-kesintisi-10-52-453750",
+      "sourceUrl": "https://kesintivar.com/ankara/haymana/elektrik/13-aralik-2026-haymana-ankara-elektrik-kesintisi-10-52-453750",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 50,
+      "districtName": "Haymana",
+      "districtSlug": "haymana",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T10:52:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:30:00+00:00",
+      "endedAt": "2026-12-13T14:30:00+00:00",
+      "durationMinutes": 218,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "HAYMANA, MEDRESE",
+      "neighborhoodName": "Medrese",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Medrese"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Medrese",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Medrese",
+          "lat": 39.4276116,
+          "lon": 32.4968561
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 450635,
@@ -2015,7 +2068,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2080,7 +2133,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2133,7 +2186,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
@@ -2186,7 +2239,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2239,7 +2292,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2323,7 +2376,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -2376,7 +2429,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2457,7 +2510,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -2524,7 +2577,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -2577,7 +2630,97 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-10T12:13:25+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 441286,
+      "identityKey": "4da10a6e831675da5d4024ac0c819bc37b5e92b66e83b2d12aefe6aca49fadd7",
+      "sourcePath": "/ankara/haymana/elektrik/10-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-441286",
+      "sourceUrl": "https://kesintivar.com/ankara/haymana/elektrik/10-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-441286",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 50,
+      "districtName": "Haymana",
+      "districtSlug": "haymana",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
+      "endedAt": "2026-12-10T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "HAYMANA, SAZAĞASI",
+      "neighborhoodName": "Sazağası",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sazağası",
+        "Yukarısebil",
+        "Bostanhüyük",
+        "Altıpınar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sazağası",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yukarısebil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Bostanhüyük",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Altıpınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Altıpınar",
+          "lat": 39.203373,
+          "lon": 32.749111
+        },
+        {
+          "name": "Bostanhüyük",
+          "lat": 39.222374,
+          "lon": 32.747177
+        },
+        {
+          "name": "Sazağası",
+          "lat": 39.185059,
+          "lon": 32.741413
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -2667,100 +2810,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-07T12:10:38+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 441286,
-      "identityKey": "4da10a6e831675da5d4024ac0c819bc37b5e92b66e83b2d12aefe6aca49fadd7",
-      "sourcePath": "/ankara/haymana/elektrik/10-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-441286",
-      "sourceUrl": "https://kesintivar.com/ankara/haymana/elektrik/10-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-441286",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 50,
-      "districtName": "Haymana",
-      "districtSlug": "haymana",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-10T06:30:00+00:00",
-      "estimatedEndAt": "2026-12-10T14:30:00+00:00",
-      "endedAt": "2026-12-10T14:30:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "HAYMANA, SAZAĞASI",
-      "neighborhoodName": "Sazağası",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Sazağası",
-        "Yukarısebil",
-        "Bostanhüyük",
-        "Altıpınar"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Sazağası",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yukarısebil",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Bostanhüyük",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Altıpınar",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Altıpınar",
-          "lat": 39.203373,
-          "lon": 32.749111
-        },
-        {
-          "name": "Bostanhüyük",
-          "lat": 39.222374,
-          "lon": 32.747177
-        },
-        {
-          "name": "Sazağası",
-          "lat": 39.185059,
-          "lon": 32.741413
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-10T12:13:25+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
@@ -2824,7 +2877,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -2877,7 +2930,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T00:11:01+00:00",
@@ -2944,7 +2997,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -3179,91 +3232,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 431819,
-      "identityKey": "e382808368bc2c354fd4ce6a192d9f2ae24dd3ebfc35cd6f29606afab97a1898",
-      "sourcePath": "/ankara/haymana/elektrik/8-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-431819",
-      "sourceUrl": "https://kesintivar.com/ankara/haymana/elektrik/8-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-431819",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 50,
-      "districtName": "Haymana",
-      "districtSlug": "haymana",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-08T06:30:00+00:00",
-      "estimatedEndAt": "2026-12-08T14:30:00+00:00",
-      "endedAt": "2026-12-08T14:30:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "HAYMANA, AHIRLIKUYU",
-      "neighborhoodName": "Ahırlıkuyu",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Ahırlıkuyu",
-        "Culuk"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Ahırlıkuyu",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": null,
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Boyalık"
-          ],
-          "koy": false
-        },
-        {
-          "mahalle": "Culuk",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Kavurmacı Küme Evleri",
-            "Culuk Küme Küme Evleri"
-          ],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [
-        "Boyalık",
-        "Kavurmacı Küme Evleri",
-        "Culuk Küme Küme Evleri"
-      ],
-      "coordinates": [
-        {
-          "name": "Ahırlıkuyu",
-          "lat": 39.455429,
-          "lon": 32.399929
-        },
-        {
-          "name": "Culuk",
-          "lat": 39.435589,
-          "lon": 32.692551
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -3347,10 +3316,94 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 431819,
+      "identityKey": "e382808368bc2c354fd4ce6a192d9f2ae24dd3ebfc35cd6f29606afab97a1898",
+      "sourcePath": "/ankara/haymana/elektrik/8-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-431819",
+      "sourceUrl": "https://kesintivar.com/ankara/haymana/elektrik/8-aralik-2026-haymana-ankara-elektrik-kesintisi-06-30-431819",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 50,
+      "districtName": "Haymana",
+      "districtSlug": "haymana",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:30:00+00:00",
+      "endedAt": "2026-12-08T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "HAYMANA, AHIRLIKUYU",
+      "neighborhoodName": "Ahırlıkuyu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ahırlıkuyu",
+        "Culuk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Ahırlıkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Boyalık"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Culuk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kavurmacı Küme Evleri",
+            "Culuk Küme Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Boyalık",
+        "Kavurmacı Küme Evleri",
+        "Culuk Küme Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Ahırlıkuyu",
+          "lat": 39.455429,
+          "lon": 32.399929
+        },
+        {
+          "name": "Culuk",
+          "lat": 39.435589,
+          "lon": 32.692551
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
@@ -3400,63 +3453,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T00:10:28+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 426739,
-      "identityKey": "7e010dbeabb9542a89f814b2df12b339094b1541dd7c99c525f594429abb2e27",
-      "sourcePath": "/ankara/haymana/elektrik/7-aralik-2026-haymana-ankara-elektrik-kesintisi-11-11-426739",
-      "sourceUrl": "https://kesintivar.com/ankara/haymana/elektrik/7-aralik-2026-haymana-ankara-elektrik-kesintisi-11-11-426739",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 50,
-      "districtName": "Haymana",
-      "districtSlug": "haymana",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-07T11:11:00+00:00",
-      "estimatedEndAt": "2026-12-07T14:30:00+00:00",
-      "endedAt": "2026-12-07T14:30:00+00:00",
-      "durationMinutes": 199,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "HAYMANA, DEVECİ",
-      "neighborhoodName": "Deveci",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Deveci"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Deveci",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Deveci",
-          "lat": 39.602734,
-          "lon": 32.539566
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-07T12:10:38+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     }
   ]

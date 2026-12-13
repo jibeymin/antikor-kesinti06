@@ -3,16 +3,16 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 57,
     "name": "Evren",
     "slug": "evren",
-    "lastCheckedAt": "2026-12-13 00:12:24",
+    "lastCheckedAt": "2026-12-13 21:08:04",
     "activeCount": 1,
     "plannedCount": 0,
     "completedCount": 20,
@@ -690,7 +690,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 416906,
@@ -753,7 +753,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -834,7 +834,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -887,7 +887,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -940,7 +940,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -993,7 +993,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -1046,7 +1046,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-03T12:13:49+00:00",
@@ -1099,7 +1099,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -1152,7 +1152,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-03T12:13:49+00:00",
@@ -1351,7 +1351,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-25T12:14:27+00:00",
@@ -1434,7 +1434,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-17T12:13:56+00:00",
@@ -1470,7 +1470,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-19T12:15:32+00:00",
@@ -1521,7 +1521,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-17T12:13:56+00:00",
@@ -1572,7 +1572,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-16T12:13:44+00:00",
@@ -1619,7 +1619,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-16T12:13:44+00:00",
@@ -1714,7 +1714,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-16T00:12:25+00:00",
@@ -1750,7 +1750,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-14T12:13:39+00:00",
@@ -1786,7 +1786,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-13T12:13:37+00:00",
@@ -1845,7 +1845,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-07T12:13:37+00:00",
@@ -1904,7 +1904,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-06T12:13:55+00:00",
@@ -1999,7 +1999,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-11-08T00:13:52+00:00",

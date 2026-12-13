@@ -3,22 +3,22 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 49,
     "name": "Beypazarı",
     "slug": "beypazari",
-    "lastCheckedAt": "2026-12-13 00:12:24",
+    "lastCheckedAt": "2026-12-13 21:08:04",
     "activeCount": 0,
-    "plannedCount": 4,
-    "completedCount": 22,
-    "electricCount": 24,
-    "waterCount": 2,
-    "totalCount": 26,
+    "plannedCount": 3,
+    "completedCount": 21,
+    "electricCount": 23,
+    "waterCount": 1,
+    "totalCount": 24,
     "neighborhoodCount": 81,
     "neighborhoods": [
       {
@@ -1901,7 +1901,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448499,
@@ -2000,7 +2000,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448500,
@@ -2127,7 +2127,93 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453713,
+      "identityKey": "750b8e43e43671198776459bd203461f4787ea3f8a8df417e7ad3e1899437bfe",
+      "sourcePath": "/ankara/beypazari/elektrik/13-aralik-2026-beypazari-ankara-elektrik-kesintisi-10-00-453713",
+      "sourceUrl": "https://kesintivar.com/ankara/beypazari/elektrik/13-aralik-2026-beypazari-ankara-elektrik-kesintisi-10-00-453713",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 49,
+      "districtName": "Beypazarı",
+      "districtSlug": "beypazari",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T10:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T15:00:00+00:00",
+      "endedAt": "2026-12-13T15:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "BEYPAZARI, CUMHURİYET",
+      "neighborhoodName": "Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Cumhuriyet",
+        "Hacıkara"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [
+            "Çeşme Çıkmazı Sokak",
+            "Yenice Sokak",
+            "Alaaddin Sokak",
+            "Mağaralar Çıkmazı Sokak",
+            "Çukur Çeşme Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hidayet Başal Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Hacıkara",
+          "sokaklar": [
+            "Lale Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çeşme Çıkmazı Sokak",
+        "Yenice Sokak",
+        "Alaaddin Sokak",
+        "Mağaralar Çıkmazı Sokak",
+        "Çukur Çeşme Sokak",
+        "Lale Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hidayet Başal Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Hacıkara",
+          "lat": 40.1527383,
+          "lon": 31.915381
+        },
+        {
+          "name": "Cumhuriyet",
+          "lat": 40.1668874,
+          "lon": 31.9135149
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 441247,
@@ -2140,10 +2226,10 @@
       "districtName": "Beypazarı",
       "districtSlug": "beypazari",
       "serviceType": "elektrik",
-      "status": "planli",
+      "status": "tamamlandi",
       "startsAt": "2026-12-13T10:00:00+00:00",
       "estimatedEndAt": "2026-12-13T15:00:00+00:00",
-      "endedAt": null,
+      "endedAt": "2026-12-13T15:00:00+00:00",
       "durationMinutes": 300,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
       "rawArea": "BEYPAZARI, CUMHURİYET",
@@ -2213,7 +2299,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 450600,
@@ -2271,7 +2357,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2324,7 +2410,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2377,7 +2463,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2441,63 +2527,6 @@
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
-      "id": 449328,
-      "identityKey": null,
-      "sourcePath": "/ankara/beypazari/su/12-aralik-2026-beypazari-ankara-su-kesintisi-08-40-449328",
-      "sourceUrl": "https://kesintivar.com/ankara/beypazari/su/12-aralik-2026-beypazari-ankara-su-kesintisi-08-40-449328",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 49,
-      "districtName": "Beypazarı",
-      "districtSlug": "beypazari",
-      "serviceType": "su",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-12T08:40:00+00:00",
-      "estimatedEndAt": "2026-12-12T12:00:00+00:00",
-      "endedAt": null,
-      "durationMinutes": 200,
-      "cause": "Değerli abonelerimiz, Beypazarı İlçesi Ayvaşık mahallesi Boztepe Villa Evleri Sokakta 110 Luk Polietilen boruda oluşan arıza nedeni ile 10:40 ile 15:00saatleri arasında plansız su kesintisi yapılacaktır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
-      "rawArea": "BEYPAZARI / Beypazarı İlçesi Ayvaşık mahallesi Boztepe Villa Evleri Sokak Ve CİVARI",
-      "neighborhoodName": "Ayvaşık",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Ayvaşık"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Ayvaşık",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Boztepe Villa Evleri Küme Evleri"
-          ],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [
-        "Boztepe Villa Evleri Küme Evleri"
-      ],
-      "coordinates": [
-        {
-          "name": "Ayvaşık",
-          "lat": 40.1724033,
-          "lon": 31.928963
-        }
-      ],
-      "provider": {
-        "name": "ASKİ",
-        "attribution": "ASKİ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T09:01:49+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
       "id": 450597,
       "identityKey": "87e2bca8658ab1be5bcb5a80a0e8bfe625e994767d351850bacd819073d97414",
       "sourcePath": "/ankara/beypazari/elektrik/12-aralik-2026-beypazari-ankara-elektrik-kesintisi-08-25-450597",
@@ -2544,7 +2573,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2661,7 +2690,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -2714,7 +2743,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2767,7 +2796,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -2834,7 +2863,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -2994,7 +3023,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -3047,7 +3076,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -3114,7 +3143,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -3176,7 +3205,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T00:10:28+00:00",
@@ -3229,7 +3258,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -3291,7 +3320,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
@@ -3358,290 +3387,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 431754,
-      "identityKey": "238563f5875a06d1492067ec14cc30a156af5cb1d4b269403238bc7e90b7b13e",
-      "sourcePath": "/ankara/beypazari/elektrik/8-aralik-2026-beypazari-ankara-elektrik-kesintisi-06-30-431754",
-      "sourceUrl": "https://kesintivar.com/ankara/beypazari/elektrik/8-aralik-2026-beypazari-ankara-elektrik-kesintisi-06-30-431754",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 49,
-      "districtName": "Beypazarı",
-      "districtSlug": "beypazari",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-08T06:30:00+00:00",
-      "estimatedEndAt": "2026-12-08T14:30:00+00:00",
-      "endedAt": "2026-12-08T14:30:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "BEYPAZARI, BAĞÖZÜ",
-      "neighborhoodName": "Bağözü",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Bağözü",
-        "Yeşilağaç",
-        "Başağaç",
-        "Başören",
-        "Çakıloba",
-        "Dibekören",
-        "Doğanyurt",
-        "Fasıl",
-        "Gazipaşa",
-        "Kaplan",
-        "Kayabükü",
-        "Kozağaç",
-        "Köst",
-        "Kurtuluş",
-        "Kuyucak",
-        "Sarıağıl"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Bağözü",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yeşilağaç",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [
-            "Alparslan Türkeş Bulvarı"
-          ],
-          "yerler": [
-            "Seren Küme Evleri",
-            "Gürağaç Küme Evleri"
-          ],
-          "koy": false
-        },
-        {
-          "mahalle": "Başağaç",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Başören",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Çakıloba",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Dibekören",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Doğanyurt",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Fasıl",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Gazipaşa",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Ilıman Küme Küme Evleri"
-          ],
-          "koy": false
-        },
-        {
-          "mahalle": "Kaplan",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kayabükü",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kozağaç",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Köst",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kurtuluş",
-          "sokaklar": [
-            "Ilman Sokak"
-          ],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kuyucak",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Kuyucak Mücavir Küme Evleri"
-          ],
-          "koy": false
-        },
-        {
-          "mahalle": "Sarıağıl",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "Ilman Sokak"
-      ],
-      "avenues": [],
-      "boulevards": [
-        "Alparslan Türkeş Bulvarı"
-      ],
-      "places": [
-        "Seren Küme Evleri",
-        "Gürağaç Küme Evleri",
-        "Ilıman Küme Küme Evleri",
-        "Kuyucak Mücavir Küme Evleri"
-      ],
-      "coordinates": [
-        {
-          "name": "Bağözü",
-          "lat": 40.182846,
-          "lon": 31.851618
-        },
-        {
-          "name": "Başören",
-          "lat": 40.224529,
-          "lon": 31.865311
-        },
-        {
-          "name": "Kaplan",
-          "lat": 40.2251662,
-          "lon": 31.8102487
-        },
-        {
-          "name": "Kozağaç",
-          "lat": 40.2245085,
-          "lon": 31.7866452
-        },
-        {
-          "name": "Köst",
-          "lat": 40.2720786,
-          "lon": 31.8514172
-        },
-        {
-          "name": "Sarıağıl",
-          "lat": 40.2132978,
-          "lon": 31.8328312
-        },
-        {
-          "name": "Çakıloba",
-          "lat": 40.204342,
-          "lon": 31.842892
-        },
-        {
-          "name": "Dibekören",
-          "lat": 40.307575,
-          "lon": 31.888434
-        },
-        {
-          "name": "Fasıl",
-          "lat": 40.113357,
-          "lon": 31.853582
-        },
-        {
-          "name": "Kayabükü",
-          "lat": 40.083275,
-          "lon": 31.832285
-        },
-        {
-          "name": "Kuyucak",
-          "lat": 40.1571259,
-          "lon": 31.8268189
-        },
-        {
-          "name": "Doğanyurt",
-          "lat": 40.2503593,
-          "lon": 31.8343336
-        },
-        {
-          "name": "Kurtuluş",
-          "lat": 40.1600821,
-          "lon": 31.9158676
-        },
-        {
-          "name": "Gazipaşa",
-          "lat": 40.1619198,
-          "lon": 31.9108975
-        },
-        {
-          "name": "Başağaç",
-          "lat": 40.1474991,
-          "lon": 31.907131
-        },
-        {
-          "name": "Yeşilağaç",
-          "lat": 40.146786,
-          "lon": 31.8717332
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -3924,17 +3670,17 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-04T12:13:50+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
-      "id": 416737,
-      "identityKey": "66bc3bbbe030e0ec45008517cdcb5d9c776526c66623502aa28a35ebbc5fc9dc",
-      "sourcePath": "/ankara/beypazari/elektrik/8-aralik-2026-beypazari-ankara-elektrik-kesintisi-06-00-416737",
-      "sourceUrl": "https://kesintivar.com/ankara/beypazari/elektrik/8-aralik-2026-beypazari-ankara-elektrik-kesintisi-06-00-416737",
+      "id": 431754,
+      "identityKey": "238563f5875a06d1492067ec14cc30a156af5cb1d4b269403238bc7e90b7b13e",
+      "sourcePath": "/ankara/beypazari/elektrik/8-aralik-2026-beypazari-ankara-elektrik-kesintisi-06-30-431754",
+      "sourceUrl": "https://kesintivar.com/ankara/beypazari/elektrik/8-aralik-2026-beypazari-ankara-elektrik-kesintisi-06-30-431754",
       "province": "Ankara",
       "provinceSlug": "ankara",
       "districtId": 49,
@@ -3942,31 +3688,33 @@
       "districtSlug": "beypazari",
       "serviceType": "elektrik",
       "status": "tamamlandi",
-      "startsAt": "2026-12-08T06:00:00+00:00",
-      "estimatedEndAt": "2026-12-08T14:00:00+00:00",
-      "endedAt": "2026-12-08T14:00:00+00:00",
+      "startsAt": "2026-12-08T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-08T14:30:00+00:00",
+      "endedAt": "2026-12-08T14:30:00+00:00",
       "durationMinutes": 480,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "BEYPAZARI, KURTULUŞ",
-      "neighborhoodName": "Kurtuluş",
+      "rawArea": "BEYPAZARI, BAĞÖZÜ",
+      "neighborhoodName": "Bağözü",
       "neighborhoodCount": 1,
       "neighborhoodNames": [
-        "Kurtuluş",
         "Bağözü",
-        "Acısu",
-        "Başören",
         "Yeşilağaç",
-        "Gazipaşa"
+        "Başağaç",
+        "Başören",
+        "Çakıloba",
+        "Dibekören",
+        "Doğanyurt",
+        "Fasıl",
+        "Gazipaşa",
+        "Kaplan",
+        "Kayabükü",
+        "Kozağaç",
+        "Köst",
+        "Kurtuluş",
+        "Kuyucak",
+        "Sarıağıl"
       ],
       "affectedGroups": [
-        {
-          "mahalle": "Kurtuluş",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
         {
           "mahalle": "Bağözü",
           "sokaklar": [],
@@ -3976,7 +3724,20 @@
           "koy": false
         },
         {
-          "mahalle": "Acısu",
+          "mahalle": "Yeşilağaç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [
+            "Alparslan Türkeş Bulvarı"
+          ],
+          "yerler": [
+            "Seren Küme Evleri",
+            "Gürağaç Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Başağaç",
           "sokaklar": [],
           "caddeler": [],
           "bulvarlar": [],
@@ -3988,13 +3749,35 @@
           "sokaklar": [],
           "caddeler": [],
           "bulvarlar": [],
-          "yerler": [
-            "Mezra Küme Evleri"
-          ],
+          "yerler": [],
           "koy": false
         },
         {
-          "mahalle": "Yeşilağaç",
+          "mahalle": "Çakıloba",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Dibekören",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Doğanyurt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fasıl",
           "sokaklar": [],
           "caddeler": [],
           "bulvarlar": [],
@@ -4010,14 +3793,80 @@
             "Ilıman Küme Küme Evleri"
           ],
           "koy": false
+        },
+        {
+          "mahalle": "Kaplan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kayabükü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kozağaç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Köst",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kurtuluş",
+          "sokaklar": [
+            "Ilman Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kuyucak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kuyucak Mücavir Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Sarıağıl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
         }
       ],
-      "streets": [],
+      "streets": [
+        "Ilman Sokak"
+      ],
       "avenues": [],
-      "boulevards": [],
+      "boulevards": [
+        "Alparslan Türkeş Bulvarı"
+      ],
       "places": [
-        "Mezra Küme Evleri",
-        "Ilıman Küme Küme Evleri"
+        "Seren Küme Evleri",
+        "Gürağaç Küme Evleri",
+        "Ilıman Küme Küme Evleri",
+        "Kuyucak Mücavir Küme Evleri"
       ],
       "coordinates": [
         {
@@ -4031,9 +3880,54 @@
           "lon": 31.865311
         },
         {
-          "name": "Acısu",
-          "lat": 40.165657,
-          "lon": 31.989561
+          "name": "Kaplan",
+          "lat": 40.2251662,
+          "lon": 31.8102487
+        },
+        {
+          "name": "Kozağaç",
+          "lat": 40.2245085,
+          "lon": 31.7866452
+        },
+        {
+          "name": "Köst",
+          "lat": 40.2720786,
+          "lon": 31.8514172
+        },
+        {
+          "name": "Sarıağıl",
+          "lat": 40.2132978,
+          "lon": 31.8328312
+        },
+        {
+          "name": "Çakıloba",
+          "lat": 40.204342,
+          "lon": 31.842892
+        },
+        {
+          "name": "Dibekören",
+          "lat": 40.307575,
+          "lon": 31.888434
+        },
+        {
+          "name": "Fasıl",
+          "lat": 40.113357,
+          "lon": 31.853582
+        },
+        {
+          "name": "Kayabükü",
+          "lat": 40.083275,
+          "lon": 31.832285
+        },
+        {
+          "name": "Kuyucak",
+          "lat": 40.1571259,
+          "lon": 31.8268189
+        },
+        {
+          "name": "Doğanyurt",
+          "lat": 40.2503593,
+          "lon": 31.8343336
         },
         {
           "name": "Kurtuluş",
@@ -4046,6 +3940,11 @@
           "lon": 31.9108975
         },
         {
+          "name": "Başağaç",
+          "lat": 40.1474991,
+          "lon": 31.907131
+        },
+        {
           "name": "Yeşilağaç",
           "lat": 40.146786,
           "lon": 31.8717332
@@ -4054,10 +3953,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
-      "scrapedAt": "2026-12-04T12:13:50+00:00",
+      "scrapedAt": "2026-12-08T12:14:06+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
@@ -4184,63 +4083,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 426663,
-      "identityKey": "2e3ca60ae807371e5b461124c4c1e931e54afd6766fcc81a2538b09e51c82b75",
-      "sourcePath": "/ankara/beypazari/elektrik/7-aralik-2026-beypazari-ankara-elektrik-kesintisi-11-38-426663",
-      "sourceUrl": "https://kesintivar.com/ankara/beypazari/elektrik/7-aralik-2026-beypazari-ankara-elektrik-kesintisi-11-38-426663",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 49,
-      "districtName": "Beypazarı",
-      "districtSlug": "beypazari",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-07T11:38:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-07T12:12:36+00:00",
-      "durationMinutes": 35,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "BEYPAZARI, DERELİ",
-      "neighborhoodName": "Dereli",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Dereli"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Dereli",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Dereli",
-          "lat": 40.3163958,
-          "lon": 32.0729806
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-07T12:10:38+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     }
   ]

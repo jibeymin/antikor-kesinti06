@@ -3,22 +3,22 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 61,
     "name": "Çubuk",
     "slug": "cubuk",
-    "lastCheckedAt": "2026-12-13 00:12:24",
-    "activeCount": 1,
-    "plannedCount": 12,
-    "completedCount": 22,
-    "electricCount": 33,
-    "waterCount": 2,
-    "totalCount": 35,
+    "lastCheckedAt": "2026-12-13 21:08:04",
+    "activeCount": 0,
+    "plannedCount": 9,
+    "completedCount": 20,
+    "electricCount": 29,
+    "waterCount": 0,
+    "totalCount": 29,
     "neighborhoodCount": 86,
     "neighborhoods": [
       {
@@ -1556,59 +1556,6 @@
   },
   "outages": [
     {
-      "id": 452199,
-      "identityKey": "a95d8ec54e227791dafa03ac4563985a604381a5bce346d814460ba2645205a1",
-      "sourcePath": "/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-23-38-452199",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-23-38-452199",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "aktif",
-      "startsAt": "2026-12-12T23:38:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": null,
-      "durationMinutes": null,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "ÇUBUK, CUMHURİYET",
-      "neighborhoodName": "Cumhuriyet",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Cumhuriyet"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Cumhuriyet",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Cumhuriyet",
-          "lat": 40.228102,
-          "lon": 33.0301303
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-13T00:09:53+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
-    },
-    {
       "id": 448604,
       "identityKey": "f075c569b8fb6d51e4c36c3668210e9f5afa703039275e3b0e89309a66e25721",
       "sourcePath": "/ankara/cubuk/elektrik/16-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-448604",
@@ -1753,7 +1700,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448541,
@@ -1851,7 +1798,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448603,
@@ -1908,7 +1855,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448602,
@@ -1987,7 +1934,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448601,
@@ -2148,7 +2095,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448607,
@@ -2205,7 +2152,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448605,
@@ -2285,7 +2232,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448512,
@@ -2338,7 +2285,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448606,
@@ -2409,7 +2356,107 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453727,
+      "identityKey": "bb3f54831e84e803f9bd1635b8a50c851beb6310cb713dcfee19da69676d9433",
+      "sourcePath": "/ankara/cubuk/elektrik/13-aralik-2026-cubuk-ankara-elektrik-kesintisi-11-06-453727",
+      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/13-aralik-2026-cubuk-ankara-elektrik-kesintisi-11-06-453727",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 61,
+      "districtName": "Çubuk",
+      "districtSlug": "cubuk",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T11:06:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:00:00+00:00",
+      "endedAt": "2026-12-13T14:00:00+00:00",
+      "durationMinutes": 174,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇUBUK, ESENBOĞA MERKEZ",
+      "neighborhoodName": "Esenboğa Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Esenboğa Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Esenboğa Merkez",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453726,
+      "identityKey": "ec08f6d87bc26efbeed741023dd3e8900877329800f2b18456ec6fecd216c8dd",
+      "sourcePath": "/ankara/cubuk/elektrik/13-aralik-2026-cubuk-ankara-elektrik-kesintisi-10-49-453726",
+      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/13-aralik-2026-cubuk-ankara-elektrik-kesintisi-10-49-453726",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 61,
+      "districtName": "Çubuk",
+      "districtSlug": "cubuk",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T10:49:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:00:00+00:00",
+      "endedAt": "2026-12-13T14:00:00+00:00",
+      "durationMinutes": 191,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇUBUK, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Atatürk",
+          "lat": 40.2341259,
+          "lon": 33.0203468
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 441275,
@@ -2422,10 +2469,10 @@
       "districtName": "Çubuk",
       "districtSlug": "cubuk",
       "serviceType": "elektrik",
-      "status": "planli",
+      "status": "tamamlandi",
       "startsAt": "2026-12-13T06:45:00+00:00",
       "estimatedEndAt": "2026-12-13T14:15:00+00:00",
-      "endedAt": null,
+      "endedAt": "2026-12-13T14:15:00+00:00",
       "durationMinutes": 450,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
       "rawArea": "ÇUBUK, CUMHURİYET",
@@ -2488,7 +2535,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 441274,
@@ -2501,10 +2548,10 @@
       "districtName": "Çubuk",
       "districtSlug": "cubuk",
       "serviceType": "elektrik",
-      "status": "planli",
+      "status": "tamamlandi",
       "startsAt": "2026-12-13T06:15:00+00:00",
       "estimatedEndAt": "2026-12-13T14:00:00+00:00",
-      "endedAt": null,
+      "endedAt": "2026-12-13T14:00:00+00:00",
       "durationMinutes": 465,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
       "rawArea": "ÇUBUK, CUMHURİYET",
@@ -2545,7 +2592,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 441273,
@@ -2558,10 +2605,10 @@
       "districtName": "Çubuk",
       "districtSlug": "cubuk",
       "serviceType": "elektrik",
-      "status": "planli",
+      "status": "tamamlandi",
       "startsAt": "2026-12-13T06:00:00+00:00",
       "estimatedEndAt": "2026-12-13T14:00:00+00:00",
-      "endedAt": null,
+      "endedAt": "2026-12-13T14:00:00+00:00",
       "durationMinutes": 480,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
       "rawArea": "ÇUBUK, KARACAÖREN",
@@ -2615,7 +2662,130 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453725,
+      "identityKey": "3fe47663fbf78244107832ae66afefa2fc3047c0513757b26bd1356e56f5356e",
+      "sourcePath": "/ankara/cubuk/elektrik/13-aralik-2026-cubuk-ankara-elektrik-kesintisi-06-00-453725",
+      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/13-aralik-2026-cubuk-ankara-elektrik-kesintisi-06-00-453725",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 61,
+      "districtName": "Çubuk",
+      "districtSlug": "cubuk",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:00:00+00:00",
+      "endedAt": "2026-12-13T14:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇUBUK, KARACAÖREN",
+      "neighborhoodName": "Demirci",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Demirci"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karacaören"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Demirci",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "2 Küme Küme Evleri",
+            "1 Küme Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Karacaören",
+        "2 Küme Küme Evleri",
+        "1 Küme Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Demirci",
+          "lat": 40.3327203,
+          "lon": 33.2172708
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 452199,
+      "identityKey": "a95d8ec54e227791dafa03ac4563985a604381a5bce346d814460ba2645205a1",
+      "sourcePath": "/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-23-38-452199",
+      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-23-38-452199",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 61,
+      "districtName": "Çubuk",
+      "districtSlug": "cubuk",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T23:38:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-13T00:11:41+00:00",
+      "durationMinutes": 34,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "ÇUBUK, CUMHURİYET",
+      "neighborhoodName": "Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Cumhuriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Cumhuriyet",
+          "lat": 40.228102,
+          "lon": 33.0301303
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 450614,
@@ -2664,7 +2834,163 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-12T12:11:38+00:00",
+      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 450611,
+      "identityKey": "d5d2bca8d2d991fef10ee9b19c8b9a2d4351900b8c473bffc3da18c61c6c73bb",
+      "sourcePath": "/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-450611",
+      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-450611",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 61,
+      "districtName": "Çubuk",
+      "districtSlug": "cubuk",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T12:00:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
+      "endedAt": "2026-12-12T14:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "ÇUBUK, ATATÜRK",
+      "neighborhoodName": "Atatürk",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Atatürk",
+        "Barbaros",
+        "Esenboğa Merkez",
+        "Sünlü"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Atatürk",
+          "sokaklar": [
+            "Ozan Sokak",
+            "Bilgin Sokak",
+            "Aydın Sokak",
+            "Acıbadem Sokak",
+            "Edip Sokak",
+            "Marifet Sokak",
+            "Damla Sokak",
+            "Kafkasya Sokak",
+            "Ufuk Sokak",
+            "Mimar Sinan Sokak"
+          ],
+          "caddeler": [
+            "Şehit Ahmet Aydoğan Caddesi",
+            "Kurbantepe Caddesi"
+          ],
+          "bulvarlar": [
+            "Adnan Menderes Bulvarı"
+          ],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Barbaros",
+          "sokaklar": [
+            "Ecdat 2 Sokak",
+            "Dergah Sokak",
+            "Necip 1 Sokak",
+            "Osmanlı 2 Sokak",
+            "Selam Sokak",
+            "Kordon 1 Sokak",
+            "Necip Sokak",
+            "Osmanlı Sokak",
+            "Kordon 3 Sokak",
+            "Ecdat Sokak",
+            "Hızır Sokak",
+            "Azim Sokak"
+          ],
+          "caddeler": [
+            "Karagöl Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Esenboğa Merkez",
+          "sokaklar": [],
+          "caddeler": [
+            "Gül Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Sünlü",
+          "sokaklar": [
+            "Bedir Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Ozan Sokak",
+        "Bilgin Sokak",
+        "Aydın Sokak",
+        "Acıbadem Sokak",
+        "Edip Sokak",
+        "Marifet Sokak",
+        "Damla Sokak",
+        "Kafkasya Sokak",
+        "Ufuk Sokak",
+        "Mimar Sinan Sokak",
+        "Ecdat 2 Sokak",
+        "Dergah Sokak",
+        "Necip 1 Sokak",
+        "Osmanlı 2 Sokak",
+        "Selam Sokak",
+        "Kordon 1 Sokak",
+        "Necip Sokak",
+        "Osmanlı Sokak",
+        "Kordon 3 Sokak",
+        "Ecdat Sokak",
+        "Hızır Sokak",
+        "Azim Sokak",
+        "Bedir Sokak"
+      ],
+      "avenues": [
+        "Şehit Ahmet Aydoğan Caddesi",
+        "Kurbantepe Caddesi",
+        "Karagöl Caddesi",
+        "Gül Caddesi"
+      ],
+      "boulevards": [
+        "Adnan Menderes Bulvarı"
+      ],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Sünlü",
+          "lat": 40.1873903,
+          "lon": 33.0383761
+        },
+        {
+          "name": "Barbaros",
+          "lat": 40.2451113,
+          "lon": 33.0226407
+        },
+        {
+          "name": "Atatürk",
+          "lat": 40.2341259,
+          "lon": 33.0203468
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2820,166 +3146,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 450611,
-      "identityKey": "d5d2bca8d2d991fef10ee9b19c8b9a2d4351900b8c473bffc3da18c61c6c73bb",
-      "sourcePath": "/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-450611",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/12-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-450611",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-12T12:00:00+00:00",
-      "estimatedEndAt": "2026-12-12T14:00:00+00:00",
-      "endedAt": "2026-12-12T14:00:00+00:00",
-      "durationMinutes": 120,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "ÇUBUK, ATATÜRK",
-      "neighborhoodName": "Atatürk",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Atatürk",
-        "Barbaros",
-        "Esenboğa Merkez",
-        "Sünlü"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Atatürk",
-          "sokaklar": [
-            "Ozan Sokak",
-            "Bilgin Sokak",
-            "Aydın Sokak",
-            "Acıbadem Sokak",
-            "Edip Sokak",
-            "Marifet Sokak",
-            "Damla Sokak",
-            "Kafkasya Sokak",
-            "Ufuk Sokak",
-            "Mimar Sinan Sokak"
-          ],
-          "caddeler": [
-            "Şehit Ahmet Aydoğan Caddesi",
-            "Kurbantepe Caddesi"
-          ],
-          "bulvarlar": [
-            "Adnan Menderes Bulvarı"
-          ],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Barbaros",
-          "sokaklar": [
-            "Ecdat 2 Sokak",
-            "Dergah Sokak",
-            "Necip 1 Sokak",
-            "Osmanlı 2 Sokak",
-            "Selam Sokak",
-            "Kordon 1 Sokak",
-            "Necip Sokak",
-            "Osmanlı Sokak",
-            "Kordon 3 Sokak",
-            "Ecdat Sokak",
-            "Hızır Sokak",
-            "Azim Sokak"
-          ],
-          "caddeler": [
-            "Karagöl Caddesi"
-          ],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Esenboğa Merkez",
-          "sokaklar": [],
-          "caddeler": [
-            "Gül Caddesi"
-          ],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Sünlü",
-          "sokaklar": [
-            "Bedir Sokak"
-          ],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "Ozan Sokak",
-        "Bilgin Sokak",
-        "Aydın Sokak",
-        "Acıbadem Sokak",
-        "Edip Sokak",
-        "Marifet Sokak",
-        "Damla Sokak",
-        "Kafkasya Sokak",
-        "Ufuk Sokak",
-        "Mimar Sinan Sokak",
-        "Ecdat 2 Sokak",
-        "Dergah Sokak",
-        "Necip 1 Sokak",
-        "Osmanlı 2 Sokak",
-        "Selam Sokak",
-        "Kordon 1 Sokak",
-        "Necip Sokak",
-        "Osmanlı Sokak",
-        "Kordon 3 Sokak",
-        "Ecdat Sokak",
-        "Hızır Sokak",
-        "Azim Sokak",
-        "Bedir Sokak"
-      ],
-      "avenues": [
-        "Şehit Ahmet Aydoğan Caddesi",
-        "Kurbantepe Caddesi",
-        "Karagöl Caddesi",
-        "Gül Caddesi"
-      ],
-      "boulevards": [
-        "Adnan Menderes Bulvarı"
-      ],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Sünlü",
-          "lat": 40.1873903,
-          "lon": 33.0383761
-        },
-        {
-          "name": "Barbaros",
-          "lat": 40.2451113,
-          "lon": 33.0226407
-        },
-        {
-          "name": "Atatürk",
-          "lat": 40.2341259,
-          "lon": 33.0203468
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T12:11:38+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
@@ -3029,7 +3199,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -3124,7 +3294,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -3189,124 +3359,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 449383,
-      "identityKey": null,
-      "sourcePath": "/ankara/cubuk/su/12-aralik-2026-cubuk-ankara-su-kesintisi-08-35-449383",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/su/12-aralik-2026-cubuk-ankara-su-kesintisi-08-35-449383",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "su",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-12T08:35:00+00:00",
-      "estimatedEndAt": "2026-12-12T10:55:00+00:00",
-      "endedAt": null,
-      "durationMinutes": 140,
-      "cause": "Yıldırım Beyazıt Mahallesi Alaca1 sokak ve bağlı sokaklarda Doğalgaz Firması kazı sırasında Içmesuyu hattına zarar verdiğinden dolayı su kesintisi yapılmaya çalışılacaktır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz. Arıza Kaynaklı",
-      "rawArea": "Çubuk, Yıldırım Beyazıt Mah. Alaca 1 Sokak Ve Bağlı Sokaklar",
-      "neighborhoodName": "Yıldırım Beyazıt",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Yıldırım Beyazıt"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Yıldırım Beyazıt",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Alaca 1 Sokak Ve Bağlı Sokaklar"
-          ],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [
-        "Alaca 1 Sokak Ve Bağlı Sokaklar"
-      ],
-      "coordinates": [
-        {
-          "name": "Yıldırım Beyazıt",
-          "lat": 40.2336564,
-          "lon": 33.0457239
-        }
-      ],
-      "provider": {
-        "name": "Su İdaresi (Ulusal)",
-        "attribution": "ASKİ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T09:03:33+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 449327,
-      "identityKey": null,
-      "sourcePath": "/ankara/cubuk/su/12-aralik-2026-cubuk-ankara-su-kesintisi-08-35-449327",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/su/12-aralik-2026-cubuk-ankara-su-kesintisi-08-35-449327",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "su",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-12T08:35:00+00:00",
-      "estimatedEndAt": "2026-12-12T10:55:00+00:00",
-      "endedAt": null,
-      "durationMinutes": 140,
-      "cause": "Yıldırım Beyazıt Mahallesi Alaca1 sokak ve bağlı sokaklarda Doğalgaz Firması kazı sırasında İçme Suyu hattına zarar verdiğinden dolayı su kesintisi yapılacaktır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
-      "rawArea": "ÇUBUK / Yıldırım Beyazıt Mah. Alaca 1 Sokak Ve Bağlı Sokaklar",
-      "neighborhoodName": "Yıldırım Beyazıt",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Yıldırım Beyazıt"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Yıldırım Beyazıt",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Alaca 1 Sokak Ve Bağlı Sokaklar"
-          ],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [
-        "Alaca 1 Sokak Ve Bağlı Sokaklar"
-      ],
-      "coordinates": [
-        {
-          "name": "Yıldırım Beyazıt",
-          "lat": 40.2336564,
-          "lon": 33.0457239
-        }
-      ],
-      "provider": {
-        "name": "ASKİ",
-        "attribution": "ASKİ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T09:01:49+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     },
     {
@@ -3513,7 +3569,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -3566,7 +3622,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -3633,7 +3689,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3695,7 +3751,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3748,7 +3804,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3801,7 +3857,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3901,502 +3957,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 445599,
-      "identityKey": "2801929f1806060395908e8c6579c7d7cfff6350f7c15ce9e71c68aa43ce2547",
-      "sourcePath": "/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-09-49-445599",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-09-49-445599",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T09:49:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-11T12:15:42+00:00",
-      "durationMinutes": 147,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "ÇUBUK, CUMHURİYET",
-      "neighborhoodName": "Cumhuriyet",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Cumhuriyet"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Cumhuriyet",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Cumhuriyet",
-          "lat": 40.228102,
-          "lon": 33.0301303
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T12:13:34+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 445598,
-      "identityKey": "6d0c0d6052c419081df523becb26ecff3e25443b266e9c7d15b6ce622e23e760",
-      "sourcePath": "/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-07-29-445598",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-07-29-445598",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T07:29:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-11T12:15:42+00:00",
-      "durationMinutes": 287,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "ÇUBUK, CUMHURİYET",
-      "neighborhoodName": "Cumhuriyet",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Cumhuriyet"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Cumhuriyet",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Cumhuriyet",
-          "lat": 40.228102,
-          "lon": 33.0301303
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T12:13:34+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 431772,
-      "identityKey": "dc907fb87ddf88702ab94754e8fbe894f964a54e89a7b73fdf25968ba68d2734",
-      "sourcePath": "/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-06-15-431772",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-06-15-431772",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T06:15:00+00:00",
-      "estimatedEndAt": "2026-12-11T14:15:00+00:00",
-      "endedAt": "2026-12-11T14:15:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "ÇUBUK, ATATÜRK",
-      "neighborhoodName": "Atatürk",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Atatürk",
-        "Kargın"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Atatürk",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kargın",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [
-            "Kargın Küme Küme Evleri"
-          ],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [
-        "Kargın Küme Küme Evleri"
-      ],
-      "coordinates": [
-        {
-          "name": "Kargın",
-          "lat": 40.2580338,
-          "lon": 33.0731983
-        },
-        {
-          "name": "Atatürk",
-          "lat": 40.2341259,
-          "lon": 33.0203468
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 441272,
-      "identityKey": "53c532bbda5b299d24a021f2c01d6371c612363d86f35b71636b4ce3bc37e1cc",
-      "sourcePath": "/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-06-00-441272",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-06-00-441272",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T06:00:00+00:00",
-      "estimatedEndAt": "2026-12-11T08:00:00+00:00",
-      "endedAt": "2026-12-11T08:00:00+00:00",
-      "durationMinutes": 120,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "ÇUBUK",
-      "neighborhoodName": "Atatürk",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Atatürk",
-        "Kargın",
-        "Barbaros",
-        "Yıldırım Beyazıt"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Kargın",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Atatürk",
-          "sokaklar": [
-            "Emek Sokak",
-            "Oba Sokak",
-            "Şelale Sokak",
-            "Şebnem Sokak",
-            "Ufuk Sokak",
-            "Eren Sokak",
-            "Metal Sokak",
-            "Adalı Sokak",
-            "Kalem Sokak",
-            "Şehit Raşit Yücel Sokak",
-            "Malazgirt Sokak",
-            "Ayyıldız Sokak",
-            "Bahtiyar Sokak",
-            "Aksa Sokak",
-            "Kandil Sokak"
-          ],
-          "caddeler": [
-            "Bosna Hersek Caddesi",
-            "Şehit Fatih Mehmet Ata Caddesi",
-            "Şehit Ahmet Aydoğan Caddesi",
-            "Fazilet Caddesi"
-          ],
-          "bulvarlar": [
-            "Adnan Menderes Bulvarı"
-          ],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Barbaros",
-          "sokaklar": [
-            "Yıldırım Sokak"
-          ],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yıldırım Beyazıt",
-          "sokaklar": [
-            "Farisi Sokak"
-          ],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "Emek Sokak",
-        "Oba Sokak",
-        "Şelale Sokak",
-        "Şebnem Sokak",
-        "Ufuk Sokak",
-        "Eren Sokak",
-        "Metal Sokak",
-        "Adalı Sokak",
-        "Kalem Sokak",
-        "Şehit Raşit Yücel Sokak",
-        "Malazgirt Sokak",
-        "Ayyıldız Sokak",
-        "Bahtiyar Sokak",
-        "Aksa Sokak",
-        "Kandil Sokak",
-        "Yıldırım Sokak",
-        "Farisi Sokak"
-      ],
-      "avenues": [
-        "Bosna Hersek Caddesi",
-        "Şehit Fatih Mehmet Ata Caddesi",
-        "Şehit Ahmet Aydoğan Caddesi",
-        "Fazilet Caddesi"
-      ],
-      "boulevards": [
-        "Adnan Menderes Bulvarı"
-      ],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Kargın",
-          "lat": 40.2580338,
-          "lon": 33.0731983
-        },
-        {
-          "name": "Yıldırım Beyazıt",
-          "lat": 40.2336564,
-          "lon": 33.0457239
-        },
-        {
-          "name": "Barbaros",
-          "lat": 40.2451113,
-          "lon": 33.0226407
-        },
-        {
-          "name": "Atatürk",
-          "lat": 40.2341259,
-          "lon": 33.0203468
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 445597,
-      "identityKey": "7c6a8bf3640402028198c7d1bb1753c752d158066200b48c8f00b0baaee3f5bd",
-      "sourcePath": "/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-05-00-445597",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/11-aralik-2026-cubuk-ankara-elektrik-kesintisi-05-00-445597",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T05:00:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-11T12:15:42+00:00",
-      "durationMinutes": 436,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "ÇUBUK, ÖZLÜCE",
-      "neighborhoodName": "Özlüce",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Özlüce"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Özlüce",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Özlüce",
-          "lat": 40.307671,
-          "lon": 32.912216
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T12:13:34+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 443379,
-      "identityKey": "fe57a1cd54e10e42c223d51cecb10193f6670239e3800a16e3e28036bb76e891",
-      "sourcePath": "/ankara/cubuk/elektrik/10-aralik-2026-cubuk-ankara-elektrik-kesintisi-16-23-443379",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/10-aralik-2026-cubuk-ankara-elektrik-kesintisi-16-23-443379",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-10T16:23:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-11T12:15:42+00:00",
-      "durationMinutes": 1193,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "ÇUBUK, CUMHURİYET",
-      "neighborhoodName": "Cumhuriyet",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Cumhuriyet"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Cumhuriyet",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Cumhuriyet",
-          "lat": 40.228102,
-          "lon": 33.0301303
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T00:11:11+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 441280,
-      "identityKey": "f31fe2dcb3fa3f1749fbf95e71e5d55d4979fa6da04ef5b11af9569da3110b4d",
-      "sourcePath": "/ankara/cubuk/elektrik/10-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-441280",
-      "sourceUrl": "https://kesintivar.com/ankara/cubuk/elektrik/10-aralik-2026-cubuk-ankara-elektrik-kesintisi-12-00-441280",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 61,
-      "districtName": "Çubuk",
-      "districtSlug": "cubuk",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-10T12:00:00+00:00",
-      "estimatedEndAt": "2026-12-10T14:15:00+00:00",
-      "endedAt": "2026-12-10T14:15:00+00:00",
-      "durationMinutes": 135,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "ÇUBUK, ESENBOĞA MERKEZ, KIZILCA",
-      "neighborhoodName": "Esenboğa Merkez",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Esenboğa Merkez",
-        "Kızılca"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Esenboğa Merkez",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kızılca",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Kızılca",
-          "lat": 40.138474,
-          "lon": 32.920074
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-10T12:13:25+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     }
   ]

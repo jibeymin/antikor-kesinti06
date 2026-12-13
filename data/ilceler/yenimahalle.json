@@ -3,22 +3,22 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 48,
     "name": "Yenimahalle",
     "slug": "yenimahalle",
-    "lastCheckedAt": "2026-12-13 00:12:24",
-    "activeCount": 3,
+    "lastCheckedAt": "2026-12-13 21:08:04",
+    "activeCount": 0,
     "plannedCount": 6,
-    "completedCount": 24,
-    "electricCount": 29,
-    "waterCount": 4,
-    "totalCount": 33,
+    "completedCount": 26,
+    "electricCount": 26,
+    "waterCount": 6,
+    "totalCount": 32,
     "neighborhoodCount": 70,
     "neighborhoods": [
       {
@@ -664,221 +664,6 @@
   },
   "outages": [
     {
-      "id": 452228,
-      "identityKey": "8a1750170e92b21d66bf2187a369d51b5beb0ee74d80dfee42cec6a33c284d8b",
-      "sourcePath": "/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-24-452228",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-24-452228",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "aktif",
-      "startsAt": "2026-12-12T23:24:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": null,
-      "durationMinutes": null,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, TEPEALTI, YUVAKÖY",
-      "neighborhoodName": "Tepealtı",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Tepealtı",
-        "Yuvaköy"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Tepealtı",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yuvaköy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Yuvaköy",
-          "lat": 40.0203817,
-          "lon": 32.7265363
-        },
-        {
-          "name": "Tepealtı",
-          "lat": 39.9655907,
-          "lon": 32.8026752
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-13T00:09:53+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
-    },
-    {
-      "id": 452227,
-      "identityKey": "9dd4979005cd8a7cf18318444d220230ff996a6ecc9f31117ee09191b74b3a8f",
-      "sourcePath": "/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-01-452227",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-01-452227",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "aktif",
-      "startsAt": "2026-12-12T23:01:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": null,
-      "durationMinutes": null,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, TEPEALTI",
-      "neighborhoodName": "Tepealtı",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Tepealtı"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Tepealtı",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Tepealtı",
-          "lat": 39.9655907,
-          "lon": 32.8026752
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-13T00:09:53+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
-    },
-    {
-      "id": 452226,
-      "identityKey": "575aadf865b50272c4d6de5783a10986339860e38534fe4b8689aa113c3d26bd",
-      "sourcePath": "/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-09-15-452226",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-09-15-452226",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "aktif",
-      "startsAt": "2026-12-12T09:15:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": null,
-      "durationMinutes": null,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, BATI SİTESİ, ERGAZİ, YENİ BATI",
-      "neighborhoodName": "Batı Sitesi",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Batı Sitesi",
-        "Ergazi",
-        "Yeni Batı",
-        "Yuvaköy"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Batı Sitesi",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Ergazi",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yeni Batı",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yuvaköy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Yuvaköy",
-          "lat": 40.0203817,
-          "lon": 32.7265363
-        },
-        {
-          "name": "Ergazi",
-          "lat": 39.9569294,
-          "lon": 32.7111062
-        },
-        {
-          "name": "Batı Sitesi",
-          "lat": 39.9634059,
-          "lon": 32.698525
-        },
-        {
-          "name": "Yeni Batı",
-          "lat": 39.9710572,
-          "lon": 32.6996535
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": null
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-13T00:09:53+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
-    },
-    {
       "id": 448609,
       "identityKey": "c7fa7dc7e18a3fa62827ea87c4b9b0adf6357137a033e759af7955269fe2b720",
       "sourcePath": "/ankara/yenimahalle/elektrik/16-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-00-448609",
@@ -929,7 +714,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448735,
@@ -1012,7 +797,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448736,
@@ -1079,7 +864,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448737,
@@ -1157,7 +942,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448733,
@@ -1230,7 +1015,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448734,
@@ -1315,7 +1100,559 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 452865,
+      "identityKey": null,
+      "sourcePath": "/ankara/yenimahalle/su/13-aralik-2026-yenimahalle-ankara-su-kesintisi-10-55-452865",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/su/13-aralik-2026-yenimahalle-ankara-su-kesintisi-10-55-452865",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "su",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T10:55:00+00:00",
+      "estimatedEndAt": "2026-12-13T16:00:00+00:00",
+      "endedAt": "2026-12-13T16:00:00+00:00",
+      "durationMinutes": 305,
+      "cause": "Yakacık Mahalesi 3574 sokak içinde 90 lık boruda arıza meydana gelmiş bu sebepten ötürü içme suyu kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz. Arıza Kaynaklı",
+      "rawArea": "Yenimahalle, Yakacık Mh Bağlar mevki 3574 sokak ve civarı",
+      "neighborhoodName": "Yakacık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yakacık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yakacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlar Mevki 3574 Sokak"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Bağlar Mevki 3574 Sokak"
+      ],
+      "coordinates": [
+        {
+          "name": "Yakacık",
+          "lat": 40.0428436,
+          "lon": 32.7657282
+        }
+      ],
+      "provider": {
+        "name": "Su İdaresi (Ulusal)",
+        "attribution": "ASKİ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T11:11:01+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 452808,
+      "identityKey": null,
+      "sourcePath": "/ankara/yenimahalle/su/13-aralik-2026-yenimahalle-ankara-su-kesintisi-10-55-452808",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/su/13-aralik-2026-yenimahalle-ankara-su-kesintisi-10-55-452808",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "su",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T10:55:00+00:00",
+      "estimatedEndAt": "2026-12-13T16:00:00+00:00",
+      "endedAt": "2026-12-13T16:00:00+00:00",
+      "durationMinutes": 305,
+      "cause": "Yakacık Mahalesi 3574 sokak içinde 90 lık boruda arıza meydana gelmiş bu sebepten ötürü su kesintisi yapılmıştır. Arızayı en hızlı şekilde çözebilmek amacıyla ekiplerimiz sahada çalışmalarını aralıksız sürdürmektedir. Bu süreçte göstereceğiniz anlayış ve destek için teşekkür ederiz.",
+      "rawArea": "YENİMAHALLE / Yakacık Mahallesi Bağlar mevki 3574 sokak ve civarı",
+      "neighborhoodName": "Yakacık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yakacık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yakacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bağlar Mevki 3574 Sokak"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Bağlar Mevki 3574 Sokak"
+      ],
+      "coordinates": [
+        {
+          "name": "Yakacık",
+          "lat": 40.0428436,
+          "lon": 32.7657282
+        }
+      ],
+      "provider": {
+        "name": "ASKİ",
+        "attribution": "ASKİ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T11:01:28+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453792,
+      "identityKey": "4d805f3dff2e0d3f6f81ce50e837fb8843a6efb38e6185d6156369a8dc2d7f5e",
+      "sourcePath": "/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-10-43-453792",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-10-43-453792",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T10:43:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": "2026-12-13T14:15:00+00:00",
+      "durationMinutes": 212,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, YENİ BATI",
+      "neighborhoodName": "Yeni Batı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeni Batı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeni Batı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yeni Batı",
+          "lat": 39.9710572,
+          "lon": 32.6996535
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453791,
+      "identityKey": "a206d7fce48c7be9a60eb1f7e33c258715a7a9200b8a12c25b6ded49ed291dbd",
+      "sourcePath": "/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-08-15-453791",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-08-15-453791",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T08:15:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": "2026-12-13T14:15:00+00:00",
+      "durationMinutes": 360,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, UĞUR MUMCU",
+      "neighborhoodName": "Uğur Mumcu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Uğur Mumcu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Uğur Mumcu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Uğur Mumcu",
+          "lat": 39.9602778,
+          "lon": 32.7361538
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453790,
+      "identityKey": "f48b820f87228e19ee3bec49e5a2debc4c18dd19c390512343308ce4648addb2",
+      "sourcePath": "/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-53-453790",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-53-453790",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T07:53:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": "2026-12-13T14:15:00+00:00",
+      "durationMinutes": 382,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, IŞINLAR",
+      "neighborhoodName": "Işınlar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Işınlar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Işınlar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Işınlar",
+          "lat": 39.9614347,
+          "lon": 32.8151396
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453789,
+      "identityKey": "c5eac878492806012f009726b90e3c3291386755b032209bb09321798c7ee0d2",
+      "sourcePath": "/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-20-453789",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-20-453789",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T07:20:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": "2026-12-13T14:15:00+00:00",
+      "durationMinutes": 415,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, SUSUZ",
+      "neighborhoodName": "Susuz",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Susuz"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Susuz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Susuz",
+          "lat": 40.0204091,
+          "lon": 32.6551222
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453787,
+      "identityKey": "23ce1e3437df91157d06aad4ff95f2eaf8fbc299aa0c384b460f6fc38f5f48b9",
+      "sourcePath": "/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-06-57-453787",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-06-57-453787",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T06:57:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": "2026-12-13T14:15:00+00:00",
+      "durationMinutes": 438,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, ÇAMLICA",
+      "neighborhoodName": "Çamlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamlıca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çamlıca",
+          "lat": 39.9524496,
+          "lon": 32.7845755
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453788,
+      "identityKey": "6435376760a65ba3bbc537c5450cfbe99ddb2370b3210adafee0169009253d0a",
+      "sourcePath": "/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-05-02-453788",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/13-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-05-02-453788",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T05:02:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:15:00+00:00",
+      "endedAt": "2026-12-13T14:15:00+00:00",
+      "durationMinutes": 553,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, KARDELEN",
+      "neighborhoodName": "Kardelen",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kardelen"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kardelen",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kardelen",
+          "lat": 39.9752494,
+          "lon": 32.705065
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 452228,
+      "identityKey": "8a1750170e92b21d66bf2187a369d51b5beb0ee74d80dfee42cec6a33c284d8b",
+      "sourcePath": "/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-24-452228",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-24-452228",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T23:24:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-13T00:11:46+00:00",
+      "durationMinutes": 48,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, TEPEALTI, YUVAKÖY",
+      "neighborhoodName": "Tepealtı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tepealtı",
+        "Yuvaköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tepealtı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yuvaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yuvaköy",
+          "lat": 40.0203817,
+          "lon": 32.7265363
+        },
+        {
+          "name": "Tepealtı",
+          "lat": 39.9655907,
+          "lon": 32.8026752
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 452227,
+      "identityKey": "9dd4979005cd8a7cf18318444d220230ff996a6ecc9f31117ee09191b74b3a8f",
+      "sourcePath": "/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-01-452227",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-23-01-452227",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T23:01:00+00:00",
+      "estimatedEndAt": null,
+      "endedAt": "2026-12-13T00:11:46+00:00",
+      "durationMinutes": 71,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, TEPEALTI",
+      "neighborhoodName": "Tepealtı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Tepealtı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Tepealtı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Tepealtı",
+          "lat": 39.9655907,
+          "lon": 32.8026752
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T00:09:53+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 451074,
@@ -1470,7 +1807,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -1537,7 +1874,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -1590,7 +1927,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -1777,7 +2114,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -1844,7 +2181,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -1897,11 +2234,106 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
+    },
+    {
+      "id": 453786,
+      "identityKey": "575aadf865b50272c4d6de5783a10986339860e38534fe4b8689aa113c3d26bd",
+      "sourcePath": "/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-09-15-453786",
+      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/12-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-09-15-453786",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 48,
+      "districtName": "Yenimahalle",
+      "districtSlug": "yenimahalle",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-12T09:15:00+00:00",
+      "estimatedEndAt": "2026-12-12T14:15:00+00:00",
+      "endedAt": "2026-12-12T14:15:00+00:00",
+      "durationMinutes": 300,
+      "cause": "ŞEBEKE ARIZASI",
+      "rawArea": "YENİMAHALLE, BATI SİTESİ, ERGAZİ, YENİ BATI",
+      "neighborhoodName": "Batı Sitesi",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Batı Sitesi",
+        "Ergazi",
+        "Yeni Batı",
+        "Yuvaköy"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Batı Sitesi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Ergazi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeni Batı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yuvaköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yuvaköy",
+          "lat": 40.0203817,
+          "lon": 32.7265363
+        },
+        {
+          "name": "Ergazi",
+          "lat": 39.9569294,
+          "lon": 32.7111062
+        },
+        {
+          "name": "Batı Sitesi",
+          "lat": 39.9634059,
+          "lon": 32.698525
+        },
+        {
+          "name": "Yeni Batı",
+          "lat": 39.9710572,
+          "lon": 32.6996535
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 436562,
@@ -1965,7 +2397,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-09T12:14:07+00:00",
@@ -2046,7 +2478,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -2104,7 +2536,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
@@ -2404,7 +2836,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
@@ -2457,778 +2889,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 448742,
-      "identityKey": "ecda6e5d005a630661d605a46efb2c68897f0f56a9de26b907a2b39f4a0c081a",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-21-26-448742",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-21-26-448742",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T21:26:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-12T00:12:34+00:00",
-      "durationMinutes": 167,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, BARIŞTEPE",
-      "neighborhoodName": "Barıştepe",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Barıştepe"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Barıştepe",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Barıştepe",
-          "lat": 39.9857196,
-          "lon": 32.7978884
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 448741,
-      "identityKey": "339433fbc101a97db57bf86b50e17b9149e6ced9d655c49f5c94ecbe5b5897a6",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-21-08-448741",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-21-08-448741",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T21:08:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-12T00:12:34+00:00",
-      "durationMinutes": 185,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, BATI SİTESİ, CUMHURİYET, KARDELEN, KENTKOOP, TURGUT ÖZAL, YENİ BATI, YUVAKÖY, ÇAKIRLAR",
-      "neighborhoodName": "Batı Sitesi",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Batı Sitesi",
-        "Cumhuriyet",
-        "Kardelen",
-        "Kentkoop",
-        "Turgut Özal",
-        "Yeni Batı",
-        "Yuvaköy",
-        "Çakırlar"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Batı Sitesi",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Cumhuriyet",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kardelen",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Kentkoop",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Turgut Özal",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yeni Batı",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yuvaköy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Çakırlar",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Yuvaköy",
-          "lat": 40.0203817,
-          "lon": 32.7265363
-        },
-        {
-          "name": "Turgut Özal",
-          "lat": 39.9900292,
-          "lon": 32.7159693
-        },
-        {
-          "name": "Kardelen",
-          "lat": 39.9752494,
-          "lon": 32.705065
-        },
-        {
-          "name": "Kentkoop",
-          "lat": 39.965282,
-          "lon": 32.7260379
-        },
-        {
-          "name": "Batı Sitesi",
-          "lat": 39.9634059,
-          "lon": 32.698525
-        },
-        {
-          "name": "Yeni Batı",
-          "lat": 39.9710572,
-          "lon": 32.6996535
-        },
-        {
-          "name": "Çakırlar",
-          "lat": 39.9917722,
-          "lon": 32.6965288
-        },
-        {
-          "name": "Cumhuriyet",
-          "lat": 39.9884484,
-          "lon": 32.663044
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 448740,
-      "identityKey": "11f2b17eb561126b1e25548547cb2de88e5f4a5f6694b7a8360dec4bf02e5d6e",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-17-38-448740",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-17-38-448740",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T17:38:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-12T00:12:34+00:00",
-      "durationMinutes": 395,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, CUMHURİYET, KARACAKAYA, MEHMET AKİF ERSOY, SUSUZ, YUVAKÖY",
-      "neighborhoodName": "Cumhuriyet",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Cumhuriyet",
-        "Karacakaya",
-        "Mehmet Akif Ersoy",
-        "Susuz",
-        "Yuvaköy"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Cumhuriyet",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Karacakaya",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Mehmet Akif Ersoy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Susuz",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yuvaköy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Karacakaya",
-          "lat": 40.0511633,
-          "lon": 32.6992561
-        },
-        {
-          "name": "Susuz",
-          "lat": 40.0204091,
-          "lon": 32.6551222
-        },
-        {
-          "name": "Yuvaköy",
-          "lat": 40.0203817,
-          "lon": 32.7265363
-        },
-        {
-          "name": "Mehmet Akif Ersoy",
-          "lat": 39.9662907,
-          "lon": 32.7715145
-        },
-        {
-          "name": "Cumhuriyet",
-          "lat": 39.9884484,
-          "lon": 32.663044
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 431912,
-      "identityKey": "4ca9239bc43be8b9ced37e02f1dc636afbb7707bbf88c2e2495896bbb7b0becc",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-08-00-431912",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-08-00-431912",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T08:00:00+00:00",
-      "estimatedEndAt": "2026-12-11T11:00:00+00:00",
-      "endedAt": "2026-12-11T11:00:00+00:00",
-      "durationMinutes": 180,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "YENİMAHALLE, TURGUT ÖZAL",
-      "neighborhoodName": "Turgut Özal",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Turgut Özal"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Turgut Özal",
-          "sokaklar": [
-            "1942 Sokak"
-          ],
-          "caddeler": [
-            "1940 Caddesi",
-            "1954 Caddesi"
-          ],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "1942 Sokak"
-      ],
-      "avenues": [
-        "1940 Caddesi",
-        "1954 Caddesi"
-      ],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Turgut Özal",
-          "lat": 39.9900292,
-          "lon": 32.7159693
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 445678,
-      "identityKey": "1b6842c352a7aa2ed6fb0e98e81d27d970cfb6ff3a48488d6b963d832cf3065e",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-24-445678",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-07-24-445678",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T07:24:00+00:00",
-      "estimatedEndAt": "2026-12-11T14:30:00+00:00",
-      "endedAt": "2026-12-11T14:30:00+00:00",
-      "durationMinutes": 426,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, PAMUKLAR",
-      "neighborhoodName": "Pamuklar",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Pamuklar"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Pamuklar",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Pamuklar",
-          "lat": 39.9829753,
-          "lon": 32.8074181
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T12:13:34+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 445674,
-      "identityKey": "cf409b3277834fc23e9517009747985cccf1c5e1cc384ca0646e3538cdca0dec",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-06-30-445674",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-06-30-445674",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T06:30:00+00:00",
-      "estimatedEndAt": "2026-12-11T14:30:00+00:00",
-      "endedAt": "2026-12-11T14:30:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "YENİMAHALLE, DEMETLALE",
-      "neighborhoodName": "Demetlale",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Demetlale",
-        "Demetgül"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Demetlale",
-          "sokaklar": [],
-          "caddeler": [
-            "418 Caddesi",
-            "Prof.dr.haydar Baş Caddesi"
-          ],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Demetgül",
-          "sokaklar": [
-            "419 Sokak",
-            "417 Sokak"
-          ],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "419 Sokak",
-        "417 Sokak"
-      ],
-      "avenues": [
-        "418 Caddesi",
-        "Prof.dr.haydar Baş Caddesi"
-      ],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Demetgül",
-          "lat": 39.96265,
-          "lon": 32.7945377
-        },
-        {
-          "name": "Demetlale",
-          "lat": 39.9634391,
-          "lon": 32.7902555
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T12:13:34+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 431913,
-      "identityKey": "ccb07b6a9b90daae0fc6ccb184eed8684ba165995b4697f9b9c9454399807555",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-06-30-431913",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-06-30-431913",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T06:30:00+00:00",
-      "estimatedEndAt": "2026-12-11T14:30:00+00:00",
-      "endedAt": "2026-12-11T14:30:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "YENİMAHALLE, DEMETLALE",
-      "neighborhoodName": "Demetlale",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Demetlale",
-        "Demetgül"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Demetlale",
-          "sokaklar": [],
-          "caddeler": [
-            "418 Caddesi",
-            "Prof.dr.haydar Baş Caddesi"
-          ],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Demetgül",
-          "sokaklar": [
-            "419 Sokak",
-            "417 Sokak"
-          ],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "419 Sokak",
-        "417 Sokak"
-      ],
-      "avenues": [
-        "418 Caddesi",
-        "Prof.dr.haydar Baş Caddesi"
-      ],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Demetgül",
-          "lat": 39.96265,
-          "lon": 32.7945377
-        },
-        {
-          "name": "Demetlale",
-          "lat": 39.9634391,
-          "lon": 32.7902555
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-08T12:14:06+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 448739,
-      "identityKey": "6c364364b5fbf81a49c09c3ac2c9903a7a37af19f1c9d83ff490c17d63e61d63",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-05-49-448739",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-05-49-448739",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T05:49:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-12T12:13:44+00:00",
-      "durationMinutes": 1825,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, DEMETEVLER, DEMETGÜL, DEMETLALE, MACUN, MEHMET AKİF ERSOY, ÇAMLICA",
-      "neighborhoodName": "Demetevler",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Demetevler",
-        "Demetgül",
-        "Demetlale",
-        "Macun",
-        "Mehmet Akif Ersoy",
-        "Çamlıca"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Demetevler",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Demetgül",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Demetlale",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Macun",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Mehmet Akif Ersoy",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Çamlıca",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Demetevler",
-          "lat": 39.9659612,
-          "lon": 32.7928733
-        },
-        {
-          "name": "Macun",
-          "lat": 39.9576269,
-          "lon": 32.758509
-        },
-        {
-          "name": "Çamlıca",
-          "lat": 39.9524496,
-          "lon": 32.7845755
-        },
-        {
-          "name": "Demetgül",
-          "lat": 39.96265,
-          "lon": 32.7945377
-        },
-        {
-          "name": "Demetlale",
-          "lat": 39.9634391,
-          "lon": 32.7902555
-        },
-        {
-          "name": "Demetevler",
-          "lat": 39.9687718,
-          "lon": 32.7846709
-        },
-        {
-          "name": "Mehmet Akif Ersoy",
-          "lat": 39.9662907,
-          "lon": 32.7715145
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 445676,
-      "identityKey": "5e2802589c22acc92748ad9657e68197a64900fc2089b3beced7513d23e4fd56",
-      "sourcePath": "/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-05-01-445676",
-      "sourceUrl": "https://kesintivar.com/ankara/yenimahalle/elektrik/11-aralik-2026-yenimahalle-ankara-elektrik-kesintisi-05-01-445676",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 48,
-      "districtName": "Yenimahalle",
-      "districtSlug": "yenimahalle",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-11T05:01:00+00:00",
-      "estimatedEndAt": "2026-12-11T14:30:00+00:00",
-      "endedAt": "2026-12-11T14:30:00+00:00",
-      "durationMinutes": 569,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "YENİMAHALLE, MACUN",
-      "neighborhoodName": "Macun",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Macun"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Macun",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Macun",
-          "lat": 39.9576269,
-          "lon": 32.758509
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-11T12:13:34+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     }
   ]

@@ -3,22 +3,22 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "district": {
     "id": 54,
     "name": "Polatlı",
     "slug": "polatli",
-    "lastCheckedAt": "2026-12-13 00:12:24",
+    "lastCheckedAt": "2026-12-13 21:08:04",
     "activeCount": 0,
-    "plannedCount": 7,
+    "plannedCount": 6,
     "completedCount": 22,
-    "electricCount": 27,
+    "electricCount": 26,
     "waterCount": 2,
-    "totalCount": 29,
+    "totalCount": 28,
     "neighborhoodCount": 99,
     "neighborhoods": [
       {
@@ -2507,7 +2507,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448711,
@@ -2599,7 +2599,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448645,
@@ -2670,7 +2670,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448710,
@@ -2731,7 +2731,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448713,
@@ -2808,7 +2808,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 448712,
@@ -2889,7 +2889,177 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
+    },
+    {
+      "id": 453732,
+      "identityKey": "ce3941f877edb8de017eeb74ef9a13d731fde18e9a3db9e9170843b03c6c03c8",
+      "sourcePath": "/ankara/polatli/elektrik/13-aralik-2026-polatli-ankara-elektrik-kesintisi-06-30-453732",
+      "sourceUrl": "https://kesintivar.com/ankara/polatli/elektrik/13-aralik-2026-polatli-ankara-elektrik-kesintisi-06-30-453732",
+      "province": "Ankara",
+      "provinceSlug": "ankara",
+      "districtId": 54,
+      "districtName": "Polatlı",
+      "districtSlug": "polatli",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-13T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-13T14:30:00+00:00",
+      "endedAt": "2026-12-13T14:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
+      "rawArea": "POLATLI, KARGALI",
+      "neighborhoodName": "Kargalı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kargalı",
+        "Kızılcakışla",
+        "Eskiköseler",
+        "Gülveren",
+        "Yeniköseler",
+        "Taşpınar",
+        "Kayabaşı",
+        "Babayakup"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kargalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kızılcakışla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aşkar Yaylası Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yaylabeyi",
+            "Kaş"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Eskiköseler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Orta Eskiköseler"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Gülveren",
+          "sokaklar": [
+            "133. Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeniköseler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Taşpınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kayabaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Babayakup",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "133. Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Aşkar Yaylası Küme Evleri",
+        "Yaylabeyi",
+        "Kaş",
+        "Orta Eskiköseler"
+      ],
+      "coordinates": [
+        {
+          "name": "Babayakup",
+          "lat": 39.595036,
+          "lon": 32.402325
+        },
+        {
+          "name": "Kargalı",
+          "lat": 39.5889764,
+          "lon": 32.2580767
+        },
+        {
+          "name": "Kızılcakışla",
+          "lat": 39.5136116,
+          "lon": 32.3293168
+        },
+        {
+          "name": "Taşpınar",
+          "lat": 39.565151,
+          "lon": 32.326954
+        },
+        {
+          "name": "Yeniköseler",
+          "lat": 39.7368113,
+          "lon": 31.9279907
+        },
+        {
+          "name": "Kayabaşı",
+          "lat": 39.556938,
+          "lon": 32.3629
+        },
+        {
+          "name": "Gülveren",
+          "lat": 39.5705397,
+          "lon": 32.1365109
+        }
+      ],
+      "provider": {
+        "name": "Başkent EDAŞ",
+        "attribution": "Başkent EDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-13T12:10:52+00:00",
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 441255,
@@ -2902,10 +3072,10 @@
       "districtName": "Polatlı",
       "districtSlug": "polatli",
       "serviceType": "elektrik",
-      "status": "planli",
+      "status": "tamamlandi",
       "startsAt": "2026-12-13T06:30:00+00:00",
       "estimatedEndAt": "2026-12-13T14:30:00+00:00",
-      "endedAt": null,
+      "endedAt": "2026-12-13T14:30:00+00:00",
       "durationMinutes": 480,
       "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
       "rawArea": "POLATLI, KARGALI",
@@ -3059,7 +3229,7 @@
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:44:56.856Z"
+      "detailFetchedAt": "2026-12-13T21:55:23.850Z"
     },
     {
       "id": 450673,
@@ -3108,7 +3278,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -3267,7 +3437,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -3334,7 +3504,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T12:11:38+00:00",
@@ -3401,7 +3571,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
@@ -3454,7 +3624,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
@@ -3521,7 +3691,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-12T00:10:18+00:00",
@@ -3574,7 +3744,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3627,7 +3797,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3680,7 +3850,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T12:13:34+00:00",
@@ -3863,7 +4033,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-08T12:14:06+00:00",
@@ -3916,7 +4086,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -3963,7 +4133,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -4016,7 +4186,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -4069,7 +4239,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-11T00:11:11+00:00",
@@ -4122,7 +4292,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-10T12:13:25+00:00",
@@ -4197,7 +4367,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-07T12:10:38+00:00",
@@ -4287,7 +4457,7 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-07T12:10:38+00:00",
@@ -4352,142 +4522,10 @@
       "provider": {
         "name": "Başkent EDAŞ",
         "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
+        "lastSuccessScrapedAt": "2026-12-13T12:12:54+00:00"
       },
       "repairProgress": null,
       "scrapedAt": "2026-12-07T12:10:38+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 441314,
-      "identityKey": "7e58ba4d223048c9e5f2e2ecd0452feb6645e11845e84f2014c55746f142c0da",
-      "sourcePath": "/ankara/polatli/elektrik/10-aralik-2026-polatli-ankara-elektrik-kesintisi-06-00-441314",
-      "sourceUrl": "https://kesintivar.com/ankara/polatli/elektrik/10-aralik-2026-polatli-ankara-elektrik-kesintisi-06-00-441314",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 54,
-      "districtName": "Polatlı",
-      "districtSlug": "polatli",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-10T06:00:00+00:00",
-      "estimatedEndAt": "2026-12-10T14:00:00+00:00",
-      "endedAt": "2026-12-10T14:00:00+00:00",
-      "durationMinutes": 480,
-      "cause": "ŞEBEKE İYİLEŞTİRME ÇALIŞMALARI",
-      "rawArea": "POLATLI, ŞEHİTLİK",
-      "neighborhoodName": "Şehitlik",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Şehitlik"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Şehitlik",
-          "sokaklar": [
-            "Seyran Sokak",
-            "Aygün Sokak"
-          ],
-          "caddeler": [
-            "Elçibey Caddesi",
-            "Karacabey Caddesi"
-          ],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [
-        "Seyran Sokak",
-        "Aygün Sokak"
-      ],
-      "avenues": [
-        "Elçibey Caddesi",
-        "Karacabey Caddesi"
-      ],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Şehitlik",
-          "lat": 39.5821905,
-          "lon": 32.1259406
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-10T12:13:25+00:00",
-      "detailFetchedAt": "2026-12-13T00:42:03.585Z"
-    },
-    {
-      "id": 436553,
-      "identityKey": "27e17fc51cd71f61fed2924c8d4827729991529aae7dbfb67afa6e538227a677",
-      "sourcePath": "/ankara/polatli/elektrik/9-aralik-2026-polatli-ankara-elektrik-kesintisi-11-56-436553",
-      "sourceUrl": "https://kesintivar.com/ankara/polatli/elektrik/9-aralik-2026-polatli-ankara-elektrik-kesintisi-11-56-436553",
-      "province": "Ankara",
-      "provinceSlug": "ankara",
-      "districtId": 54,
-      "districtName": "Polatlı",
-      "districtSlug": "polatli",
-      "serviceType": "elektrik",
-      "status": "tamamlandi",
-      "startsAt": "2026-12-09T11:56:00+00:00",
-      "estimatedEndAt": null,
-      "endedAt": "2026-12-09T12:16:00+00:00",
-      "durationMinutes": 20,
-      "cause": "ŞEBEKE ARIZASI",
-      "rawArea": "POLATLI, GAZİ, YENİDOĞAN",
-      "neighborhoodName": "Gazi",
-      "neighborhoodCount": 1,
-      "neighborhoodNames": [
-        "Gazi",
-        "Yenidoğan"
-      ],
-      "affectedGroups": [
-        {
-          "mahalle": "Gazi",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        },
-        {
-          "mahalle": "Yenidoğan",
-          "sokaklar": [],
-          "caddeler": [],
-          "bulvarlar": [],
-          "yerler": [],
-          "koy": false
-        }
-      ],
-      "streets": [],
-      "avenues": [],
-      "boulevards": [],
-      "places": [],
-      "coordinates": [
-        {
-          "name": "Yenidoğan",
-          "lat": 39.6901737,
-          "lon": 32.2669835
-        },
-        {
-          "name": "Gazi",
-          "lat": 39.586475,
-          "lon": 32.1407096
-        }
-      ],
-      "provider": {
-        "name": "Başkent EDAŞ",
-        "attribution": "Başkent EDAŞ",
-        "lastSuccessScrapedAt": "2026-12-13T00:11:51+00:00"
-      },
-      "repairProgress": null,
-      "scrapedAt": "2026-12-09T12:14:07+00:00",
       "detailFetchedAt": "2026-12-13T00:42:03.585Z"
     }
   ]

@@ -3,26 +3,26 @@
     "province": "Ankara",
     "provinceSlug": "ankara",
     "source": "https://kesintivar.com/ankara",
-    "syncedAt": "2026-12-13T00:44:56.856Z",
-    "syncDurationMs": 61277,
-    "detailEnrichedCount": 262,
+    "syncedAt": "2026-12-13T21:55:23.850Z",
+    "syncDurationMs": 61563,
+    "detailEnrichedCount": 340,
     "schemaVersion": "1.0.0"
   },
   "summary": {
-    "activeElectric": 35,
+    "activeElectric": 31,
     "activeWater": 0,
-    "totalActive": 35,
-    "totalPlanned": 227,
-    "totalCompleted": 512,
-    "totalOutages": 774,
+    "totalActive": 31,
+    "totalPlanned": 207,
+    "totalCompleted": 513,
+    "totalOutages": 751,
     "districtCount": 25,
     "affectedDistrictCount": 24,
     "byService": {
       "elektrik": {
-        "aktif": 35,
-        "planli": 227,
-        "tamamlandi": 497,
-        "toplam": 759
+        "aktif": 31,
+        "planli": 207,
+        "tamamlandi": 498,
+        "toplam": 736
       },
       "su": {
         "aktif": 0,
@@ -37,25 +37,25 @@
       "id": 966,
       "name": "Akyurt",
       "slug": "akyurt",
-      "activeCount": 1,
-      "plannedCount": 11,
-      "completedCount": 20,
-      "electricCount": 32,
-      "waterCount": 0,
-      "totalCount": 32,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "activeCount": 0,
+      "plannedCount": 9,
+      "completedCount": 22,
+      "electricCount": 29,
+      "waterCount": 2,
+      "totalCount": 31,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 40,
       "name": "Altındağ",
       "slug": "altindag",
-      "activeCount": 2,
-      "plannedCount": 20,
+      "activeCount": 0,
+      "plannedCount": 18,
       "completedCount": 20,
-      "electricCount": 42,
+      "electricCount": 38,
       "waterCount": 0,
-      "totalCount": 42,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 38,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 59,
@@ -67,91 +67,91 @@
       "electricCount": 22,
       "waterCount": 0,
       "totalCount": 22,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 967,
       "name": "Bala",
       "slug": "bala",
-      "activeCount": 0,
+      "activeCount": 1,
       "plannedCount": 4,
       "completedCount": 20,
-      "electricCount": 24,
+      "electricCount": 25,
       "waterCount": 0,
-      "totalCount": 24,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 25,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 49,
       "name": "Beypazarı",
       "slug": "beypazari",
       "activeCount": 0,
-      "plannedCount": 4,
-      "completedCount": 22,
-      "electricCount": 24,
-      "waterCount": 2,
-      "totalCount": 26,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "plannedCount": 3,
+      "completedCount": 21,
+      "electricCount": 23,
+      "waterCount": 1,
+      "totalCount": 24,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 60,
       "name": "Çamlıdere",
       "slug": "camlidere",
-      "activeCount": 0,
+      "activeCount": 1,
       "plannedCount": 8,
       "completedCount": 20,
-      "electricCount": 28,
+      "electricCount": 29,
       "waterCount": 0,
-      "totalCount": 28,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 29,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 41,
       "name": "Çankaya",
       "slug": "cankaya",
-      "activeCount": 10,
+      "activeCount": 0,
       "plannedCount": 27,
       "completedCount": 20,
-      "electricCount": 57,
+      "electricCount": 47,
       "waterCount": 0,
-      "totalCount": 57,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 47,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 61,
       "name": "Çubuk",
       "slug": "cubuk",
-      "activeCount": 1,
-      "plannedCount": 12,
-      "completedCount": 22,
-      "electricCount": 33,
-      "waterCount": 2,
-      "totalCount": 35,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "activeCount": 0,
+      "plannedCount": 9,
+      "completedCount": 20,
+      "electricCount": 29,
+      "waterCount": 0,
+      "totalCount": 29,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 56,
       "name": "Elmadağ",
       "slug": "elmadag",
-      "activeCount": 3,
+      "activeCount": 0,
       "plannedCount": 6,
       "completedCount": 20,
-      "electricCount": 29,
+      "electricCount": 26,
       "waterCount": 0,
-      "totalCount": 29,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 26,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 42,
       "name": "Etimesgut",
       "slug": "etimesgut",
-      "activeCount": 3,
+      "activeCount": 2,
       "plannedCount": 30,
       "completedCount": 20,
-      "electricCount": 53,
+      "electricCount": 52,
       "waterCount": 0,
-      "totalCount": 53,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 52,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 57,
@@ -163,31 +163,31 @@
       "electricCount": 21,
       "waterCount": 0,
       "totalCount": 21,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 43,
       "name": "Gölbaşı",
       "slug": "golbasi",
-      "activeCount": 2,
+      "activeCount": 7,
       "plannedCount": 16,
-      "completedCount": 22,
-      "electricCount": 38,
-      "waterCount": 2,
-      "totalCount": 40,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "completedCount": 20,
+      "electricCount": 43,
+      "waterCount": 0,
+      "totalCount": 43,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 58,
       "name": "Güdül",
       "slug": "gudul",
-      "activeCount": 0,
+      "activeCount": 1,
       "plannedCount": 1,
       "completedCount": 20,
-      "electricCount": 21,
+      "electricCount": 22,
       "waterCount": 0,
-      "totalCount": 21,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 22,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 50,
@@ -199,103 +199,103 @@
       "electricCount": 23,
       "waterCount": 0,
       "totalCount": 23,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 51,
       "name": "Kahramankazan",
       "slug": "kahramankazan",
-      "activeCount": 0,
+      "activeCount": 4,
       "plannedCount": 10,
       "completedCount": 20,
-      "electricCount": 30,
+      "electricCount": 34,
       "waterCount": 0,
-      "totalCount": 30,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 34,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 62,
       "name": "Kalecik",
       "slug": "kalecik",
-      "activeCount": 0,
+      "activeCount": 1,
       "plannedCount": 1,
       "completedCount": 19,
-      "electricCount": 20,
+      "electricCount": 21,
       "waterCount": 0,
-      "totalCount": 20,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 21,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 44,
       "name": "Keçiören",
       "slug": "kecioren",
-      "activeCount": 4,
-      "plannedCount": 15,
+      "activeCount": 10,
+      "plannedCount": 14,
       "completedCount": 20,
-      "electricCount": 39,
+      "electricCount": 44,
       "waterCount": 0,
-      "totalCount": 39,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 44,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 52,
       "name": "Kızılcahamam",
       "slug": "kizilcahamam",
-      "activeCount": 0,
+      "activeCount": 2,
       "plannedCount": 3,
       "completedCount": 19,
-      "electricCount": 22,
+      "electricCount": 24,
       "waterCount": 0,
-      "totalCount": 22,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 24,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 45,
       "name": "Mamak",
       "slug": "mamak",
-      "activeCount": 2,
-      "plannedCount": 19,
+      "activeCount": 0,
+      "plannedCount": 12,
       "completedCount": 20,
-      "electricCount": 41,
+      "electricCount": 32,
       "waterCount": 0,
-      "totalCount": 41,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 32,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 53,
       "name": "Nallıhan",
       "slug": "nallihan",
-      "activeCount": 0,
-      "plannedCount": 2,
+      "activeCount": 1,
+      "plannedCount": 1,
       "completedCount": 20,
       "electricCount": 22,
       "waterCount": 0,
       "totalCount": 22,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 54,
       "name": "Polatlı",
       "slug": "polatli",
       "activeCount": 0,
-      "plannedCount": 7,
+      "plannedCount": 6,
       "completedCount": 22,
-      "electricCount": 27,
+      "electricCount": 26,
       "waterCount": 2,
-      "totalCount": 29,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "totalCount": 28,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 46,
       "name": "Pursaklar",
       "slug": "pursaklar",
-      "activeCount": 2,
-      "plannedCount": 6,
-      "completedCount": 21,
-      "electricCount": 27,
-      "waterCount": 2,
+      "activeCount": 0,
+      "plannedCount": 5,
+      "completedCount": 24,
+      "electricCount": 25,
+      "waterCount": 4,
       "totalCount": 29,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 55,
@@ -307,31 +307,31 @@
       "electricCount": 20,
       "waterCount": 0,
       "totalCount": 20,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 47,
       "name": "Sincan",
       "slug": "sincan",
-      "activeCount": 1,
-      "plannedCount": 14,
-      "completedCount": 21,
-      "electricCount": 35,
-      "waterCount": 1,
-      "totalCount": 36,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "activeCount": 0,
+      "plannedCount": 13,
+      "completedCount": 20,
+      "electricCount": 33,
+      "waterCount": 0,
+      "totalCount": 33,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     },
     {
       "id": 48,
       "name": "Yenimahalle",
       "slug": "yenimahalle",
-      "activeCount": 3,
+      "activeCount": 0,
       "plannedCount": 6,
-      "completedCount": 24,
-      "electricCount": 29,
-      "waterCount": 4,
-      "totalCount": 33,
-      "lastCheckedAt": "2026-12-13 00:12:24"
+      "completedCount": 26,
+      "electricCount": 26,
+      "waterCount": 6,
+      "totalCount": 32,
+      "lastCheckedAt": "2026-12-13 21:08:04"
     }
   ]
 }
