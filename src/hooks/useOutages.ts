@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import type {
   ApiEnvelope,
   DistrictSummary,
@@ -25,70 +25,97 @@ export function buildOutageQueryString(filters: OutageQueryFilters): string {
 
 export function useOutages(
   filters: OutageQueryFilters,
-  initialData?: { items: OutageRecord[]; total: number; totalPages: number }
+  initialData?: {
+    items: OutageRecord[];
+    total: number;
+    totalPages: number;
+  },
 ) {
-  const [items, setItems] = useState<OutageRecord[]>(initialData?.items ?? []);
-  const [total, setTotal] = useState<number>(initialData?.total ?? 0);
-  const [totalPages, setTotalPages] = useState<number>(
-    initialData?.totalPages ?? 1
-  );
-  const [loading, setLoading] = useState<boolean>(!initialData);
-  const [error, setError] = useState<string | null>(null);
-  const [reloadTick, setReloadTick] = useState<number>(0);
+  const [reloadTick, setReloadTick] = useState(0);
 
   const queryString = buildOutageQueryString(filters);
-  const skipInitialRef = useRef<boolean>(Boolean(initialData));
+  const requestKey = `${queryString}|${reloadTick}`;
+
+  const [result, setResult] = useState<{
+    key: string | null;
+    items: OutageRecord[];
+    total: number;
+    totalPages: number;
+    error: string | null;
+  }>(() => ({
+    key: initialData ? requestKey : null,
+    items: initialData?.items ?? [],
+    total: initialData?.total ?? 0,
+    totalPages: initialData?.totalPages ?? 1,
+    error: null,
+  }));
+
+  const loading = result.key !== requestKey;
 
   const refetch = useCallback(() => {
-    skipInitialRef.current = false;
-    setLoading(true);
-    setError(null);
-    setReloadTick((t) => t + 1);
+    setReloadTick((prev) => prev + 1);
   }, []);
 
   useEffect(() => {
-    if (skipInitialRef.current) {
-      skipInitialRef.current = false;
-      return;
-    }
-
-    let cancelled = false;
     const controller = new AbortController();
+    let cancelled = false;
 
-    fetch(`/api/v1/kesintiler?${queryString}`, { signal: controller.signal })
-      .then(async (res) => {
-        const json = (await res.json()) as ApiEnvelope<OutageRecord[]>;
-        if (!res.ok || !json.ok) {
-          throw new Error(json.error ?? "Veri yüklenemedi.");
+    async function loadOutages() {
+      try {
+        const response = await fetch(`/api/v1/kesintiler?${queryString}`, {
+          signal: controller.signal,
+          cache: "no-store",
+        });
+
+        const json = (await response.json()) as ApiEnvelope<OutageRecord[]>;
+
+        if (!response.ok || !json.ok) {
+          throw new Error(json.error ?? "Kesinti verileri yüklenemedi.");
         }
-        return json;
-      })
-      .then((json) => {
+
         if (cancelled) return;
-        setItems(json.data);
-        setTotal(json.meta.total ?? json.data.length);
-        setTotalPages(json.meta.totalPages ?? 1);
-        setError(null);
-      })
-      .catch((err) => {
-        if (cancelled || (err instanceof Error && err.name === "AbortError")) {
+
+        setResult({
+          key: requestKey,
+          items: json.data,
+          total: json.meta.total ?? json.data.length,
+          totalPages: Math.max(1, json.meta.totalPages ?? 1),
+          error: null,
+        });
+      } catch (error) {
+        if (cancelled || controller.signal.aborted) {
           return;
         }
-        setError(err instanceof Error ? err.message : "Bilinmeyen hata");
-      })
-      .finally(() => {
-        if (!cancelled) {
-          setLoading(false);
-        }
-      });
+
+        setResult({
+          key: requestKey,
+          items: [],
+          total: 0,
+          totalPages: 1,
+          error:
+            error instanceof Error
+              ? error.message
+              : "Beklenmeyen bir hata oluştu.",
+        });
+      }
+    }
+
+    void loadOutages();
 
     return () => {
       cancelled = true;
       controller.abort();
     };
-  }, [queryString, reloadTick]);
+  }, [queryString, requestKey]);
 
-  return { items, total, totalPages, loading, error, refetch };
+  return {
+    items: result.items,
+    total: result.total,
+    totalPages: result.totalPages,
+    loading,
+    error: loading ? null : result.error,
+    refetch,
+  };
 }
 
 export function useAnkaraSummary() {
@@ -106,13 +133,13 @@ export function useAnkaraSummary() {
           json: ApiEnvelope<{
             summary: OutageSummary;
             districts: DistrictSummary[];
-          }>
+          }>,
         ) => {
           if (cancelled || !json.ok) return;
           setSummary(json.data.summary);
           setDistricts(json.data.districts);
           setSyncedAt(json.meta.syncedAt);
-        }
+        },
       )
       .finally(() => {
         if (!cancelled) setLoading(false);

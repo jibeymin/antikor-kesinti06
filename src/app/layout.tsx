@@ -1,10 +1,64 @@
 import type { Metadata } from "next";
+import { Plus_Jakarta_Sans } from "next/font/google";
+
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+
+import "leaflet/dist/leaflet.css";
 import "./globals.css";
+const themeInitializationScript = `
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem(
+        "antikor-kesinti-theme"
+      );
+
+      var theme =
+        savedTheme === "light"
+          ? "light"
+          : "dark";
+
+      document.documentElement.setAttribute(
+        "data-theme",
+        theme
+      );
+    } catch (error) {
+      document.documentElement.setAttribute(
+        "data-theme",
+        "dark"
+      );
+    }
+  })();
+`;
+const plusJakartaSans = Plus_Jakarta_Sans({
+  subsets: ["latin", "latin-ext"],
+  variable: "--font-plus-jakarta",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  title: "Ankara Kesinti Sistemi | Elektrik & Su Kesintileri + Açık API",
+  title: "Antikor | Ankara Elektrik ve Su Kesintileri",
+
   description:
-    "Ankara il ve 25 ilçe elektrik ve su kesintilerini anlık takip eden, GitHub ve Vercel üzerinden çalışan açık veri & API platformu.",
+    "Ankara ve 25 ilçesindeki elektrik ve su kesintilerini takip edin. Aktif, planlı ve tamamlanan kesintileri inceleyin.",
+
+  applicationName: "Antikor Kesinti",
+
+  keywords: [
+    "Antikor",
+    "Ankara",
+    "Elektrik kesintisi",
+    "Su kesintisi",
+    "ASKİ",
+    "Başkent EDAŞ",
+    "Ankara kesintileri",
+  ],
+
+  icons: {
+    icon: "/branding/antikor-logo.png",
+    apple: "/branding/antikor-logo.png",
+  },
 };
 
 export default function RootLayout({
@@ -13,9 +67,33 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="tr">
-      <body className="min-h-screen bg-[var(--bg-canvas)] font-sans text-[var(--text-primary)] antialiased">
-        {children}
+    <html lang="tr" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: themeInitializationScript,
+          }}
+        />
+      </head>
+      <body
+        className={`
+          ${plusJakartaSans.variable}
+          ${plusJakartaSans.className}
+          min-h-screen
+          bg-[var(--bg-canvas)]
+          text-[var(--text-primary)]
+          antialiased
+        `}
+      >
+        <ThemeProvider>
+          <div className="flex min-h-screen flex-col">
+            <Navbar />
+
+            <div className="flex-1">{children}</div>
+
+            <Footer />
+          </div>
+        </ThemeProvider>
       </body>
     </html>
   );
