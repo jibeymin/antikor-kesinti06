@@ -2,7 +2,7 @@ import { handleOptions, jsonError, jsonOk } from "@/lib/api/cors";
 import {
   filterOutages,
   parseOutageQuery,
-  readMasterDataset,
+  readDatasetForQuery,
 } from "@/lib/data/outage-service";
 
 export async function OPTIONS() {
@@ -14,9 +14,15 @@ export async function GET(request: Request) {
     const { searchParams } = new URL(request.url);
     const forceLive = searchParams.get("live") === "1";
     const filters = parseOutageQuery(searchParams);
-    const dataset = await readMasterDataset({ forceLive });
+    const { dataset } = await readDatasetForQuery({
+      forceLive,
+      il: filters.il,
+    });
 
-    const filtered = filterOutages(dataset.outages, filters);
+    const filtered = filterOutages(dataset.outages, {
+      ...filters,
+      il: undefined,
+    });
 
     return jsonOk(filtered.items, {
       syncedAt: dataset.meta.syncedAt,
@@ -26,6 +32,7 @@ export async function GET(request: Request) {
       limit: filtered.limit,
       totalPages: filtered.totalPages,
       filters: {
+        il: filters.il ?? dataset.meta.provinceSlug,
         ilce: filters.ilce ?? null,
         servis: filters.servis ?? null,
         durum: filters.durum ?? null,

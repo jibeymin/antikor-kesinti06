@@ -1,0 +1,2765 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 112,
+    "name": "Kahta",
+    "slug": "kahta",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 2,
+    "completedCount": 20,
+    "electricCount": 22,
+    "waterCount": 0,
+    "totalCount": 22,
+    "neighborhoodCount": 22,
+    "neighborhoods": [
+      {
+        "name": "Akıncılar Atatürk",
+        "slug": "akincilar-ataturk"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Bağlar",
+        "slug": "baglar"
+      },
+      {
+        "name": "Bayraktar",
+        "slug": "bayraktar"
+      },
+      {
+        "name": "Cami",
+        "slug": "cami"
+      },
+      {
+        "name": "Çamlıca",
+        "slug": "camlica"
+      },
+      {
+        "name": "Çobanlı",
+        "slug": "cobanli"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Fırat",
+        "slug": "firat"
+      },
+      {
+        "name": "Gazi",
+        "slug": "gazi"
+      },
+      {
+        "name": "Girne",
+        "slug": "girne"
+      },
+      {
+        "name": "Hürriyet",
+        "slug": "hurriyet"
+      },
+      {
+        "name": "Kangülü",
+        "slug": "kangulu"
+      },
+      {
+        "name": "Karşıyaka",
+        "slug": "karsiyaka"
+      },
+      {
+        "name": "Kılavuz",
+        "slug": "kilavuz"
+      },
+      {
+        "name": "Menderes",
+        "slug": "menderes"
+      },
+      {
+        "name": "Şeyhbaba",
+        "slug": "seyhbaba"
+      },
+      {
+        "name": "Soğuksu",
+        "slug": "soguksu"
+      },
+      {
+        "name": "Turgut Özal",
+        "slug": "turgut-ozal"
+      },
+      {
+        "name": "Yavuz Selim",
+        "slug": "yavuz-selim"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            38.6260986,
+            37.5969314
+          ],
+          [
+            38.6444395,
+            37.6208264
+          ],
+          [
+            38.6513745,
+            37.6241604
+          ],
+          [
+            38.6941525,
+            37.6274944
+          ],
+          [
+            38.7213745,
+            37.6258314
+          ],
+          [
+            38.7497176,
+            37.6272123
+          ],
+          [
+            38.7830505,
+            37.6405484
+          ],
+          [
+            38.8011015,
+            37.6433253
+          ],
+          [
+            38.8216626,
+            37.6430433
+          ],
+          [
+            38.8568563,
+            37.6509608
+          ],
+          [
+            38.8570346,
+            37.6550031
+          ],
+          [
+            38.8472135,
+            37.6627653
+          ],
+          [
+            38.8169457,
+            37.6695586
+          ],
+          [
+            38.8058315,
+            37.6819304
+          ],
+          [
+            38.8102501,
+            37.6935729
+          ],
+          [
+            38.8269346,
+            37.6977764
+          ],
+          [
+            38.8494686,
+            37.6911084
+          ],
+          [
+            38.8583646,
+            37.6926169
+          ],
+          [
+            38.8800766,
+            37.7065895
+          ],
+          [
+            38.8958757,
+            37.7125281
+          ],
+          [
+            38.9126325,
+            37.7129402
+          ],
+          [
+            38.9148326,
+            37.7250537
+          ],
+          [
+            38.9030795,
+            37.7320202
+          ],
+          [
+            38.9053399,
+            37.7411986
+          ],
+          [
+            38.924183,
+            37.7479293
+          ],
+          [
+            38.9586119,
+            37.7529806
+          ],
+          [
+            38.9645243,
+            37.76372
+          ],
+          [
+            38.9552593,
+            37.7726932
+          ],
+          [
+            38.9541625,
+            37.7986073
+          ],
+          [
+            38.9507782,
+            37.8050392
+          ],
+          [
+            38.9413307,
+            37.8078404
+          ],
+          [
+            38.9211768,
+            37.80146
+          ],
+          [
+            38.9016074,
+            37.7916936
+          ],
+          [
+            38.8968009,
+            37.793864
+          ],
+          [
+            38.8981651,
+            37.8045723
+          ],
+          [
+            38.9207979,
+            37.826398
+          ],
+          [
+            38.9072299,
+            37.8368679
+          ],
+          [
+            38.9066425,
+            37.8418055
+          ],
+          [
+            38.916707,
+            37.8495442
+          ],
+          [
+            38.9202,
+            37.8621931
+          ],
+          [
+            38.9077093,
+            37.8749312
+          ],
+          [
+            38.9079204,
+            37.8898005
+          ],
+          [
+            38.9089806,
+            37.8957768
+          ],
+          [
+            38.921731,
+            37.9129404
+          ],
+          [
+            38.9296922,
+            37.9293517
+          ],
+          [
+            38.9357396,
+            37.9485567
+          ],
+          [
+            38.92712,
+            37.9522738
+          ],
+          [
+            38.9108475,
+            37.9459581
+          ],
+          [
+            38.8967575,
+            37.9364168
+          ],
+          [
+            38.8866232,
+            37.925494
+          ],
+          [
+            38.8426206,
+            37.9072729
+          ],
+          [
+            38.8224321,
+            37.91105
+          ],
+          [
+            38.7997177,
+            37.9216636
+          ],
+          [
+            38.7941441,
+            37.9316035
+          ],
+          [
+            38.7871164,
+            37.9376814
+          ],
+          [
+            38.7808703,
+            37.954742
+          ],
+          [
+            38.7671326,
+            37.9781621
+          ],
+          [
+            38.7620986,
+            37.981816
+          ],
+          [
+            38.7471052,
+            37.9835858
+          ],
+          [
+            38.7287134,
+            37.9809398
+          ],
+          [
+            38.7068202,
+            37.9709474
+          ],
+          [
+            38.6825268,
+            37.9646233
+          ],
+          [
+            38.6857534,
+            37.9802267
+          ],
+          [
+            38.6651031,
+            37.9750577
+          ],
+          [
+            38.6464234,
+            37.9752933
+          ],
+          [
+            38.6332702,
+            37.9709963
+          ],
+          [
+            38.6363107,
+            37.9609038
+          ],
+          [
+            38.6446732,
+            37.9515549
+          ],
+          [
+            38.6286598,
+            37.9484126
+          ],
+          [
+            38.6248231,
+            37.9516705
+          ],
+          [
+            38.6191572,
+            37.9518141
+          ],
+          [
+            38.6050752,
+            37.9443721
+          ],
+          [
+            38.5583679,
+            37.9311534
+          ],
+          [
+            38.5516504,
+            37.9248581
+          ],
+          [
+            38.5507872,
+            37.9211828
+          ],
+          [
+            38.5460946,
+            37.919129
+          ],
+          [
+            38.5313756,
+            37.9206288
+          ],
+          [
+            38.5144752,
+            37.9187968
+          ],
+          [
+            38.5075467,
+            37.9221575
+          ],
+          [
+            38.4954809,
+            37.9122923
+          ],
+          [
+            38.4968425,
+            37.906765
+          ],
+          [
+            38.4941978,
+            37.9013658
+          ],
+          [
+            38.4874298,
+            37.8958508
+          ],
+          [
+            38.4867459,
+            37.8909559
+          ],
+          [
+            38.4896051,
+            37.8837096
+          ],
+          [
+            38.4697028,
+            37.8819378
+          ],
+          [
+            38.4663319,
+            37.8736678
+          ],
+          [
+            38.4696585,
+            37.8629528
+          ],
+          [
+            38.4630918,
+            37.8557972
+          ],
+          [
+            38.4658469,
+            37.8525457
+          ],
+          [
+            38.4613306,
+            37.8508378
+          ],
+          [
+            38.462421,
+            37.844162
+          ],
+          [
+            38.46807,
+            37.8348018
+          ],
+          [
+            38.4820175,
+            37.8294803
+          ],
+          [
+            38.4819316,
+            37.8255483
+          ],
+          [
+            38.4966086,
+            37.8167682
+          ],
+          [
+            38.5033034,
+            37.8080209
+          ],
+          [
+            38.5037298,
+            37.7793729
+          ],
+          [
+            38.5062201,
+            37.7731819
+          ],
+          [
+            38.5051462,
+            37.7534457
+          ],
+          [
+            38.500603,
+            37.737765
+          ],
+          [
+            38.5032307,
+            37.7260329
+          ],
+          [
+            38.4960291,
+            37.7162782
+          ],
+          [
+            38.4952903,
+            37.6999654
+          ],
+          [
+            38.4926985,
+            37.6922077
+          ],
+          [
+            38.4878993,
+            37.68841
+          ],
+          [
+            38.4809991,
+            37.6760723
+          ],
+          [
+            38.4512663,
+            37.6541264
+          ],
+          [
+            38.4642505,
+            37.6472672
+          ],
+          [
+            38.4837341,
+            37.6518882
+          ],
+          [
+            38.5167743,
+            37.6438549
+          ],
+          [
+            38.5310686,
+            37.6506157
+          ],
+          [
+            38.5420194,
+            37.6597322
+          ],
+          [
+            38.5527052,
+            37.6585986
+          ],
+          [
+            38.561141,
+            37.6456958
+          ],
+          [
+            38.5868037,
+            37.6302334
+          ],
+          [
+            38.6260986,
+            37.5969314
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 461153,
+      "identityKey": "2baea57d3acffd7ea78df8fc7e8991544aa5a2cda8fde17e2b5ff6dfe546847a",
+      "sourcePath": "/adiyaman/kahta/elektrik/18-aralik-2026-kahta-adiyaman-elektrik-kesintisi-07-00-461153",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/18-aralik-2026-kahta-adiyaman-elektrik-kesintisi-07-00-461153",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-18T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-18T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 300,
+      "cause": "AKEDAŞ BAKIM ONARIM ÇALIŞMASI",
+      "rawArea": "KAHTA, RÖLE EKİBİ ÇALIŞMASI Etkilenen bolgeler: ÇAMLICA (ÇAMLICA); CUMHURİYET (CUMHURİYET); DARDAĞAN (DARDAĞAN, ESENTEPE, MAHMUDİYE, SOFYA); DİKENLİ (DİKENLİ); ESKİTAŞ (DAMÜSTÜ, ESKİTAŞ); GÖÇERİ (BELİN, GÖÇERİ); GÜDÜLGE (GÜDÜLGE, KARAMAĞARA, SÜSÜK, TÜREŞİK); HAMZALAR (HAMZALAR, TEPEBAŞI); HASKÖY (HASKÖY); KARATAŞ (KARATAŞ); MENZİL (MENZİL); OLUKLU (AKÇAKENT, DOĞANTEPE, TERİYAN, TETA, YEŞİLTEPE); YENİKUŞAK (HÜSEYİNLİ, YENİKUŞAK); YEŞİLKAYA (YEŞİLKAYA)",
+      "neighborhoodName": "Dardağan",
+      "neighborhoodCount": 7,
+      "neighborhoodNames": [
+        "Dardağan",
+        "Eskitaş",
+        "Göçeri",
+        "Güdülge",
+        "Hamzalar",
+        "Oluklu",
+        "Yeşilkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Röle Ekibi Çalışması Etkilenen Bolgeler: Çamlıca (Çamlıca); Cumhuriyet (Cumhuriyet); Dardağan",
+            "Sofya); Dikenli (Dikenli); Eskitaş (Damüstü",
+            "Türeşik); Hamzalar",
+            "Tepebaşı); Hasköy (Hasköy); Karataş (Karataş); Menzil (Menzil); Oluklu (Akçakent",
+            "Yeşiltepe); Yenikuşak (Hüseyinli"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Dardağan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Esentepe Küme Evleri",
+            "Mahmudiye Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Eskitaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Göçeri (Belin"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Göçeri",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Güdülge"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Güdülge",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karamağara Küme Evleri",
+            "Süsük Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Hamzalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Oluklu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Doğantepe Küme Evleri",
+            "Teriyan Küme Evleri",
+            "Teta Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Röle Ekibi Çalışması Etkilenen Bolgeler: Çamlıca (Çamlıca); Cumhuriyet (Cumhuriyet); Dardağan",
+        "Sofya); Dikenli (Dikenli); Eskitaş (Damüstü",
+        "Türeşik); Hamzalar",
+        "Tepebaşı); Hasköy (Hasköy); Karataş (Karataş); Menzil (Menzil); Oluklu (Akçakent",
+        "Yeşiltepe); Yenikuşak (Hüseyinli",
+        "Esentepe Küme Evleri",
+        "Mahmudiye Küme Evleri",
+        "Göçeri (Belin",
+        "Güdülge",
+        "Karamağara Küme Evleri",
+        "Süsük Küme Evleri",
+        "Doğantepe Küme Evleri",
+        "Teriyan Küme Evleri",
+        "Teta Küme Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 461157,
+      "identityKey": "fa5e92394b675e3748d48ea2e63fe46e3f97cebc9420be0925e6f913701140e1",
+      "sourcePath": "/adiyaman/kahta/elektrik/18-aralik-2026-kahta-adiyaman-elektrik-kesintisi-06-30-461157",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/18-aralik-2026-kahta-adiyaman-elektrik-kesintisi-06-30-461157",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-18T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-18T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 450,
+      "cause": "TESİS ÇALIŞMASI",
+      "rawArea": "KAHTA, SAÇAR MÜHENDİSLİK TESİS ÇALIŞMASI Etkilenen bolgeler: ADALI (ADALI, HİNİÇ, SIRATUT); AKALIN (AKALIN); AKYILDIZ (AKYILDIZ); BEŞİKLİ (BEŞİKLİ); BOSTANLI (BOSTANLI); EKİNCİ (EKİNCİ, KERKAH); ERİKLİ (AKTOPRAK, ERİKLİ); İKİZCE (AKÇAVEREN, İKİZCE, KÜÇÜK TOMAK, PINARYOLU); KARAMAN (KARAMAN); TUĞLU (GEVAZİ); YAPRAKLI (DİKMETAŞ, KÖRGÜDAN, YAPRAKLI); YENİCE (YENİCE)",
+      "neighborhoodName": "Adalı",
+      "neighborhoodCount": 6,
+      "neighborhoodNames": [
+        "Adalı",
+        "Ekinci",
+        "Erikli",
+        "İkizce",
+        "Yapraklı",
+        "Yenice"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Saçar Mühendislik Tesis Çalışması Etkilenen Bolgeler: Adalı",
+            "Sıratut); Akalın (Akalın); Akyıldız (Akyıldız); Beşikli (Beşikli); Bostanlı (Bostanlı); Ekinci",
+            "Kerkah); Erikli (Aktoprak",
+            "Pınaryolu); Karaman (Karaman); Tuğlu (Gevazi); Yapraklı (Dikmetaş"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Adalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hiniç Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Ekinci",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Erikli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "İkizce (Akçaveren"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "İkizce",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Küçük Tomak Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yapraklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Körgüdan Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yenice",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Saçar Mühendislik Tesis Çalışması Etkilenen Bolgeler: Adalı",
+        "Sıratut); Akalın (Akalın); Akyıldız (Akyıldız); Beşikli (Beşikli); Bostanlı (Bostanlı); Ekinci",
+        "Kerkah); Erikli (Aktoprak",
+        "Pınaryolu); Karaman (Karaman); Tuğlu (Gevazi); Yapraklı (Dikmetaş",
+        "Hiniç Küme Evleri",
+        "İkizce (Akçaveren",
+        "Küçük Tomak Küme Evleri",
+        "Körgüdan Küme Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 427603,
+      "identityKey": "407220e3795b4330b4d4090adec5d1f75c6781e7e776d3dd58b5be299c7eeabf",
+      "sourcePath": "/adiyaman/kahta/elektrik/10-aralik-2026-kahta-adiyaman-elektrik-kesintisi-04-00-427603",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/10-aralik-2026-kahta-adiyaman-elektrik-kesintisi-04-00-427603",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T09:00:00+00:00",
+      "endedAt": "2026-12-10T09:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Kahta, Dardoğan,Akıncılar,Acıoğlu,Çamlıca,Göçeri,Besele,Mustafaçayır,Karataş = ,Hüseyinli,Yenikuşak,Hasköy,Eskitaş,Menzil,Ortaköy,Ulupınar,Koçyurdu = ,Elbeyli,Akçakent,Sarıtepe,Güdülge,Yeşilkaya,Damüstü,Oluklu,Karamagara = ,Cumhuriyet,Geldibuldu,Aktaş,Dikenli,Teryan,Bakacak ve Hamzalar Köyleri",
+      "neighborhoodName": "Çamlıca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamlıca",
+        "Göçeri",
+        "Ulupınar",
+        "Karataş",
+        "Yenikuşak",
+        "Hasköy",
+        "Eskitaş",
+        "Menzil",
+        "Oluklu",
+        "Güdülge",
+        "Yeşilkaya",
+        "Geldibuldu",
+        "Aktaş",
+        "Dikenli",
+        "Hamzalar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Cumhuriyet Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Dardoğan",
+            "Akıncılar",
+            "Acıoğlu",
+            "Besele",
+            "Koçyurdu =",
+            "Elbeyli",
+            "Sarıtepe",
+            "Teryan",
+            "Bakacak Ve"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çamlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çamlıca Küme Evleri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Göçeri",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ortaköy Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Ulupınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mustafaçayır Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karataş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yenikuşak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hüseyinli Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Hasköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Eskitaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Damüstü Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Menzil",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Oluklu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akçakent Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Güdülge",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karamağara Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Geldibuldu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Aktaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Dikenli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Hamzalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Cumhuriyet Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Dardoğan",
+        "Akıncılar",
+        "Acıoğlu",
+        "Besele",
+        "Koçyurdu =",
+        "Elbeyli",
+        "Sarıtepe",
+        "Teryan",
+        "Bakacak Ve",
+        "Çamlıca Küme Evleri",
+        "Ortaköy Küme Evleri",
+        "Mustafaçayır Küme Evleri",
+        "Hüseyinli Küme Evleri",
+        "Damüstü Küme Evleri",
+        "Akçakent Küme Evleri",
+        "Karamağara Küme Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T14:02:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 409568,
+      "identityKey": "822b5adb80260fcacc463972ce78565c77203d7385478b5ac91b9da3ff427117",
+      "sourcePath": "/adiyaman/kahta/elektrik/5-aralik-2026-kahta-adiyaman-elektrik-kesintisi-04-00-409568",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/5-aralik-2026-kahta-adiyaman-elektrik-kesintisi-04-00-409568",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T07:00:00+00:00",
+      "endedAt": "2026-12-05T07:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Kahta, Akpınar,Kavaklı,Yazlıca,Sankoşi,Güzelsu,Tillak,Beşgöze,Karacaveren = ,Gelebaz,Kılçık,Kalecik,Eceler,Bozpınar,Dumlu,Alidam,Korulu = ,KefergeiGümüşkaşık,Köklüce,Pamuklu,Ballı,Kavaklı,Teknecik,Dumlu,Kalecik = ,Altınbaş, Köyleri.",
+      "neighborhoodName": "Kavaklı",
+      "neighborhoodCount": 7,
+      "neighborhoodNames": [
+        "Kavaklı",
+        "Eceler",
+        "Bozpınar",
+        "Dumlu",
+        "Alidam",
+        "Ballı",
+        "Teknecik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kavaklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akpınar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yazlıca",
+            "Sankoşi",
+            "Güzelsu",
+            "Tillak",
+            "Beşgöze",
+            "Karacaveren =",
+            "Gelebaz",
+            "Kılçık",
+            "Kalecik",
+            "Korulu =",
+            "Kefergeigümüşkaşık",
+            "Köklüce",
+            "Pamuklu",
+            "Kalecik =",
+            "Altınbaş"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Eceler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bozpınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Dumlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Alidam",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Ballı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Teknecik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Akpınar Küme Evleri",
+        "Yazlıca",
+        "Sankoşi",
+        "Güzelsu",
+        "Tillak",
+        "Beşgöze",
+        "Karacaveren =",
+        "Gelebaz",
+        "Kılçık",
+        "Kalecik",
+        "Korulu =",
+        "Kefergeigümüşkaşık",
+        "Köklüce",
+        "Pamuklu",
+        "Kalecik =",
+        "Altınbaş"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T13:03:27+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 393677,
+      "identityKey": "a54bcec3ed78f0db2603997874cd83a406e8291b550aa091cae4ee999870e4b9",
+      "sourcePath": "/adiyaman/kahta/elektrik/1-aralik-2026-kahta-adiyaman-elektrik-kesintisi-04-00-393677",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/1-aralik-2026-kahta-adiyaman-elektrik-kesintisi-04-00-393677",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-01T08:00:00+00:00",
+      "endedAt": "2026-12-01T08:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Kahta, Akpınar,Kavaklı,Yazlıca,Sankoşi,Güzelsu,Tillak,Beşgöze,Karacaveren = ,Gelebaz,Kılçık,Kalecik,Eceler,Bozpınar,Dumlu,Alidam,Korulu = ,KefergeiGümüşkaşık,Köklüce,Pamuklu,Ballı,Kavaklı,Teknecik,Dumlu,Kalecik = ,Altınbaş, Köyleri.",
+      "neighborhoodName": "Kavaklı",
+      "neighborhoodCount": 7,
+      "neighborhoodNames": [
+        "Kavaklı",
+        "Eceler",
+        "Bozpınar",
+        "Dumlu",
+        "Alidam",
+        "Ballı",
+        "Teknecik"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kavaklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akpınar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yazlıca",
+            "Sankoşi",
+            "Güzelsu",
+            "Tillak",
+            "Beşgöze",
+            "Karacaveren =",
+            "Gelebaz",
+            "Kılçık",
+            "Kalecik",
+            "Korulu =",
+            "Kefergeigümüşkaşık",
+            "Köklüce",
+            "Pamuklu",
+            "Kalecik =",
+            "Altınbaş"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Eceler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bozpınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Dumlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Alidam",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Ballı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Teknecik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Akpınar Küme Evleri",
+        "Yazlıca",
+        "Sankoşi",
+        "Güzelsu",
+        "Tillak",
+        "Beşgöze",
+        "Karacaveren =",
+        "Gelebaz",
+        "Kılçık",
+        "Kalecik",
+        "Korulu =",
+        "Kefergeigümüşkaşık",
+        "Köklüce",
+        "Pamuklu",
+        "Kalecik =",
+        "Altınbaş"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-27T12:04:19+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 389376,
+      "identityKey": "6fafbeb7865b75f484aa207bd2e3cd04dc3d82a0d3f5863d4420295a6e21f265",
+      "sourcePath": "/adiyaman/kahta/elektrik/30-kasim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-389376",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/30-kasim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-389376",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-30T11:00:00+00:00",
+      "endedAt": "2026-11-30T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Kahta, İkizce,Beşkardeş,Yenice,Elmalı,Soğuksu,Beşikli,Kapılı,Ekince,Aktoprak = ,TitanAkyıldız,Bostanlı,Karaman,Adalı,Akceveren,Dikmetaş,Sıradut,Akalın = ,Karsalık Köyleri.",
+      "neighborhoodName": "İkizce",
+      "neighborhoodCount": 10,
+      "neighborhoodNames": [
+        "İkizce",
+        "Yenice",
+        "Soğuksu",
+        "Beşikli",
+        "Erikli",
+        "Bostanlı",
+        "Karaman",
+        "Adalı",
+        "Yapraklı",
+        "Akalın"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "İkizce",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Beşkardeş",
+            "Elmalı",
+            "Kapılı",
+            "Ekince",
+            "Titanakyıldız",
+            "Akceveren",
+            "Sıradut",
+            "Karsalık"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yenice",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Soğuksu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Beşikli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Erikli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aktoprak Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Bostanlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Karaman",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Adalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yapraklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dikmetaş Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Akalın",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Beşkardeş",
+        "Elmalı",
+        "Kapılı",
+        "Ekince",
+        "Titanakyıldız",
+        "Akceveren",
+        "Sıradut",
+        "Karsalık",
+        "Aktoprak Küme Evleri",
+        "Dikmetaş Küme Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T07:03:23+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 354415,
+      "identityKey": "9615fbda5cd6d346855943c77bfb0e6bf9525f28471ba482cfb46ac5abff2b52",
+      "sourcePath": "/adiyaman/kahta/elektrik/19-kasim-2026-kahta-adiyaman-elektrik-kesintisi-03-30-354415",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/19-kasim-2026-kahta-adiyaman-elektrik-kesintisi-03-30-354415",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-19T03:30:00+00:00",
+      "estimatedEndAt": "2026-11-19T04:30:00+00:00",
+      "endedAt": "2026-11-19T04:30:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Salkımbağ,Yelkovan,Çelebi,Çıralık Köyleri",
+      "neighborhoodName": "Yelkovan",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Yelkovan",
+        "Çıralık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Salkımbağ",
+            "Çelebi"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yelkovan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çıralık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Salkımbağ",
+        "Çelebi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-16T07:03:58+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 346039,
+      "identityKey": "47a1b7f5ac3ede234d4d6b81b1699bb61593e9d7e8d54901d0d43ee5af497c58",
+      "sourcePath": "/adiyaman/kahta/elektrik/17-kasim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-346039",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/17-kasim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-346039",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-17T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-17T09:00:00+00:00",
+      "endedAt": "2026-11-17T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Derebaşı,Kılışık,Karadut,Kangölü,Boğazkaya,Çaltılı,Yelkovan Köyleri.",
+      "neighborhoodName": "Çukurtaş",
+      "neighborhoodCount": 6,
+      "neighborhoodNames": [
+        "Çukurtaş",
+        "Çıralık",
+        "Karadut",
+        "Boğazkaya",
+        "Çaltılı",
+        "Yelkovan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çukurtaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Derebaşı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Çıralık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kilisik Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karadut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kangölü"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Boğazkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çaltılı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yelkovan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Derebaşı Küme Evleri",
+        "Kilisik Küme Evleri",
+        "Kangölü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-13T11:04:33+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 337854,
+      "identityKey": "d560270e2d5578bb2b9cc229b32be918b56cccd3af484f43503f150c2c9756eb",
+      "sourcePath": "/adiyaman/kahta/elektrik/14-kasim-2026-kahta-adiyaman-elektrik-kesintisi-04-00-337854",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/14-kasim-2026-kahta-adiyaman-elektrik-kesintisi-04-00-337854",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-14T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-14T08:00:00+00:00",
+      "endedAt": "2026-11-14T08:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Kahta, Bağbaşı Köyü ve Narince Köyü Bir Kısmı.",
+      "neighborhoodName": "Bağbaşı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Bağbaşı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bağbaşı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve Narince Köyü"
+          ],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ve Narince Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-11T07:03:50+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 257074,
+      "identityKey": "a44405a8ef1798c06f51b437ee7df51986c4a2d31c9b6d9a030102a01e171464",
+      "sourcePath": "/adiyaman/kahta/elektrik/27-ekim-2026-kahta-adiyaman-elektrik-kesintisi-04-00-257074",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/27-ekim-2026-kahta-adiyaman-elektrik-kesintisi-04-00-257074",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-27T04:00:00+00:00",
+      "estimatedEndAt": "2026-10-27T06:00:00+00:00",
+      "endedAt": "2026-10-27T06:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Kahta, Şeyhbaba ve Cumhuriyet Mahalleri Bir Kısmı",
+      "neighborhoodName": "Şeyhbaba",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Şeyhbaba"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Şeyhbaba",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve Cumhuriyet Mahalleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ve Cumhuriyet Mahalleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-19T12:05:09+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265569,
+      "identityKey": "5aac647d03fb7577afdff7338abd04dcb078d01ea16fba7e9551c8e86975b1d1",
+      "sourcePath": "/adiyaman/kahta/elektrik/27-ekim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-265569",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/27-ekim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-265569",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-27T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-27T11:00:00+00:00",
+      "endedAt": "2026-10-27T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Akdoğan,Akyazı,Bahçe,Çatbahçe,Fatih,Söğütlübahçe,Dilektepe,Zeynalaslan = ,Cumhuriyet,Dervişhan,Sahkulku,Pınarbaşı,Taşkale,Subaşı,Taşkale = ,Dilektepe,Çamdere Köyleri.",
+      "neighborhoodName": "Akdoğan",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Akdoğan",
+        "Fatih"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Akdoğan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akyazı",
+            "Bahçe Küme Evleri",
+            "Çatbahçe",
+            "Söğütlübahçe",
+            "Dilektepe",
+            "Zeynalaslan =",
+            "Dervişhan",
+            "Sahkulku",
+            "Pınarbaşı",
+            "Taşkale",
+            "Subaşı",
+            "Taşkale =",
+            "Çamdere"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [],
+          "caddeler": [
+            "Cumhuriyet Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Cumhuriyet Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Akyazı",
+        "Bahçe Küme Evleri",
+        "Çatbahçe",
+        "Söğütlübahçe",
+        "Dilektepe",
+        "Zeynalaslan =",
+        "Dervişhan",
+        "Sahkulku",
+        "Pınarbaşı",
+        "Taşkale",
+        "Subaşı",
+        "Taşkale =",
+        "Çamdere"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T12:05:43+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265240,
+      "identityKey": "310b5faf7f54200542ec72f15006e4ec0f602063df15f7cf82c9b1825d41445c",
+      "sourcePath": "/adiyaman/kahta/elektrik/24-ekim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-265240",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/24-ekim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-265240",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-24T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-24T11:00:00+00:00",
+      "endedAt": "2026-10-24T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Kahta, Kozağaç Köyü",
+      "neighborhoodName": "Kozağaç",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kozağaç"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kozağaç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T11:06:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 239863,
+      "identityKey": "01259fe866aa5a339565d1cce8256827190fc1f8c536b4febd77f2eb7592b104",
+      "sourcePath": "/adiyaman/kahta/elektrik/18-ekim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-239863",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/18-ekim-2026-kahta-adiyaman-elektrik-kesintisi-03-00-239863",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-18T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-18T04:30:00+00:00",
+      "endedAt": "2026-10-18T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Yenimahalle Mahallesi Bir kısmı Marangozlar Sitesi",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yenimahalle Mah",
+            "Bir Kısmı Marangozlar Sitesi"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Yenimahalle Mah",
+        "Bir Kısmı Marangozlar Sitesi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-15T08:04:32+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 223277,
+      "identityKey": "3f3cca71673360fae03d3514b1763520e3b6971d9e5a27a05240959c57ab8f45",
+      "sourcePath": "/adiyaman/kahta/elektrik/13-ekim-2026-kahta-adiyaman-elektrik-kesintisi-02-30-223277",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/13-ekim-2026-kahta-adiyaman-elektrik-kesintisi-02-30-223277",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-13T02:30:00+00:00",
+      "estimatedEndAt": "2026-10-13T11:00:00+00:00",
+      "endedAt": "2026-10-13T11:00:00+00:00",
+      "durationMinutes": 510,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Gölgeli,Esendere,Çakmak Köyleri",
+      "neighborhoodName": "Gölgeli",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Gölgeli",
+        "Esendere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gölgeli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Esendere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çakmak"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çakmak"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-08T06:06:18+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 222498,
+      "identityKey": "846fd43e848df7ad9be5095c93214427ed4e27354be9c3dc6d0dcf396f34aa09",
+      "sourcePath": "/adiyaman/kahta/elektrik/10-ekim-2026-kahta-adiyaman-elektrik-kesintisi-07-00-222498",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/10-ekim-2026-kahta-adiyaman-elektrik-kesintisi-07-00-222498",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-10T07:00:00+00:00",
+      "estimatedEndAt": "2026-10-10T08:00:00+00:00",
+      "endedAt": "2026-10-10T08:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Kahta, Girne Mahallesi Bir Kısmı",
+      "neighborhoodName": "Girne",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Girne"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Girne",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-07T16:07:53+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 222497,
+      "identityKey": "d96cd60c29e8e81ad55638b0af22115f3d24ac8c4a67416d707474213eb83e6b",
+      "sourcePath": "/adiyaman/kahta/elektrik/9-ekim-2026-kahta-adiyaman-elektrik-kesintisi-07-30-222497",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/9-ekim-2026-kahta-adiyaman-elektrik-kesintisi-07-30-222497",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-09T07:30:00+00:00",
+      "estimatedEndAt": "2026-10-09T08:30:00+00:00",
+      "endedAt": "2026-10-09T08:30:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Kahta, Girne Mahallesi bir kısmı",
+      "neighborhoodName": "Girne",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Girne"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Girne",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-07T16:07:53+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 185888,
+      "identityKey": "da3940849762137faff15cff5aa75150eeea100e231ee91fc7b6a0c1339fb836",
+      "sourcePath": "/adiyaman/kahta/elektrik/28-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-185888",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/28-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-185888",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-28T03:00:00+00:00",
+      "estimatedEndAt": "2026-09-28T09:00:00+00:00",
+      "endedAt": "2026-09-28T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Boztepe ve Arılı Mahalleleri Bir Kısmı.",
+      "neighborhoodName": "Arılı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Arılı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Boztepe Ve"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Arılı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Boztepe Ve"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-17T12:48:31+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 185880,
+      "identityKey": "8842c6a01fb21f2614a77986774435814c3c8f49cb3b9a4ba7a74070613380e1",
+      "sourcePath": "/adiyaman/kahta/elektrik/23-eylul-2026-kahta-adiyaman-elektrik-kesintisi-10-00-185880",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/23-eylul-2026-kahta-adiyaman-elektrik-kesintisi-10-00-185880",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-23T10:00:00+00:00",
+      "estimatedEndAt": "2026-09-23T11:00:00+00:00",
+      "endedAt": "2026-09-23T11:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Kömür Esence Mah, Pınaryayla Mah., Kanikürk Mah., Kaşköy Mah., Bahçe Mah., Çakmaklar Mah., Bozatlı Mah., Narince Mah., Serintepe Mah., Yassıkaya Mah., Kömür Yeşilyurt Mah., İnlice Hasanan Mah., Emek Mah., İnlice Girikhan Mah. , İnlice Cemihalikan Mah., İnlice Taslıca Mah, İnlice Karadağ Mah., Taşoluk Mah., Oruçlu Mah., Derinsu Mah., Boğazözü Mah., Eskiköy Mah., Balıkhan Mah., Tuna Mah., Bağtepe Mah., Bahçe Mah., Yedioluk Mah., Kale Mah., Kayadibi Mah., Kozan Mah., Kömür Esence Mah., Kömür Cumhuriyet Mah.",
+      "neighborhoodName": "Narince",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Narince",
+        "Kayadibi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kömür Esence Mah",
+            "Pınaryayla Mah",
+            "Kanikürk Mah",
+            "Kaşköy Mah",
+            "Bahçe Mah",
+            "Çakmaklar Mah",
+            "Bozatlı Mah",
+            "Serintepe Mah",
+            "Yassıkaya Mah",
+            "Kömür Yeşilyurt Mah",
+            "İnlice Hasanan Mah",
+            "Emek Mah",
+            "İnlice Girikhan Mah",
+            "İnlice Cemihalikan Mah",
+            "İnlice Taslıca Mah",
+            "İnlice Karadağ Mah",
+            "Taşoluk Mah",
+            "Oruçlu Mah",
+            "Derinsu Mah",
+            "Boğazözü Mah",
+            "Eskiköy Mah",
+            "Balıkhan Mah",
+            "Tuna Mah",
+            "Bağtepe Mah",
+            "Yedioluk Mah",
+            "Kale Mah",
+            "Kozan Mah",
+            "Kömür Cumhuriyet Mah"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Narince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kayadibi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kömür Esence Mah",
+        "Pınaryayla Mah",
+        "Kanikürk Mah",
+        "Kaşköy Mah",
+        "Bahçe Mah",
+        "Çakmaklar Mah",
+        "Bozatlı Mah",
+        "Serintepe Mah",
+        "Yassıkaya Mah",
+        "Kömür Yeşilyurt Mah",
+        "İnlice Hasanan Mah",
+        "Emek Mah",
+        "İnlice Girikhan Mah",
+        "İnlice Cemihalikan Mah",
+        "İnlice Taslıca Mah",
+        "İnlice Karadağ Mah",
+        "Taşoluk Mah",
+        "Oruçlu Mah",
+        "Derinsu Mah",
+        "Boğazözü Mah",
+        "Eskiköy Mah",
+        "Balıkhan Mah",
+        "Tuna Mah",
+        "Bağtepe Mah",
+        "Yedioluk Mah",
+        "Kale Mah",
+        "Kozan Mah",
+        "Kömür Cumhuriyet Mah"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-17T12:48:31+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 185886,
+      "identityKey": "b9534318ecafd94a780fcf2540d2b376fe9425a56da8a060117b67329ebd1437",
+      "sourcePath": "/adiyaman/kahta/elektrik/23-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-185886",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/23-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-185886",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-23T03:00:00+00:00",
+      "estimatedEndAt": "2026-09-23T04:00:00+00:00",
+      "endedAt": "2026-09-23T04:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Kömür Esence Mah, Pınaryayla Mah., Kanikürk Mah., Kaşköy Mah., Bahçe Mah., Çakmaklar Mah., Bozatlı Mah., Narince Mah., Serintepe Mah., Yassıkaya Mah., Kömür Yeşilyurt Mah., İnlice Hasanan Mah., Emek Mah., İnlice Girikhan Mah. , İnlice Cemihalikan Mah., İnlice Taslıca Mah, İnlice Karadağ Mah., Taşoluk Mah., Oruçlu Mah., Derinsu Mah., Boğazözü Mah., Eskiköy Mah., Balıkhan Mah., Tuna Mah., Bağtepe Mah., Bahçe Mah., Yedioluk Mah., Kale Mah., Kayadibi Mah., Kozan Mah., Kömür Esence Mah., Kömür Cumhuriyet Mah.",
+      "neighborhoodName": "Narince",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Narince",
+        "Kayadibi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kömür Esence Mah",
+            "Pınaryayla Mah",
+            "Kanikürk Mah",
+            "Kaşköy Mah",
+            "Bahçe Mah",
+            "Çakmaklar Mah",
+            "Bozatlı Mah",
+            "Serintepe Mah",
+            "Yassıkaya Mah",
+            "Kömür Yeşilyurt Mah",
+            "İnlice Hasanan Mah",
+            "Emek Mah",
+            "İnlice Girikhan Mah",
+            "İnlice Cemihalikan Mah",
+            "İnlice Taslıca Mah",
+            "İnlice Karadağ Mah",
+            "Taşoluk Mah",
+            "Oruçlu Mah",
+            "Derinsu Mah",
+            "Boğazözü Mah",
+            "Eskiköy Mah",
+            "Balıkhan Mah",
+            "Tuna Mah",
+            "Bağtepe Mah",
+            "Yedioluk Mah",
+            "Kale Mah",
+            "Kozan Mah",
+            "Kömür Cumhuriyet Mah"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Narince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kayadibi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kömür Esence Mah",
+        "Pınaryayla Mah",
+        "Kanikürk Mah",
+        "Kaşköy Mah",
+        "Bahçe Mah",
+        "Çakmaklar Mah",
+        "Bozatlı Mah",
+        "Serintepe Mah",
+        "Yassıkaya Mah",
+        "Kömür Yeşilyurt Mah",
+        "İnlice Hasanan Mah",
+        "Emek Mah",
+        "İnlice Girikhan Mah",
+        "İnlice Cemihalikan Mah",
+        "İnlice Taslıca Mah",
+        "İnlice Karadağ Mah",
+        "Taşoluk Mah",
+        "Oruçlu Mah",
+        "Derinsu Mah",
+        "Boğazözü Mah",
+        "Eskiköy Mah",
+        "Balıkhan Mah",
+        "Tuna Mah",
+        "Bağtepe Mah",
+        "Yedioluk Mah",
+        "Kale Mah",
+        "Kozan Mah",
+        "Kömür Cumhuriyet Mah"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-17T12:48:31+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 184466,
+      "identityKey": "3abbd4028403ecb1e3b3dda9321245410ba645450fd91e8d55c2c28c02e6873a",
+      "sourcePath": "/adiyaman/kahta/elektrik/21-eylul-2026-kahta-adiyaman-elektrik-kesintisi-10-00-184466",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/21-eylul-2026-kahta-adiyaman-elektrik-kesintisi-10-00-184466",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-21T10:00:00+00:00",
+      "estimatedEndAt": "2026-09-21T11:00:00+00:00",
+      "endedAt": "2026-09-21T11:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Kömür Esence Mah, Pınaryayla Mah., Kanikürk Mah., Kaşköy Mah., Bahçe Mah., Çakmaklar Mah., Bozatlı Mah., Narince Mah., Serintepe Mah., Yassıkaya Mah., Kömür Yeşilyurt Mah., İnlice Hasanan Mah., Emek Mah., İnlice Girikhan Mah. , İnlice Cemihalikan Mah., İnlice Taslıca Mah, İnlice Karadağ Mah., Taşoluk Mah., Oruçlu Mah., Derinsu Mah., Boğazözü Mah., Eskiköy Mah., Balıkhan Mah., Tuna Mah., Bağtepe Mah., Bahçe Mah., Yedioluk Mah., Kale Mah., Kayadibi Mah., Kozan Mah., Kömür Esence Mah., Kömür Cumhuriyet Mah.",
+      "neighborhoodName": "Narince",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Narince",
+        "Kayadibi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kömür Esence Mah",
+            "Pınaryayla Mah",
+            "Kanikürk Mah",
+            "Kaşköy Mah",
+            "Bahçe Mah",
+            "Çakmaklar Mah",
+            "Bozatlı Mah",
+            "Serintepe Mah",
+            "Yassıkaya Mah",
+            "Kömür Yeşilyurt Mah",
+            "İnlice Hasanan Mah",
+            "Emek Mah",
+            "İnlice Girikhan Mah",
+            "İnlice Cemihalikan Mah",
+            "İnlice Taslıca Mah",
+            "İnlice Karadağ Mah",
+            "Taşoluk Mah",
+            "Oruçlu Mah",
+            "Derinsu Mah",
+            "Boğazözü Mah",
+            "Eskiköy Mah",
+            "Balıkhan Mah",
+            "Tuna Mah",
+            "Bağtepe Mah",
+            "Yedioluk Mah",
+            "Kale Mah",
+            "Kozan Mah",
+            "Kömür Cumhuriyet Mah"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Narince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kayadibi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kömür Esence Mah",
+        "Pınaryayla Mah",
+        "Kanikürk Mah",
+        "Kaşköy Mah",
+        "Bahçe Mah",
+        "Çakmaklar Mah",
+        "Bozatlı Mah",
+        "Serintepe Mah",
+        "Yassıkaya Mah",
+        "Kömür Yeşilyurt Mah",
+        "İnlice Hasanan Mah",
+        "Emek Mah",
+        "İnlice Girikhan Mah",
+        "İnlice Cemihalikan Mah",
+        "İnlice Taslıca Mah",
+        "İnlice Karadağ Mah",
+        "Taşoluk Mah",
+        "Oruçlu Mah",
+        "Derinsu Mah",
+        "Boğazözü Mah",
+        "Eskiköy Mah",
+        "Balıkhan Mah",
+        "Tuna Mah",
+        "Bağtepe Mah",
+        "Yedioluk Mah",
+        "Kale Mah",
+        "Kozan Mah",
+        "Kömür Cumhuriyet Mah"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-16T16:25:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 184010,
+      "identityKey": "c3ffea04359165008831309d0841f951d15c8d5e58377f553c89f058e33eae88",
+      "sourcePath": "/adiyaman/kahta/elektrik/21-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-184010",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/21-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-184010",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-21T03:00:00+00:00",
+      "estimatedEndAt": "2026-09-21T04:00:00+00:00",
+      "endedAt": "2026-09-21T04:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Kahta, Kömür Esence Mah, Pınaryayla Mah., Kanikürk Mah., Kaşköy Mah., Bahçe Mah., Çakmaklar Mah., Bozatlı Mah., Narince Mah., Serintepe Mah., Yassıkaya Mah., Kömür Yeşilyurt Mah., İnlice Hasanan Mah., Emek Mah., İnlice Girikhan Mah. , İnlice Cemihalikan Mah., İnlice Taslıca Mah, İnlice Karadağ Mah., Taşoluk Mah., Oruçlu Mah., Derinsu Mah., Boğazözü Mah., Eskiköy Mah., Balıkhan Mah., Tuna Mah., Bağtepe Mah., Bahçe Mah., Yedioluk Mah., Kale Mah., Kayadibi Mah., Kozan Mah., Kömür Esence Mah., Kömür Cumhuriyet Mah.",
+      "neighborhoodName": "Narince",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Narince",
+        "Kayadibi"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kömür Esence Mah",
+            "Pınaryayla Mah",
+            "Kanikürk Mah",
+            "Kaşköy Mah",
+            "Bahçe Mah",
+            "Çakmaklar Mah",
+            "Bozatlı Mah",
+            "Serintepe Mah",
+            "Yassıkaya Mah",
+            "Kömür Yeşilyurt Mah",
+            "İnlice Hasanan Mah",
+            "Emek Mah",
+            "İnlice Girikhan Mah",
+            "İnlice Cemihalikan Mah",
+            "İnlice Taslıca Mah",
+            "İnlice Karadağ Mah",
+            "Taşoluk Mah",
+            "Oruçlu Mah",
+            "Derinsu Mah",
+            "Boğazözü Mah",
+            "Eskiköy Mah",
+            "Balıkhan Mah",
+            "Tuna Mah",
+            "Bağtepe Mah",
+            "Yedioluk Mah",
+            "Kale Mah",
+            "Kozan Mah",
+            "Kömür Cumhuriyet Mah"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Narince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kayadibi",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kömür Esence Mah",
+        "Pınaryayla Mah",
+        "Kanikürk Mah",
+        "Kaşköy Mah",
+        "Bahçe Mah",
+        "Çakmaklar Mah",
+        "Bozatlı Mah",
+        "Serintepe Mah",
+        "Yassıkaya Mah",
+        "Kömür Yeşilyurt Mah",
+        "İnlice Hasanan Mah",
+        "Emek Mah",
+        "İnlice Girikhan Mah",
+        "İnlice Cemihalikan Mah",
+        "İnlice Taslıca Mah",
+        "İnlice Karadağ Mah",
+        "Taşoluk Mah",
+        "Oruçlu Mah",
+        "Derinsu Mah",
+        "Boğazözü Mah",
+        "Eskiköy Mah",
+        "Balıkhan Mah",
+        "Tuna Mah",
+        "Bağtepe Mah",
+        "Yedioluk Mah",
+        "Kale Mah",
+        "Kozan Mah",
+        "Kömür Cumhuriyet Mah"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-16T12:21:51+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 183149,
+      "identityKey": "d4c3c9eadfbb0e32dfb2ed60eae6b4082f9a465f4b13966e92cb6bf0eb726b29",
+      "sourcePath": "/adiyaman/kahta/elektrik/20-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-183149",
+      "sourceUrl": "https://kesintivar.com/adiyaman/kahta/elektrik/20-eylul-2026-kahta-adiyaman-elektrik-kesintisi-03-00-183149",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 112,
+      "districtName": "Kahta",
+      "districtSlug": "kahta",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-20T03:00:00+00:00",
+      "estimatedEndAt": "2026-09-20T11:00:00+00:00",
+      "endedAt": "2026-09-20T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Kahta, Salkımbağı Köyü Bir Kısmı.",
+      "neighborhoodName": "Salkımbağı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Salkımbağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Salkımbağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-16T10:14:28+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

@@ -1,18 +1,19 @@
-# Ankara Elektrik & Su Kesintileri — Açık Veri ve API Sistemi
+# Ankara & Adıyaman Elektrik & Su Kesintileri — Açık Veri ve API Sistemi
 
-`https://kesintivar.com/ankara` üzerinden Ankara ili ve tüm **25 ilçesinin** elektrik (Başkent EDAŞ) ve su (ASKİ) kesinti verilerini detaylarıyla (mahalle, sokak, cadde, bulvar, koordinat, sebep, kurum) çeken, GitHub üzerinde JSON olarak saklayan ve Vercel üzerinden CORS açık REST API + web arayüzü olarak sunan sistem.
+`https://kesintivar.com/ankara` (25 ilçe) ve `https://kesintivar.com/adiyaman` (9 ilçe) üzerinden elektrik ve su kesinti verilerini detaylarıyla (mahalle, sokak, cadde, bulvar, koordinat, sebep, kurum) çeken, GitHub üzerinde JSON olarak saklayan ve Vercel üzerinden CORS açık REST API + web arayüzü olarak sunan sistem.
+
+> Mevcut Ankara uçları (`?il=` parametresi verilmeden çağrıldığında) %100 geriye dönük uyumlu şekilde Ankara verisini döndürmeye devam eder.
 
 ## Mimari
 
-1. **Veri Çekici (`scripts/sync-ankara.ts` & `src/lib/scraper/kesintivar.ts`)**
-   - Ankara ana sayfasını ve tüm 25 ilçe sayfasını tarar.
+1. **Veri Çekici (`scripts/sync-all.ts`, `scripts/sync-ankara.ts`, `scripts/sync-adiyaman.ts` & `src/lib/scraper/kesintivar.ts`)**
+   - Ankara (25 ilçe) ve Adıyaman (9 ilçe) il/ilçe sayfalarını tarar.
    - Aktif, planlı ve son tamamlanan kesintileri tekilleştirir.
    - Her kesintinin detay sayfasından sokak, cadde, bulvar ve koordinat verilerini zenginleştirir (tamamlanan kayıtlar önbellekten tekrar kullanılır).
    - Çıktıları `data/` klasörüne yazar:
-     - `data/ankara-kesintiler.json`
-     - `data/ozet.json`
-     - `data/ilceler.json`
-     - `data/ilceler/<ilce-slug>.json`
+     - `data/iller.json` (tüm illerin özet indeksi)
+     - Ankara: `data/ankara-kesintiler.json`, `data/ozet.json`, `data/ilceler.json`, `data/ilceler/<ilce-slug>.json`
+     - Adıyaman: `data/adiyaman/adiyaman-kesintiler.json`, `data/adiyaman/ozet.json`, `data/adiyaman/ilceler.json`, `data/adiyaman/ilceler/<ilce-slug>.json`
 2. **GitHub Actions (`.github/workflows/sync-ankara.yml`)**
    - Her 30 dakikada bir otomatik çalışır, `data/` klasörünü güncelleyip repoya commitler.
    - Commit sonrası Vercel projesi otomatik olarak güncel veriyi yayınlar.
@@ -24,21 +25,23 @@
 
 | Method | Endpoint | Açıklama |
 | --- | --- | --- |
-| `GET` | `/api/v1/health` | Sistem ve son senkronizasyon durumu |
-| `GET` | `/api/v1/ozet` | Ankara geneli ve 25 ilçe özet sayıları |
+| `GET` | `/api/v1/iller` | Desteklenen illeri (`ankara`, `adiyaman`) ve özetlerini listeler |
+| `GET` | `/api/v1/health` | Sistem ve son senkronizasyon durumu (`?il=ankara\|adiyaman\|hepsi`) |
+| `GET` | `/api/v1/ozet` | İl geneli ve ilçe özet sayıları (`?il=ankara\|adiyaman\|hepsi`) |
 | `GET` | `/api/v1/kesintiler` | Filtrelenebilir, aranabilir, sayfalanabilir kesinti listesi |
 | `GET` | `/api/v1/kesintiler/[id]` | Tekil kesinti detayı |
-| `GET` | `/api/v1/ilceler` | 25 ilçe listesi (`?geojson=true` destekli) |
-| `GET` | `/api/v1/ilceler/[slug]` | Tek ilçenin kesintileri ve mahalleleri |
-| `GET` | `/api/v1/geojson` | Harita için GeoJSON `FeatureCollection` |
+| `GET` | `/api/v1/ilceler` | İlçe listesi (`?il=ankara\|adiyaman\|hepsi`, `?geojson=true` destekli) |
+| `GET` | `/api/v1/ilceler/[slug]` | Tek ilçenin kesintileri ve mahalleleri (`?il=adiyaman` ile Adıyaman Gölbaşı) |
+| `GET` | `/api/v1/geojson` | Harita için GeoJSON `FeatureCollection` (`?il=ankara\|adiyaman\|hepsi`) |
 | `POST` | `/api/v1/sync` | `Authorization: Bearer $SYNC_SECRET` ile anlık yenileme |
 
 ### `/api/v1/kesintiler` Sorgu Parametreleri
-- `ilce`: İlçe slug veya adı (virgülle çoklu: `cankaya,mamak`)
+- `il`: `ankara` (varsayılan) | `adiyaman` | `hepsi`
+- `ilce`: İlçe slug veya adı (virgülle çoklu: `cankaya,mamak` veya `merkez,kahta`)
 - `servis`: `elektrik` | `su`
 - `durum`: `aktif` | `planli` | `tamamlandi`
 - `mahalle`: Mahalle adı araması
-- `kurum`: Kurum araması (`ASKİ`, `Başkent EDAŞ`)
+- `kurum`: Kurum araması (`ASKİ`, `Başkent EDAŞ`, `AKEDAŞ`)
 - `q`: Mahalle, sokak, cadde, sebep içinde tam metin arama
 - `sirala`: `yeni` | `eski` | `bitis`
 - `sayfa`: Sayfa numarası (varsayılan `1`)
@@ -67,5 +70,6 @@ GitHub reposu oluşturup pushladıktan sonra:
    - Veya Türkiye IP'li bir sunucuya GitHub **self-hosted runner** kurup Repo Settings -> Variables altına `SYNC_RUNNER=self-hosted` ekleyebilirsiniz.
 3. Vercel Dashboard -> **Add New Project** ile GitHub reposunu bağlayın ve Deploy edin.
 4. Beyza için arayüz ve tasarım planı dokümanları:
-   - [BEYZA_TASARIM_PLANI.md](./BEYZA_TASARIM_PLANI.md) — Faz bazlı tasarım planı, renk/buton tokenları, sayfa mimarisi ve Git akışı
+   - [BEYZA_ADIYAMAN_TASARIM_PLANI.md](./BEYZA_ADIYAMAN_TASARIM_PLANI.md) — **Yeni:** Adıyaman (02) ve çoklu il arayüz tasarım planı
+   - [BEYZA_TASARIM_PLANI.md](./BEYZA_TASARIM_PLANI.md) — Faz bazlı temel tasarım planı, renk/buton tokenları, sayfa mimarisi ve Git akışı
    - [BEYZA_GUIDE.md](./BEYZA_GUIDE.md) — Hızlı başlangıç ve bileşen kullanım rehberi

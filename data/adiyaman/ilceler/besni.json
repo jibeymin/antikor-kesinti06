@@ -1,0 +1,2797 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 108,
+    "name": "Besni",
+    "slug": "besni",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 20,
+    "electricCount": 20,
+    "waterCount": 0,
+    "totalCount": 20,
+    "neighborhoodCount": 32,
+    "neighborhoods": [
+      {
+        "name": "15 Temmuz Şehitler",
+        "slug": "15-temmuz-sehitler"
+      },
+      {
+        "name": "Abımıstık",
+        "slug": "abimistik"
+      },
+      {
+        "name": "Adalet",
+        "slug": "adalet"
+      },
+      {
+        "name": "Ali Erdemoğlu",
+        "slug": "ali-erdemoglu"
+      },
+      {
+        "name": "Aşağısarhan",
+        "slug": "asagisarhan"
+      },
+      {
+        "name": "Aşağısöğütlü",
+        "slug": "asagisogutlu"
+      },
+      {
+        "name": "Atatürk",
+        "slug": "ataturk"
+      },
+      {
+        "name": "Bayat",
+        "slug": "bayat"
+      },
+      {
+        "name": "Boybeypınarı",
+        "slug": "boybeypinari"
+      },
+      {
+        "name": "Çakmak",
+        "slug": "cakmak"
+      },
+      {
+        "name": "Çat",
+        "slug": "cat"
+      },
+      {
+        "name": "Cirit Meydanı",
+        "slug": "cirit-meydani"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Dumlupınar",
+        "slug": "dumlupinar"
+      },
+      {
+        "name": "Erdemoğlu",
+        "slug": "erdemoglu"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Hürriyet",
+        "slug": "hurriyet"
+      },
+      {
+        "name": "İnce",
+        "slug": "ince"
+      },
+      {
+        "name": "İnönü",
+        "slug": "inonu"
+      },
+      {
+        "name": "Kaymakam Hasan Tütün",
+        "slug": "kaymakam-hasan-tutun"
+      },
+      {
+        "name": "Köprübaşı",
+        "slug": "koprubasi"
+      },
+      {
+        "name": "Korupınar",
+        "slug": "korupinar"
+      },
+      {
+        "name": "Levzin",
+        "slug": "levzin"
+      },
+      {
+        "name": "Menderes",
+        "slug": "menderes"
+      },
+      {
+        "name": "Oyalı",
+        "slug": "oyali"
+      },
+      {
+        "name": "Pınarbaşı",
+        "slug": "pinarbasi"
+      },
+      {
+        "name": "Tetirli",
+        "slug": "tetirli"
+      },
+      {
+        "name": "Turgut Özal",
+        "slug": "turgut-ozal"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      },
+      {
+        "name": "Yeni Besni",
+        "slug": "yeni-besni"
+      },
+      {
+        "name": "Yeşilova",
+        "slug": "yesilova"
+      },
+      {
+        "name": "Yukarı Sarhan",
+        "slug": "yukari-sarhan"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            38.0427696,
+            37.7172527
+          ],
+          [
+            38.047914,
+            37.7159603
+          ],
+          [
+            38.0439031,
+            37.7107377
+          ],
+          [
+            38.0542613,
+            37.709606
+          ],
+          [
+            38.0547204,
+            37.7123564
+          ],
+          [
+            38.0572852,
+            37.71257
+          ],
+          [
+            38.0575481,
+            37.7087772
+          ],
+          [
+            38.0671197,
+            37.7074264
+          ],
+          [
+            38.0683464,
+            37.7027014
+          ],
+          [
+            38.0717579,
+            37.7020868
+          ],
+          [
+            38.0739445,
+            37.7058799
+          ],
+          [
+            38.0808892,
+            37.7033272
+          ],
+          [
+            38.0790175,
+            37.6973092
+          ],
+          [
+            38.0832536,
+            37.6935823
+          ],
+          [
+            38.0785871,
+            37.6894691
+          ],
+          [
+            38.079127,
+            37.6861093
+          ],
+          [
+            38.0802466,
+            37.6840161
+          ],
+          [
+            38.085767,
+            37.6841965
+          ],
+          [
+            38.0851715,
+            37.6807092
+          ],
+          [
+            38.0933382,
+            37.6673501
+          ],
+          [
+            38.0942132,
+            37.6541486
+          ],
+          [
+            38.0916014,
+            37.6502701
+          ],
+          [
+            38.1013746,
+            37.6420501
+          ],
+          [
+            38.1009477,
+            37.6273335
+          ],
+          [
+            38.0980564,
+            37.6203902
+          ],
+          [
+            38.099691,
+            37.6102042
+          ],
+          [
+            38.1040518,
+            37.6076312
+          ],
+          [
+            38.1003461,
+            37.5916606
+          ],
+          [
+            38.1102639,
+            37.5850383
+          ],
+          [
+            38.1097484,
+            37.5778617
+          ],
+          [
+            38.1127967,
+            37.5736515
+          ],
+          [
+            38.1190403,
+            37.5717071
+          ],
+          [
+            38.1226258,
+            37.5662412
+          ],
+          [
+            38.1296888,
+            37.5642779
+          ],
+          [
+            38.1262505,
+            37.5576243
+          ],
+          [
+            38.1298855,
+            37.5553981
+          ],
+          [
+            38.1341882,
+            37.5452736
+          ],
+          [
+            38.1377726,
+            37.5437328
+          ],
+          [
+            38.1395005,
+            37.5267199
+          ],
+          [
+            38.1441049,
+            37.5192528
+          ],
+          [
+            38.1508957,
+            37.519328
+          ],
+          [
+            38.1492572,
+            37.5093028
+          ],
+          [
+            38.1542647,
+            37.5039816
+          ],
+          [
+            38.1529006,
+            37.5013437
+          ],
+          [
+            38.1595825,
+            37.4911512
+          ],
+          [
+            38.1586166,
+            37.4869652
+          ],
+          [
+            38.1640952,
+            37.4888134
+          ],
+          [
+            38.166141,
+            37.4872335
+          ],
+          [
+            38.1649883,
+            37.4817772
+          ],
+          [
+            38.1709676,
+            37.4724991
+          ],
+          [
+            38.1708811,
+            37.4673312
+          ],
+          [
+            38.1741352,
+            37.4646143
+          ],
+          [
+            38.1619004,
+            37.4607805
+          ],
+          [
+            38.1582649,
+            37.4544867
+          ],
+          [
+            38.1552443,
+            37.4548065
+          ],
+          [
+            38.1640356,
+            37.4455006
+          ],
+          [
+            38.1675953,
+            37.4380269
+          ],
+          [
+            38.1516569,
+            37.4313926
+          ],
+          [
+            38.151939,
+            37.4264151
+          ],
+          [
+            38.1434542,
+            37.4265643
+          ],
+          [
+            38.1343458,
+            37.4221932
+          ],
+          [
+            38.1178306,
+            37.4276909
+          ],
+          [
+            38.0974029,
+            37.4469096
+          ],
+          [
+            38.0911372,
+            37.4488175
+          ],
+          [
+            38.0812173,
+            37.4478057
+          ],
+          [
+            38.0850505,
+            37.4499231
+          ],
+          [
+            38.0732918,
+            37.4538666
+          ],
+          [
+            38.0699551,
+            37.462051
+          ],
+          [
+            38.063035,
+            37.4659513
+          ],
+          [
+            38.0626488,
+            37.4686847
+          ],
+          [
+            38.0517805,
+            37.4724399
+          ],
+          [
+            38.0195349,
+            37.472789
+          ],
+          [
+            37.9913127,
+            37.4668113
+          ],
+          [
+            37.9819894,
+            37.4597431
+          ],
+          [
+            37.9566157,
+            37.4665133
+          ],
+          [
+            37.9446745,
+            37.462051
+          ],
+          [
+            37.9255235,
+            37.4677055
+          ],
+          [
+            37.8949785,
+            37.4636094
+          ],
+          [
+            37.8580928,
+            37.4755989
+          ],
+          [
+            37.8331053,
+            37.4760757
+          ],
+          [
+            37.8132462,
+            37.4872373
+          ],
+          [
+            37.7920461,
+            37.4916726
+          ],
+          [
+            37.786628,
+            37.4900807
+          ],
+          [
+            37.760793,
+            37.5060066
+          ],
+          [
+            37.7606106,
+            37.5234523
+          ],
+          [
+            37.7237892,
+            37.5373038
+          ],
+          [
+            37.6954222,
+            37.5335348
+          ],
+          [
+            37.6913452,
+            37.5294424
+          ],
+          [
+            37.676475,
+            37.5279534
+          ],
+          [
+            37.6718938,
+            37.5306931
+          ],
+          [
+            37.6574421,
+            37.5263878
+          ],
+          [
+            37.6548564,
+            37.5230864
+          ],
+          [
+            37.6447821,
+            37.5196571
+          ],
+          [
+            37.6353621,
+            37.5054193
+          ],
+          [
+            37.62326,
+            37.5010785
+          ],
+          [
+            37.6275086,
+            37.5003125
+          ],
+          [
+            37.6337192,
+            37.4894305
+          ],
+          [
+            37.629236,
+            37.4853985
+          ],
+          [
+            37.6289463,
+            37.4779574
+          ],
+          [
+            37.6159858,
+            37.475965
+          ],
+          [
+            37.6029396,
+            37.477753
+          ],
+          [
+            37.5796528,
+            37.4744607
+          ],
+          [
+            37.590761,
+            37.5089121
+          ],
+          [
+            37.5813531,
+            37.5210817
+          ],
+          [
+            37.5783759,
+            37.5426587
+          ],
+          [
+            37.5870767,
+            37.5760561
+          ],
+          [
+            37.586324,
+            37.5831633
+          ],
+          [
+            37.5908401,
+            37.5899113
+          ],
+          [
+            37.6022673,
+            37.5907299
+          ],
+          [
+            37.6221906,
+            37.6021165
+          ],
+          [
+            37.6322621,
+            37.5999068
+          ],
+          [
+            37.6502066,
+            37.608469
+          ],
+          [
+            37.6582767,
+            37.6086608
+          ],
+          [
+            37.6629573,
+            37.6198478
+          ],
+          [
+            37.670059,
+            37.62445
+          ],
+          [
+            37.6901534,
+            37.623683
+          ],
+          [
+            37.694027,
+            37.6262396
+          ],
+          [
+            37.685957,
+            37.6412583
+          ],
+          [
+            37.6852307,
+            37.6580628
+          ],
+          [
+            37.6775641,
+            37.6833583
+          ],
+          [
+            37.6869139,
+            37.7027981
+          ],
+          [
+            37.6864096,
+            37.7177614
+          ],
+          [
+            37.6840138,
+            37.7257406
+          ],
+          [
+            37.6720348,
+            37.7281341
+          ],
+          [
+            37.6625777,
+            37.7401009
+          ],
+          [
+            37.6635864,
+            37.7457845
+          ],
+          [
+            37.6702694,
+            37.7453856
+          ],
+          [
+            37.6785917,
+            37.7559539
+          ],
+          [
+            37.7133938,
+            37.75396
+          ],
+          [
+            37.7169245,
+            37.7585459
+          ],
+          [
+            37.7318036,
+            37.7649258
+          ],
+          [
+            37.7341994,
+            37.7779829
+          ],
+          [
+            37.7401259,
+            37.7863542
+          ],
+          [
+            37.7460523,
+            37.789842
+          ],
+          [
+            37.7790891,
+            37.7912371
+          ],
+          [
+            37.7925812,
+            37.7873508
+          ],
+          [
+            37.8030542,
+            37.7814427
+          ],
+          [
+            37.8030037,
+            37.7787678
+          ],
+          [
+            37.8177417,
+            37.7734695
+          ],
+          [
+            37.8362624,
+            37.7701365
+          ],
+          [
+            37.8418106,
+            37.7773924
+          ],
+          [
+            37.8426149,
+            37.7835828
+          ],
+          [
+            37.8616479,
+            37.778639
+          ],
+          [
+            37.8687698,
+            37.7702324
+          ],
+          [
+            37.8760191,
+            37.7675084
+          ],
+          [
+            37.8852361,
+            37.7688294
+          ],
+          [
+            37.9007061,
+            37.7645717
+          ],
+          [
+            37.9037288,
+            37.7671614
+          ],
+          [
+            37.909356,
+            37.7672511
+          ],
+          [
+            37.9126152,
+            37.7608338
+          ],
+          [
+            37.915711,
+            37.7594009
+          ],
+          [
+            37.9224352,
+            37.7623444
+          ],
+          [
+            37.9452938,
+            37.7609719
+          ],
+          [
+            37.9482167,
+            37.7659756
+          ],
+          [
+            37.9562604,
+            37.765973
+          ],
+          [
+            37.958531,
+            37.7689754
+          ],
+          [
+            37.9646495,
+            37.7698902
+          ],
+          [
+            37.9714967,
+            37.7652364
+          ],
+          [
+            37.9731949,
+            37.7586766
+          ],
+          [
+            37.9890801,
+            37.7545019
+          ],
+          [
+            38.0039436,
+            37.7564941
+          ],
+          [
+            38.0081016,
+            37.7503048
+          ],
+          [
+            38.0072814,
+            37.7467737
+          ],
+          [
+            38.0146271,
+            37.7446294
+          ],
+          [
+            38.0206911,
+            37.7367054
+          ],
+          [
+            38.0255395,
+            37.7364699
+          ],
+          [
+            38.0290804,
+            37.7257554
+          ],
+          [
+            38.0380369,
+            37.7191451
+          ],
+          [
+            38.0427696,
+            37.7172527
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 415500,
+      "identityKey": "8c096e62b67db4f9f73e9d0920c35a2e5b8adb95c08c4f3f716248d0d26d14a4",
+      "sourcePath": "/adiyaman/besni/elektrik/8-aralik-2026-besni-adiyaman-elektrik-kesintisi-04-00-415500",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/8-aralik-2026-besni-adiyaman-elektrik-kesintisi-04-00-415500",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T06:00:00+00:00",
+      "endedAt": "2026-12-08T06:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Besni, Doğankaya,Şambayat,Çilboğaz,Kızılhisar,Aşağıçöplü, Harmanardı,Kıllı = ,Çamlıca,Doğankaya, Şambayat,Taşlıyazı, Köyleri",
+      "neighborhoodName": "Doğankaya",
+      "neighborhoodCount": 7,
+      "neighborhoodNames": [
+        "Doğankaya",
+        "Çilboğaz",
+        "Kızılhisar",
+        "Aşağıçöplü",
+        "Harmanardı",
+        "Çamlıca",
+        "Taşlıyazı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Doğankaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Şambayat",
+            "Kıllı ="
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çilboğaz",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kızılhisar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Aşağıçöplü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Harmanardı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çamlıca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Taşlıyazı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Şambayat",
+        "Kıllı ="
+      ],
+      "coordinates": [
+        {
+          "name": "Doğankaya",
+          "lat": 37.7017541,
+          "lon": 38.0384375
+        },
+        {
+          "name": "Harmanardı",
+          "lat": 37.700188,
+          "lon": 37.907635
+        },
+        {
+          "name": "Kızılhisar",
+          "lat": 37.727806,
+          "lon": 37.902855
+        },
+        {
+          "name": "Taşlıyazı",
+          "lat": 37.7179895,
+          "lon": 37.9494514
+        },
+        {
+          "name": "Çamlıca",
+          "lat": 37.724697,
+          "lon": 37.970554
+        },
+        {
+          "name": "Çilboğaz",
+          "lat": 37.718426,
+          "lon": 37.8711617
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T11:04:27+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408698,
+      "identityKey": "65897dde3b7ec384b722c9423631851981b23bebc9746cf37fc46fbdbd7efcb4",
+      "sourcePath": "/adiyaman/besni/elektrik/5-aralik-2026-besni-adiyaman-elektrik-kesintisi-07-00-408698",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/5-aralik-2026-besni-adiyaman-elektrik-kesintisi-07-00-408698",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T10:00:00+00:00",
+      "endedAt": "2026-12-05T10:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi Bir Kısmı",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T07:03:36+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408992,
+      "identityKey": "785a378541c704368f5a9556ee809e0733571a13e1d7872e873c6ee8e85fa5da",
+      "sourcePath": "/adiyaman/besni/elektrik/5-aralik-2026-besni-adiyaman-elektrik-kesintisi-03-00-408992",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/5-aralik-2026-besni-adiyaman-elektrik-kesintisi-03-00-408992",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T11:00:00+00:00",
+      "endedAt": "2026-12-05T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Satıluşağı,Çayırobası,Körtenli,Çorak,Çakallı,Eskiköy,TetirliSuvarlı = ,Sumak,Oyratlı,Boncuk,Toklu,Söğütlü,Köseceli,Sarıyaprak,Yayıklı = ,Karagüveç,Kocapirli,Eğerli,Kurugöl,Bereketli,Çaykaya,Uzunkuyu = ,Hasanobası,Çakallı,Karalar Büyükoba,Durakevler,Sarıyaprak,Kargalı = ,Aşağınasırlı,Pınarbaşı,Çaykaya,Kesmetepe,Dutlupınar,Kıraçayma,Pınarbaşı = ,Çorak,Sugözü,Köseceli Köyleri",
+      "neighborhoodName": "Oyratlı",
+      "neighborhoodCount": 15,
+      "neighborhoodNames": [
+        "Oyratlı",
+        "Karalar",
+        "Çorak",
+        "Boncuk",
+        "Toklu",
+        "Sarıyaprak",
+        "Yayıklı",
+        "Karagüveç",
+        "Eğerli",
+        "Kurugöl",
+        "Bereketli",
+        "Çaykaya",
+        "Uzunkuyu",
+        "Kargalı",
+        "Sugözü"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oyratlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Satıluşağı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çayırobası Küme Evleri",
+            "Büyükoba Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Pınarbaşı Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Körtenli",
+            "Eskiköy",
+            "Tetirlisuvarlı =",
+            "Sumak",
+            "Söğütlü",
+            "Köseceli",
+            "Hasanobası",
+            "Durakevler",
+            "Aşağınasırlı",
+            "Kesmetepe",
+            "Dutlupınar",
+            "Kıraçayma"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çorak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çakallı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Boncuk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Toklu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sarıyaprak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yayıklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Karagüveç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Eğerli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kocapirli Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Kurugöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bereketli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çaykaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Uzunkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kargalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sugözü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Pınarbaşı Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Satıluşağı Küme Evleri",
+        "Çayırobası Küme Evleri",
+        "Büyükoba Küme Evleri",
+        "Körtenli",
+        "Eskiköy",
+        "Tetirlisuvarlı =",
+        "Sumak",
+        "Söğütlü",
+        "Köseceli",
+        "Hasanobası",
+        "Durakevler",
+        "Aşağınasırlı",
+        "Kesmetepe",
+        "Dutlupınar",
+        "Kıraçayma",
+        "Çakallı Küme Evleri",
+        "Kocapirli Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Kargalı",
+          "lat": 37.5816632,
+          "lon": 37.8132837
+        },
+        {
+          "name": "Bereketli",
+          "lat": 37.680957,
+          "lon": 37.7527972
+        },
+        {
+          "name": "Boncuk",
+          "lat": 37.6409936,
+          "lon": 37.7968807
+        },
+        {
+          "name": "Sugözü",
+          "lat": 37.667774,
+          "lon": 37.7902878
+        },
+        {
+          "name": "Eğerli",
+          "lat": 37.635586,
+          "lon": 37.731884
+        },
+        {
+          "name": "Karagüveç",
+          "lat": 37.6092469,
+          "lon": 37.7569471
+        },
+        {
+          "name": "Kurugöl",
+          "lat": 37.6447681,
+          "lon": 37.7622454
+        },
+        {
+          "name": "Oyratlı",
+          "lat": 37.6310067,
+          "lon": 37.8435809
+        },
+        {
+          "name": "Sarıyaprak",
+          "lat": 37.5882066,
+          "lon": 37.7340213
+        },
+        {
+          "name": "Toklu",
+          "lat": 37.632529,
+          "lon": 37.8059946
+        },
+        {
+          "name": "Uzunkuyu",
+          "lat": 37.6258822,
+          "lon": 37.7065693
+        },
+        {
+          "name": "Çaykaya",
+          "lat": 37.6781021,
+          "lon": 37.7209271
+        },
+        {
+          "name": "Çorak",
+          "lat": 37.533274,
+          "lon": 37.593741
+        },
+        {
+          "name": "Yayıklı",
+          "lat": 37.5869203,
+          "lon": 37.709998
+        },
+        {
+          "name": "Karalar",
+          "lat": 37.4896669,
+          "lon": 37.5932215
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T09:03:21+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408700,
+      "identityKey": "11c000dc4428b7659edfd3dc09390d474e7e36c04b215c5b5d5423aa64e65c85",
+      "sourcePath": "/adiyaman/besni/elektrik/5-aralik-2026-besni-adiyaman-elektrik-kesintisi-03-00-408700",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/5-aralik-2026-besni-adiyaman-elektrik-kesintisi-03-00-408700",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T06:00:00+00:00",
+      "endedAt": "2026-12-05T06:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi Bir Kısmı",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T07:03:36+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 393678,
+      "identityKey": "e45ef74c6e95bd7c6ac5ec0059e0c5811d7c1cc83b93955cfcf5f020a41886b7",
+      "sourcePath": "/adiyaman/besni/elektrik/1-aralik-2026-besni-adiyaman-elektrik-kesintisi-04-00-393678",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/1-aralik-2026-besni-adiyaman-elektrik-kesintisi-04-00-393678",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-01T11:00:00+00:00",
+      "endedAt": "2026-12-01T11:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Karagüvenç Köyü",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karagüvenç Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Karagüvenç Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-27T12:04:19+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 392866,
+      "identityKey": "84f42032aeb183a8e69e185dfe2115ddb3610b4f90b8654a8df092c211871c0e",
+      "sourcePath": "/adiyaman/besni/elektrik/1-aralik-2026-besni-adiyaman-elektrik-kesintisi-03-00-392866",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/1-aralik-2026-besni-adiyaman-elektrik-kesintisi-03-00-392866",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-01T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-01T11:00:00+00:00",
+      "endedAt": "2026-12-01T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Aşağı Söğütlü, Kargalı,Kesmetepe Köyleri",
+      "neighborhoodName": "Aşağısöğütlü",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Aşağısöğütlü",
+        "Kargalı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aşağısöğütlü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kargalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kesmetepe"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kesmetepe"
+      ],
+      "coordinates": [
+        {
+          "name": "Aşağısöğütlü",
+          "lat": 37.5047988,
+          "lon": 37.8243951
+        },
+        {
+          "name": "Kargalı",
+          "lat": 37.5816632,
+          "lon": 37.8132837
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-27T07:03:42+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 380622,
+      "identityKey": "6448ab566d1a4c60ee29d6a76288c693534a96148438c8a32a93dc95ec176031",
+      "sourcePath": "/adiyaman/besni/elektrik/30-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-380622",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/30-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-380622",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-30T11:00:00+00:00",
+      "endedAt": "2026-11-30T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Satıluşağı,Çayırobası,Körtenli,Çorak,Çakallı,Eskiköy,TetirliSuvarlı = ,Sumak,Oyratlı,Boncuk,Toklu,Söğütlü,Köseceli,Sarıyaprak,Yayıklı = ,Karagüveç,Kocapirli,Eğerli,Kurugöl,Bereketli,Çaykaya,Uzunkuyu = ,Hasanobası,Çakallı,Karalar Büyükoba,Durakevler,Sarıyaprak,Kargalı = ,Aşağınasırlı,Pınarbaşı,Çaykaya,Kesmetepe,Dutlupınar,Kıraçayma,Pınarbaşı = ,Çorak,Sugözü,Köseceli Köyleri",
+      "neighborhoodName": "Oyratlı",
+      "neighborhoodCount": 15,
+      "neighborhoodNames": [
+        "Oyratlı",
+        "Karalar",
+        "Çorak",
+        "Boncuk",
+        "Toklu",
+        "Sarıyaprak",
+        "Yayıklı",
+        "Karagüveç",
+        "Eğerli",
+        "Kurugöl",
+        "Bereketli",
+        "Çaykaya",
+        "Uzunkuyu",
+        "Kargalı",
+        "Sugözü"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oyratlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Satıluşağı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çayırobası Küme Evleri",
+            "Büyükoba Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Pınarbaşı Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Körtenli",
+            "Eskiköy",
+            "Tetirlisuvarlı =",
+            "Sumak",
+            "Söğütlü",
+            "Köseceli",
+            "Hasanobası",
+            "Durakevler",
+            "Aşağınasırlı",
+            "Kesmetepe",
+            "Dutlupınar",
+            "Kıraçayma"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çorak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çakallı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Boncuk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Toklu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sarıyaprak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yayıklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Karagüveç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Eğerli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kocapirli Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Kurugöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bereketli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çaykaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Uzunkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kargalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sugözü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Pınarbaşı Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Satıluşağı Küme Evleri",
+        "Çayırobası Küme Evleri",
+        "Büyükoba Küme Evleri",
+        "Körtenli",
+        "Eskiköy",
+        "Tetirlisuvarlı =",
+        "Sumak",
+        "Söğütlü",
+        "Köseceli",
+        "Hasanobası",
+        "Durakevler",
+        "Aşağınasırlı",
+        "Kesmetepe",
+        "Dutlupınar",
+        "Kıraçayma",
+        "Çakallı Küme Evleri",
+        "Kocapirli Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Kargalı",
+          "lat": 37.5816632,
+          "lon": 37.8132837
+        },
+        {
+          "name": "Bereketli",
+          "lat": 37.680957,
+          "lon": 37.7527972
+        },
+        {
+          "name": "Boncuk",
+          "lat": 37.6409936,
+          "lon": 37.7968807
+        },
+        {
+          "name": "Sugözü",
+          "lat": 37.667774,
+          "lon": 37.7902878
+        },
+        {
+          "name": "Eğerli",
+          "lat": 37.635586,
+          "lon": 37.731884
+        },
+        {
+          "name": "Karagüveç",
+          "lat": 37.6092469,
+          "lon": 37.7569471
+        },
+        {
+          "name": "Kurugöl",
+          "lat": 37.6447681,
+          "lon": 37.7622454
+        },
+        {
+          "name": "Oyratlı",
+          "lat": 37.6310067,
+          "lon": 37.8435809
+        },
+        {
+          "name": "Sarıyaprak",
+          "lat": 37.5882066,
+          "lon": 37.7340213
+        },
+        {
+          "name": "Toklu",
+          "lat": 37.632529,
+          "lon": 37.8059946
+        },
+        {
+          "name": "Uzunkuyu",
+          "lat": 37.6258822,
+          "lon": 37.7065693
+        },
+        {
+          "name": "Çaykaya",
+          "lat": 37.6781021,
+          "lon": 37.7209271
+        },
+        {
+          "name": "Çorak",
+          "lat": 37.533274,
+          "lon": 37.593741
+        },
+        {
+          "name": "Yayıklı",
+          "lat": 37.5869203,
+          "lon": 37.709998
+        },
+        {
+          "name": "Karalar",
+          "lat": 37.4896669,
+          "lon": 37.5932215
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-23T14:04:14+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 385762,
+      "identityKey": "f09c089512fd9ed19d02f6a133108383ee6b57fe23c3b055eb3d17eace42ea06",
+      "sourcePath": "/adiyaman/besni/elektrik/30-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-385762",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/30-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-385762",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-30T11:00:00+00:00",
+      "endedAt": "2026-11-30T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Çamuşcu Köyü",
+      "neighborhoodName": "Camuşçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Camuşçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Camuşçu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Camuşçu",
+          "lat": 37.600277,
+          "lon": 37.84478
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-25T06:03:07+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 389912,
+      "identityKey": "5277642aeb319ef0e6f32ff8695bd0cfd9082a1ac0cc8fa56eda2efad5e19425",
+      "sourcePath": "/adiyaman/besni/elektrik/30-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-389912",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/30-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-389912",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-30T11:00:00+00:00",
+      "endedAt": "2026-11-30T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi Bir Kısmı",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T10:03:43+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 383190,
+      "identityKey": "2c8f70fac7202629f717e16c99266c3eb6f73145a2ff332dd2413d3683215ebc",
+      "sourcePath": "/adiyaman/besni/elektrik/27-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-383190",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/27-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-383190",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-27T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-27T11:00:00+00:00",
+      "endedAt": "2026-11-27T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Camuşçu Köyü",
+      "neighborhoodName": "Camuşçu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Camuşçu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Camuşçu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Camuşçu",
+          "lat": 37.600277,
+          "lon": 37.84478
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-24T12:04:05+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 380598,
+      "identityKey": "0450d8d2749ee2542711ee55b54acc3ceb1e777509206be1906682991284d9e8",
+      "sourcePath": "/adiyaman/besni/elektrik/26-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-380598",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/26-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-380598",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-26T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-26T11:00:00+00:00",
+      "endedAt": "2026-11-26T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi Bir Kısmı.",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-23T14:04:14+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 368705,
+      "identityKey": "52978e88b914439db5e56e975b2070243f39c73bfdc69bd94cc485005698b3af",
+      "sourcePath": "/adiyaman/besni/elektrik/26-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-368705",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/26-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-368705",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-26T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-26T11:00:00+00:00",
+      "endedAt": "2026-11-26T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Satıluşağı,Çayırobası,Körtenli,Çorak,Çakallı,Eskiköy,TetirliSuvarlı = ,Sumak,Oyratlı,Boncuk,Toklu,Söğütlü,Köseceli,Sarıyaprak,Yayıklı = ,Karagüveç,Kocapirli,Eğerli,Kurugöl,Bereketli,Çaykaya,Uzunkuyu = ,Hasanobası,Çakallı,Karalar Büyükoba,Durakevler,Sarıyaprak,Kargalı = ,Aşağınasırlı,Pınarbaşı,Çaykaya,Kesmetepe,Dutlupınar,Kıraçayma,Pınarbaşı = ,Çorak,Sugözü,Köseceli Köyleri",
+      "neighborhoodName": "Oyratlı",
+      "neighborhoodCount": 15,
+      "neighborhoodNames": [
+        "Oyratlı",
+        "Karalar",
+        "Çorak",
+        "Boncuk",
+        "Toklu",
+        "Sarıyaprak",
+        "Yayıklı",
+        "Karagüveç",
+        "Eğerli",
+        "Kurugöl",
+        "Bereketli",
+        "Çaykaya",
+        "Uzunkuyu",
+        "Kargalı",
+        "Sugözü"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oyratlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Satıluşağı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karalar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çayırobası Küme Evleri",
+            "Büyükoba Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Pınarbaşı Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Körtenli",
+            "Eskiköy",
+            "Tetirlisuvarlı =",
+            "Sumak",
+            "Söğütlü",
+            "Köseceli",
+            "Hasanobası",
+            "Durakevler",
+            "Aşağınasırlı",
+            "Kesmetepe",
+            "Dutlupınar",
+            "Kıraçayma"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çorak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çakallı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Boncuk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Toklu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sarıyaprak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yayıklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Karagüveç",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Eğerli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kocapirli Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Kurugöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bereketli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çaykaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Uzunkuyu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Kargalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sugözü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [
+        "Pınarbaşı Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Satıluşağı Küme Evleri",
+        "Çayırobası Küme Evleri",
+        "Büyükoba Küme Evleri",
+        "Körtenli",
+        "Eskiköy",
+        "Tetirlisuvarlı =",
+        "Sumak",
+        "Söğütlü",
+        "Köseceli",
+        "Hasanobası",
+        "Durakevler",
+        "Aşağınasırlı",
+        "Kesmetepe",
+        "Dutlupınar",
+        "Kıraçayma",
+        "Çakallı Küme Evleri",
+        "Kocapirli Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Kargalı",
+          "lat": 37.5816632,
+          "lon": 37.8132837
+        },
+        {
+          "name": "Bereketli",
+          "lat": 37.680957,
+          "lon": 37.7527972
+        },
+        {
+          "name": "Boncuk",
+          "lat": 37.6409936,
+          "lon": 37.7968807
+        },
+        {
+          "name": "Sugözü",
+          "lat": 37.667774,
+          "lon": 37.7902878
+        },
+        {
+          "name": "Eğerli",
+          "lat": 37.635586,
+          "lon": 37.731884
+        },
+        {
+          "name": "Karagüveç",
+          "lat": 37.6092469,
+          "lon": 37.7569471
+        },
+        {
+          "name": "Kurugöl",
+          "lat": 37.6447681,
+          "lon": 37.7622454
+        },
+        {
+          "name": "Oyratlı",
+          "lat": 37.6310067,
+          "lon": 37.8435809
+        },
+        {
+          "name": "Sarıyaprak",
+          "lat": 37.5882066,
+          "lon": 37.7340213
+        },
+        {
+          "name": "Toklu",
+          "lat": 37.632529,
+          "lon": 37.8059946
+        },
+        {
+          "name": "Uzunkuyu",
+          "lat": 37.6258822,
+          "lon": 37.7065693
+        },
+        {
+          "name": "Çaykaya",
+          "lat": 37.6781021,
+          "lon": 37.7209271
+        },
+        {
+          "name": "Çorak",
+          "lat": 37.533274,
+          "lon": 37.593741
+        },
+        {
+          "name": "Yayıklı",
+          "lat": 37.5869203,
+          "lon": 37.709998
+        },
+        {
+          "name": "Karalar",
+          "lat": 37.4896669,
+          "lon": 37.5932215
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-20T06:04:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 365737,
+      "identityKey": "ef11426df2e16bf0d346583fc936d8f9765b9dadf8c7d174f5fcebe49585de3f",
+      "sourcePath": "/adiyaman/besni/elektrik/25-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-365737",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/25-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-365737",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-25T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-25T09:30:00+00:00",
+      "endedAt": "2026-11-25T09:30:00+00:00",
+      "durationMinutes": 390,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Satıuşağı,Sumaklı,Oyratlı,Boncuk,Toklu ve Durakevler Köyleri.",
+      "neighborhoodName": "Oyratlı",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Oyratlı",
+        "Boncuk",
+        "Toklu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Satıuşağı",
+            "Sumaklı"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Oyratlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Boncuk",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Toklu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve Durakevler"
+          ],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Satıuşağı",
+        "Sumaklı",
+        "Ve Durakevler"
+      ],
+      "coordinates": [
+        {
+          "name": "Boncuk",
+          "lat": 37.6409936,
+          "lon": 37.7968807
+        },
+        {
+          "name": "Oyratlı",
+          "lat": 37.6310067,
+          "lon": 37.8435809
+        },
+        {
+          "name": "Toklu",
+          "lat": 37.632529,
+          "lon": 37.8059946
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-19T11:04:09+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 360524,
+      "identityKey": "3fd1fdc2a7231e8cc19d629a583d111181adb72f6cbe2458670029b9f87204a1",
+      "sourcePath": "/adiyaman/besni/elektrik/20-kasim-2026-besni-adiyaman-elektrik-kesintisi-07-00-360524",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/20-kasim-2026-besni-adiyaman-elektrik-kesintisi-07-00-360524",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-20T07:00:00+00:00",
+      "estimatedEndAt": "2026-11-20T09:00:00+00:00",
+      "endedAt": "2026-11-20T09:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi bir kısmı.",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-17T13:04:37+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 358192,
+      "identityKey": "d3b4d82b12fe55bb745a88f1576a32686c905e83f451bc12ee407d2eb057fd87",
+      "sourcePath": "/adiyaman/besni/elektrik/20-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-358192",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/20-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-358192",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-20T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-20T06:00:00+00:00",
+      "endedAt": "2026-11-20T06:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi Bir Kısmı",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-17T07:03:30+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 355286,
+      "identityKey": "21e10c977f6e36854bc17dd285f1a1a05f2800cedf756b5f62d42a9b24b58456",
+      "sourcePath": "/adiyaman/besni/elektrik/19-kasim-2026-besni-adiyaman-elektrik-kesintisi-07-00-355286",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/19-kasim-2026-besni-adiyaman-elektrik-kesintisi-07-00-355286",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-19T07:00:00+00:00",
+      "estimatedEndAt": "2026-11-19T11:00:00+00:00",
+      "endedAt": "2026-11-19T11:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi bir kısmı.",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-16T12:04:43+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 355102,
+      "identityKey": "9596726608e61348b95b5cef1a354f0c5fab569fbac9dcc783e896b3045ae405",
+      "sourcePath": "/adiyaman/besni/elektrik/19-kasim-2026-besni-adiyaman-elektrik-kesintisi-02-30-355102",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/19-kasim-2026-besni-adiyaman-elektrik-kesintisi-02-30-355102",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-19T02:30:00+00:00",
+      "estimatedEndAt": "2026-11-19T06:00:00+00:00",
+      "endedAt": "2026-11-19T06:00:00+00:00",
+      "durationMinutes": 210,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Besni, Erdemoğlu Mahallesi bir kısmı.",
+      "neighborhoodName": "Erdemoğlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Erdemoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Erdemoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Erdemoğlu Mah.",
+          "lat": 37.688697,
+          "lon": 37.8434065
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-16T11:05:55+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 345123,
+      "identityKey": "c42f1539b4b36e670d45345b04ecdb9f2625cdde852e84a8a10551bd869ddd59",
+      "sourcePath": "/adiyaman/besni/elektrik/16-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-345123",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/16-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-345123",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-16T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-16T09:00:00+00:00",
+      "endedAt": "2026-11-16T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, ÇakırHöyük Köyü Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çakırhöyük Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çakırhöyük Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-13T06:03:25+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 337856,
+      "identityKey": "b7188583bb86b2dfea7c7e1beee087e8c2e345111b3d5903cb3a7956a9941a7e",
+      "sourcePath": "/adiyaman/besni/elektrik/15-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-337856",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/15-kasim-2026-besni-adiyaman-elektrik-kesintisi-03-00-337856",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-15T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-15T09:00:00+00:00",
+      "endedAt": "2026-11-15T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Besni, Çakırhöyük Köyü bir kısmı.",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çakırhöyük Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çakırhöyük Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-11T07:03:50+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 334059,
+      "identityKey": "c49286a1b118f46ce50e81003125d5b4ca0610c55ba3bd858767e60f20af81da",
+      "sourcePath": "/adiyaman/besni/elektrik/14-kasim-2026-besni-adiyaman-elektrik-kesintisi-04-00-334059",
+      "sourceUrl": "https://kesintivar.com/adiyaman/besni/elektrik/14-kasim-2026-besni-adiyaman-elektrik-kesintisi-04-00-334059",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 108,
+      "districtName": "Besni",
+      "districtSlug": "besni",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-14T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-14T07:00:00+00:00",
+      "endedAt": "2026-11-14T07:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Besni, Çomak Köyü",
+      "neighborhoodName": "Çomak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çomak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çomak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çomak",
+          "lat": 37.524094,
+          "lon": 37.992138
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-10T06:03:10+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

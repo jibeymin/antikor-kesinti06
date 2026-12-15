@@ -1,0 +1,1813 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 109,
+    "name": "Çelikhan",
+    "slug": "celikhan",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 12,
+    "electricCount": 12,
+    "waterCount": 0,
+    "totalCount": 12,
+    "neighborhoodCount": 16,
+    "neighborhoods": [
+      {
+        "name": "Aktaş",
+        "slug": "aktas"
+      },
+      {
+        "name": "Bahçeli Evler",
+        "slug": "bahceli-evler"
+      },
+      {
+        "name": "Balıkburun",
+        "slug": "balikburun"
+      },
+      {
+        "name": "Başpınar",
+        "slug": "baspinar"
+      },
+      {
+        "name": "Cami",
+        "slug": "cami"
+      },
+      {
+        "name": "Çamlıyayla",
+        "slug": "camliyayla"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Hacılar",
+        "slug": "hacilar"
+      },
+      {
+        "name": "İnönü",
+        "slug": "inonu"
+      },
+      {
+        "name": "Kaya",
+        "slug": "kaya"
+      },
+      {
+        "name": "Kurudere",
+        "slug": "kurudere"
+      },
+      {
+        "name": "Mahmut Nedim Ökmen",
+        "slug": "mahmut-nedim-okmen"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Yunus Emre",
+        "slug": "yunus-emre"
+      },
+      {
+        "name": "Zafer",
+        "slug": "zafer"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            38.4190317,
+            37.9585112
+          ],
+          [
+            38.4095074,
+            37.9502997
+          ],
+          [
+            38.3920669,
+            37.9508475
+          ],
+          [
+            38.3856724,
+            37.955382
+          ],
+          [
+            38.3799236,
+            37.9538648
+          ],
+          [
+            38.3814883,
+            37.9652621
+          ],
+          [
+            38.3381925,
+            37.9751561
+          ],
+          [
+            38.2977016,
+            37.9804752
+          ],
+          [
+            38.2915215,
+            37.9779574
+          ],
+          [
+            38.2811685,
+            37.9832796
+          ],
+          [
+            38.2612727,
+            37.9839608
+          ],
+          [
+            38.2545871,
+            37.9866599
+          ],
+          [
+            38.2513725,
+            37.9938074
+          ],
+          [
+            38.2581367,
+            38.0066776
+          ],
+          [
+            38.2553298,
+            38.0056645
+          ],
+          [
+            38.237001,
+            38.0128133
+          ],
+          [
+            38.2317973,
+            38.0127655
+          ],
+          [
+            38.227439,
+            38.0092098
+          ],
+          [
+            38.2258414,
+            38.0014371
+          ],
+          [
+            38.2230064,
+            37.9993603
+          ],
+          [
+            38.2161749,
+            37.9970133
+          ],
+          [
+            38.2087355,
+            37.9999381
+          ],
+          [
+            38.197354,
+            37.991637
+          ],
+          [
+            38.1992938,
+            37.9888447
+          ],
+          [
+            38.187905,
+            37.984834
+          ],
+          [
+            38.1893438,
+            37.9868905
+          ],
+          [
+            38.1876091,
+            37.9881227
+          ],
+          [
+            38.1697561,
+            37.9871788
+          ],
+          [
+            38.1693711,
+            37.9945623
+          ],
+          [
+            38.1589153,
+            37.9963132
+          ],
+          [
+            38.1552558,
+            38.0099075
+          ],
+          [
+            38.1500279,
+            38.0189689
+          ],
+          [
+            38.1240191,
+            38.0276174
+          ],
+          [
+            38.1133906,
+            38.0334929
+          ],
+          [
+            38.0990663,
+            38.0605406
+          ],
+          [
+            38.0878346,
+            38.0719463
+          ],
+          [
+            38.0870207,
+            38.0846315
+          ],
+          [
+            38.0915785,
+            38.0882188
+          ],
+          [
+            38.0987207,
+            38.0888596
+          ],
+          [
+            38.1320601,
+            38.0869337
+          ],
+          [
+            38.1295434,
+            38.0931654
+          ],
+          [
+            38.1317705,
+            38.1052243
+          ],
+          [
+            38.1486511,
+            38.1076822
+          ],
+          [
+            38.1564819,
+            38.1131973
+          ],
+          [
+            38.1592659,
+            38.1193167
+          ],
+          [
+            38.1704974,
+            38.116019
+          ],
+          [
+            38.1876462,
+            38.1036802
+          ],
+          [
+            38.1937593,
+            38.1408404
+          ],
+          [
+            38.2052135,
+            38.1414425
+          ],
+          [
+            38.2154396,
+            38.1482475
+          ],
+          [
+            38.2175731,
+            38.1588566
+          ],
+          [
+            38.2229375,
+            38.1675959
+          ],
+          [
+            38.2594681,
+            38.202546
+          ],
+          [
+            38.263235,
+            38.2100626
+          ],
+          [
+            38.2695865,
+            38.2066904
+          ],
+          [
+            38.2749939,
+            38.2084777
+          ],
+          [
+            38.271346,
+            38.201497
+          ],
+          [
+            38.2565832,
+            38.1881071
+          ],
+          [
+            38.2555532,
+            38.1840256
+          ],
+          [
+            38.2580852,
+            38.1787631
+          ],
+          [
+            38.270788,
+            38.1675285
+          ],
+          [
+            38.2791566,
+            38.1664149
+          ],
+          [
+            38.2675695,
+            38.1617923
+          ],
+          [
+            38.282032,
+            38.1565619
+          ],
+          [
+            38.2910871,
+            38.1495426
+          ],
+          [
+            38.281517,
+            38.1463364
+          ],
+          [
+            38.2685136,
+            38.1471802
+          ],
+          [
+            38.2754659,
+            38.1401936
+          ],
+          [
+            38.2848215,
+            38.1330376
+          ],
+          [
+            38.301773,
+            38.1326325
+          ],
+          [
+            38.3071374,
+            38.1415943
+          ],
+          [
+            38.3113861,
+            38.1572706
+          ],
+          [
+            38.2908725,
+            38.1601389
+          ],
+          [
+            38.2996273,
+            38.1663306
+          ],
+          [
+            38.3150501,
+            38.167431
+          ],
+          [
+            38.3212995,
+            38.1646604
+          ],
+          [
+            38.3103131,
+            38.1485639
+          ],
+          [
+            38.3038974,
+            38.1317211
+          ],
+          [
+            38.3062791,
+            38.1266068
+          ],
+          [
+            38.3077168,
+            38.1280415
+          ],
+          [
+            38.3209884,
+            38.1252817
+          ],
+          [
+            38.3242929,
+            38.1199389
+          ],
+          [
+            38.3109355,
+            38.112342
+          ],
+          [
+            38.2987046,
+            38.1103836
+          ],
+          [
+            38.3035969,
+            38.1051496
+          ],
+          [
+            38.3506206,
+            38.1191935
+          ],
+          [
+            38.3650212,
+            38.117423
+          ],
+          [
+            38.3781194,
+            38.1187235
+          ],
+          [
+            38.3958081,
+            38.1064144
+          ],
+          [
+            38.4018253,
+            38.1070765
+          ],
+          [
+            38.4151265,
+            38.1025569
+          ],
+          [
+            38.4165286,
+            38.1076485
+          ],
+          [
+            38.4272693,
+            38.1006877
+          ],
+          [
+            38.4335658,
+            38.1011649
+          ],
+          [
+            38.4361525,
+            38.0866235
+          ],
+          [
+            38.4405452,
+            38.0837852
+          ],
+          [
+            38.4399619,
+            38.0787078
+          ],
+          [
+            38.4435022,
+            38.0760684
+          ],
+          [
+            38.43975,
+            38.0718955
+          ],
+          [
+            38.432018,
+            38.0693414
+          ],
+          [
+            38.4327295,
+            38.0531728
+          ],
+          [
+            38.4354978,
+            38.051945
+          ],
+          [
+            38.4342808,
+            38.0446312
+          ],
+          [
+            38.4392126,
+            38.0393234
+          ],
+          [
+            38.4405239,
+            38.0288136
+          ],
+          [
+            38.4330685,
+            38.007096
+          ],
+          [
+            38.4130237,
+            37.997994
+          ],
+          [
+            38.4190317,
+            37.9585112
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 342484,
+      "identityKey": "0684ddf4ecefed64cbc984783c1b41cc2c2139d83f01c50e87bdf0781f1285db",
+      "sourcePath": "/adiyaman/celikhan/elektrik/16-kasim-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-342484",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/16-kasim-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-342484",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-16T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-16T10:00:00+00:00",
+      "endedAt": "2026-11-16T10:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Çelikhan, Yağızatlı,İncirli,Yeşilova,Şahverdi,Aksu,Eskiköy,Değirmen,Cem,ve Recep Köyleri",
+      "neighborhoodName": "Yağızatlı",
+      "neighborhoodCount": 5,
+      "neighborhoodNames": [
+        "Yağızatlı",
+        "İncirli",
+        "Yeşilova",
+        "Recep",
+        "Aksu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yağızatlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "İncirli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilova",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Recep",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Şahverdi Küme Evleri",
+            "Eskiköy Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Aksu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Değirmen",
+            "Cem",
+            "Ve"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Şahverdi Küme Evleri",
+        "Eskiköy Küme Evleri",
+        "Değirmen",
+        "Cem",
+        "Ve"
+      ],
+      "coordinates": [
+        {
+          "name": "Aksu",
+          "lat": 37.983921,
+          "lon": 38.326862
+        },
+        {
+          "name": "Recep",
+          "lat": 37.986679,
+          "lon": 38.359718
+        },
+        {
+          "name": "Yağızatlı",
+          "lat": 37.9921644,
+          "lon": 38.3989423
+        },
+        {
+          "name": "Yeşilova",
+          "lat": 37.9615741,
+          "lon": 38.3927751
+        },
+        {
+          "name": "İncirli",
+          "lat": 38.011625,
+          "lon": 38.4042978
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-12T12:03:59+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 337855,
+      "identityKey": "4366c924a1e286c4d61771e48e29398993a91b19b79c402463c9cb88a9f755b9",
+      "sourcePath": "/adiyaman/celikhan/elektrik/14-kasim-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-337855",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/14-kasim-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-337855",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-14T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-14T10:00:00+00:00",
+      "endedAt": "2026-11-14T10:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Çelikhan, Mutlu,Yeşilyayla,Eskiköy,Fatih,Karagöl,Fatihan,Körelifhan,Şahinbeyler = ,İzci,Korucak Köyleri",
+      "neighborhoodName": "Mutlu",
+      "neighborhoodCount": 4,
+      "neighborhoodNames": [
+        "Mutlu",
+        "Yeşilyayla",
+        "Karagöl",
+        "Korucak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilyayla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Eskiköy Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [
+            "Fatıh Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Fatihan",
+            "Körelifhan",
+            "Şahinbeyler =",
+            "İzci"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Karagöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Korucak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [
+        "Fatıh Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Eskiköy Küme Evleri",
+        "Fatihan",
+        "Körelifhan",
+        "Şahinbeyler =",
+        "İzci"
+      ],
+      "coordinates": [
+        {
+          "name": "Karagöl",
+          "lat": 38.077293,
+          "lon": 38.414173
+        },
+        {
+          "name": "Korucak",
+          "lat": 38.0650353,
+          "lon": 38.3764044
+        },
+        {
+          "name": "Mutlu",
+          "lat": 38.0485782,
+          "lon": 38.3994476
+        },
+        {
+          "name": "Yeşilyayla",
+          "lat": 38.051251,
+          "lon": 38.340225
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-11T07:03:50+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 329737,
+      "identityKey": "abd559d3d28a53e2baf4a4f46cbc02510ebc9f3e14ba74d5762c4e751604daea",
+      "sourcePath": "/adiyaman/celikhan/elektrik/12-kasim-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-329737",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/12-kasim-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-329737",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-12T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-12T10:00:00+00:00",
+      "endedAt": "2026-11-12T10:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Çelikhan, Mutlu,Soğukpınar,Yeşilyayla,Eskiköy,Çat,Karagöl,Şerefhan,Fatihan = ,Körelifan,İzci,Korucak,Aligür,Şerefli Köyleri.",
+      "neighborhoodName": "Mutlu",
+      "neighborhoodCount": 6,
+      "neighborhoodNames": [
+        "Mutlu",
+        "Korucak",
+        "Yeşilyayla",
+        "Şerefhan",
+        "Karagöl",
+        "Gölbağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Korucak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Soğukpınar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilyayla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Eskiköy Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Şerefhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çat Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karagöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Fatihan =",
+            "Körelifan",
+            "İzci",
+            "Şerefli"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Gölbağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aligür Küme Evleri"
+          ],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Soğukpınar Küme Evleri",
+        "Eskiköy Küme Evleri",
+        "Çat Küme Evleri",
+        "Fatihan =",
+        "Körelifan",
+        "İzci",
+        "Şerefli",
+        "Aligür Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Gölbağı",
+          "lat": 38.0726293,
+          "lon": 38.2327058
+        },
+        {
+          "name": "Karagöl",
+          "lat": 38.077293,
+          "lon": 38.414173
+        },
+        {
+          "name": "Korucak",
+          "lat": 38.0650353,
+          "lon": 38.3764044
+        },
+        {
+          "name": "Mutlu",
+          "lat": 38.0485782,
+          "lon": 38.3994476
+        },
+        {
+          "name": "Şerefhan",
+          "lat": 38.087334,
+          "lon": 38.331833
+        },
+        {
+          "name": "Yeşilyayla",
+          "lat": 38.051251,
+          "lon": 38.340225
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-09T07:04:01+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265570,
+      "identityKey": "7d903851367a85e44d7446182be44defcc957f9bf511605b9a5f6e32b3ca70e8",
+      "sourcePath": "/adiyaman/celikhan/elektrik/26-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265570",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/26-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265570",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-26T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-26T11:00:00+00:00",
+      "endedAt": "2026-10-26T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Çelikhan, Havinge,Soğukpınar,yeşilyayla,Eskiköy,Fatih,Çat,Karagöl,Köseuşağı = ,Şerefhan,Körelifhan,Şahinbeyler,İzci,Korucak,Aligör Köyleri.",
+      "neighborhoodName": "Korucak",
+      "neighborhoodCount": 5,
+      "neighborhoodNames": [
+        "Korucak",
+        "Yeşilyayla",
+        "Şerefhan",
+        "Karagöl",
+        "Köseuşağı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [
+            "Fatıh Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Havinge",
+            "Körelifhan",
+            "Şahinbeyler",
+            "İzci",
+            "Aligör"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Korucak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Soğukpınar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilyayla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Eskiköy Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Şerefhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çat Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Karagöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Köseuşağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [
+        "Fatıh Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Havinge",
+        "Körelifhan",
+        "Şahinbeyler",
+        "İzci",
+        "Aligör",
+        "Soğukpınar Küme Evleri",
+        "Eskiköy Küme Evleri",
+        "Çat Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Karagöl",
+          "lat": 38.077293,
+          "lon": 38.414173
+        },
+        {
+          "name": "Korucak",
+          "lat": 38.0650353,
+          "lon": 38.3764044
+        },
+        {
+          "name": "Köşeuşağı",
+          "lat": 38.0532025,
+          "lon": 38.2870293
+        },
+        {
+          "name": "Şerefhan",
+          "lat": 38.087334,
+          "lon": 38.331833
+        },
+        {
+          "name": "Yeşilyayla",
+          "lat": 38.051251,
+          "lon": 38.340225
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T12:05:43+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265236,
+      "identityKey": "58745a3023593965c1c4a369e2cbb662bc051cd94f13ac71fc07d844308fcf03",
+      "sourcePath": "/adiyaman/celikhan/elektrik/25-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265236",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/25-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265236",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-25T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-25T07:00:00+00:00",
+      "endedAt": "2026-10-25T07:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Çelikhan, Doğanlı Köyü Aksu Mezrası",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Doğanlı Köyü Aksu Mezrası"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Doğanlı Köyü Aksu Mezrası"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T11:06:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265238,
+      "identityKey": "586e73b0b767757fd0efa7ab6e774b77ed613832383588eb62a3f6e0dae23f55",
+      "sourcePath": "/adiyaman/celikhan/elektrik/24-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265238",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/24-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265238",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-24T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-24T07:00:00+00:00",
+      "endedAt": "2026-10-24T07:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Çelikhan, Doğanlı Köyü Aksu Mezrası",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Doğanlı Köyü Aksu Mezrası"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Doğanlı Köyü Aksu Mezrası"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T11:06:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265247,
+      "identityKey": "113370078f88a4c294dd5024db81a10dd9cac3e04589ff94b8fa79fba82f8811",
+      "sourcePath": "/adiyaman/celikhan/elektrik/24-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265247",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/24-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-265247",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-24T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-24T11:00:00+00:00",
+      "endedAt": "2026-10-24T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Çelikhan, Kavak Köyü Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kavak Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kavak Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T11:06:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 263393,
+      "identityKey": "3a8ed4dfa3df092f9f2b822066df8a3bbe084d497dfbd5fc888829353f96e04f",
+      "sourcePath": "/adiyaman/celikhan/elektrik/23-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-263393",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/23-ekim-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-263393",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-23T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-23T05:00:00+00:00",
+      "endedAt": "2026-10-23T05:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Çelikhan, Mestan Köyü Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mestan Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Mestan Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-20T15:03:54+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 190824,
+      "identityKey": "a77f6627f7456dce9349248895fcfed22ba85a45f6091e03564c389cca91e420",
+      "sourcePath": "/adiyaman/celikhan/elektrik/23-eylul-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-190824",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/23-eylul-2026-celikhan-adiyaman-elektrik-kesintisi-03-00-190824",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-23T03:00:00+00:00",
+      "estimatedEndAt": "2026-09-23T09:00:00+00:00",
+      "endedAt": "2026-09-23T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Çelikhan, Gölbağı , Çampınar, Bozgedik, Altıntaş v",
+      "neighborhoodName": "Gölbağı",
+      "neighborhoodCount": 4,
+      "neighborhoodNames": [
+        "Gölbağı",
+        "Çampınar",
+        "Bozgedik",
+        "Altıntaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Gölbağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çampınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bozgedik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Altıntaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "V"
+          ],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "V"
+      ],
+      "coordinates": [
+        {
+          "name": "Altıntaş",
+          "lat": 38.1157392,
+          "lon": 38.2671042
+        },
+        {
+          "name": "Bozgedik",
+          "lat": 38.0868577,
+          "lon": 38.2853648
+        },
+        {
+          "name": "Gölbağı",
+          "lat": 38.0726293,
+          "lon": 38.2327058
+        },
+        {
+          "name": "Çampınar",
+          "lat": 38.12454,
+          "lon": 38.220856
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-18T14:03:21+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 113380,
+      "identityKey": "19ec8305d0f0e94b54756e4ea7074e1479bc795bcc65150bbf27fa7d974e3881",
+      "sourcePath": "/adiyaman/celikhan/elektrik/8-agustos-2026-celikhan-adiyaman-elektrik-kesintisi-03-30-113380",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/8-agustos-2026-celikhan-adiyaman-elektrik-kesintisi-03-30-113380",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-08T03:30:00+00:00",
+      "estimatedEndAt": "2026-08-08T11:00:00+00:00",
+      "endedAt": "2026-08-08T11:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "Bakım Onarım",
+      "rawArea": "Çelikhan, Bozgedik,Gölbağı,Düzağaç,Koyuncular,Altıntaş Köyleri",
+      "neighborhoodName": "Bozgedik",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Bozgedik",
+        "Gölbağı",
+        "Altıntaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Bozgedik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Düzağaç Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Gölbağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Koyuncular Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Altıntaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Düzağaç Küme Evleri",
+        "Koyuncular Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Altıntaş",
+          "lat": 38.1157392,
+          "lon": 38.2671042
+        },
+        {
+          "name": "Bozgedik",
+          "lat": 38.0868577,
+          "lon": 38.2853648
+        },
+        {
+          "name": "Gölbağı",
+          "lat": 38.0726293,
+          "lon": 38.2327058
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-08-04T10:32:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 104624,
+      "identityKey": "386a3703303ac7da2e1b32d007e27bee810f7fce289cdb582da6a4a6cfa9604b",
+      "sourcePath": "/adiyaman/celikhan/elektrik/6-agustos-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-104624",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/6-agustos-2026-celikhan-adiyaman-elektrik-kesintisi-04-00-104624",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-06T04:00:00+00:00",
+      "estimatedEndAt": "2026-08-06T06:00:00+00:00",
+      "endedAt": "2026-08-06T06:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Çelikhan, Mutlu,Sogukpınar,Yeşilyayla,Çat,Fetih,Karagöl,Bozgedik,Gölbağı,Şerefhan = ,KöseuşağıKörelifhan,İzci,korucak,Aligür,Altıntaş Köyleri",
+      "neighborhoodName": "Mutlu",
+      "neighborhoodCount": 8,
+      "neighborhoodNames": [
+        "Mutlu",
+        "Korucak",
+        "Yeşilyayla",
+        "Şerefhan",
+        "Karagöl",
+        "Bozgedik",
+        "Gölbağı",
+        "Altıntaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Korucak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Soğukpınar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilyayla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Şerefhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çat Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Fetih",
+            "Köseuşağıkörelifhan",
+            "İzci"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Karagöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bozgedik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Gölbağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aligür Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Altıntaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Soğukpınar Küme Evleri",
+        "Çat Küme Evleri",
+        "Fetih",
+        "Köseuşağıkörelifhan",
+        "İzci",
+        "Aligür Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Altıntaş",
+          "lat": 38.1157392,
+          "lon": 38.2671042
+        },
+        {
+          "name": "Bozgedik",
+          "lat": 38.0868577,
+          "lon": 38.2853648
+        },
+        {
+          "name": "Gölbağı",
+          "lat": 38.0726293,
+          "lon": 38.2327058
+        },
+        {
+          "name": "Karagöl",
+          "lat": 38.077293,
+          "lon": 38.414173
+        },
+        {
+          "name": "Korucak",
+          "lat": 38.0650353,
+          "lon": 38.3764044
+        },
+        {
+          "name": "Mutlu",
+          "lat": 38.0485782,
+          "lon": 38.3994476
+        },
+        {
+          "name": "Şerefhan",
+          "lat": 38.087334,
+          "lon": 38.331833
+        },
+        {
+          "name": "Yeşilyayla",
+          "lat": 38.051251,
+          "lon": 38.340225
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-08-03T06:49:39+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 103655,
+      "identityKey": "abef196ecd6ad7f940d0743b3c213269b109c4e6893e24531165125758f40390",
+      "sourcePath": "/adiyaman/celikhan/elektrik/5-agustos-2026-celikhan-adiyaman-elektrik-kesintisi-07-00-103655",
+      "sourceUrl": "https://kesintivar.com/adiyaman/celikhan/elektrik/5-agustos-2026-celikhan-adiyaman-elektrik-kesintisi-07-00-103655",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 109,
+      "districtName": "Çelikhan",
+      "districtSlug": "celikhan",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-05T07:00:00+00:00",
+      "estimatedEndAt": "2026-08-05T09:00:00+00:00",
+      "endedAt": "2026-08-05T09:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Çelikhan, Mutlu,Sogukpınar,Yeşilyayla,Çat,Fetih,Karagöl,Bozgedik,Gölbağı,Şerefhan = ,KöseuşağıKörelifhan,İzci,korucak,Aligür,Altıntaş Köyleri",
+      "neighborhoodName": "Mutlu",
+      "neighborhoodCount": 8,
+      "neighborhoodNames": [
+        "Mutlu",
+        "Korucak",
+        "Yeşilyayla",
+        "Şerefhan",
+        "Karagöl",
+        "Bozgedik",
+        "Gölbağı",
+        "Altıntaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Mutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Korucak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Soğukpınar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yeşilyayla",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Şerefhan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çat Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Fetih",
+            "Köseuşağıkörelifhan",
+            "İzci"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Karagöl",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Bozgedik",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Gölbağı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Aligür Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Altıntaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Soğukpınar Küme Evleri",
+        "Çat Küme Evleri",
+        "Fetih",
+        "Köseuşağıkörelifhan",
+        "İzci",
+        "Aligür Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Altıntaş",
+          "lat": 38.1157392,
+          "lon": 38.2671042
+        },
+        {
+          "name": "Bozgedik",
+          "lat": 38.0868577,
+          "lon": 38.2853648
+        },
+        {
+          "name": "Gölbağı",
+          "lat": 38.0726293,
+          "lon": 38.2327058
+        },
+        {
+          "name": "Karagöl",
+          "lat": 38.077293,
+          "lon": 38.414173
+        },
+        {
+          "name": "Korucak",
+          "lat": 38.0650353,
+          "lon": 38.3764044
+        },
+        {
+          "name": "Mutlu",
+          "lat": 38.0485782,
+          "lon": 38.3994476
+        },
+        {
+          "name": "Şerefhan",
+          "lat": 38.087334,
+          "lon": 38.331833
+        },
+        {
+          "name": "Yeşilyayla",
+          "lat": 38.051251,
+          "lon": 38.340225
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-08-02T08:49:39+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

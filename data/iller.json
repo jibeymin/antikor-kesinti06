@@ -1,0 +1,77 @@
+{
+  "updatedAt": "2026-12-15T21:11:55.027Z",
+  "provinces": [
+    {
+      "slug": "ankara",
+      "name": "Ankara",
+      "plateCode": "06",
+      "source": "https://kesintivar.com/ankara",
+      "center": [
+        39.9334,
+        32.8597
+      ],
+      "defaultZoom": 9,
+      "syncedAt": "2026-12-13T21:55:23.850Z",
+      "summary": {
+        "activeElectric": 31,
+        "activeWater": 0,
+        "totalActive": 31,
+        "totalPlanned": 207,
+        "totalCompleted": 513,
+        "totalOutages": 751,
+        "districtCount": 25,
+        "affectedDistrictCount": 24,
+        "byService": {
+          "elektrik": {
+            "aktif": 31,
+            "planli": 207,
+            "tamamlandi": 498,
+            "toplam": 736
+          },
+          "su": {
+            "aktif": 0,
+            "planli": 0,
+            "tamamlandi": 15,
+            "toplam": 15
+          }
+        }
+      }
+    },
+    {
+      "slug": "adiyaman",
+      "name": "Adıyaman",
+      "plateCode": "02",
+      "source": "https://kesintivar.com/adiyaman",
+      "center": [
+        37.7648,
+        38.2786
+      ],
+      "defaultZoom": 10,
+      "syncedAt": "2026-12-15T21:11:54.971Z",
+      "summary": {
+        "activeElectric": 0,
+        "activeWater": 0,
+        "totalActive": 0,
+        "totalPlanned": 8,
+        "totalCompleted": 133,
+        "totalOutages": 141,
+        "districtCount": 9,
+        "affectedDistrictCount": 2,
+        "byService": {
+          "elektrik": {
+            "aktif": 0,
+            "planli": 8,
+            "tamamlandi": 133,
+            "toplam": 141
+          },
+          "su": {
+            "aktif": 0,
+            "planli": 0,
+            "tamamlandi": 0,
+            "toplam": 0
+          }
+        }
+      }
+    }
+  ]
+}

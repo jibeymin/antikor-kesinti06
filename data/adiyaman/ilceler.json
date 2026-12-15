@@ -1,0 +1,798 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "districts": [
+    {
+      "id": 108,
+      "name": "Besni",
+      "slug": "besni",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 20,
+      "electricCount": 20,
+      "waterCount": 0,
+      "totalCount": 20,
+      "neighborhoodCount": 32,
+      "neighborhoods": [
+        {
+          "name": "15 Temmuz Şehitler",
+          "slug": "15-temmuz-sehitler"
+        },
+        {
+          "name": "Abımıstık",
+          "slug": "abimistik"
+        },
+        {
+          "name": "Adalet",
+          "slug": "adalet"
+        },
+        {
+          "name": "Ali Erdemoğlu",
+          "slug": "ali-erdemoglu"
+        },
+        {
+          "name": "Aşağısarhan",
+          "slug": "asagisarhan"
+        },
+        {
+          "name": "Aşağısöğütlü",
+          "slug": "asagisogutlu"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Bayat",
+          "slug": "bayat"
+        },
+        {
+          "name": "Boybeypınarı",
+          "slug": "boybeypinari"
+        },
+        {
+          "name": "Çakmak",
+          "slug": "cakmak"
+        },
+        {
+          "name": "Çat",
+          "slug": "cat"
+        },
+        {
+          "name": "Cirit Meydanı",
+          "slug": "cirit-meydani"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Dumlupınar",
+          "slug": "dumlupinar"
+        },
+        {
+          "name": "Erdemoğlu",
+          "slug": "erdemoglu"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Hürriyet",
+          "slug": "hurriyet"
+        },
+        {
+          "name": "İnce",
+          "slug": "ince"
+        },
+        {
+          "name": "İnönü",
+          "slug": "inonu"
+        },
+        {
+          "name": "Kaymakam Hasan Tütün",
+          "slug": "kaymakam-hasan-tutun"
+        },
+        {
+          "name": "Köprübaşı",
+          "slug": "koprubasi"
+        },
+        {
+          "name": "Korupınar",
+          "slug": "korupinar"
+        },
+        {
+          "name": "Levzin",
+          "slug": "levzin"
+        },
+        {
+          "name": "Menderes",
+          "slug": "menderes"
+        },
+        {
+          "name": "Oyalı",
+          "slug": "oyali"
+        },
+        {
+          "name": "Pınarbaşı",
+          "slug": "pinarbasi"
+        },
+        {
+          "name": "Tetirli",
+          "slug": "tetirli"
+        },
+        {
+          "name": "Turgut Özal",
+          "slug": "turgut-ozal"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yeni Besni",
+          "slug": "yeni-besni"
+        },
+        {
+          "name": "Yeşilova",
+          "slug": "yesilova"
+        },
+        {
+          "name": "Yukarı Sarhan",
+          "slug": "yukari-sarhan"
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Çelikhan",
+      "slug": "celikhan",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 12,
+      "electricCount": 12,
+      "waterCount": 0,
+      "totalCount": 12,
+      "neighborhoodCount": 16,
+      "neighborhoods": [
+        {
+          "name": "Aktaş",
+          "slug": "aktas"
+        },
+        {
+          "name": "Bahçeli Evler",
+          "slug": "bahceli-evler"
+        },
+        {
+          "name": "Balıkburun",
+          "slug": "balikburun"
+        },
+        {
+          "name": "Başpınar",
+          "slug": "baspinar"
+        },
+        {
+          "name": "Cami",
+          "slug": "cami"
+        },
+        {
+          "name": "Çamlıyayla",
+          "slug": "camliyayla"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Hacılar",
+          "slug": "hacilar"
+        },
+        {
+          "name": "İnönü",
+          "slug": "inonu"
+        },
+        {
+          "name": "Kaya",
+          "slug": "kaya"
+        },
+        {
+          "name": "Kurudere",
+          "slug": "kurudere"
+        },
+        {
+          "name": "Mahmut Nedim Ökmen",
+          "slug": "mahmut-nedim-okmen"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Yunus Emre",
+          "slug": "yunus-emre"
+        },
+        {
+          "name": "Zafer",
+          "slug": "zafer"
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "name": "Gerger",
+      "slug": "gerger",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 9,
+      "electricCount": 9,
+      "waterCount": 0,
+      "totalCount": 9,
+      "neighborhoodCount": 4,
+      "neighborhoods": [
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Keleşan",
+          "slug": "kelesan"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "name": "Gölbaşı",
+      "slug": "golbasi",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 20,
+      "electricCount": 20,
+      "waterCount": 0,
+      "totalCount": 20,
+      "neighborhoodCount": 12,
+      "neighborhoods": [
+        {
+          "name": "Asfalt",
+          "slug": "asfalt"
+        },
+        {
+          "name": "Çakmak",
+          "slug": "cakmak"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Hürriyet",
+          "slug": "hurriyet"
+        },
+        {
+          "name": "Kalemkas",
+          "slug": "kalemkas"
+        },
+        {
+          "name": "Kurugeçit",
+          "slug": "kurugecit"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Mimar Sinan",
+          "slug": "mimar-sinan"
+        },
+        {
+          "name": "Yavuz Selim",
+          "slug": "yavuz-selim"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yenikent",
+          "slug": "yenikent"
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "name": "Kahta",
+      "slug": "kahta",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 2,
+      "completedCount": 20,
+      "electricCount": 22,
+      "waterCount": 0,
+      "totalCount": 22,
+      "neighborhoodCount": 22,
+      "neighborhoods": [
+        {
+          "name": "Akıncılar Atatürk",
+          "slug": "akincilar-ataturk"
+        },
+        {
+          "name": "Atatürk",
+          "slug": "ataturk"
+        },
+        {
+          "name": "Bağlar",
+          "slug": "baglar"
+        },
+        {
+          "name": "Bayraktar",
+          "slug": "bayraktar"
+        },
+        {
+          "name": "Cami",
+          "slug": "cami"
+        },
+        {
+          "name": "Çamlıca",
+          "slug": "camlica"
+        },
+        {
+          "name": "Çobanlı",
+          "slug": "cobanli"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Fırat",
+          "slug": "firat"
+        },
+        {
+          "name": "Gazi",
+          "slug": "gazi"
+        },
+        {
+          "name": "Girne",
+          "slug": "girne"
+        },
+        {
+          "name": "Hürriyet",
+          "slug": "hurriyet"
+        },
+        {
+          "name": "Kangülü",
+          "slug": "kangulu"
+        },
+        {
+          "name": "Karşıyaka",
+          "slug": "karsiyaka"
+        },
+        {
+          "name": "Kılavuz",
+          "slug": "kilavuz"
+        },
+        {
+          "name": "Menderes",
+          "slug": "menderes"
+        },
+        {
+          "name": "Şeyhbaba",
+          "slug": "seyhbaba"
+        },
+        {
+          "name": "Soğuksu",
+          "slug": "soguksu"
+        },
+        {
+          "name": "Turgut Özal",
+          "slug": "turgut-ozal"
+        },
+        {
+          "name": "Yavuz Selim",
+          "slug": "yavuz-selim"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Merkez",
+      "slug": "merkez",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 6,
+      "completedCount": 20,
+      "electricCount": 26,
+      "waterCount": 0,
+      "totalCount": 26,
+      "neighborhoodCount": 46,
+      "neighborhoods": [
+        {
+          "name": "Alitaşı",
+          "slug": "alitasi"
+        },
+        {
+          "name": "Altınşehir",
+          "slug": "altinsehir"
+        },
+        {
+          "name": "Bahçecik",
+          "slug": "bahcecik"
+        },
+        {
+          "name": "Bahçelievler",
+          "slug": "bahcelievler"
+        },
+        {
+          "name": "Barbaros Hayrettin",
+          "slug": "barbaros-hayrettin"
+        },
+        {
+          "name": "Çatderesi",
+          "slug": "catderesi"
+        },
+        {
+          "name": "Çimenke",
+          "slug": "cimenke"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Esence",
+          "slug": "esence"
+        },
+        {
+          "name": "Esentepe",
+          "slug": "esentepe"
+        },
+        {
+          "name": "Eskisaray",
+          "slug": "eskisaray"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Gazi",
+          "slug": "gazi"
+        },
+        {
+          "name": "Hasankan",
+          "slug": "hasankan"
+        },
+        {
+          "name": "Hocaömer",
+          "slug": "hocaomer"
+        },
+        {
+          "name": "Hürriyet",
+          "slug": "hurriyet"
+        },
+        {
+          "name": "İmamağa",
+          "slug": "imamaga"
+        },
+        {
+          "name": "İncekoz",
+          "slug": "incekoz"
+        },
+        {
+          "name": "Kapcami",
+          "slug": "kapcami"
+        },
+        {
+          "name": "Karaçalı",
+          "slug": "karacali"
+        },
+        {
+          "name": "Karapınar",
+          "slug": "karapinar"
+        },
+        {
+          "name": "Kayalık",
+          "slug": "kayalik"
+        },
+        {
+          "name": "Malazgirt",
+          "slug": "malazgirt"
+        },
+        {
+          "name": "Mara",
+          "slug": "mara"
+        },
+        {
+          "name": "Mehmet Akif",
+          "slug": "mehmet-akif"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Mimar Sinan",
+          "slug": "mimar-sinan"
+        },
+        {
+          "name": "Musalla",
+          "slug": "musalla"
+        },
+        {
+          "name": "Mustafa Yücel Özbilgin",
+          "slug": "mustafa-yucel-ozbilgin"
+        },
+        {
+          "name": "Örenli",
+          "slug": "orenli"
+        },
+        {
+          "name": "Serintepe",
+          "slug": "serintepe"
+        },
+        {
+          "name": "Siteler",
+          "slug": "siteler"
+        },
+        {
+          "name": "Sıratut",
+          "slug": "siratut"
+        },
+        {
+          "name": "Sümerevler",
+          "slug": "sumerevler"
+        },
+        {
+          "name": "Turgut Reis",
+          "slug": "turgut-reis"
+        },
+        {
+          "name": "Türkiye Petrolleri",
+          "slug": "turkiye-petrolleri"
+        },
+        {
+          "name": "Ulucami",
+          "slug": "ulucami"
+        },
+        {
+          "name": "Varlık",
+          "slug": "varlik"
+        },
+        {
+          "name": "Yakacık",
+          "slug": "yakacik"
+        },
+        {
+          "name": "Yavuz Selim",
+          "slug": "yavuz-selim"
+        },
+        {
+          "name": "Yeni",
+          "slug": "yeni"
+        },
+        {
+          "name": "Yeni Sanayi",
+          "slug": "yeni-sanayi"
+        },
+        {
+          "name": "Yenipınar",
+          "slug": "yenipinar"
+        },
+        {
+          "name": "Yeşilyurt",
+          "slug": "yesilyurt"
+        },
+        {
+          "name": "Yunus Emre",
+          "slug": "yunus-emre"
+        },
+        {
+          "name": "Zivar",
+          "slug": "zivar"
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Samsat",
+      "slug": "samsat",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 9,
+      "electricCount": 9,
+      "waterCount": 0,
+      "totalCount": 9,
+      "neighborhoodCount": 4,
+      "neighborhoods": [
+        {
+          "name": "Baraj",
+          "slug": "baraj"
+        },
+        {
+          "name": "Kale",
+          "slug": "kale"
+        },
+        {
+          "name": "Örentaş",
+          "slug": "orentas"
+        },
+        {
+          "name": "Yavuz Selim",
+          "slug": "yavuz-selim"
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "Sincik",
+      "slug": "sincik",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 13,
+      "electricCount": 13,
+      "waterCount": 0,
+      "totalCount": 13,
+      "neighborhoodCount": 15,
+      "neighborhoods": [
+        {
+          "name": "Ayengin",
+          "slug": "ayengin"
+        },
+        {
+          "name": "Çınar",
+          "slug": "cinar"
+        },
+        {
+          "name": "Çükan",
+          "slug": "cukan"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Fatih",
+          "slug": "fatih"
+        },
+        {
+          "name": "Fırat",
+          "slug": "firat"
+        },
+        {
+          "name": "Karadağ",
+          "slug": "karadag"
+        },
+        {
+          "name": "Karaman",
+          "slug": "karaman"
+        },
+        {
+          "name": "Mahmutoğlu",
+          "slug": "mahmutoglu"
+        },
+        {
+          "name": "Merkez",
+          "slug": "merkez"
+        },
+        {
+          "name": "Onur",
+          "slug": "onur"
+        },
+        {
+          "name": "Özbilgin",
+          "slug": "ozbilgin"
+        },
+        {
+          "name": "Taşlıca",
+          "slug": "taslica"
+        },
+        {
+          "name": "Tuna",
+          "slug": "tuna"
+        },
+        {
+          "name": "Zeynel Aslan",
+          "slug": "zeynel-aslan"
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "name": "Tut",
+      "slug": "tut",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "lastCheckedAt": "2026-12-15 21:08:14",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 10,
+      "electricCount": 10,
+      "waterCount": 0,
+      "totalCount": 10,
+      "neighborhoodCount": 7,
+      "neighborhoods": [
+        {
+          "name": "Ayniye",
+          "slug": "ayniye"
+        },
+        {
+          "name": "Bulanık",
+          "slug": "bulanik"
+        },
+        {
+          "name": "Çamlıca",
+          "slug": "camlica"
+        },
+        {
+          "name": "Cumhuriyet",
+          "slug": "cumhuriyet"
+        },
+        {
+          "name": "Fethiye",
+          "slug": "fethiye"
+        },
+        {
+          "name": "Reşadiye",
+          "slug": "resadiye"
+        },
+        {
+          "name": "Salah",
+          "slug": "salah"
+        }
+      ]
+    }
+  ]
+}

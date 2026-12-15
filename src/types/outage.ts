@@ -1,5 +1,7 @@
 export type ServiceType = "elektrik" | "su";
 export type OutageStatus = "aktif" | "planli" | "tamamlandi";
+export type ProvinceSlug = "ankara" | "adiyaman";
+export type ProvinceFilter = ProvinceSlug | "hepsi";
 
 export interface OutageCoordinate {
   name: string;
@@ -27,8 +29,8 @@ export interface OutageRecord {
   identityKey: string | null;
   sourcePath: string;
   sourceUrl: string;
-  province: "Ankara";
-  provinceSlug: "ankara";
+  province: string;
+  provinceSlug: ProvinceSlug;
   districtId: number | null;
   districtName: string;
   districtSlug: string;
@@ -59,6 +61,8 @@ export interface DistrictSummary {
   id: number;
   name: string;
   slug: string;
+  province?: string;
+  provinceSlug?: ProvinceSlug;
   lastCheckedAt: string | null;
   activeCount: number;
   plannedCount: number;
@@ -102,30 +106,35 @@ export interface OutageSummary {
   };
 }
 
-export interface AnkaraDatasetMeta {
-  province: "Ankara";
-  provinceSlug: "ankara";
-  source: "https://kesintivar.com/ankara";
+export interface OutageDatasetMeta {
+  province: string;
+  provinceSlug: ProvinceSlug | "hepsi";
+  source: string;
   syncedAt: string;
   syncDurationMs: number;
   detailEnrichedCount: number;
   schemaVersion: string;
 }
 
-export interface AnkaraDataset {
-  meta: AnkaraDatasetMeta;
+export type AnkaraDatasetMeta = OutageDatasetMeta;
+
+export interface OutageDataset {
+  meta: OutageDatasetMeta;
   summary: OutageSummary;
   districts: DistrictSummary[];
   outages: OutageRecord[];
 }
 
+export type AnkaraDataset = OutageDataset;
+
 export interface DistrictDatasetFile {
-  meta: AnkaraDatasetMeta;
+  meta: OutageDatasetMeta;
   district: DistrictWithGeoJson;
   outages: OutageRecord[];
 }
 
 export interface OutageQueryFilters {
+  il?: string;
   ilce?: string;
   servis?: ServiceType;
   durum?: OutageStatus;

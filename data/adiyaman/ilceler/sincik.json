@@ -1,0 +1,1486 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 115,
+    "name": "Sincik",
+    "slug": "sincik",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 13,
+    "electricCount": 13,
+    "waterCount": 0,
+    "totalCount": 13,
+    "neighborhoodCount": 15,
+    "neighborhoods": [
+      {
+        "name": "Ayengin",
+        "slug": "ayengin"
+      },
+      {
+        "name": "Çınar",
+        "slug": "cinar"
+      },
+      {
+        "name": "Çükan",
+        "slug": "cukan"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Fırat",
+        "slug": "firat"
+      },
+      {
+        "name": "Karadağ",
+        "slug": "karadag"
+      },
+      {
+        "name": "Karaman",
+        "slug": "karaman"
+      },
+      {
+        "name": "Mahmutoğlu",
+        "slug": "mahmutoglu"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Onur",
+        "slug": "onur"
+      },
+      {
+        "name": "Özbilgin",
+        "slug": "ozbilgin"
+      },
+      {
+        "name": "Taşlıca",
+        "slug": "taslica"
+      },
+      {
+        "name": "Tuna",
+        "slug": "tuna"
+      },
+      {
+        "name": "Zeynel Aslan",
+        "slug": "zeynel-aslan"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            38.4165286,
+            38.1076485
+          ],
+          [
+            38.4163141,
+            38.1159549
+          ],
+          [
+            38.422451,
+            38.1159887
+          ],
+          [
+            38.4291503,
+            38.1258615
+          ],
+          [
+            38.4417411,
+            38.1751234
+          ],
+          [
+            38.4562602,
+            38.1819215
+          ],
+          [
+            38.4919597,
+            38.1902752
+          ],
+          [
+            38.4971236,
+            38.1657402
+          ],
+          [
+            38.496437,
+            38.1582492
+          ],
+          [
+            38.5073397,
+            38.1586112
+          ],
+          [
+            38.5175943,
+            38.1532886
+          ],
+          [
+            38.5258129,
+            38.1553758
+          ],
+          [
+            38.5668182,
+            38.1390798
+          ],
+          [
+            38.5706805,
+            38.133814
+          ],
+          [
+            38.5756587,
+            38.133544
+          ],
+          [
+            38.5847394,
+            38.1279322
+          ],
+          [
+            38.6131561,
+            38.0979226
+          ],
+          [
+            38.6247206,
+            38.0915767
+          ],
+          [
+            38.6380071,
+            38.0878638
+          ],
+          [
+            38.642435,
+            38.0782475
+          ],
+          [
+            38.6538993,
+            38.0706117
+          ],
+          [
+            38.6674483,
+            38.0624407
+          ],
+          [
+            38.6765389,
+            38.064605
+          ],
+          [
+            38.6830247,
+            38.0628331
+          ],
+          [
+            38.6825234,
+            38.0509214
+          ],
+          [
+            38.6957949,
+            38.0506468
+          ],
+          [
+            38.7009555,
+            38.0465153
+          ],
+          [
+            38.7138194,
+            38.0450241
+          ],
+          [
+            38.7189836,
+            38.0470707
+          ],
+          [
+            38.7157966,
+            38.0502078
+          ],
+          [
+            38.7321662,
+            38.0530597
+          ],
+          [
+            38.7527006,
+            38.0294859
+          ],
+          [
+            38.7476666,
+            38.0268043
+          ],
+          [
+            38.7532424,
+            38.0242275
+          ],
+          [
+            38.7418358,
+            37.9946176
+          ],
+          [
+            38.7471052,
+            37.9835858
+          ],
+          [
+            38.7287134,
+            37.9809398
+          ],
+          [
+            38.7068202,
+            37.9709474
+          ],
+          [
+            38.6825268,
+            37.9646233
+          ],
+          [
+            38.6857534,
+            37.9802267
+          ],
+          [
+            38.6651031,
+            37.9750577
+          ],
+          [
+            38.6464234,
+            37.9752933
+          ],
+          [
+            38.6332702,
+            37.9709963
+          ],
+          [
+            38.6363107,
+            37.9609038
+          ],
+          [
+            38.6446732,
+            37.9515549
+          ],
+          [
+            38.6286598,
+            37.9484126
+          ],
+          [
+            38.6248231,
+            37.9516705
+          ],
+          [
+            38.6191572,
+            37.9518141
+          ],
+          [
+            38.6050752,
+            37.9443721
+          ],
+          [
+            38.5583679,
+            37.9311534
+          ],
+          [
+            38.5516504,
+            37.9248581
+          ],
+          [
+            38.5507872,
+            37.9211828
+          ],
+          [
+            38.5460946,
+            37.919129
+          ],
+          [
+            38.5313756,
+            37.9206288
+          ],
+          [
+            38.5144752,
+            37.9187968
+          ],
+          [
+            38.5075467,
+            37.9221575
+          ],
+          [
+            38.4852927,
+            37.9244918
+          ],
+          [
+            38.4773028,
+            37.931891
+          ],
+          [
+            38.4794597,
+            37.9341694
+          ],
+          [
+            38.4774755,
+            37.9348935
+          ],
+          [
+            38.4932003,
+            37.9530322
+          ],
+          [
+            38.477428,
+            37.9552495
+          ],
+          [
+            38.4647739,
+            37.953076
+          ],
+          [
+            38.4190317,
+            37.9585112
+          ],
+          [
+            38.4130237,
+            37.997994
+          ],
+          [
+            38.4330685,
+            38.007096
+          ],
+          [
+            38.4405239,
+            38.0288136
+          ],
+          [
+            38.4392126,
+            38.0393234
+          ],
+          [
+            38.4342808,
+            38.0446312
+          ],
+          [
+            38.4354978,
+            38.051945
+          ],
+          [
+            38.4327295,
+            38.0531728
+          ],
+          [
+            38.432018,
+            38.0693414
+          ],
+          [
+            38.43975,
+            38.0718955
+          ],
+          [
+            38.4435022,
+            38.0760684
+          ],
+          [
+            38.4399619,
+            38.0787078
+          ],
+          [
+            38.4405452,
+            38.0837852
+          ],
+          [
+            38.4361525,
+            38.0866235
+          ],
+          [
+            38.4335658,
+            38.1011649
+          ],
+          [
+            38.4272693,
+            38.1006877
+          ],
+          [
+            38.4207979,
+            38.104871
+          ],
+          [
+            38.4165286,
+            38.1076485
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 415130,
+      "identityKey": "b31ea3fabb8f93a9f8c3a5d316926066aabb5772ca19fd739a23fb12de4796da",
+      "sourcePath": "/adiyaman/sincik/elektrik/9-aralik-2026-sincik-adiyaman-elektrik-kesintisi-03-00-415130",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/9-aralik-2026-sincik-adiyaman-elektrik-kesintisi-03-00-415130",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T09:00:00+00:00",
+      "endedAt": "2026-12-09T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Sincik, Hüseyinli,Zeynalaslan,Peyizge,Fırat,Yüksekova,Çağlayan Köyleri",
+      "neighborhoodName": "Hüseyinli",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Hüseyinli",
+        "Fırat"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hüseyinli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yüksekova Küme Evleri",
+            "Çağlayan Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Zeynalaslan",
+            "Peyizge"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fırat",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Yüksekova Küme Evleri",
+        "Çağlayan Küme Evleri",
+        "Zeynalaslan",
+        "Peyizge"
+      ],
+      "coordinates": [
+        {
+          "name": "Hüseyinli",
+          "lat": 38.0589554,
+          "lon": 38.4757689
+        },
+        {
+          "name": "Fırat Mah.",
+          "lat": 38.0067459,
+          "lon": 38.4569489
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T08:03:22+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 334224,
+      "identityKey": "dfcf8bb915dc221e35f8367e73b78dd3a0549041d0c0df527822ef3dfafdb6dc",
+      "sourcePath": "/adiyaman/sincik/elektrik/14-kasim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-334224",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/14-kasim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-334224",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-14T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-14T10:00:00+00:00",
+      "endedAt": "2026-11-14T10:00:00+00:00",
+      "durationMinutes": 420,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Sincik, Sakız,Serince,Onur,Hayırlı,Balkaya Köyleri",
+      "neighborhoodName": "Sakız",
+      "neighborhoodCount": 4,
+      "neighborhoodNames": [
+        "Sakız",
+        "Serince",
+        "Onur",
+        "Balkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sakız",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hayırlı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Serince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Onur",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Balkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hayırlı Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Balkaya",
+          "lat": 38.0681278,
+          "lon": 38.5858617
+        },
+        {
+          "name": "Sakız",
+          "lat": 38.0726443,
+          "lon": 38.6124855
+        },
+        {
+          "name": "Serince",
+          "lat": 38.054759,
+          "lon": 38.6066408
+        },
+        {
+          "name": "Onur",
+          "lat": 38.0334791,
+          "lon": 38.6125007
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-10T07:03:32+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 334623,
+      "identityKey": "1894af762687a02fb2e3cc0e6e67165d5211726db17f22f6a776434c91f02bab",
+      "sourcePath": "/adiyaman/sincik/elektrik/13-kasim-2026-sincik-adiyaman-elektrik-kesintisi-04-00-334623",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/13-kasim-2026-sincik-adiyaman-elektrik-kesintisi-04-00-334623",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-13T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-13T10:00:00+00:00",
+      "endedAt": "2026-11-13T10:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Sincik, Sakız ,Serince,Hayırlı,Balkaya Köyleri",
+      "neighborhoodName": "Sakız",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Sakız",
+        "Serince",
+        "Balkaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sakız",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hayırlı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Serince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Balkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hayırlı Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Balkaya",
+          "lat": 38.0681278,
+          "lon": 38.5858617
+        },
+        {
+          "name": "Sakız",
+          "lat": 38.0726443,
+          "lon": 38.6124855
+        },
+        {
+          "name": "Serince",
+          "lat": 38.054759,
+          "lon": 38.6066408
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-10T09:03:55+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 334058,
+      "identityKey": "4438a0a8665f55ce6b32b268985b664d8eb3f8a045c5043bb75ecf8e82d4ddbd",
+      "sourcePath": "/adiyaman/sincik/elektrik/13-kasim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-334058",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/13-kasim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-334058",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-13T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-13T11:00:00+00:00",
+      "endedAt": "2026-11-13T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Sincik, Onur mahallesi bir kısmı.",
+      "neighborhoodName": "Onur",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Onur"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Onur",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Onur",
+          "lat": 38.0334791,
+          "lon": 38.6125007
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-10T06:03:10+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 315128,
+      "identityKey": "b55dbf8d7495706007ff3064aaea2cb781bb5349b619cf32c945cf7e55ab62ef",
+      "sourcePath": "/adiyaman/sincik/elektrik/10-kasim-2026-sincik-adiyaman-elektrik-kesintisi-04-00-315128",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/10-kasim-2026-sincik-adiyaman-elektrik-kesintisi-04-00-315128",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-10T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-10T10:00:00+00:00",
+      "endedAt": "2026-11-10T10:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Sincik, Bahçe,Çatbahçe,Söğütlübahçe Köyleri.",
+      "neighborhoodName": "Çatbahçe",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Çatbahçe",
+        "Söğütlübahçe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bahçe"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çatbahçe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Söğütlübahçe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Bahçe"
+      ],
+      "coordinates": [
+        {
+          "name": "Söğütlübahçe",
+          "lat": 37.97075,
+          "lon": 38.621525
+        },
+        {
+          "name": "Çatbahçe",
+          "lat": 37.9722621,
+          "lon": 38.6051054
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-05T08:03:53+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 314893,
+      "identityKey": "ec59e9642712f202072dc17fbb2345872db74f3ec643badf4723335a84fc89fa",
+      "sourcePath": "/adiyaman/sincik/elektrik/9-kasim-2026-sincik-adiyaman-elektrik-kesintisi-04-00-314893",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/9-kasim-2026-sincik-adiyaman-elektrik-kesintisi-04-00-314893",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-09T04:00:00+00:00",
+      "estimatedEndAt": "2026-11-09T10:00:00+00:00",
+      "endedAt": "2026-11-09T10:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Sincik, Çamdere Köyü",
+      "neighborhoodName": "Çamdere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çamdere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çamdere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Çamdere",
+          "lat": 37.9516792,
+          "lon": 38.5260266
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-05T07:02:51+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 265234,
+      "identityKey": "ccf30b9e794466b9826441c60d5e9440653f36c462ee75b40c23c00db987a6ad",
+      "sourcePath": "/adiyaman/sincik/elektrik/25-ekim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-265234",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/25-ekim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-265234",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-25T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-25T11:00:00+00:00",
+      "endedAt": "2026-10-25T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Sincik, Balkaya,Serince,Sakız,Hayırlı,Karaaman Köyleri ve Sincik ilçe Merkezi.",
+      "neighborhoodName": "Balkaya",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Balkaya",
+        "Serince",
+        "Sakız"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Balkaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Serince",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Sakız",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hayırlı Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karaaman Köyleri Ve Sincik İlçe Merkezi"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hayırlı Küme Evleri",
+        "Karaaman Köyleri Ve Sincik İlçe Merkezi"
+      ],
+      "coordinates": [
+        {
+          "name": "Balkaya",
+          "lat": 38.0681278,
+          "lon": 38.5858617
+        },
+        {
+          "name": "Sakız",
+          "lat": 38.0726443,
+          "lon": 38.6124855
+        },
+        {
+          "name": "Serince",
+          "lat": 38.054759,
+          "lon": 38.6066408
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-21T11:06:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 271850,
+      "identityKey": "f4ea92a1b4b3ac2d11222786a01647fdc127dd9c0cabef8f76effbeccd0f1bf5",
+      "sourcePath": "/adiyaman/sincik/elektrik/25-ekim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-271850",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/25-ekim-2026-sincik-adiyaman-elektrik-kesintisi-03-00-271850",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-25T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-25T07:00:00+00:00",
+      "endedAt": "2026-10-25T07:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Bakım Onarım",
+      "rawArea": "Sincik, Şerefhan Köyü Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Şerefhan Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Şerefhan Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-23T10:07:38+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 132605,
+      "identityKey": "323ee5e6d42760bdbac6374e5999fd081bab894904875839797cd980e0ba53a0",
+      "sourcePath": "/adiyaman/sincik/elektrik/18-agustos-2026-sincik-adiyaman-elektrik-kesintisi-04-00-132605",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/18-agustos-2026-sincik-adiyaman-elektrik-kesintisi-04-00-132605",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-18T04:00:00+00:00",
+      "estimatedEndAt": "2026-08-18T08:00:00+00:00",
+      "endedAt": "2026-08-18T08:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Sincik, Düdan,Yusufhan,Mahmutoğlu,Çat Köyleri.",
+      "neighborhoodName": "Çat",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Çat",
+        "Mahmutoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çat",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Düdan Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yusufhan"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Mahmutoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Düdan Küme Evleri",
+        "Yusufhan"
+      ],
+      "coordinates": [
+        {
+          "name": "Çat",
+          "lat": 38.0420962,
+          "lon": 38.6918302
+        },
+        {
+          "name": "Mahmutoğlu",
+          "lat": 38.0293405,
+          "lon": 38.6506319
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-08-14T11:17:23+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 73966,
+      "identityKey": "e26982b370cdedff72c04eb7ec30feebe6fb2df0c21e07fe5c2c21bcfe51dccb",
+      "sourcePath": "/adiyaman/sincik/elektrik/31-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-04-00-73966",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/31-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-04-00-73966",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-31T04:00:00+00:00",
+      "estimatedEndAt": "2026-07-31T09:00:00+00:00",
+      "endedAt": "2026-07-31T09:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Sincik, Düdan,Çat,Mahmutoğlu Köyleri ve Sincik Toki",
+      "neighborhoodName": "Çat",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Çat",
+        "Mahmutoğlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çat",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Düdan Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Mahmutoğlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Köyleri Ve Sincik Toki"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Düdan Küme Evleri",
+        "Köyleri Ve Sincik Toki"
+      ],
+      "coordinates": [
+        {
+          "name": "Çat",
+          "lat": 38.0420962,
+          "lon": 38.6918302
+        },
+        {
+          "name": "Mahmutoğlu",
+          "lat": 38.0293405,
+          "lon": 38.6506319
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-24T12:07:57+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 80987,
+      "identityKey": "ac2563aadbd585f80935720ce15a7a195d033b221c0dadbb6ef2f41c72c04cb4",
+      "sourcePath": "/adiyaman/sincik/elektrik/31-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-03-00-80987",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/31-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-03-00-80987",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-31T03:00:00+00:00",
+      "estimatedEndAt": "2026-07-31T06:00:00+00:00",
+      "endedAt": "2026-07-31T06:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Sincik, Hüseyinli,Peyizge,Eskiköy Yüksekova,Çağlayan Köyleri ve Zeynal Aslan , Fırat Mahalleri.",
+      "neighborhoodName": "Hüseyinli",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Hüseyinli",
+        "Eskiköy",
+        "Fırat"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hüseyinli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Peyizge",
+            "Çağlayan Köyleri Ve Zeynal Aslan"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Eskiköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Yüksekova"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Fırat",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Mahalleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Peyizge",
+        "Çağlayan Köyleri Ve Zeynal Aslan",
+        "Yüksekova",
+        "Mahalleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Eskiköy",
+          "lat": 38.0386034,
+          "lon": 38.5369855
+        },
+        {
+          "name": "Hüseyinli",
+          "lat": 38.0589554,
+          "lon": 38.4757689
+        },
+        {
+          "name": "Fırat Mah.",
+          "lat": 38.0067459,
+          "lon": 38.4569489
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-27T09:40:27+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 69632,
+      "identityKey": "80db2877c1ffda7091dfaa95550105b2740195f3dfa498a89d8abaffd22bae65",
+      "sourcePath": "/adiyaman/sincik/elektrik/27-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-04-00-69632",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/27-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-04-00-69632",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-27T04:00:00+00:00",
+      "estimatedEndAt": "2026-07-27T08:00:00+00:00",
+      "endedAt": "2026-07-27T08:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Bakım Onarım",
+      "rawArea": "Sincik, Aksu,Geçitli,Durmuşlar,Saygılı,Gevrol Köyleri.",
+      "neighborhoodName": "Aksu",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Aksu",
+        "Geçitli",
+        "Arıkonak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Aksu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Geçitli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Durmuşlar",
+            "Saygılı"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Arıkonak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Gevrol Küme Evleri"
+          ],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Durmuşlar",
+        "Saygılı",
+        "Gevrol Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Aksu",
+          "lat": 38.1418342,
+          "lon": 38.5003741
+        },
+        {
+          "name": "Arıkonak",
+          "lat": 38.1145761,
+          "lon": 38.5850701
+        },
+        {
+          "name": "Geçitli",
+          "lat": 38.1298476,
+          "lon": 38.5292574
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-23T13:08:09+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 45837,
+      "identityKey": "b1d110db32940fbc305e8b56673b7d1a90244d15a53be9e39267d7a92a1c3e60",
+      "sourcePath": "/adiyaman/sincik/elektrik/17-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-04-00-45837",
+      "sourceUrl": "https://kesintivar.com/adiyaman/sincik/elektrik/17-temmuz-2026-sincik-adiyaman-elektrik-kesintisi-04-00-45837",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 115,
+      "districtName": "Sincik",
+      "districtSlug": "sincik",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-17T04:00:00+00:00",
+      "estimatedEndAt": "2026-07-17T06:00:00+00:00",
+      "endedAt": "2026-07-17T06:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Sincik, Hüseyinli,Zeynelaslan,Peyizge,Eskiköy,Fırat Köy ve Mahalleri",
+      "neighborhoodName": "Hüseyinli",
+      "neighborhoodCount": 4,
+      "neighborhoodNames": [
+        "Hüseyinli",
+        "Zeynel Aslan",
+        "Eskiköy",
+        "Fırat"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hüseyinli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Zeynel Aslan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Peyizge"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Eskiköy",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Fırat",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve Mahalleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Peyizge",
+        "Ve Mahalleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Eskiköy",
+          "lat": 38.0386034,
+          "lon": 38.5369855
+        },
+        {
+          "name": "Hüseyinli",
+          "lat": 38.0589554,
+          "lon": 38.4757689
+        },
+        {
+          "name": "Zeynel Aslan",
+          "lat": 38.0001618,
+          "lon": 38.5476566
+        },
+        {
+          "name": "Fırat Mah.",
+          "lat": 38.0067459,
+          "lon": 38.4569489
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-13T13:04:20+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

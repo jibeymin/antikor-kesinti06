@@ -1,7 +1,7 @@
 import { handleOptions, jsonError, jsonOk } from "@/lib/api/cors";
 import {
   readAllDistrictGeoJson,
-  readMasterDataset,
+  readDatasetForQuery,
 } from "@/lib/data/outage-service";
 
 export async function OPTIONS() {
@@ -12,11 +12,21 @@ export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);
     const includeGeo = searchParams.get("geojson") === "true";
+    const il = searchParams.get("il");
 
-    const dataset = await readMasterDataset();
-    const districts = includeGeo
-      ? await readAllDistrictGeoJson()
-      : dataset.districts;
+    const { dataset, resolved } = await readDatasetForQuery({ il });
+
+    let districts;
+    if (includeGeo) {
+      const targetProvinces =
+        resolved.mode === "single" ? [resolved.province] : resolved.provinces;
+      const geoLists = await Promise.all(
+        targetProvinces.map((prov) => readAllDistrictGeoJson(prov))
+      );
+      districts = geoLists.flat();
+    } else {
+      districts = dataset.districts;
+    }
 
     return jsonOk(districts, {
       syncedAt: dataset.meta.syncedAt,

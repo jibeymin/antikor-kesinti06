@@ -1,14 +1,16 @@
+import { getProvinceConfig, type ProvinceConfig } from "@/lib/provinces";
 import type {
   AffectedGroup,
-  AnkaraDataset,
   DistrictDatasetFile,
   DistrictSummary,
   DistrictWithGeoJson,
   OutageCoordinate,
+  OutageDataset,
   OutageProvider,
   OutageRecord,
   OutageStatus,
   OutageSummary,
+  ProvinceSlug,
   ServiceType,
 } from "@/types/outage";
 
@@ -132,7 +134,7 @@ export interface ScrapeOptions {
 }
 
 export interface ScrapeResult {
-  dataset: AnkaraDataset;
+  dataset: OutageDataset;
   districtFiles: DistrictDatasetFile[];
 }
 
@@ -335,6 +337,7 @@ function flattenAffectedGroups(groups: AffectedGroup[] | null | undefined) {
 function buildOutageRecord(
   raw: RawOutageItem,
   district: RawDistrictRef,
+  province: ProvinceConfig,
   detail: RawOutageItem | null,
   cached: OutageRecord | null,
   fallbackCoords: OutageCoordinate[],
@@ -379,8 +382,8 @@ function buildOutageRecord(
     identityKey: raw.identity_key ?? detail?.identity_key ?? cached?.identityKey ?? null,
     sourcePath,
     sourceUrl: `${BASE_URL}${sourcePath}`,
-    province: "Ankara",
-    provinceSlug: "ankara",
+    province: province.name,
+    provinceSlug: province.slug,
     districtId: district.id ?? null,
     districtName: raw.district_name ?? district.name,
     districtSlug: raw.district_slug ?? district.slug,
@@ -472,12 +475,14 @@ function buildSummary(
 }
 
 /**
- * kesintivar.com/ankara ve tüm 25 ilçe sayfalarından kesintileri çeker,
+ * Belirtilen il ve tüm ilçe sayfalarından kesintileri çeker,
  * detay sayfalarıyla (mahalle/sokak/cadde/koordinat) zenginleştirir.
  */
-export async function scrapeAnkaraOutages(
+export async function scrapeProvinceOutages(
+  provinceSlug: ProvinceSlug,
   options: ScrapeOptions = {}
 ): Promise<ScrapeResult> {
+  const province = getProvinceConfig(provinceSlug);
   const startedAt = Date.now();
   const fetchDetails = options.fetchDetails ?? true;
   const concurrency = options.concurrency ?? 5;
@@ -488,13 +493,15 @@ export async function scrapeAnkaraOutages(
     cachedById.set(item.id, item);
   }
 
-  log("Ankara ana sayfası çekiliyor...");
-  const provinceInit = await fetchInitialData<RawProvinceProps>("/ankara");
+  log(`${province.name} ana sayfası çekiliyor...`);
+  const provinceInit = await fetchInitialData<RawProvinceProps>(province.sourcePath);
   const provinceProps = provinceInit.props;
   const districts = provinceProps.districts ?? [];
 
   if (districts.length === 0) {
-    throw new Error("Ankara ilçe listesi kesintivar.com/ankara üzerinden alınamadı.");
+    throw new Error(
+      `${province.name} ilçe listesi ${province.sourceUrl} üzerinden alınamadı.`
+    );
   }
 
   const geoJsonBySlug = new Map<
@@ -511,7 +518,7 @@ export async function scrapeAnkaraOutages(
     concurrency,
     async (district) => {
       const init = await fetchInitialData<RawDistrictProps>(
-        `/ankara/${district.slug}`
+        `${province.sourcePath}/${district.slug}`
       );
       return { district, props: init.props };
     }
@@ -638,6 +645,7 @@ export async function scrapeAnkaraOutages(
       buildOutageRecord(
         raw,
         district,
+        province,
         detailById.get(raw.id) ?? null,
         cachedById.get(raw.id) ?? null,
         fallbackCoords,
@@ -683,6 +691,8 @@ export async function scrapeAnkaraOutages(
       id: district.id,
       name: district.name,
       slug: district.slug,
+      province: province.name,
+      provinceSlug: province.slug,
       lastCheckedAt: props?.last_checked_at ?? null,
       activeCount,
       plannedCount,
@@ -703,16 +713,16 @@ export async function scrapeAnkaraOutages(
 
   const summary = buildSummary(outages, districtSummaries);
   const meta = {
-    province: "Ankara" as const,
-    provinceSlug: "ankara" as const,
-    source: "https://kesintivar.com/ankara" as const,
+    province: province.name,
+    provinceSlug: province.slug,
+    source: province.sourceUrl,
     syncedAt,
     syncDurationMs: Date.now() - startedAt,
     detailEnrichedCount,
     schemaVersion: "1.0.0",
   };
 
-  const dataset: AnkaraDataset = {
+  const dataset: OutageDataset = {
     meta,
     summary,
     districts: districtSummaries,
@@ -728,8 +738,26 @@ export async function scrapeAnkaraOutages(
   );
 
   log(
-    `Tamamlandı: ${outages.length} kesinti, ${detailEnrichedCount} detay güncellendi (${meta.syncDurationMs}ms).`
+    `Tamamlandı (${province.name}): ${outages.length} kesinti, ${detailEnrichedCount} detay güncellendi (${meta.syncDurationMs}ms).`
   );
 
   return { dataset, districtFiles };
+}
+
+/**
+ * kesintivar.com/ankara ve tüm 25 ilçe sayfalarından kesintileri çeker.
+ */
+export async function scrapeAnkaraOutages(
+  options: ScrapeOptions = {}
+): Promise<ScrapeResult> {
+  return scrapeProvinceOutages("ankara", options);
+}
+
+/**
+ * kesintivar.com/adiyaman ve tüm 9 ilçe sayfalarından kesintileri çeker.
+ */
+export async function scrapeAdiyamanOutages(
+  options: ScrapeOptions = {}
+): Promise<ScrapeResult> {
+  return scrapeProvinceOutages("adiyaman", options);
 }

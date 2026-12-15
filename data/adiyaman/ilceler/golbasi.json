@@ -1,0 +1,1852 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 111,
+    "name": "Gölbaşı",
+    "slug": "golbasi",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 20,
+    "electricCount": 20,
+    "waterCount": 0,
+    "totalCount": 20,
+    "neighborhoodCount": 12,
+    "neighborhoods": [
+      {
+        "name": "Asfalt",
+        "slug": "asfalt"
+      },
+      {
+        "name": "Çakmak",
+        "slug": "cakmak"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Hürriyet",
+        "slug": "hurriyet"
+      },
+      {
+        "name": "Kalemkas",
+        "slug": "kalemkas"
+      },
+      {
+        "name": "Kurugeçit",
+        "slug": "kurugecit"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Mimar Sinan",
+        "slug": "mimar-sinan"
+      },
+      {
+        "name": "Yavuz Selim",
+        "slug": "yavuz-selim"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      },
+      {
+        "name": "Yenikent",
+        "slug": "yenikent"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            37.586324,
+            37.5831633
+          ],
+          [
+            37.5923895,
+            37.5912414
+          ],
+          [
+            37.6022673,
+            37.5907299
+          ],
+          [
+            37.6163415,
+            37.5976357
+          ],
+          [
+            37.6181104,
+            37.6008889
+          ],
+          [
+            37.6221906,
+            37.6021165
+          ],
+          [
+            37.6322621,
+            37.5999068
+          ],
+          [
+            37.6502066,
+            37.608469
+          ],
+          [
+            37.6582767,
+            37.6086608
+          ],
+          [
+            37.6629573,
+            37.6198478
+          ],
+          [
+            37.670059,
+            37.62445
+          ],
+          [
+            37.6901534,
+            37.623683
+          ],
+          [
+            37.694027,
+            37.6262396
+          ],
+          [
+            37.685957,
+            37.6412583
+          ],
+          [
+            37.6852307,
+            37.6580628
+          ],
+          [
+            37.6775641,
+            37.6833583
+          ],
+          [
+            37.6869139,
+            37.7027981
+          ],
+          [
+            37.6864096,
+            37.7177614
+          ],
+          [
+            37.6840138,
+            37.7257406
+          ],
+          [
+            37.6720348,
+            37.7281341
+          ],
+          [
+            37.6625777,
+            37.7401009
+          ],
+          [
+            37.6635864,
+            37.7457845
+          ],
+          [
+            37.6702694,
+            37.7453856
+          ],
+          [
+            37.6785917,
+            37.7559539
+          ],
+          [
+            37.6818701,
+            37.7569508
+          ],
+          [
+            37.6912011,
+            37.75396
+          ],
+          [
+            37.7133938,
+            37.75396
+          ],
+          [
+            37.7169245,
+            37.7585459
+          ],
+          [
+            37.7318036,
+            37.7649258
+          ],
+          [
+            37.7341994,
+            37.7779829
+          ],
+          [
+            37.7401259,
+            37.7863542
+          ],
+          [
+            37.7460523,
+            37.789842
+          ],
+          [
+            37.7790891,
+            37.7912371
+          ],
+          [
+            37.7925812,
+            37.7873508
+          ],
+          [
+            37.8030542,
+            37.7814427
+          ],
+          [
+            37.8030037,
+            37.7787678
+          ],
+          [
+            37.8133031,
+            37.7746177
+          ],
+          [
+            37.8362624,
+            37.7701365
+          ],
+          [
+            37.8427185,
+            37.7804222
+          ],
+          [
+            37.8395339,
+            37.8007666
+          ],
+          [
+            37.8287846,
+            37.8133401
+          ],
+          [
+            37.8325005,
+            37.8293954
+          ],
+          [
+            37.8349538,
+            37.8336787
+          ],
+          [
+            37.8445088,
+            37.8339846
+          ],
+          [
+            37.8558714,
+            37.8387265
+          ],
+          [
+            37.8599871,
+            37.8459279
+          ],
+          [
+            37.8591801,
+            37.8526826
+          ],
+          [
+            37.8694291,
+            37.8580349
+          ],
+          [
+            37.8646678,
+            37.8629408
+          ],
+          [
+            37.8681379,
+            37.8704715
+          ],
+          [
+            37.8782497,
+            37.87788
+          ],
+          [
+            37.8874818,
+            37.8800203
+          ],
+          [
+            37.8871627,
+            37.890883
+          ],
+          [
+            37.8848063,
+            37.8946664
+          ],
+          [
+            37.8767377,
+            37.8974886
+          ],
+          [
+            37.8694542,
+            37.8885742
+          ],
+          [
+            37.8539713,
+            37.886509
+          ],
+          [
+            37.8447354,
+            37.8942868
+          ],
+          [
+            37.8231811,
+            37.889503
+          ],
+          [
+            37.7949536,
+            37.8935418
+          ],
+          [
+            37.7748995,
+            37.8929455
+          ],
+          [
+            37.7665257,
+            37.8896413
+          ],
+          [
+            37.7687978,
+            37.9031177
+          ],
+          [
+            37.7551424,
+            37.9096685
+          ],
+          [
+            37.7486869,
+            37.9103792
+          ],
+          [
+            37.7600966,
+            37.91488
+          ],
+          [
+            37.7686539,
+            37.9242361
+          ],
+          [
+            37.7621233,
+            37.9284993
+          ],
+          [
+            37.7622734,
+            37.9327622
+          ],
+          [
+            37.7110799,
+            37.9146432
+          ],
+          [
+            37.7044996,
+            37.9162086
+          ],
+          [
+            37.702321,
+            37.912569
+          ],
+          [
+            37.6935768,
+            37.9078745
+          ],
+          [
+            37.6877403,
+            37.9077729
+          ],
+          [
+            37.6823759,
+            37.9133597
+          ],
+          [
+            37.6844787,
+            37.9209772
+          ],
+          [
+            37.6988128,
+            37.9372675
+          ],
+          [
+            37.6959372,
+            37.9398594
+          ],
+          [
+            37.6986074,
+            37.943666
+          ],
+          [
+            37.6927022,
+            37.9492541
+          ],
+          [
+            37.6949615,
+            37.9528173
+          ],
+          [
+            37.6923941,
+            37.957595
+          ],
+          [
+            37.6723677,
+            37.9484443
+          ],
+          [
+            37.6620464,
+            37.9538701
+          ],
+          [
+            37.6360635,
+            37.9502259
+          ],
+          [
+            37.6258963,
+            37.9511977
+          ],
+          [
+            37.6095667,
+            37.9371605
+          ],
+          [
+            37.598043,
+            37.9330995
+          ],
+          [
+            37.6078504,
+            37.9213665
+          ],
+          [
+            37.6005692,
+            37.9146944
+          ],
+          [
+            37.5873336,
+            37.9102154
+          ],
+          [
+            37.5828876,
+            37.9025804
+          ],
+          [
+            37.564054,
+            37.9006637
+          ],
+          [
+            37.5428863,
+            37.9114973
+          ],
+          [
+            37.5378191,
+            37.9195569
+          ],
+          [
+            37.5356942,
+            37.9196214
+          ],
+          [
+            37.5092959,
+            37.9044686
+          ],
+          [
+            37.4876378,
+            37.8875711
+          ],
+          [
+            37.482929,
+            37.8820347
+          ],
+          [
+            37.5039254,
+            37.8779533
+          ],
+          [
+            37.508114,
+            37.8744052
+          ],
+          [
+            37.5085226,
+            37.8675504
+          ],
+          [
+            37.5122004,
+            37.8648082
+          ],
+          [
+            37.5104637,
+            37.8581138
+          ],
+          [
+            37.5131198,
+            37.8447232
+          ],
+          [
+            37.5096464,
+            37.8251975
+          ],
+          [
+            37.5019575,
+            37.8035768
+          ],
+          [
+            37.5035169,
+            37.7975966
+          ],
+          [
+            37.5095301,
+            37.7915056
+          ],
+          [
+            37.5056514,
+            37.7900915
+          ],
+          [
+            37.5039755,
+            37.7858608
+          ],
+          [
+            37.5088116,
+            37.7762884
+          ],
+          [
+            37.4997577,
+            37.7647565
+          ],
+          [
+            37.4900958,
+            37.7591744
+          ],
+          [
+            37.4836389,
+            37.7499437
+          ],
+          [
+            37.458752,
+            37.7557778
+          ],
+          [
+            37.4533164,
+            37.7482244
+          ],
+          [
+            37.4562754,
+            37.7429179
+          ],
+          [
+            37.4590619,
+            37.7211717
+          ],
+          [
+            37.4665942,
+            37.7131483
+          ],
+          [
+            37.4693787,
+            37.6822334
+          ],
+          [
+            37.4541779,
+            37.6676823
+          ],
+          [
+            37.451754,
+            37.6544555
+          ],
+          [
+            37.4421344,
+            37.6496913
+          ],
+          [
+            37.4330263,
+            37.6397809
+          ],
+          [
+            37.4414148,
+            37.6375292
+          ],
+          [
+            37.4483416,
+            37.6268445
+          ],
+          [
+            37.4477643,
+            37.6244341
+          ],
+          [
+            37.4515266,
+            37.6241264
+          ],
+          [
+            37.4579424,
+            37.6282051
+          ],
+          [
+            37.4624056,
+            37.6449596
+          ],
+          [
+            37.4675662,
+            37.6457666
+          ],
+          [
+            37.4734805,
+            37.638743
+          ],
+          [
+            37.4848074,
+            37.6320287
+          ],
+          [
+            37.4891204,
+            37.6258939
+          ],
+          [
+            37.4813313,
+            37.621951
+          ],
+          [
+            37.4846358,
+            37.6155603
+          ],
+          [
+            37.4783701,
+            37.610971
+          ],
+          [
+            37.4573416,
+            37.6136226
+          ],
+          [
+            37.4578566,
+            37.610563
+          ],
+          [
+            37.4514193,
+            37.6064323
+          ],
+          [
+            37.4495825,
+            37.6001687
+          ],
+          [
+            37.4526071,
+            37.5785963
+          ],
+          [
+            37.4506751,
+            37.5740043
+          ],
+          [
+            37.4584319,
+            37.5736571
+          ],
+          [
+            37.4713595,
+            37.562552
+          ],
+          [
+            37.4957101,
+            37.560923
+          ],
+          [
+            37.4941503,
+            37.5706901
+          ],
+          [
+            37.4986736,
+            37.5755114
+          ],
+          [
+            37.5081881,
+            37.5790962
+          ],
+          [
+            37.5077122,
+            37.5859673
+          ],
+          [
+            37.5175268,
+            37.5906463
+          ],
+          [
+            37.5273919,
+            37.5907474
+          ],
+          [
+            37.5422088,
+            37.6069298
+          ],
+          [
+            37.5538328,
+            37.6103706
+          ],
+          [
+            37.5632484,
+            37.6055033
+          ],
+          [
+            37.5644119,
+            37.5987922
+          ],
+          [
+            37.5806673,
+            37.5866876
+          ],
+          [
+            37.586324,
+            37.5831633
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 407028,
+      "identityKey": "2e1ddbeb2897d689c81d470709503bdc8833b1b9d604ef31e2f18fce15b369fd",
+      "sourcePath": "/adiyaman/golbasi/elektrik/5-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-407028",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/5-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-407028",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T04:00:00+00:00",
+      "endedAt": "2026-12-05T04:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, Akpınar Köyü",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akpınar Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Akpınar Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T12:03:03+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 407026,
+      "identityKey": "8efb3982aa40f80a51505301455631cab0a6115b8e8b7f1a0a1597648a191e77",
+      "sourcePath": "/adiyaman/golbasi/elektrik/5-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-407026",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/5-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-407026",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T04:00:00+00:00",
+      "endedAt": "2026-12-05T04:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, Yukarıçöplü ve Akçakaya Köyü",
+      "neighborhoodName": "Yukarıçöplü",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Yukarıçöplü",
+        "Akçakaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yukarıçöplü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Akçakaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ve"
+      ],
+      "coordinates": [
+        {
+          "name": "Akçakaya",
+          "lat": 37.7928646,
+          "lon": 37.6912347
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T12:03:03+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 406898,
+      "identityKey": "14f4b316ce73a7f926450a7ba6d84716c8269190353bf257d140e23504eff665",
+      "sourcePath": "/adiyaman/golbasi/elektrik/4-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-406898",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/4-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-406898",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-04T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-04T06:00:00+00:00",
+      "endedAt": "2026-12-04T06:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, 18 Evler,Ozan,Akçadağ,Maltepe Köyleri",
+      "neighborhoodName": "Ozan",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Ozan"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "18 Evler",
+            "Akçadağ",
+            "Maltepe"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ozan",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "18 Evler",
+        "Akçadağ",
+        "Maltepe"
+      ],
+      "coordinates": [
+        {
+          "name": "Ozan",
+          "lat": 37.8208076,
+          "lon": 37.6786125
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-01T11:03:53+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 402382,
+      "identityKey": "2a469a9ab8e59884bbe13e48cc548a5c55cc555973781ddb1825f4d4e3919554",
+      "sourcePath": "/adiyaman/golbasi/elektrik/3-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-07-15-402382",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/3-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-07-15-402382",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T07:15:00+00:00",
+      "estimatedEndAt": "2026-12-03T10:15:00+00:00",
+      "endedAt": "2026-12-03T10:15:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, Kurugeçit Mahallesi Bir Kısmı",
+      "neighborhoodName": "Kurugeçit",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kurugeçit"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kurugeçit",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-30T08:03:40+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 402383,
+      "identityKey": "468bcc95e7bf328f9747a708dbadfb66fc1251c72934d8d24985029d78a3b4f2",
+      "sourcePath": "/adiyaman/golbasi/elektrik/3-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-15-402383",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/3-aralik-2026-golbasi-adiyaman-elektrik-kesintisi-03-15-402383",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-03T03:15:00+00:00",
+      "estimatedEndAt": "2026-12-03T06:15:00+00:00",
+      "endedAt": "2026-12-03T06:15:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, Kurugeçit Mahallesi Bir Kısmı.",
+      "neighborhoodName": "Kurugeçit",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kurugeçit"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kurugeçit",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-30T08:03:40+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 391573,
+      "identityKey": "7715e73bdaf379551ddc1df43c2e27150ceff5bea06f02b0eef022b084153551",
+      "sourcePath": "/adiyaman/golbasi/elektrik/30-kasim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-391573",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/30-kasim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-391573",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-30T11:00:00+00:00",
+      "endedAt": "2026-11-30T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, Yukarıçöplü ve Akçakaya Köyü",
+      "neighborhoodName": "Yukarıçöplü",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Yukarıçöplü",
+        "Akçakaya"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yukarıçöplü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Akçakaya",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ve"
+      ],
+      "coordinates": [
+        {
+          "name": "Akçakaya",
+          "lat": 37.7928646,
+          "lon": 37.6912347
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T14:04:03+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 391417,
+      "identityKey": "b04ce3f7cbe7e0a902545a972c3394a5d7aef3e5ea78e67ef14a10a2e8d4e6e9",
+      "sourcePath": "/adiyaman/golbasi/elektrik/30-kasim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-391417",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/30-kasim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-391417",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-30T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-30T11:00:00+00:00",
+      "endedAt": "2026-11-30T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gölbaşı, Akpınar Köyü",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akpınar Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Akpınar Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-26T13:04:01+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 256880,
+      "identityKey": "787c50c8efa1f5bf23b169c2f9e993177aa5928e846ab861991944951b02cbe1",
+      "sourcePath": "/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-10-00-256880",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-10-00-256880",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-26T10:00:00+00:00",
+      "estimatedEndAt": "2026-10-26T11:30:00+00:00",
+      "endedAt": "2026-10-26T11:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Gölbaşı, Yavuzselim Mahallesi Bir Kısmı.",
+      "neighborhoodName": "Yavuz Selim",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yavuz Selim"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yavuz Selim",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-19T11:03:42+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 256882,
+      "identityKey": "2d9747ba1f10934949a76bcb99238a50f635b3bec0dafd73a0be952d8fe194ab",
+      "sourcePath": "/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-256882",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-256882",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-26T05:00:00+00:00",
+      "estimatedEndAt": "2026-10-26T10:00:00+00:00",
+      "endedAt": "2026-10-26T10:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Gölbaşı, Hürriyet Mahallesi Bir Kısmı.",
+      "neighborhoodName": "Hürriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hürriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hürriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-19T11:03:42+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 256604,
+      "identityKey": "2b99510579f3ffe782fee05684440650c4ff555345f5dd072a5b33efed985463",
+      "sourcePath": "/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-256604",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-256604",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-26T03:30:00+00:00",
+      "estimatedEndAt": "2026-10-26T05:30:00+00:00",
+      "endedAt": "2026-10-26T05:30:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Gölbaşı, Gölbaşı Jandarma Komutanlığı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Gölbaşı Jandarma Komutanlığı"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Gölbaşı Jandarma Komutanlığı"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-19T09:03:05+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 256603,
+      "identityKey": "0f840f06f65e8152c902ff71e7938db720beca7e2bbe631eb8f09be85268e4e7",
+      "sourcePath": "/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-256603",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/26-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-256603",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-26T03:30:00+00:00",
+      "estimatedEndAt": "2026-10-26T05:30:00+00:00",
+      "endedAt": "2026-10-26T05:30:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Hücre Çalışması",
+      "rawArea": "Gölbaşı, Hürriyet Mahallesi Bir Kısmı",
+      "neighborhoodName": "Hürriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Hürriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Hürriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-19T09:03:05+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 263397,
+      "identityKey": "405b20dab361bc9c5c969559d50fc751ace80b86b5a79e82804504d6b8d99e04",
+      "sourcePath": "/adiyaman/golbasi/elektrik/24-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-263397",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/24-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-263397",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-24T05:00:00+00:00",
+      "estimatedEndAt": "2026-10-24T06:00:00+00:00",
+      "endedAt": "2026-10-24T06:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Gölbaşı, Harmanlı,Çakmak ve Kalemkaş Köyleri.",
+      "neighborhoodName": "Çakmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çakmak",
+        "Kalemkas"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Harmanlı"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çakmak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kalemkas",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Harmanlı",
+        "Ve"
+      ],
+      "coordinates": [
+        {
+          "name": "Kalemkas",
+          "lat": 37.8167662,
+          "lon": 37.7579165
+        },
+        {
+          "name": "Çakmak",
+          "lat": 37.8145205,
+          "lon": 37.7422088
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-20T15:03:54+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 263400,
+      "identityKey": "d3661ee978773d4d08e54df110452042759332214dd0ec30974bfa0e4fe5384e",
+      "sourcePath": "/adiyaman/golbasi/elektrik/24-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-263400",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/24-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-263400",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-24T03:30:00+00:00",
+      "estimatedEndAt": "2026-10-24T04:30:00+00:00",
+      "endedAt": "2026-10-24T04:30:00+00:00",
+      "durationMinutes": 60,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Gölbaşı, Harmanlı Toki Konutları",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Harmanlı Toki Konutları"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Harmanlı Toki Konutları"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-20T15:03:54+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 222486,
+      "identityKey": "545a405967c9b67df69bd06ca1b723e07944d208cc38774a8f0cd75dad4178b7",
+      "sourcePath": "/adiyaman/golbasi/elektrik/20-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-07-00-222486",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/20-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-07-00-222486",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-20T07:00:00+00:00",
+      "estimatedEndAt": "2026-10-20T09:00:00+00:00",
+      "endedAt": "2026-10-20T09:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "TEİAŞ Talebi",
+      "rawArea": "Gölbaşı, Yaylacık Köyü",
+      "neighborhoodName": "Yaylacık",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yaylacık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yaylacık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Yaylacık",
+          "lat": 37.8312287,
+          "lon": 37.8114039
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-07T16:07:53+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 222488,
+      "identityKey": "70342778c7085d878685d2f9d670226705c1f0e410dff1820e9983e45bb3857a",
+      "sourcePath": "/adiyaman/golbasi/elektrik/20-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-222488",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/20-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-222488",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-20T05:00:00+00:00",
+      "estimatedEndAt": "2026-10-20T07:30:00+00:00",
+      "endedAt": "2026-10-20T07:30:00+00:00",
+      "durationMinutes": 150,
+      "cause": "TEİAŞ Talebi",
+      "rawArea": "Gölbaşı, Çelikköy Osb Mahallesi",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çelikköy Osb Mahallesi"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çelikköy Osb Mahallesi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-07T16:07:53+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 232267,
+      "identityKey": "6abd43bc0282cca434b0aa803f10989ed42b205d2cdab8cb17086fd20ae120de",
+      "sourcePath": "/adiyaman/golbasi/elektrik/19-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-232267",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/19-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-05-00-232267",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-19T05:00:00+00:00",
+      "estimatedEndAt": "2026-10-19T07:00:00+00:00",
+      "endedAt": "2026-10-19T07:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Gölbaşı, Çakmak ve Kalemkaş Köyleri",
+      "neighborhoodName": "Çakmak",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Çakmak",
+        "Kalemkas"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Çakmak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Kalemkas",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ve"
+      ],
+      "coordinates": [
+        {
+          "name": "Kalemkas",
+          "lat": 37.8167662,
+          "lon": 37.7579165
+        },
+        {
+          "name": "Çakmak",
+          "lat": 37.8145205,
+          "lon": 37.7422088
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-13T13:03:52+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 235494,
+      "identityKey": "d7c627b4c6f34771cc74eb1d71f73abb9b37d530bb3245abf3243e4993a7ff8e",
+      "sourcePath": "/adiyaman/golbasi/elektrik/19-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-235494",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/19-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-30-235494",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-19T03:30:00+00:00",
+      "estimatedEndAt": "2026-10-19T08:30:00+00:00",
+      "endedAt": "2026-10-19T08:30:00+00:00",
+      "durationMinutes": 300,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Gölbaşı, Savran,Çataltepe,Karamagara Köyleri.",
+      "neighborhoodName": "Savran",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Savran",
+        "Çataltepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Savran",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Çataltepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Karamagara"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Karamagara"
+      ],
+      "coordinates": [
+        {
+          "name": "Çataltepe",
+          "lat": 37.8104962,
+          "lon": 37.5987505
+        },
+        {
+          "name": "Savran",
+          "lat": 37.8063598,
+          "lon": 37.5377025
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-14T10:02:51+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 232268,
+      "identityKey": "a0345fe3622328226e5b08965f80336d2eabd37b4a52ec7a3a9109f60c25033e",
+      "sourcePath": "/adiyaman/golbasi/elektrik/19-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-232268",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/19-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-232268",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-19T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-19T04:00:00+00:00",
+      "endedAt": "2026-10-19T04:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Gölbaşı, Harmanlı Köy Evleri",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Harmanlı Köy Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Harmanlı Köy Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-13T13:03:52+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 230420,
+      "identityKey": "6dc580708af4a8a4c2b6d4e5939599dda5835e15494b76a753ce044891b341a1",
+      "sourcePath": "/adiyaman/golbasi/elektrik/15-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-04-00-230420",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/15-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-04-00-230420",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-15T04:00:00+00:00",
+      "estimatedEndAt": "2026-10-15T05:00:00+00:00",
+      "endedAt": "2026-10-15T05:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Gölbaşı, Kalemkaş,Çakmak Köyleri",
+      "neighborhoodName": "Kalemkas",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kalemkas",
+        "Çakmak"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kalemkas",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Çakmak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kalemkas",
+          "lat": 37.8167662,
+          "lon": 37.7579165
+        },
+        {
+          "name": "Çakmak",
+          "lat": 37.8145205,
+          "lon": 37.7422088
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-12T12:03:29+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 229412,
+      "identityKey": "f0014983cfe8b17d26e96a68342216d0fe14e749b8dfb83ec2aa1901f6f0cc97",
+      "sourcePath": "/adiyaman/golbasi/elektrik/15-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-229412",
+      "sourceUrl": "https://kesintivar.com/adiyaman/golbasi/elektrik/15-ekim-2026-golbasi-adiyaman-elektrik-kesintisi-03-00-229412",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 111,
+      "districtName": "Gölbaşı",
+      "districtSlug": "golbasi",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-15T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-15T04:00:00+00:00",
+      "endedAt": "2026-10-15T04:00:00+00:00",
+      "durationMinutes": 60,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Gölbaşı, Akpınar Ortaköy Köyü.",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Akpınar Ortaköy Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Akpınar Ortaköy Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-12T08:03:30+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

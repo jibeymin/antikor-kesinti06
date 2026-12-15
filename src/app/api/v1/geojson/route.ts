@@ -3,7 +3,7 @@ import {
   filterOutages,
   parseOutageQuery,
   readAllDistrictGeoJson,
-  readMasterDataset,
+  readDatasetForQuery,
 } from "@/lib/data/outage-service";
 
 export async function OPTIONS() {
@@ -16,34 +16,47 @@ export async function GET(request: Request) {
     const type = searchParams.get("tip") ?? "hepsi"; // hepsi | ilceler | noktalar
     const filters = parseOutageQuery(searchParams);
 
-    const dataset = await readMasterDataset();
+    const { dataset, resolved } = await readDatasetForQuery({ il: filters.il });
     const features: Array<Record<string, unknown>> = [];
 
     if (type === "hepsi" || type === "ilceler") {
-      const districts = await readAllDistrictGeoJson();
-      for (const d of districts) {
-        if (!d.geojson) continue;
-        features.push({
-          type: "Feature",
-          id: `district-${d.slug}`,
-          geometry: d.geojson,
-          properties: {
-            featureType: "district",
-            id: d.id,
-            name: d.name,
-            slug: d.slug,
-            activeCount: d.activeCount,
-            plannedCount: d.plannedCount,
-            completedCount: d.completedCount,
-            totalCount: d.totalCount,
-          },
-        });
+      const targetProvinces =
+        resolved.mode === "single" ? [resolved.province] : resolved.provinces;
+      const geoLists = await Promise.all(
+        targetProvinces.map((prov) => readAllDistrictGeoJson(prov))
+      );
+      for (const districts of geoLists) {
+        for (const d of districts) {
+          if (!d.geojson) continue;
+          const featureId =
+            resolved.mode === "multi" && d.provinceSlug
+              ? `district-${d.provinceSlug}-${d.slug}`
+              : `district-${d.slug}`;
+          features.push({
+            type: "Feature",
+            id: featureId,
+            geometry: d.geojson,
+            properties: {
+              featureType: "district",
+              id: d.id,
+              name: d.name,
+              slug: d.slug,
+              province: d.province ?? dataset.meta.province,
+              provinceSlug: d.provinceSlug ?? dataset.meta.provinceSlug,
+              activeCount: d.activeCount,
+              plannedCount: d.plannedCount,
+              completedCount: d.completedCount,
+              totalCount: d.totalCount,
+            },
+          });
+        }
       }
     }
 
     if (type === "hepsi" || type === "noktalar") {
       const filtered = filterOutages(dataset.outages, {
         ...filters,
+        il: undefined,
         limit: 250,
       });
       for (const o of filtered.items) {
@@ -58,6 +71,8 @@ export async function GET(request: Request) {
             properties: {
               featureType: "outage",
               outageId: o.id,
+              province: o.province,
+              provinceSlug: o.provinceSlug,
               districtName: o.districtName,
               districtSlug: o.districtSlug,
               neighborhood: coord.name,

@@ -1,12 +1,12 @@
 import { handleOptions, jsonError, jsonOk } from "@/lib/api/cors";
-import { readMasterDataset } from "@/lib/data/outage-service";
+import { findOutageById } from "@/lib/data/outage-service";
 
 export async function OPTIONS() {
   return handleOptions();
 }
 
 export async function GET(
-  _request: Request,
+  request: Request,
   context: { params: Promise<{ id: string }> }
 ) {
   try {
@@ -16,15 +16,16 @@ export async function GET(
       return jsonError("Geçersiz kesinti ID değeri.", 400);
     }
 
-    const dataset = await readMasterDataset();
-    const outage = dataset.outages.find((item) => item.id === numericId);
-    if (!outage) {
+    const { searchParams } = new URL(request.url);
+    const il = searchParams.get("il");
+    const match = await findOutageById(numericId, il);
+    if (!match) {
       return jsonError(`Kesinti bulunamadı: ${numericId}`, 404);
     }
 
-    return jsonOk(outage, {
-      syncedAt: dataset.meta.syncedAt,
-      source: dataset.meta.source,
+    return jsonOk(match.outage, {
+      syncedAt: match.dataset.meta.syncedAt,
+      source: match.dataset.meta.source,
     });
   } catch (err) {
     return jsonError(

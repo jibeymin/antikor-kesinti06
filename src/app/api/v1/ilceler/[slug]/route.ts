@@ -1,4 +1,5 @@
 import { handleOptions, jsonError, jsonOk } from "@/lib/api/cors";
+import { PROVINCE_SLUGS, resolveProvinceSlug } from "@/lib/provinces";
 import {
   filterOutages,
   parseOutageQuery,
@@ -15,16 +16,30 @@ export async function GET(
 ) {
   try {
     const { slug } = await context.params;
-    const districtFile = await readDistrictFile(slug);
-    if (!districtFile) {
-      return jsonError(`Ankara ilçesi bulunamadı: ${slug}`, 404);
+    const { searchParams } = new URL(request.url);
+    const rawIl = searchParams.get("il");
+
+    let districtFile = null;
+    if (rawIl && rawIl.toLowerCase() !== "hepsi") {
+      const province = resolveProvinceSlug(rawIl);
+      districtFile = await readDistrictFile(slug, province);
+    } else {
+      // Geriye dönük uyumluluk: il verilmezse önce Ankara (ör. Gölbaşı) kontrol edilir
+      for (const province of PROVINCE_SLUGS) {
+        districtFile = await readDistrictFile(slug, province);
+        if (districtFile) break;
+      }
     }
 
-    const { searchParams } = new URL(request.url);
+    if (!districtFile) {
+      return jsonError(`İlçe bulunamadı: ${slug}`, 404);
+    }
+
     const includeGeo = searchParams.get("geojson") !== "false";
     const filters = parseOutageQuery(searchParams);
     const filtered = filterOutages(districtFile.outages, {
       ...filters,
+      il: undefined,
       ilce: undefined,
     });
 

@@ -12,9 +12,11 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "sync": "tsx scripts/sync-ankara.ts",
-    "sync:ci": "tsx scripts/sync-ankara.ts --allow-blocked",
-    "sync:summary": "tsx scripts/sync-ankara.ts --no-details",
+    "sync": "tsx scripts/sync-all.ts",
+    "sync:ankara": "tsx scripts/sync-ankara.ts",
+    "sync:adiyaman": "tsx scripts/sync-adiyaman.ts",
+    "sync:ci": "tsx scripts/sync-all.ts --allow-blocked",
+    "sync:summary": "tsx scripts/sync-all.ts --no-details",
     "sync:push": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/sync-and-push.ps1"
   },
   "dependencies": {

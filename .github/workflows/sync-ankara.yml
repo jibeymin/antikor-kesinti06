@@ -1,8 +1,8 @@
-name: Ankara Kesintileri Senkronizasyonu
+name: Ankara & Adıyaman Kesintileri Senkronizasyonu
 
 on:
   schedule:
-    # Her 30 dakikada bir kesintivar.com/ankara ve 25 ilçe verisini günceller
+    # Her 30 dakikada bir kesintivar.com/ankara ve kesintivar.com/adiyaman verilerini günceller
     - cron: "*/30 * * * *"
   workflow_dispatch:
 
@@ -31,7 +31,7 @@ jobs:
       - name: Bağımlılıkları yükle
         run: npm ci
 
-      - name: Ankara ve 25 ilçe kesintilerini çek
+      - name: Ankara ve Adıyaman kesintilerini çek
         env:
           KESINTIVAR_BASE_URL: ${{ vars.KESINTIVAR_BASE_URL || 'https://kesintivar.com' }}
         run: npm run sync:ci
@@ -44,6 +44,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "Veride değişiklik yok, commit atlandı."
           else
-            git commit -m "chore(data): ankara kesintileri güncellendi"
+            git commit -m "chore(data): ankara ve adıyaman kesintileri güncellendi"
             git push
           fi

@@ -59,7 +59,7 @@ if ($LASTEXITCODE -eq 0) {
 }
 
 $stamp = (Get-Date).ToString("yyyy-MM-dd HH:mm")
-cmd /c "git commit -m `"chore(data): ankara kesintileri güncellendi ($stamp)`" 2>&1" | ForEach-Object { Add-Content -Path $logFile -Value $_ -Encoding utf8 }
+cmd /c "git commit -m `"chore(data): ankara ve adiyaman kesintileri güncellendi ($stamp)`" 2>&1" | ForEach-Object { Add-Content -Path $logFile -Value $_ -Encoding utf8 }
 if ($LASTEXITCODE -ne 0) {
   Write-Log "Hata: git commit başarısız oldu."
   exit $LASTEXITCODE

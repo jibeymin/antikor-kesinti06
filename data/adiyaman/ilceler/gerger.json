@@ -1,0 +1,1140 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 110,
+    "name": "Gerger",
+    "slug": "gerger",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 9,
+    "electricCount": 9,
+    "waterCount": 0,
+    "totalCount": 9,
+    "neighborhoodCount": 4,
+    "neighborhoods": [
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Keleşan",
+        "slug": "kelesan"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            39.0528561,
+            38.1031377
+          ],
+          [
+            39.0516103,
+            38.1074679
+          ],
+          [
+            39.0567926,
+            38.1088951
+          ],
+          [
+            39.0562189,
+            38.113424
+          ],
+          [
+            39.0527763,
+            38.1156665
+          ],
+          [
+            39.0541089,
+            38.1227431
+          ],
+          [
+            39.0595503,
+            38.1267179
+          ],
+          [
+            39.0572183,
+            38.1351328
+          ],
+          [
+            39.072543,
+            38.1470545
+          ],
+          [
+            39.0734684,
+            38.1517558
+          ],
+          [
+            39.1259413,
+            38.1704074
+          ],
+          [
+            39.1317483,
+            38.1730787
+          ],
+          [
+            39.1361756,
+            38.178616
+          ],
+          [
+            39.140468,
+            38.177239
+          ],
+          [
+            39.1625579,
+            38.1808915
+          ],
+          [
+            39.1952249,
+            38.2068301
+          ],
+          [
+            39.2200999,
+            38.2077979
+          ],
+          [
+            39.2264891,
+            38.2059231
+          ],
+          [
+            39.2319327,
+            38.2006845
+          ],
+          [
+            39.2334622,
+            38.191613
+          ],
+          [
+            39.2436477,
+            38.1892529
+          ],
+          [
+            39.2567722,
+            38.1778617
+          ],
+          [
+            39.2632665,
+            38.1527769
+          ],
+          [
+            39.2629315,
+            38.1461335
+          ],
+          [
+            39.2465567,
+            38.1254383
+          ],
+          [
+            39.2378483,
+            38.1214274
+          ],
+          [
+            39.2350935,
+            38.1061438
+          ],
+          [
+            39.2223263,
+            38.0717695
+          ],
+          [
+            39.201536,
+            38.0629104
+          ],
+          [
+            39.1966009,
+            38.0487134
+          ],
+          [
+            39.1830144,
+            38.0417499
+          ],
+          [
+            39.1766961,
+            38.0293465
+          ],
+          [
+            39.1594209,
+            38.0180994
+          ],
+          [
+            39.1505094,
+            38.0156171
+          ],
+          [
+            39.1279016,
+            38.0205169
+          ],
+          [
+            39.1120023,
+            38.0179779
+          ],
+          [
+            39.0883244,
+            38.0074307
+          ],
+          [
+            39.0813825,
+            37.9988784
+          ],
+          [
+            39.0672145,
+            37.9922104
+          ],
+          [
+            39.0591654,
+            37.9844434
+          ],
+          [
+            39.0555495,
+            37.9716564
+          ],
+          [
+            39.0572125,
+            37.9647214
+          ],
+          [
+            39.0464809,
+            37.9524619
+          ],
+          [
+            39.0391529,
+            37.9369998
+          ],
+          [
+            39.0393376,
+            37.9305379
+          ],
+          [
+            39.0314332,
+            37.9257469
+          ],
+          [
+            39.0248664,
+            37.9166177
+          ],
+          [
+            39.0100759,
+            37.9162385
+          ],
+          [
+            38.9960629,
+            37.9126714
+          ],
+          [
+            38.9736968,
+            37.9000874
+          ],
+          [
+            38.9772185,
+            37.8938823
+          ],
+          [
+            38.9924007,
+            37.8851362
+          ],
+          [
+            38.9835528,
+            37.8698434
+          ],
+          [
+            38.9738656,
+            37.8599719
+          ],
+          [
+            38.9791565,
+            37.8319393
+          ],
+          [
+            38.9766615,
+            37.8238753
+          ],
+          [
+            38.9680406,
+            37.8222204
+          ],
+          [
+            38.9413755,
+            37.8286148
+          ],
+          [
+            38.9207979,
+            37.826398
+          ],
+          [
+            38.9072299,
+            37.8368679
+          ],
+          [
+            38.9066425,
+            37.8418055
+          ],
+          [
+            38.916707,
+            37.8495442
+          ],
+          [
+            38.9202,
+            37.8621931
+          ],
+          [
+            38.9077093,
+            37.8749312
+          ],
+          [
+            38.9089806,
+            37.8957768
+          ],
+          [
+            38.921731,
+            37.9129404
+          ],
+          [
+            38.9357396,
+            37.9485567
+          ],
+          [
+            38.92712,
+            37.9522738
+          ],
+          [
+            38.9108475,
+            37.9459581
+          ],
+          [
+            38.8967575,
+            37.9364168
+          ],
+          [
+            38.8866232,
+            37.925494
+          ],
+          [
+            38.8426206,
+            37.9072729
+          ],
+          [
+            38.8224321,
+            37.91105
+          ],
+          [
+            38.7997177,
+            37.9216636
+          ],
+          [
+            38.7941441,
+            37.9316035
+          ],
+          [
+            38.7871164,
+            37.9376814
+          ],
+          [
+            38.7808703,
+            37.954742
+          ],
+          [
+            38.7685088,
+            37.9773628
+          ],
+          [
+            38.7708628,
+            37.9809596
+          ],
+          [
+            38.7854578,
+            37.9886666
+          ],
+          [
+            38.7802971,
+            37.9929479
+          ],
+          [
+            38.7953085,
+            38.0034932
+          ],
+          [
+            38.7994734,
+            38.0091861
+          ],
+          [
+            38.8230137,
+            38.0136945
+          ],
+          [
+            38.8188308,
+            38.0208132
+          ],
+          [
+            38.8198267,
+            38.0395838
+          ],
+          [
+            38.825867,
+            38.0438349
+          ],
+          [
+            38.8455896,
+            38.044821
+          ],
+          [
+            38.8506982,
+            38.0527476
+          ],
+          [
+            38.8618424,
+            38.0567553
+          ],
+          [
+            38.8621641,
+            38.0606138
+          ],
+          [
+            38.8710378,
+            38.0578131
+          ],
+          [
+            38.885512,
+            38.0601669
+          ],
+          [
+            38.883147,
+            38.0741542
+          ],
+          [
+            38.8867797,
+            38.0801118
+          ],
+          [
+            38.8942155,
+            38.0757628
+          ],
+          [
+            38.9046029,
+            38.0778479
+          ],
+          [
+            38.9095979,
+            38.0842818
+          ],
+          [
+            38.9204962,
+            38.0858753
+          ],
+          [
+            38.9292186,
+            38.0904321
+          ],
+          [
+            38.9342514,
+            38.0879303
+          ],
+          [
+            38.9532666,
+            38.0903874
+          ],
+          [
+            38.9584887,
+            38.0894939
+          ],
+          [
+            38.9633134,
+            38.0849073
+          ],
+          [
+            38.9734359,
+            38.0867539
+          ],
+          [
+            38.9771633,
+            38.0852945
+          ],
+          [
+            38.978412,
+            38.0751372
+          ],
+          [
+            38.9874182,
+            38.0802309
+          ],
+          [
+            39.0115798,
+            38.0827181
+          ],
+          [
+            39.0234619,
+            38.0757926
+          ],
+          [
+            39.0335276,
+            38.0839839
+          ],
+          [
+            39.0531802,
+            38.0839666
+          ],
+          [
+            39.0509657,
+            38.0879203
+          ],
+          [
+            39.0530182,
+            38.1023301
+          ],
+          [
+            39.0528561,
+            38.1031377
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 334422,
+      "identityKey": "49dbb1f4dcfeb0bfe5014661d27a8246e03a312ad66e15f9b65bd37effe874ba",
+      "sourcePath": "/adiyaman/gerger/elektrik/13-kasim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-334422",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/13-kasim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-334422",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-11-13T03:00:00+00:00",
+      "estimatedEndAt": "2026-11-13T07:00:00+00:00",
+      "endedAt": "2026-11-13T07:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "TEİAŞ Talebi",
+      "rawArea": "Gerger, Onur,kayadibi,Horik Köyleri",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Onur",
+            "Kayadibi",
+            "Horik"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Onur",
+        "Kayadibi",
+        "Horik"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-11-10T08:04:05+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 271849,
+      "identityKey": "300fed63edb59e149880d4fe41c0e222f272e229df95f1981b739145570db12a",
+      "sourcePath": "/adiyaman/gerger/elektrik/25-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-271849",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/25-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-271849",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-25T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-25T08:00:00+00:00",
+      "endedAt": "2026-10-25T08:00:00+00:00",
+      "durationMinutes": 300,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Hırçık Köyü ve Kütüklü Köy Evleri.",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Hırçık Köyü Ve Kütüklü Köy Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Hırçık Köyü Ve Kütüklü Köy Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-23T10:07:38+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 260763,
+      "identityKey": "24929e276e24cccaa6fdde77df73d657b937160cd870a7ec998ab515481024dc",
+      "sourcePath": "/adiyaman/gerger/elektrik/23-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-260763",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/23-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-260763",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-23T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-23T11:00:00+00:00",
+      "endedAt": "2026-10-23T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Gülveren,Karadut,Çeşme,Salik,Şahintepesi Köyleri",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Gülveren",
+            "Karadut",
+            "Salik",
+            "Şahintepesi"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Çeşme Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çeşme Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Gülveren",
+        "Karadut",
+        "Salik",
+        "Şahintepesi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-20T06:03:13+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 256428,
+      "identityKey": "7ff1721e96413e44c13ba095f3166489c98b681c01285e6f08a01f7873977c4e",
+      "sourcePath": "/adiyaman/gerger/elektrik/22-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-256428",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/22-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-256428",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-22T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-22T11:00:00+00:00",
+      "endedAt": "2026-10-22T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Çetin,Kütüklü,Sutepe,Surtepe Köyleri",
+      "neighborhoodName": "Kütüklü",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Kütüklü",
+        "Sutepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kütüklü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çetin Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Sutepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Surtepe"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çetin Küme Evleri",
+        "Surtepe"
+      ],
+      "coordinates": [
+        {
+          "name": "Kütüklü",
+          "lat": 37.954807,
+          "lon": 38.80632
+        },
+        {
+          "name": "Sutepe",
+          "lat": 37.944863,
+          "lon": 38.8026451
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-19T08:02:58+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 223930,
+      "identityKey": "785e9af2d568f8a7d778359a91d7a673d068856ca52ed08a0bbda3928a6c4a0e",
+      "sourcePath": "/adiyaman/gerger/elektrik/12-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-223930",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/12-ekim-2026-gerger-adiyaman-elektrik-kesintisi-03-00-223930",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-12T03:00:00+00:00",
+      "estimatedEndAt": "2026-10-12T11:00:00+00:00",
+      "endedAt": "2026-10-12T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Gerger, Kagındak Köyü",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kagındak Köyü"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Kagındak Köyü"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-08T11:06:59+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 177071,
+      "identityKey": "54dcb30715abff13be9e0b54b4c0fee3943245725e563d6354e98f3a0bd8cdae",
+      "sourcePath": "/adiyaman/gerger/elektrik/16-eylul-2026-gerger-adiyaman-elektrik-kesintisi-03-00-177071",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/16-eylul-2026-gerger-adiyaman-elektrik-kesintisi-03-00-177071",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-09-16T03:00:00+00:00",
+      "estimatedEndAt": "2026-09-16T09:00:00+00:00",
+      "endedAt": "2026-09-16T09:00:00+00:00",
+      "durationMinutes": 360,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Gülveren,Karadut,Çeşme,Salik,Şahintepesi Köyleri",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Gülveren",
+            "Karadut",
+            "Salik",
+            "Şahintepesi"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [
+            "Çeşme Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Çeşme Sokak"
+      ],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Gülveren",
+        "Karadut",
+        "Salik",
+        "Şahintepesi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-09-12T13:11:32+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 92496,
+      "identityKey": "7fc932e73c3fe736fb41164468325cee767362e10f17aa26ebe10fadb858f973",
+      "sourcePath": "/adiyaman/gerger/elektrik/6-agustos-2026-gerger-adiyaman-elektrik-kesintisi-02-30-92496",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/6-agustos-2026-gerger-adiyaman-elektrik-kesintisi-02-30-92496",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-06T02:30:00+00:00",
+      "estimatedEndAt": "2026-08-06T10:30:00+00:00",
+      "endedAt": "2026-08-06T10:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Bayık,Oymaklı,Pupar,Despal,Yağmurlu,Kesertaş Köyleri.",
+      "neighborhoodName": "Oymaklı",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Oymaklı",
+        "Yağmurlu",
+        "Kesertaş"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Oymaklı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bayık Küme Evleri",
+            "Pupar Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yağmurlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Despal Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Kesertaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Bayık Küme Evleri",
+        "Pupar Küme Evleri",
+        "Despal Küme Evleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Kesertaş",
+          "lat": 37.9761445,
+          "lon": 38.9636283
+        },
+        {
+          "name": "Oymaklı",
+          "lat": 37.951535,
+          "lon": 39.0085671
+        },
+        {
+          "name": "Yağmurlu",
+          "lat": 37.970982,
+          "lon": 39.0313
+        },
+        {
+          "name": "Kesertaş",
+          "lat": 37.9678575,
+          "lon": 39.0106329
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-30T12:11:07+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 33878,
+      "identityKey": "95b84d395824ecf186564b378dd6e94009be561f580b4baab383b3fcabab7e71",
+      "sourcePath": "/adiyaman/gerger/elektrik/10-temmuz-2026-gerger-adiyaman-elektrik-kesintisi-02-30-33878",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/10-temmuz-2026-gerger-adiyaman-elektrik-kesintisi-02-30-33878",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-10T02:30:00+00:00",
+      "estimatedEndAt": "2026-07-10T10:30:00+00:00",
+      "endedAt": "2026-07-10T10:30:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Kaşyazı Köyü",
+      "neighborhoodName": "Kaşyazı",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Kaşyazı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kaşyazı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Kaşyazı",
+          "lat": 38.0340765,
+          "lon": 39.0797893
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-07T06:11:01+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 28891,
+      "identityKey": "28ae68b09296685559c6f4fd023236d16ff2509f17e19e2b65ef7d5adf311ef1",
+      "sourcePath": "/adiyaman/gerger/elektrik/7-temmuz-2026-gerger-adiyaman-elektrik-kesintisi-02-00-28891",
+      "sourceUrl": "https://kesintivar.com/adiyaman/gerger/elektrik/7-temmuz-2026-gerger-adiyaman-elektrik-kesintisi-02-00-28891",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 110,
+      "districtName": "Gerger",
+      "districtSlug": "gerger",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-07T02:00:00+00:00",
+      "estimatedEndAt": "2026-07-07T10:00:00+00:00",
+      "endedAt": "2026-07-07T13:00:00+00:00",
+      "durationMinutes": 660,
+      "cause": "Bakım Onarım",
+      "rawArea": "Gerger, Kesertaş,Çamik,Bazik,Aksan,Gedik,Tırsık,Seyit mahmut Köyleri.",
+      "neighborhoodName": "Kesertaş",
+      "neighborhoodCount": 3,
+      "neighborhoodNames": [
+        "Kesertaş",
+        "Seyitmahmut",
+        "Yayladalı"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Kesertaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Seyitmahmut",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Çamik Küme Evleri",
+            "Tırşik Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Yayladalı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bazik Küme Evleri",
+            "Aksan Küme Evleri"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Gedik"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Çamik Küme Evleri",
+        "Tırşik Küme Evleri",
+        "Bazik Küme Evleri",
+        "Aksan Küme Evleri",
+        "Gedik"
+      ],
+      "coordinates": [
+        {
+          "name": "Kesertaş",
+          "lat": 37.9761445,
+          "lon": 38.9636283
+        },
+        {
+          "name": "Seyitmahmut",
+          "lat": 37.9409766,
+          "lon": 38.9671705
+        },
+        {
+          "name": "Kesertaş",
+          "lat": 37.9678575,
+          "lon": 39.0106329
+        },
+        {
+          "name": "Yayladalı",
+          "lat": 37.9595185,
+          "lon": 38.9178213
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-06T12:48:52+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

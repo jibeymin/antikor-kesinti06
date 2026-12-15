@@ -1,25 +1,34 @@
 import { promises as fs } from "fs";
 import path from "path";
-import { scrapeAnkaraOutages } from "@/lib/scraper/kesintivar";
+import {
+  DEFAULT_PROVINCE,
+  getProvinceConfig,
+  PROVINCE_SLUGS,
+  resolveProvinceSlug,
+} from "@/lib/provinces";
+import { scrapeProvinceOutages } from "@/lib/scraper/kesintivar";
 import type {
-  AnkaraDataset,
   DistrictDatasetFile,
   DistrictSummary,
+  OutageDataset,
   OutageQueryFilters,
   OutageRecord,
   OutageStatus,
+  OutageSummary,
+  ProvinceSlug,
   ServiceType,
 } from "@/types/outage";
 
 const DATA_DIR = path.join(process.cwd(), "data");
-const MASTER_FILE = path.join(DATA_DIR, "ankara-kesintiler.json");
-const DISTRICTS_DIR = path.join(DATA_DIR, "ilceler");
 
-// Sıcak bellek önbelleği (Fluid Compute instance yeniden kullanımında dosya I/O azaltır)
-let memoryCache: {
-  dataset: AnkaraDataset;
-  loadedAt: number;
-} | null = null;
+// İl bazlı sıcak bellek önbelleği (Fluid Compute instance yeniden kullanımında dosya I/O azaltır)
+const memoryCache = new Map<
+  ProvinceSlug,
+  {
+    dataset: OutageDataset;
+    loadedAt: number;
+  }
+>();
 
 const MEMORY_TTL_MS = 60_000; // 1 dakika
 
@@ -36,58 +45,265 @@ function normalizeTurkish(text: string): string {
     .trim();
 }
 
+export type ResolvedProvinceQuery =
+  | { mode: "single"; province: ProvinceSlug }
+  | { mode: "multi"; provinces: ProvinceSlug[] };
+
+export function resolveProvinceQuery(
+  rawIl: string | null | undefined
+): ResolvedProvinceQuery {
+  const raw = (rawIl ?? "").trim().toLowerCase();
+  if (!raw) {
+    return { mode: "single", province: DEFAULT_PROVINCE };
+  }
+
+  const normalized = normalizeTurkish(raw);
+  if (
+    normalized === "hepsi" ||
+    normalized === "all" ||
+    normalized === "tum" ||
+    normalized === "tumu"
+  ) {
+    return { mode: "multi", provinces: [...PROVINCE_SLUGS] };
+  }
+
+  if (normalized.includes(",")) {
+    const picked = new Set<ProvinceSlug>();
+    for (const part of normalized.split(",")) {
+      const trimmed = part.trim();
+      if (!trimmed) continue;
+      if (trimmed === "adiyaman" || trimmed === "02") {
+        picked.add("adiyaman");
+      } else if (trimmed === "ankara" || trimmed === "06") {
+        picked.add("ankara");
+      }
+    }
+    if (picked.size > 1) {
+      return { mode: "multi", provinces: Array.from(picked) };
+    }
+    if (picked.size === 1) {
+      return { mode: "single", province: Array.from(picked)[0] };
+    }
+  }
+
+  return {
+    mode: "single",
+    province: resolveProvinceSlug(raw, DEFAULT_PROVINCE),
+  };
+}
+
 export async function readMasterDataset(options?: {
   forceLive?: boolean;
-}): Promise<AnkaraDataset> {
+  il?: ProvinceSlug;
+}): Promise<OutageDataset> {
+  const province = options?.il ?? DEFAULT_PROVINCE;
+
   if (options?.forceLive) {
-    const existing = await readMasterFileFromDisk();
-    const { dataset } = await scrapeAnkaraOutages({
+    const existing = await readMasterFileFromDisk(province);
+    const { dataset } = await scrapeProvinceOutages(province, {
       fetchDetails: true,
       existingOutages: existing?.outages ?? [],
     });
-    memoryCache = { dataset, loadedAt: Date.now() };
+    memoryCache.set(province, { dataset, loadedAt: Date.now() });
     return dataset;
   }
 
-  if (memoryCache && Date.now() - memoryCache.loadedAt < MEMORY_TTL_MS) {
-    return memoryCache.dataset;
+  const cached = memoryCache.get(province);
+  if (cached && Date.now() - cached.loadedAt < MEMORY_TTL_MS) {
+    return cached.dataset;
   }
 
-  const fromDisk = await readMasterFileFromDisk();
+  const fromDisk = await readMasterFileFromDisk(province);
   if (fromDisk) {
-    memoryCache = { dataset: fromDisk, loadedAt: Date.now() };
+    memoryCache.set(province, { dataset: fromDisk, loadedAt: Date.now() });
     return fromDisk;
   }
 
   // Repoda henüz data dosyası yoksa kesintivar.com'dan hızlı özet çek (fallback)
-  const { dataset } = await scrapeAnkaraOutages({ fetchDetails: false });
-  memoryCache = { dataset, loadedAt: Date.now() };
+  const { dataset } = await scrapeProvinceOutages(province, {
+    fetchDetails: false,
+  });
+  memoryCache.set(province, { dataset, loadedAt: Date.now() });
   return dataset;
 }
 
-async function readMasterFileFromDisk(): Promise<AnkaraDataset | null> {
+function mergeSummaries(datasets: OutageDataset[]): OutageSummary {
+  const acc: OutageSummary = {
+    activeElectric: 0,
+    activeWater: 0,
+    totalActive: 0,
+    totalPlanned: 0,
+    totalCompleted: 0,
+    totalOutages: 0,
+    districtCount: 0,
+    affectedDistrictCount: 0,
+    byService: {
+      elektrik: { aktif: 0, planli: 0, tamamlandi: 0, toplam: 0 },
+      su: { aktif: 0, planli: 0, tamamlandi: 0, toplam: 0 },
+    },
+  };
+
+  for (const ds of datasets) {
+    const s = ds.summary;
+    acc.activeElectric += s.activeElectric;
+    acc.activeWater += s.activeWater;
+    acc.totalActive += s.totalActive;
+    acc.totalPlanned += s.totalPlanned;
+    acc.totalCompleted += s.totalCompleted;
+    acc.totalOutages += s.totalOutages;
+    acc.districtCount += s.districtCount;
+    acc.affectedDistrictCount += s.affectedDistrictCount;
+    acc.byService.elektrik.aktif += s.byService.elektrik.aktif;
+    acc.byService.elektrik.planli += s.byService.elektrik.planli;
+    acc.byService.elektrik.tamamlandi += s.byService.elektrik.tamamlandi;
+    acc.byService.elektrik.toplam += s.byService.elektrik.toplam;
+    acc.byService.su.aktif += s.byService.su.aktif;
+    acc.byService.su.planli += s.byService.su.planli;
+    acc.byService.su.tamamlandi += s.byService.su.tamamlandi;
+    acc.byService.su.toplam += s.byService.su.toplam;
+  }
+
+  return acc;
+}
+
+export async function readDatasetForQuery(options?: {
+  forceLive?: boolean;
+  il?: string | null;
+}): Promise<{
+  dataset: OutageDataset;
+  provinceDatasets: OutageDataset[];
+  resolved: ResolvedProvinceQuery;
+}> {
+  const resolved = resolveProvinceQuery(options?.il);
+
+  if (resolved.mode === "single") {
+    const dataset = await readMasterDataset({
+      forceLive: options?.forceLive,
+      il: resolved.province,
+    });
+    return { dataset, provinceDatasets: [dataset], resolved };
+  }
+
+  const provinceDatasets = await Promise.all(
+    resolved.provinces.map((il) =>
+      readMasterDataset({ forceLive: options?.forceLive, il })
+    )
+  );
+
+  const statusRank: Record<OutageStatus, number> = {
+    aktif: 0,
+    planli: 1,
+    tamamlandi: 2,
+  };
+
+  const outages = provinceDatasets
+    .flatMap((ds) => ds.outages)
+    .sort((a, b) => {
+      const rDiff = statusRank[a.status] - statusRank[b.status];
+      if (rDiff !== 0) return rDiff;
+      const tA = a.startsAt ? Date.parse(a.startsAt) : 0;
+      const tB = b.startsAt ? Date.parse(b.startsAt) : 0;
+      return tB - tA;
+    });
+
+  const districts: DistrictSummary[] = provinceDatasets.flatMap((ds) => {
+    const provSlug =
+      ds.meta.provinceSlug === "hepsi"
+        ? DEFAULT_PROVINCE
+        : ds.meta.provinceSlug;
+    return ds.districts.map((d) => ({
+      ...d,
+      province: d.province ?? ds.meta.province,
+      provinceSlug: d.provinceSlug ?? provSlug,
+    }));
+  });
+
+  const latestSyncedAt =
+    provinceDatasets
+      .map((ds) => ds.meta.syncedAt)
+      .filter(Boolean)
+      .sort()
+      .at(-1) ?? new Date().toISOString();
+
+  const dataset: OutageDataset = {
+    meta: {
+      province: provinceDatasets.map((ds) => ds.meta.province).join(", "),
+      provinceSlug: "hepsi",
+      source: "https://kesintivar.com",
+      syncedAt: latestSyncedAt,
+      syncDurationMs: provinceDatasets.reduce(
+        (sum, ds) => sum + ds.meta.syncDurationMs,
+        0
+      ),
+      detailEnrichedCount: provinceDatasets.reduce(
+        (sum, ds) => sum + ds.meta.detailEnrichedCount,
+        0
+      ),
+      schemaVersion: "1.0.0",
+    },
+    summary: mergeSummaries(provinceDatasets),
+    districts,
+    outages,
+  };
+
+  return { dataset, provinceDatasets, resolved };
+}
+
+export async function findOutageById(
+  numericId: number,
+  rawIl?: string | null
+): Promise<{ outage: OutageRecord; dataset: OutageDataset } | null> {
+  if (rawIl && rawIl !== "hepsi") {
+    const resolved = resolveProvinceQuery(rawIl);
+    const targets =
+      resolved.mode === "single" ? [resolved.province] : resolved.provinces;
+    for (const il of targets) {
+      const dataset = await readMasterDataset({ il });
+      const found = dataset.outages.find((item) => item.id === numericId);
+      if (found) return { outage: found, dataset };
+    }
+    return null;
+  }
+
+  for (const il of PROVINCE_SLUGS) {
+    const dataset = await readMasterDataset({ il });
+    const found = dataset.outages.find((item) => item.id === numericId);
+    if (found) return { outage: found, dataset };
+  }
+  return null;
+}
+
+async function readMasterFileFromDisk(
+  province: ProvinceSlug = DEFAULT_PROVINCE
+): Promise<OutageDataset | null> {
   try {
-    const raw = await fs.readFile(MASTER_FILE, "utf8");
-    return JSON.parse(raw) as AnkaraDataset;
+    const config = getProvinceConfig(province);
+    const raw = await fs.readFile(
+      path.join(DATA_DIR, config.masterRelativePath),
+      "utf8"
+    );
+    return JSON.parse(raw) as OutageDataset;
   } catch {
     return null;
   }
 }
 
 export async function readDistrictFile(
-  slug: string
+  slug: string,
+  il: ProvinceSlug = DEFAULT_PROVINCE
 ): Promise<DistrictDatasetFile | null> {
   const safeSlug = slug.replace(/[^a-z0-9-]/gi, "").toLowerCase();
   if (!safeSlug) return null;
 
+  const config = getProvinceConfig(il);
   try {
     const raw = await fs.readFile(
-      path.join(DISTRICTS_DIR, `${safeSlug}.json`),
+      path.join(DATA_DIR, config.districtsDirRelativePath, `${safeSlug}.json`),
       "utf8"
     );
     return JSON.parse(raw) as DistrictDatasetFile;
   } catch {
-    const master = await readMasterDataset();
+    const master = await readMasterDataset({ il });
     const district = master.districts.find((d) => d.slug === safeSlug);
     if (!district) return null;
     return {
@@ -98,14 +314,23 @@ export async function readDistrictFile(
   }
 }
 
-export async function readAllDistrictGeoJson(): Promise<
-  Array<DistrictDatasetFile["district"]>
-> {
-  const master = await readMasterDataset();
+export async function readAllDistrictGeoJson(
+  il: ProvinceSlug = DEFAULT_PROVINCE
+): Promise<Array<DistrictDatasetFile["district"]>> {
+  const master = await readMasterDataset({ il });
   const list = await Promise.all(
     master.districts.map(async (d) => {
-      const file = await readDistrictFile(d.slug);
-      return file ? file.district : { ...d, geojson: null };
+      const file = await readDistrictFile(d.slug, il);
+      const districtData = file ? file.district : { ...d, geojson: null };
+      return {
+        ...districtData,
+        province: districtData.province ?? master.meta.province,
+        provinceSlug:
+          districtData.provinceSlug ??
+          (master.meta.provinceSlug === "hepsi"
+            ? il
+            : master.meta.provinceSlug),
+      };
     })
   );
   return list;
@@ -122,6 +347,20 @@ export function filterOutages(
   totalPages: number;
 } {
   let result = outages;
+
+  if (filters.il && normalizeTurkish(filters.il) !== "hepsi") {
+    const targets = filters.il
+      .split(",")
+      .map((s) => normalizeTurkish(s))
+      .filter(Boolean);
+    if (targets.length > 0) {
+      result = result.filter(
+        (o) =>
+          targets.includes(normalizeTurkish(o.provinceSlug)) ||
+          targets.includes(normalizeTurkish(o.province))
+      );
+    }
+  }
 
   if (filters.ilce) {
     const targets = filters.ilce
@@ -183,6 +422,7 @@ export function filterOutages(
     const needle = normalizeTurkish(filters.q);
     result = result.filter((o) => {
       const haystack = [
+        o.province,
         o.districtName,
         o.neighborhoodName ?? "",
         ...o.neighborhoodNames,
@@ -243,6 +483,7 @@ export function parseOutageQuery(
   const limitNum = Number(searchParams.get("limit") ?? "50");
 
   return {
+    il: searchParams.get("il") || undefined,
     ilce: searchParams.get("ilce") || undefined,
     servis:
       servisRaw === "elektrik" || servisRaw === "su"

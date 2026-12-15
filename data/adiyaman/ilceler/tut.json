@@ -1,0 +1,955 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 116,
+    "name": "Tut",
+    "slug": "tut",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 0,
+    "completedCount": 10,
+    "electricCount": 10,
+    "waterCount": 0,
+    "totalCount": 10,
+    "neighborhoodCount": 7,
+    "neighborhoods": [
+      {
+        "name": "Ayniye",
+        "slug": "ayniye"
+      },
+      {
+        "name": "Bulanık",
+        "slug": "bulanik"
+      },
+      {
+        "name": "Çamlıca",
+        "slug": "camlica"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Fethiye",
+        "slug": "fethiye"
+      },
+      {
+        "name": "Reşadiye",
+        "slug": "resadiye"
+      },
+      {
+        "name": "Salah",
+        "slug": "salah"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            37.9661026,
+            37.8665777
+          ],
+          [
+            37.9754837,
+            37.8703606
+          ],
+          [
+            37.9924801,
+            37.8827878
+          ],
+          [
+            37.9904943,
+            37.8888848
+          ],
+          [
+            37.9746973,
+            37.8879823
+          ],
+          [
+            37.9656261,
+            37.8910416
+          ],
+          [
+            37.9102491,
+            37.8988884
+          ],
+          [
+            37.8951755,
+            37.8915283
+          ],
+          [
+            37.8871627,
+            37.890883
+          ],
+          [
+            37.8874818,
+            37.8800203
+          ],
+          [
+            37.8782497,
+            37.87788
+          ],
+          [
+            37.8660397,
+            37.8674642
+          ],
+          [
+            37.8646678,
+            37.8629408
+          ],
+          [
+            37.8694291,
+            37.8580349
+          ],
+          [
+            37.8591801,
+            37.8526826
+          ],
+          [
+            37.8599871,
+            37.8459279
+          ],
+          [
+            37.8558714,
+            37.8387265
+          ],
+          [
+            37.8445088,
+            37.8339846
+          ],
+          [
+            37.8349538,
+            37.8336787
+          ],
+          [
+            37.8325005,
+            37.8293954
+          ],
+          [
+            37.8287846,
+            37.8133401
+          ],
+          [
+            37.8395339,
+            37.8007666
+          ],
+          [
+            37.8422275,
+            37.7836088
+          ],
+          [
+            37.8616479,
+            37.778639
+          ],
+          [
+            37.8687698,
+            37.7702324
+          ],
+          [
+            37.8760191,
+            37.7675084
+          ],
+          [
+            37.8852361,
+            37.7688294
+          ],
+          [
+            37.9007061,
+            37.7645717
+          ],
+          [
+            37.9037288,
+            37.7671614
+          ],
+          [
+            37.909356,
+            37.7672511
+          ],
+          [
+            37.9126152,
+            37.7608338
+          ],
+          [
+            37.915711,
+            37.7594009
+          ],
+          [
+            37.9224352,
+            37.7623444
+          ],
+          [
+            37.9452938,
+            37.7609719
+          ],
+          [
+            37.9482167,
+            37.7659756
+          ],
+          [
+            37.9671102,
+            37.7691252
+          ],
+          [
+            37.9714967,
+            37.7652364
+          ],
+          [
+            37.9731949,
+            37.7586766
+          ],
+          [
+            37.9890801,
+            37.7545019
+          ],
+          [
+            38.0039436,
+            37.7564941
+          ],
+          [
+            38.0081016,
+            37.7503048
+          ],
+          [
+            38.0072814,
+            37.7467737
+          ],
+          [
+            38.0146271,
+            37.7446294
+          ],
+          [
+            38.0206911,
+            37.7367054
+          ],
+          [
+            38.0255395,
+            37.7364699
+          ],
+          [
+            38.031788,
+            37.7227343
+          ],
+          [
+            38.0427696,
+            37.7172527
+          ],
+          [
+            38.0421425,
+            37.7220578
+          ],
+          [
+            38.0452321,
+            37.7275473
+          ],
+          [
+            38.0591074,
+            37.7358586
+          ],
+          [
+            38.0653391,
+            37.7547055
+          ],
+          [
+            38.0709718,
+            37.7600629
+          ],
+          [
+            38.0689278,
+            37.7635103
+          ],
+          [
+            38.0735143,
+            37.7823857
+          ],
+          [
+            38.071801,
+            37.792611
+          ],
+          [
+            38.0741192,
+            37.8044855
+          ],
+          [
+            38.0706933,
+            37.8129049
+          ],
+          [
+            38.0599016,
+            37.816865
+          ],
+          [
+            38.0548416,
+            37.8125867
+          ],
+          [
+            38.0455653,
+            37.8112191
+          ],
+          [
+            38.0249092,
+            37.8132902
+          ],
+          [
+            38.022783,
+            37.823099
+          ],
+          [
+            38.0166668,
+            37.8333079
+          ],
+          [
+            37.9864919,
+            37.851762
+          ],
+          [
+            37.9661026,
+            37.8665777
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 232127,
+      "identityKey": "857519b026085615b3d1bbd1309920b87a067a73e899c931e280d6deef0febb6",
+      "sourcePath": "/adiyaman/tut/elektrik/17-ekim-2026-tut-adiyaman-elektrik-kesintisi-04-00-232127",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/17-ekim-2026-tut-adiyaman-elektrik-kesintisi-04-00-232127",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-17T04:00:00+00:00",
+      "estimatedEndAt": "2026-10-17T07:00:00+00:00",
+      "endedAt": "2026-10-17T07:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Salah Mahallesi Bir Kısmı",
+      "neighborhoodName": "Salah",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Salah"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Salah",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Salah",
+          "lat": 37.7886195,
+          "lon": 37.9074938
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-13T12:03:08+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 231782,
+      "identityKey": "bae575c77900d03c227c96d15436790f89c245cf7015818a2830652752fca423",
+      "sourcePath": "/adiyaman/tut/elektrik/16-ekim-2026-tut-adiyaman-elektrik-kesintisi-04-00-231782",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/16-ekim-2026-tut-adiyaman-elektrik-kesintisi-04-00-231782",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-10-16T04:00:00+00:00",
+      "estimatedEndAt": "2026-10-16T06:00:00+00:00",
+      "endedAt": "2026-10-16T06:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Fethiye ve Ayniye Mahalleri",
+      "neighborhoodName": "Fethiye",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fethiye"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Fethiye",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Ve Ayniye Mahalleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Ve Ayniye Mahalleri"
+      ],
+      "coordinates": [
+        {
+          "name": "Fethiye",
+          "lat": 37.7955336,
+          "lon": 37.9166811
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-10-13T08:03:19+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 115053,
+      "identityKey": "08b4951b58e7ed3fffc8b121db6651d8386a06d5671f27d4cc2b592cbefa7c02",
+      "sourcePath": "/adiyaman/tut/elektrik/11-agustos-2026-tut-adiyaman-elektrik-kesintisi-07-00-115053",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/11-agustos-2026-tut-adiyaman-elektrik-kesintisi-07-00-115053",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-11T07:00:00+00:00",
+      "estimatedEndAt": "2026-08-11T11:00:00+00:00",
+      "endedAt": "2026-08-11T11:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Boyundere Köyü",
+      "neighborhoodName": "Boyundere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Boyundere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Boyundere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Boyundere",
+          "lat": 37.769402,
+          "lon": 37.939571
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-08-05T09:01:11+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 115055,
+      "identityKey": "f3c26f174bef46458a38ec5824bd369e93020355ef0ef11fd2c24986820ee062",
+      "sourcePath": "/adiyaman/tut/elektrik/11-agustos-2026-tut-adiyaman-elektrik-kesintisi-03-00-115055",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/11-agustos-2026-tut-adiyaman-elektrik-kesintisi-03-00-115055",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-08-11T03:00:00+00:00",
+      "estimatedEndAt": "2026-08-11T07:00:00+00:00",
+      "endedAt": "2026-08-11T07:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Yeşilyurt,DelisekiÇiftlik,Köseli,Öğütlü,Yaylımlı,Boyundere,Havutlu = ,Ünlüce Köyleri",
+      "neighborhoodName": "Yeşilyurt",
+      "neighborhoodCount": 7,
+      "neighborhoodNames": [
+        "Yeşilyurt",
+        "Köseli",
+        "Öğütlü",
+        "Yaylımlı",
+        "Boyundere",
+        "Havutlu",
+        "Ünlüce"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Yeşilyurt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Delisekiçiftlik"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Köseli",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Öğütlü",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yaylımlı",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Boyundere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Havutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Ünlüce",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Delisekiçiftlik"
+      ],
+      "coordinates": [
+        {
+          "name": "Köseli",
+          "lat": 37.766087,
+          "lon": 38.042202
+        },
+        {
+          "name": "Yaylımlı",
+          "lat": 37.767296,
+          "lon": 37.974796
+        },
+        {
+          "name": "Yeşilyurt",
+          "lat": 37.7494956,
+          "lon": 38.0258661
+        },
+        {
+          "name": "Öğütlü",
+          "lat": 37.769783,
+          "lon": 38.002811
+        },
+        {
+          "name": "Boyundere",
+          "lat": 37.769402,
+          "lon": 37.939571
+        },
+        {
+          "name": "Havutlu",
+          "lat": 37.769653,
+          "lon": 37.912697
+        },
+        {
+          "name": "Ünlüce",
+          "lat": 37.7782813,
+          "lon": 37.979051
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-08-05T09:01:11+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 71154,
+      "identityKey": "4c0a39ffebd8cf0cae99a1ad661767abb84b0a596bb6592d0503fa8a43640db6",
+      "sourcePath": "/adiyaman/tut/elektrik/31-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-00-71154",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/31-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-00-71154",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-31T03:00:00+00:00",
+      "estimatedEndAt": "2026-07-31T11:00:00+00:00",
+      "endedAt": "2026-07-31T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Boyundere Köyü.",
+      "neighborhoodName": "Boyundere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Boyundere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Boyundere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Boyundere",
+          "lat": 37.769402,
+          "lon": 37.939571
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-24T09:03:46+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 71156,
+      "identityKey": "0f476524805d16b5228ad24bcdd5a5f976fe18f24abbf204ebb3facba428847c",
+      "sourcePath": "/adiyaman/tut/elektrik/29-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-00-71156",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/29-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-00-71156",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-29T03:00:00+00:00",
+      "estimatedEndAt": "2026-07-29T11:00:00+00:00",
+      "endedAt": "2026-07-29T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Boyundere Köyü",
+      "neighborhoodName": "Boyundere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Boyundere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Boyundere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Boyundere",
+          "lat": 37.769402,
+          "lon": 37.939571
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-24T09:03:46+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 71159,
+      "identityKey": "1f34ff04b48475546ea5034a74fffbae1c056fb8e2d1719ac3ec769d3746235c",
+      "sourcePath": "/adiyaman/tut/elektrik/28-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-00-71159",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/28-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-00-71159",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-28T03:00:00+00:00",
+      "estimatedEndAt": "2026-07-28T11:00:00+00:00",
+      "endedAt": "2026-07-28T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Havutlu Köyü Bir Kısmı.",
+      "neighborhoodName": "Havutlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Havutlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Havutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Havutlu",
+          "lat": 37.769653,
+          "lon": 37.912697
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-24T09:03:46+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 38382,
+      "identityKey": "4e52bcd2a594115f977c13fba9ddffd7cd3c9a376c25e8065238eccb4bf14e09",
+      "sourcePath": "/adiyaman/tut/elektrik/14-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-30-38382",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/14-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-30-38382",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-14T03:30:00+00:00",
+      "estimatedEndAt": "2026-07-14T11:00:00+00:00",
+      "endedAt": "2026-07-14T11:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Boyundere Köyü",
+      "neighborhoodName": "Boyundere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Boyundere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Boyundere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Boyundere",
+          "lat": 37.769402,
+          "lon": 37.939571
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-09T08:07:24+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 38161,
+      "identityKey": "79272b2887f423536989b7f212c72f45b49811cdc7e8a6cf349707fba88cd79f",
+      "sourcePath": "/adiyaman/tut/elektrik/13-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-30-38161",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/13-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-30-38161",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-13T03:30:00+00:00",
+      "estimatedEndAt": "2026-07-13T11:00:00+00:00",
+      "endedAt": "2026-07-13T11:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Havutlu Köyü Bir Kısmı",
+      "neighborhoodName": "Havutlu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Havutlu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Havutlu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Havutlu",
+          "lat": 37.769653,
+          "lon": 37.912697
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-09T06:07:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 38164,
+      "identityKey": "4e6516c5684b2a3a5edc96d803efff841f6076bbabecce7c7c8444bbaba57d48",
+      "sourcePath": "/adiyaman/tut/elektrik/12-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-30-38164",
+      "sourceUrl": "https://kesintivar.com/adiyaman/tut/elektrik/12-temmuz-2026-tut-adiyaman-elektrik-kesintisi-03-30-38164",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 116,
+      "districtName": "Tut",
+      "districtSlug": "tut",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-07-12T03:30:00+00:00",
+      "estimatedEndAt": "2026-07-12T11:00:00+00:00",
+      "endedAt": "2026-07-12T11:00:00+00:00",
+      "durationMinutes": 450,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Tut, Boyundere Köyü Bir kısmı",
+      "neighborhoodName": "Boyundere",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Boyundere"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Boyundere",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [
+        {
+          "name": "Boyundere",
+          "lat": 37.769402,
+          "lon": 37.939571
+        }
+      ],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-07-09T06:07:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

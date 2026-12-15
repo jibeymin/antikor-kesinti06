@@ -11,6 +11,7 @@ import type {
 
 export function buildOutageQueryString(filters: OutageQueryFilters): string {
   const params = new URLSearchParams();
+  if (filters.il) params.set("il", filters.il);
   if (filters.ilce) params.set("ilce", filters.ilce);
   if (filters.servis) params.set("servis", filters.servis);
   if (filters.durum) params.set("durum", filters.durum);

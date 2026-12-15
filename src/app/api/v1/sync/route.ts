@@ -1,5 +1,5 @@
 import { handleOptions, jsonError, jsonOk } from "@/lib/api/cors";
-import { readMasterDataset } from "@/lib/data/outage-service";
+import { readDatasetForQuery } from "@/lib/data/outage-service";
 
 export async function OPTIONS() {
   return handleOptions();
@@ -14,9 +14,14 @@ export async function POST(request: Request) {
   }
 
   try {
-    const dataset = await readMasterDataset({ forceLive: true });
+    const { searchParams } = new URL(request.url);
+    const il = searchParams.get("il");
+    const { dataset } = await readDatasetForQuery({ forceLive: true, il });
+
     return jsonOk(
       {
+        province: dataset.meta.province,
+        provinceSlug: dataset.meta.provinceSlug,
         syncedAt: dataset.meta.syncedAt,
         syncDurationMs: dataset.meta.syncDurationMs,
         summary: dataset.summary,

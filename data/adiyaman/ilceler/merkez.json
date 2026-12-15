@@ -1,0 +1,2714 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "district": {
+    "id": 113,
+    "name": "Merkez",
+    "slug": "merkez",
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "lastCheckedAt": "2026-12-15 21:08:14",
+    "activeCount": 0,
+    "plannedCount": 6,
+    "completedCount": 20,
+    "electricCount": 26,
+    "waterCount": 0,
+    "totalCount": 26,
+    "neighborhoodCount": 46,
+    "neighborhoods": [
+      {
+        "name": "Alitaşı",
+        "slug": "alitasi"
+      },
+      {
+        "name": "Altınşehir",
+        "slug": "altinsehir"
+      },
+      {
+        "name": "Bahçecik",
+        "slug": "bahcecik"
+      },
+      {
+        "name": "Bahçelievler",
+        "slug": "bahcelievler"
+      },
+      {
+        "name": "Barbaros Hayrettin",
+        "slug": "barbaros-hayrettin"
+      },
+      {
+        "name": "Çatderesi",
+        "slug": "catderesi"
+      },
+      {
+        "name": "Çimenke",
+        "slug": "cimenke"
+      },
+      {
+        "name": "Cumhuriyet",
+        "slug": "cumhuriyet"
+      },
+      {
+        "name": "Esence",
+        "slug": "esence"
+      },
+      {
+        "name": "Esentepe",
+        "slug": "esentepe"
+      },
+      {
+        "name": "Eskisaray",
+        "slug": "eskisaray"
+      },
+      {
+        "name": "Fatih",
+        "slug": "fatih"
+      },
+      {
+        "name": "Gazi",
+        "slug": "gazi"
+      },
+      {
+        "name": "Hasankan",
+        "slug": "hasankan"
+      },
+      {
+        "name": "Hocaömer",
+        "slug": "hocaomer"
+      },
+      {
+        "name": "Hürriyet",
+        "slug": "hurriyet"
+      },
+      {
+        "name": "İmamağa",
+        "slug": "imamaga"
+      },
+      {
+        "name": "İncekoz",
+        "slug": "incekoz"
+      },
+      {
+        "name": "Kapcami",
+        "slug": "kapcami"
+      },
+      {
+        "name": "Karaçalı",
+        "slug": "karacali"
+      },
+      {
+        "name": "Karapınar",
+        "slug": "karapinar"
+      },
+      {
+        "name": "Kayalık",
+        "slug": "kayalik"
+      },
+      {
+        "name": "Malazgirt",
+        "slug": "malazgirt"
+      },
+      {
+        "name": "Mara",
+        "slug": "mara"
+      },
+      {
+        "name": "Mehmet Akif",
+        "slug": "mehmet-akif"
+      },
+      {
+        "name": "Merkez",
+        "slug": "merkez"
+      },
+      {
+        "name": "Mimar Sinan",
+        "slug": "mimar-sinan"
+      },
+      {
+        "name": "Musalla",
+        "slug": "musalla"
+      },
+      {
+        "name": "Mustafa Yücel Özbilgin",
+        "slug": "mustafa-yucel-ozbilgin"
+      },
+      {
+        "name": "Örenli",
+        "slug": "orenli"
+      },
+      {
+        "name": "Serintepe",
+        "slug": "serintepe"
+      },
+      {
+        "name": "Siteler",
+        "slug": "siteler"
+      },
+      {
+        "name": "Sıratut",
+        "slug": "siratut"
+      },
+      {
+        "name": "Sümerevler",
+        "slug": "sumerevler"
+      },
+      {
+        "name": "Turgut Reis",
+        "slug": "turgut-reis"
+      },
+      {
+        "name": "Türkiye Petrolleri",
+        "slug": "turkiye-petrolleri"
+      },
+      {
+        "name": "Ulucami",
+        "slug": "ulucami"
+      },
+      {
+        "name": "Varlık",
+        "slug": "varlik"
+      },
+      {
+        "name": "Yakacık",
+        "slug": "yakacik"
+      },
+      {
+        "name": "Yavuz Selim",
+        "slug": "yavuz-selim"
+      },
+      {
+        "name": "Yeni",
+        "slug": "yeni"
+      },
+      {
+        "name": "Yeni Sanayi",
+        "slug": "yeni-sanayi"
+      },
+      {
+        "name": "Yenipınar",
+        "slug": "yenipinar"
+      },
+      {
+        "name": "Yeşilyurt",
+        "slug": "yesilyurt"
+      },
+      {
+        "name": "Yunus Emre",
+        "slug": "yunus-emre"
+      },
+      {
+        "name": "Zivar",
+        "slug": "zivar"
+      }
+    ],
+    "geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            38.0621464,
+            37.9420269
+          ],
+          [
+            38.0349065,
+            37.9337765
+          ],
+          [
+            38.0401145,
+            37.9272856
+          ],
+          [
+            38.0366644,
+            37.9222248
+          ],
+          [
+            38.0374785,
+            37.9188915
+          ],
+          [
+            38.0348424,
+            37.9184022
+          ],
+          [
+            38.0371296,
+            37.9139677
+          ],
+          [
+            38.0281747,
+            37.9062143
+          ],
+          [
+            38.0222629,
+            37.8966706
+          ],
+          [
+            38.0073768,
+            37.8935043
+          ],
+          [
+            38.0000501,
+            37.8952787
+          ],
+          [
+            37.9904943,
+            37.8888848
+          ],
+          [
+            37.9924801,
+            37.8827878
+          ],
+          [
+            37.9754837,
+            37.8703606
+          ],
+          [
+            37.9661026,
+            37.8665777
+          ],
+          [
+            38.0166668,
+            37.8333079
+          ],
+          [
+            38.022783,
+            37.823099
+          ],
+          [
+            38.0249092,
+            37.8132902
+          ],
+          [
+            38.0455653,
+            37.8112191
+          ],
+          [
+            38.0548416,
+            37.8125867
+          ],
+          [
+            38.0599016,
+            37.816865
+          ],
+          [
+            38.0706933,
+            37.8129049
+          ],
+          [
+            38.0741192,
+            37.8044855
+          ],
+          [
+            38.071801,
+            37.792611
+          ],
+          [
+            38.0735143,
+            37.7823857
+          ],
+          [
+            38.0689278,
+            37.7635103
+          ],
+          [
+            38.0709718,
+            37.7600629
+          ],
+          [
+            38.0653391,
+            37.7547055
+          ],
+          [
+            38.0591074,
+            37.7358586
+          ],
+          [
+            38.0452321,
+            37.7275473
+          ],
+          [
+            38.0421425,
+            37.7220578
+          ],
+          [
+            38.0427696,
+            37.7172527
+          ],
+          [
+            38.047914,
+            37.7159603
+          ],
+          [
+            38.0439031,
+            37.7107377
+          ],
+          [
+            38.0542613,
+            37.709606
+          ],
+          [
+            38.0547204,
+            37.7123564
+          ],
+          [
+            38.0572852,
+            37.71257
+          ],
+          [
+            38.0575481,
+            37.7087772
+          ],
+          [
+            38.0671197,
+            37.7074264
+          ],
+          [
+            38.0683464,
+            37.7027014
+          ],
+          [
+            38.0717579,
+            37.7020868
+          ],
+          [
+            38.0739445,
+            37.7058799
+          ],
+          [
+            38.0808892,
+            37.7033272
+          ],
+          [
+            38.0790175,
+            37.6973092
+          ],
+          [
+            38.0832536,
+            37.6935823
+          ],
+          [
+            38.0785871,
+            37.6894691
+          ],
+          [
+            38.079127,
+            37.6861093
+          ],
+          [
+            38.0802466,
+            37.6840161
+          ],
+          [
+            38.085767,
+            37.6841965
+          ],
+          [
+            38.0851715,
+            37.6807092
+          ],
+          [
+            38.0933382,
+            37.6673501
+          ],
+          [
+            38.0942132,
+            37.6541486
+          ],
+          [
+            38.0916014,
+            37.6502701
+          ],
+          [
+            38.1013746,
+            37.6420501
+          ],
+          [
+            38.1009477,
+            37.6273335
+          ],
+          [
+            38.0980564,
+            37.6203902
+          ],
+          [
+            38.099691,
+            37.6102042
+          ],
+          [
+            38.1040518,
+            37.6076312
+          ],
+          [
+            38.1003461,
+            37.5916606
+          ],
+          [
+            38.1102639,
+            37.5850383
+          ],
+          [
+            38.1097484,
+            37.5778617
+          ],
+          [
+            38.1127967,
+            37.5736515
+          ],
+          [
+            38.1190403,
+            37.5717071
+          ],
+          [
+            38.1226258,
+            37.5662412
+          ],
+          [
+            38.1296888,
+            37.5642779
+          ],
+          [
+            38.1262505,
+            37.5576243
+          ],
+          [
+            38.1298855,
+            37.5553981
+          ],
+          [
+            38.1341882,
+            37.5452736
+          ],
+          [
+            38.1377726,
+            37.5437328
+          ],
+          [
+            38.1395005,
+            37.5267199
+          ],
+          [
+            38.1441049,
+            37.5192528
+          ],
+          [
+            38.1508957,
+            37.519328
+          ],
+          [
+            38.1492572,
+            37.5093028
+          ],
+          [
+            38.1542647,
+            37.5039816
+          ],
+          [
+            38.1529006,
+            37.5013437
+          ],
+          [
+            38.1595825,
+            37.4911512
+          ],
+          [
+            38.1586166,
+            37.4869652
+          ],
+          [
+            38.1640952,
+            37.4888134
+          ],
+          [
+            38.166141,
+            37.4872335
+          ],
+          [
+            38.1649883,
+            37.4817772
+          ],
+          [
+            38.1709676,
+            37.4724991
+          ],
+          [
+            38.1708811,
+            37.4673312
+          ],
+          [
+            38.1741352,
+            37.4646143
+          ],
+          [
+            38.1619004,
+            37.4607805
+          ],
+          [
+            38.1582649,
+            37.4544867
+          ],
+          [
+            38.1550458,
+            37.4542083
+          ],
+          [
+            38.1640356,
+            37.4455006
+          ],
+          [
+            38.1675953,
+            37.4380269
+          ],
+          [
+            38.1516569,
+            37.4313926
+          ],
+          [
+            38.151939,
+            37.4264151
+          ],
+          [
+            38.1434542,
+            37.4265643
+          ],
+          [
+            38.1343458,
+            37.4221932
+          ],
+          [
+            38.1504462,
+            37.4178753
+          ],
+          [
+            38.1641087,
+            37.4218001
+          ],
+          [
+            38.1724189,
+            37.4167846
+          ],
+          [
+            38.1701873,
+            37.4116716
+          ],
+          [
+            38.1810878,
+            37.41024
+          ],
+          [
+            38.1864427,
+            37.4134593
+          ],
+          [
+            38.1933616,
+            37.4233286
+          ],
+          [
+            38.1903575,
+            37.4365512
+          ],
+          [
+            38.1946158,
+            37.4475157
+          ],
+          [
+            38.1990397,
+            37.4511083
+          ],
+          [
+            38.2170509,
+            37.4522245
+          ],
+          [
+            38.2315562,
+            37.4450016
+          ],
+          [
+            38.2474349,
+            37.4435024
+          ],
+          [
+            38.271172,
+            37.4757463
+          ],
+          [
+            38.2796493,
+            37.477298
+          ],
+          [
+            38.3054565,
+            37.4725949
+          ],
+          [
+            38.3087372,
+            37.4748725
+          ],
+          [
+            38.3101696,
+            37.4874974
+          ],
+          [
+            38.3274486,
+            37.4901505
+          ],
+          [
+            38.3411026,
+            37.4874873
+          ],
+          [
+            38.3635144,
+            37.578579
+          ],
+          [
+            38.431143,
+            37.6418352
+          ],
+          [
+            38.4809991,
+            37.6760723
+          ],
+          [
+            38.4878993,
+            37.68841
+          ],
+          [
+            38.4926985,
+            37.6922077
+          ],
+          [
+            38.4952903,
+            37.6999654
+          ],
+          [
+            38.4960291,
+            37.7162782
+          ],
+          [
+            38.5032307,
+            37.7260329
+          ],
+          [
+            38.500603,
+            37.737765
+          ],
+          [
+            38.5051462,
+            37.7534457
+          ],
+          [
+            38.5062201,
+            37.7731819
+          ],
+          [
+            38.5037298,
+            37.7793729
+          ],
+          [
+            38.5033034,
+            37.8080209
+          ],
+          [
+            38.4966086,
+            37.8167682
+          ],
+          [
+            38.4819316,
+            37.8255483
+          ],
+          [
+            38.4820175,
+            37.8294803
+          ],
+          [
+            38.46807,
+            37.8348018
+          ],
+          [
+            38.462421,
+            37.844162
+          ],
+          [
+            38.4613306,
+            37.8508378
+          ],
+          [
+            38.4658469,
+            37.8525457
+          ],
+          [
+            38.4630918,
+            37.8557972
+          ],
+          [
+            38.4696585,
+            37.8629528
+          ],
+          [
+            38.4663319,
+            37.8736678
+          ],
+          [
+            38.4697028,
+            37.8819378
+          ],
+          [
+            38.4896051,
+            37.8837096
+          ],
+          [
+            38.4867459,
+            37.8909559
+          ],
+          [
+            38.4874298,
+            37.8958508
+          ],
+          [
+            38.4941978,
+            37.9013658
+          ],
+          [
+            38.4968425,
+            37.906765
+          ],
+          [
+            38.4954809,
+            37.9122923
+          ],
+          [
+            38.5075467,
+            37.9221575
+          ],
+          [
+            38.4852927,
+            37.9244918
+          ],
+          [
+            38.4773028,
+            37.931891
+          ],
+          [
+            38.4794597,
+            37.9341694
+          ],
+          [
+            38.4774755,
+            37.9348935
+          ],
+          [
+            38.4932003,
+            37.9530322
+          ],
+          [
+            38.477428,
+            37.9552495
+          ],
+          [
+            38.4647739,
+            37.953076
+          ],
+          [
+            38.4190317,
+            37.9585112
+          ],
+          [
+            38.4095074,
+            37.9502997
+          ],
+          [
+            38.3920669,
+            37.9508475
+          ],
+          [
+            38.3856724,
+            37.955382
+          ],
+          [
+            38.3799236,
+            37.9538648
+          ],
+          [
+            38.3814883,
+            37.9652621
+          ],
+          [
+            38.3381925,
+            37.9751561
+          ],
+          [
+            38.2977016,
+            37.9804752
+          ],
+          [
+            38.2915215,
+            37.9779574
+          ],
+          [
+            38.2811685,
+            37.9832796
+          ],
+          [
+            38.2612727,
+            37.9839608
+          ],
+          [
+            38.2545871,
+            37.9866599
+          ],
+          [
+            38.2513725,
+            37.9938074
+          ],
+          [
+            38.2581367,
+            38.0066776
+          ],
+          [
+            38.2553298,
+            38.0056645
+          ],
+          [
+            38.237001,
+            38.0128133
+          ],
+          [
+            38.2317973,
+            38.0127655
+          ],
+          [
+            38.227439,
+            38.0092098
+          ],
+          [
+            38.2258414,
+            38.0014371
+          ],
+          [
+            38.2230064,
+            37.9993603
+          ],
+          [
+            38.2161749,
+            37.9970133
+          ],
+          [
+            38.2087355,
+            37.9999381
+          ],
+          [
+            38.197354,
+            37.991637
+          ],
+          [
+            38.1992938,
+            37.9888447
+          ],
+          [
+            38.187905,
+            37.984834
+          ],
+          [
+            38.1893438,
+            37.9868905
+          ],
+          [
+            38.1876091,
+            37.9881227
+          ],
+          [
+            38.168783,
+            37.9876095
+          ],
+          [
+            38.1604099,
+            37.9817542
+          ],
+          [
+            38.1576204,
+            37.9775427
+          ],
+          [
+            38.1589884,
+            37.9706239
+          ],
+          [
+            38.1547989,
+            37.9502563
+          ],
+          [
+            38.1323741,
+            37.9476133
+          ],
+          [
+            38.1056664,
+            37.948746
+          ],
+          [
+            38.0901313,
+            37.9582898
+          ],
+          [
+            38.0760326,
+            37.9487041
+          ],
+          [
+            38.0788288,
+            37.9420657
+          ],
+          [
+            38.0630886,
+            37.9422261
+          ],
+          [
+            38.0621464,
+            37.9420269
+          ]
+        ]
+      ]
+    }
+  },
+  "outages": [
+    {
+      "id": 461142,
+      "identityKey": "26273f2b0a95de1752682f264c5703f51c4210247540ef3149c1d9ff3c6b6e99",
+      "sourcePath": "/adiyaman/merkez/elektrik/18-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-461142",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/18-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-461142",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-18T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-18T13:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 360,
+      "cause": "YÜKLENİCİ BAKIM ONARIM ÇALIŞMASI",
+      "rawArea": "MERKEZ, SEKMAN MÜHENDİSLİK RECLOSER ÇALIŞMASI Etkilenen bolgeler: ÇEMBERLİTAŞ (ÇEMBERLİTAŞ, YENİMAH); GİRİK (KÜRK); KALBURCU (KALBURCU); KEMERKAYA (KEMERKAYA); OLGUNLAR (OLGUNLAR); TOPTEPE (TOPTEPE); YENİCE (YENİCE); YENİGÜVEN (YENİGÜVEN)",
+      "neighborhoodName": "Çemberlitaş",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Çemberlitaş",
+        "Yenigüven"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Sekman Mühendislik Recloser Çalışması Etkilenen Bolgeler: Çemberlitaş",
+            "Yenimah); Girik (Kürk); Kalburcu (Kalburcu); Kemerkaya (Kemerkaya); Olgunlar (Olgunlar); Toptepe (Toptepe); Yenice (Yenice);"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Çemberlitaş",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Yenigüven",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Sekman Mühendislik Recloser Çalışması Etkilenen Bolgeler: Çemberlitaş",
+        "Yenimah); Girik (Kürk); Kalburcu (Kalburcu); Kemerkaya (Kemerkaya); Olgunlar (Olgunlar); Toptepe (Toptepe); Yenice (Yenice);"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 461155,
+      "identityKey": "8f0587b5772240fa3124be69c04a55b05866c1b55dd121632df9dc14bc26c2d4",
+      "sourcePath": "/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-30-461155",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-30-461155",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-17T06:30:00+00:00",
+      "estimatedEndAt": "2026-12-17T09:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 180,
+      "cause": "TESİS ÇALIŞMASI",
+      "rawArea": "MERKEZ, SAÇAR MÜHENDİSLİK TESİS ÇALIŞMASI Etkilenen bolgeler: AĞAÇKONAK (AĞAÇKONAK, SAKALLI); ŞEMİKAN (ŞEMİKHAN); VARLIK (ASMALI, KAŞIKLI, MUSTAFABEYLİ, VARLIK, YOĞURTLU)",
+      "neighborhoodName": "Ağaçkonak",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Ağaçkonak",
+        "Varlık"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Saçar Mühendislik Tesis Çalışması Etkilenen Bolgeler: Ağaçkonak",
+            "Sakallı); Şemikan (Şemikhan); Varlık (Asmalı"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Ağaçkonak",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Varlık",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Kaşıklı Küme Evleri",
+            "Mustafabeyli Küme Evleri",
+            "Varlık Küme Evleri",
+            "Yoğurtlu Küme Evleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Saçar Mühendislik Tesis Çalışması Etkilenen Bolgeler: Ağaçkonak",
+        "Sakallı); Şemikan (Şemikhan); Varlık (Asmalı",
+        "Kaşıklı Küme Evleri",
+        "Mustafabeyli Küme Evleri",
+        "Varlık Küme Evleri",
+        "Yoğurtlu Küme Evleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 461151,
+      "identityKey": "88f01520432bdfb9860d15645ebeabdbaca6c5133fdeecff5bd34e6d993efd5a",
+      "sourcePath": "/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461151",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461151",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-17T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-17T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "AKEDAŞ BAKIM ONARIM ÇALIŞMASI",
+      "rawArea": "MERKEZ, BAKIM EKİBİ ÇALIŞMASI Etkilenen bolgeler: FATİH (2201, 2202, 2204, MALATYA, ŞEKER); MALAZGİRT (2301, 2302, 2306, ŞEKER)",
+      "neighborhoodName": "Fatih",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Fatih",
+        "Malazgirt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bakım Ekibi Çalışması Etkilenen Bolgeler: Fatih (2201",
+            "Şeker); Malazgirt (2301"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [
+            "2202 Sokak",
+            "2204 Sokak"
+          ],
+          "caddeler": [
+            "Malatya Caddesi",
+            "Şeker Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [
+            "2302 Sokak",
+            "2306 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2202 Sokak",
+        "2204 Sokak",
+        "2302 Sokak",
+        "2306 Sokak"
+      ],
+      "avenues": [
+        "Malatya Caddesi",
+        "Şeker Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Bakım Ekibi Çalışması Etkilenen Bolgeler: Fatih (2201",
+        "Şeker); Malazgirt (2301"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 461152,
+      "identityKey": "b52f80c00403e3617c5c1051fd62f333b43b707422f15c6db8affb4b2f3666b9",
+      "sourcePath": "/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461152",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461152",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-17T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-17T07:30:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 90,
+      "cause": "AKEDAŞ BAKIM ONARIM ÇALIŞMASI",
+      "rawArea": "MERKEZ, BAKIM EKİBİ ÇALIŞMASI Etkilenen bolgeler: FATİH (2269, HISNI MANSUR(2. ÇEVRE YOLU), ŞEKER); MALAZGİRT (2342, 2343, 2344, 2345, 2346, 2347, 2349, 2350, 2351, 2352, 2353, 3.ÇEVRE YOLU, HISNI MANSUR(2. ÇEVRE YOLU), NAKİPLER, ŞEKER, ZEY)",
+      "neighborhoodName": "Malazgirt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malazgirt",
+        "Zey"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Bakım Ekibi Çalışması Etkilenen Bolgeler: Fatih (2269",
+            "Şeker); Malazgirt (2342"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [
+            "2343 Sokak",
+            "2344 Sokak",
+            "2345 Sokak",
+            "2346 Sokak",
+            "2347 Sokak",
+            "2349 Sokak",
+            "2350 Sokak",
+            "2351 Sokak",
+            "2352 Sokak",
+            "2353 Sokak"
+          ],
+          "caddeler": [
+            "Hısnı Mansur(2. Çevre Yolu) Caddesi",
+            "3.çevre Yolu Caddesi",
+            "Nakipler Caddesi",
+            "Şeker Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Zey",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [
+        "2343 Sokak",
+        "2344 Sokak",
+        "2345 Sokak",
+        "2346 Sokak",
+        "2347 Sokak",
+        "2349 Sokak",
+        "2350 Sokak",
+        "2351 Sokak",
+        "2352 Sokak",
+        "2353 Sokak"
+      ],
+      "avenues": [
+        "Hısnı Mansur(2. Çevre Yolu) Caddesi",
+        "3.çevre Yolu Caddesi",
+        "Nakipler Caddesi",
+        "Şeker Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Bakım Ekibi Çalışması Etkilenen Bolgeler: Fatih (2269",
+        "Şeker); Malazgirt (2342"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 461156,
+      "identityKey": "09970ff491385c471134ac5c1404c95066c0aaac5a10655b2d71cbfaef089268",
+      "sourcePath": "/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461156",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461156",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-17T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-17T12:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 360,
+      "cause": "YÜKLENİCİ BAKIM ONARIM ÇALIŞMASI",
+      "rawArea": "MERKEZ, Adıyaman Merkez Proje Tesis Yöneticiliği Elanur Güleş KARAKUŞ Sekman Mühendislik Tesis Çalışması Dm3-23 /Dm_3-35 Çkş 17.12.2026 09:00 ile 15:00 Saatleri Arası Etkilenen bolgeler: FATİH (2226, ŞEKER, ŞEKER 1. ÇIKMAZI, ŞEKER 2. ÇIKMAZI); KAYALIK (23 NİSAN, 2408, 2410, 2411, 2412, 2413, 2414, 2415, 2416, 2417, 2418, 2419, 2420, 2421, 2423, 2424, 2425, 2426, 2427, 2428, 2429, 2430, 2431, 2432, 2433, 2434, 2435, 2436, 2437, 2438, 2439, 2440, 2441, 2442, 2443, 2444, 2446, 2447, 2448, 2451, 2455, 2458, 2459, 2471, 2474, 2475, 2477, 2478, 2479, 2480, 2481, 2482, 2483, 2484, 2485, 2486, 30 AĞUSTOS, AŞIK VEYSEL, AŞIK VEYSEL ÇIKMAZI, HISNI MANSUR(2. ÇEVRE YOLU), HÜRRİYET, ZEY); MALAZGİRT (2301, 2303, 2304, 2305, 2306, 2307, 2308, 2309, 2310, 2311, 2314, 2315, 2316, 2317, 2318, 2319, 2320, 2321, 2322, 2323, 2324, 2325, 2326, 2327, 2328, 2329, 2330, 2331, 2332, 2333, 2334, 2335, 2336, 2337, 2338, 2340, 2341, 2348, HAYDAR EFENDİ, HISNI MANSUR(2. ÇEVRE YOLU), ŞEKER, ZEY); TURGUT REİS (135, 136, HAYDAR EFENDİ)",
+      "neighborhoodName": "Merkez",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Merkez",
+        "Malazgirt",
+        "Fatih",
+        "Kayalık",
+        "Hürriyet",
+        "Zey",
+        "Turgut Reis"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Merkez",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Proje Tesis Yöneticiliği Elanur Güleş Karakuş Sekman Mühendislik Tesis Çalışması Dm3-23"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Dm_3-35 Çkş 17.12.2026 09:00 İle 15:00 Saatleri Arası Etkilenen Bolgeler: Fatih (2226",
+            "Şeker 2. Çıkmazı); Kayalık (23 Nisan"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [
+            "2303 Sokak",
+            "2304 Sokak",
+            "2305 Sokak",
+            "2306 Sokak",
+            "2307 Sokak",
+            "2308 Sokak",
+            "2309 Sokak",
+            "2310 Sokak",
+            "2311 Sokak",
+            "2314 Sokak",
+            "2315 Sokak",
+            "2316 Sokak",
+            "2317 Sokak",
+            "2318 Sokak",
+            "2319 Sokak",
+            "2320 Sokak",
+            "2321 Sokak",
+            "2322 Sokak",
+            "2323 Sokak",
+            "2324 Sokak",
+            "2325 Sokak",
+            "2326 Sokak",
+            "2327 Sokak",
+            "2328 Sokak",
+            "2329 Sokak",
+            "2330 Sokak",
+            "2331 Sokak",
+            "2332 Sokak",
+            "2333 Sokak",
+            "2334 Sokak",
+            "2335 Sokak",
+            "2336 Sokak",
+            "2337 Sokak",
+            "2338 Sokak",
+            "2340 Sokak",
+            "2341 Sokak",
+            "2348 Sokak"
+          ],
+          "caddeler": [
+            "Şeker Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Fatih",
+          "sokaklar": [
+            "Şeker 1. Çıkmazı Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Kayalık",
+          "sokaklar": [
+            "2408 Sokak",
+            "2410 Sokak",
+            "2411 Sokak",
+            "2412 Sokak",
+            "2413 Sokak",
+            "2414 Sokak",
+            "2415 Sokak",
+            "2416 Sokak",
+            "2417 Sokak",
+            "2418 Sokak",
+            "2419 Sokak",
+            "2420 Sokak",
+            "2421 Sokak",
+            "2423 Sokak",
+            "2424 Sokak",
+            "2425 Sokak",
+            "2426 Sokak",
+            "2427 Sokak",
+            "2428 Sokak",
+            "2429 Sokak",
+            "2430 Sokak",
+            "2431 Sokak",
+            "2432 Sokak",
+            "2433 Sokak",
+            "2434 Sokak",
+            "2435 Sokak",
+            "2436 Sokak",
+            "2437 Sokak",
+            "2438 Sokak",
+            "2439 Sokak",
+            "2440 Sokak",
+            "2441 Sokak",
+            "2442 Sokak",
+            "2443 Sokak",
+            "2444 Sokak",
+            "2446 Sokak",
+            "2447 Sokak",
+            "2448 Sokak",
+            "2451 Sokak",
+            "2455 Sokak",
+            "2458 Sokak",
+            "2459 Sokak",
+            "2471 Sokak",
+            "2474 Sokak",
+            "2475 Sokak",
+            "2477 Sokak",
+            "2478 Sokak",
+            "2479 Sokak",
+            "2480 Sokak",
+            "2481 Sokak",
+            "2482 Sokak",
+            "2483 Sokak",
+            "2484 Sokak",
+            "2485 Sokak",
+            "2486 Sokak",
+            "Aşık Veysel Çıkmazı Sokak"
+          ],
+          "caddeler": [
+            "30 Ağustos Caddesi",
+            "Aşık Veysel Caddesi",
+            "Hısnı Mansur(2. Çevre Yolu) Caddesi",
+            "Haydar Efendi Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Hürriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        },
+        {
+          "mahalle": "Zey",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Malazgirt (2301",
+            "Turgut Reis (135"
+          ],
+          "koy": true
+        },
+        {
+          "mahalle": "Turgut Reis",
+          "sokaklar": [
+            "136 Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "2303 Sokak",
+        "2304 Sokak",
+        "2305 Sokak",
+        "2306 Sokak",
+        "2307 Sokak",
+        "2308 Sokak",
+        "2309 Sokak",
+        "2310 Sokak",
+        "2311 Sokak",
+        "2314 Sokak",
+        "2315 Sokak",
+        "2316 Sokak",
+        "2317 Sokak",
+        "2318 Sokak",
+        "2319 Sokak",
+        "2320 Sokak",
+        "2321 Sokak",
+        "2322 Sokak",
+        "2323 Sokak",
+        "2324 Sokak",
+        "2325 Sokak",
+        "2326 Sokak",
+        "2327 Sokak",
+        "2328 Sokak",
+        "2329 Sokak",
+        "2330 Sokak",
+        "2331 Sokak",
+        "2332 Sokak",
+        "2333 Sokak",
+        "2334 Sokak",
+        "2335 Sokak",
+        "2336 Sokak",
+        "2337 Sokak",
+        "2338 Sokak",
+        "2340 Sokak",
+        "2341 Sokak",
+        "2348 Sokak",
+        "Şeker 1. Çıkmazı Sokak",
+        "2408 Sokak",
+        "2410 Sokak",
+        "2411 Sokak",
+        "2412 Sokak",
+        "2413 Sokak",
+        "2414 Sokak",
+        "2415 Sokak",
+        "2416 Sokak",
+        "2417 Sokak",
+        "2418 Sokak",
+        "2419 Sokak",
+        "2420 Sokak",
+        "2421 Sokak",
+        "2423 Sokak",
+        "2424 Sokak",
+        "2425 Sokak",
+        "2426 Sokak",
+        "2427 Sokak",
+        "2428 Sokak",
+        "2429 Sokak",
+        "2430 Sokak",
+        "2431 Sokak",
+        "2432 Sokak",
+        "2433 Sokak",
+        "2434 Sokak",
+        "2435 Sokak",
+        "2436 Sokak",
+        "2437 Sokak",
+        "2438 Sokak",
+        "2439 Sokak",
+        "2440 Sokak",
+        "2441 Sokak",
+        "2442 Sokak",
+        "2443 Sokak",
+        "2444 Sokak",
+        "2446 Sokak",
+        "2447 Sokak",
+        "2448 Sokak",
+        "2451 Sokak",
+        "2455 Sokak",
+        "2458 Sokak",
+        "2459 Sokak",
+        "2471 Sokak",
+        "2474 Sokak",
+        "2475 Sokak",
+        "2477 Sokak",
+        "2478 Sokak",
+        "2479 Sokak",
+        "2480 Sokak",
+        "2481 Sokak",
+        "2482 Sokak",
+        "2483 Sokak",
+        "2484 Sokak",
+        "2485 Sokak",
+        "2486 Sokak",
+        "Aşık Veysel Çıkmazı Sokak",
+        "136 Sokak"
+      ],
+      "avenues": [
+        "Şeker Caddesi",
+        "30 Ağustos Caddesi",
+        "Aşık Veysel Caddesi",
+        "Hısnı Mansur(2. Çevre Yolu) Caddesi",
+        "Haydar Efendi Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Proje Tesis Yöneticiliği Elanur Güleş Karakuş Sekman Mühendislik Tesis Çalışması Dm3-23",
+        "Dm_3-35 Çkş 17.12.2026 09:00 İle 15:00 Saatleri Arası Etkilenen Bolgeler: Fatih (2226",
+        "Şeker 2. Çıkmazı); Kayalık (23 Nisan",
+        "Malazgirt (2301",
+        "Turgut Reis (135"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 461158,
+      "identityKey": "b25fc3ba2a6724699d723951f1ea21453b6259b352c16f31ad75a28ed20eec94",
+      "sourcePath": "/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461158",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/17-aralik-2026-merkez-adiyaman-elektrik-kesintisi-06-00-461158",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "planli",
+      "startsAt": "2026-12-17T06:00:00+00:00",
+      "estimatedEndAt": "2026-12-17T14:00:00+00:00",
+      "endedAt": null,
+      "durationMinutes": 480,
+      "cause": "TESİS ÇALIŞMASI",
+      "rawArea": "MERKEZ, SAÇAR MÜHENDİSLİK TESİS ÇALIŞMASI Etkilenen bolgeler: MALPINARI (MALPINARI); SARIKAYA (AHURİ); ÜÇDİREK (ÜÇDİREK); UĞURCA (UĞURCA)",
+      "neighborhoodName": "Uğurca",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Uğurca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Saçar Mühendislik Tesis Çalışması Etkilenen Bolgeler: Malpınarı (Malpınarı); Sarıkaya (Ahuri); Üçdirek (Üçdirek);"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Uğurca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Saçar Mühendislik Tesis Çalışması Etkilenen Bolgeler: Malpınarı (Malpınarı); Sarıkaya (Ahuri); Üçdirek (Üçdirek);"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-15T20:03:16+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 427601,
+      "identityKey": "3040e99cfea8428fe9870d056ff233abc26f13fc989b9d7c5dbc0cf03c59c1d4",
+      "sourcePath": "/adiyaman/merkez/elektrik/11-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427601",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/11-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427601",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-11T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-11T11:00:00+00:00",
+      "endedAt": "2026-12-11T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Adıyaman Merkez, Cumhuriyet Mahallesi Bir Kısmı",
+      "neighborhoodName": "Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Cumhuriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T14:02:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 427588,
+      "identityKey": "115a33977e8a8ee07dbbbae879650ff3eee23b2edf84ecd4d4a59db49af4e228",
+      "sourcePath": "/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-427588",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-427588",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T08:30:00+00:00",
+      "endedAt": "2026-12-10T08:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, İmamaağa Mahallesi Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "İmamaağa Mahallesi"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "İmamaağa Mahallesi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T14:02:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 427602,
+      "identityKey": "31013eddf8adc41d4131d86c79850109e8d9ce75a414c931aaf1339e5be35a69",
+      "sourcePath": "/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427602",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427602",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T11:00:00+00:00",
+      "endedAt": "2026-12-10T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Adıyaman Merkez, Cumhuriyet Mahallesi Bir Kısmı",
+      "neighborhoodName": "Cumhuriyet",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Cumhuriyet"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Cumhuriyet",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T14:02:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 427594,
+      "identityKey": "87b5d542a440c66e33bb8c12e27d1608432b7a4b422faa7d666e0c0c590e0b4d",
+      "sourcePath": "/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427594",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427594",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T04:30:00+00:00",
+      "endedAt": "2026-12-10T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, İmamaağa ve Bahçecik Mahalleri Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "İmamaağa Ve Bahçecik Mahalleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "İmamaağa Ve Bahçecik Mahalleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T14:02:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 427593,
+      "identityKey": "1873d9fdc4dba70a4d5a7f1c9ce8d102216425c26e495c4413a29a423653d1d6",
+      "sourcePath": "/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427593",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/10-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-427593",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-10T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-10T04:30:00+00:00",
+      "endedAt": "2026-12-10T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, İmamaağa Mahallesi Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "İmamaağa Mahallesi"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "İmamaağa Mahallesi"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-07T14:02:12+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 415128,
+      "identityKey": "6a34ddc5bff8e3269268424f26b34b4e51e36772a4d0cbf32360224203ab27bd",
+      "sourcePath": "/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-04-00-415128",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-04-00-415128",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T06:00:00+00:00",
+      "endedAt": "2026-12-09T06:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Adıyaman Merkez, Türkiye Petrolleri Mahallesi Bir Kısmı",
+      "neighborhoodName": "Türkiye Petrolleri",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Türkiye Petrolleri"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Türkiye Petrolleri",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T08:03:22+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 415321,
+      "identityKey": "8975f177a4c376136ae456691850b2118b949ed65c9aa0e0392ece799238f90d",
+      "sourcePath": "/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-04-00-415321",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-04-00-415321",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T07:00:00+00:00",
+      "endedAt": "2026-12-09T07:00:00+00:00",
+      "durationMinutes": 180,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Adıyaman Merkez, Oruçlu ve Derinsu Köyleri",
+      "neighborhoodName": "Derinsu",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Derinsu"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Oruçlu Ve"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Derinsu",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Oruçlu Ve"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T09:04:33+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 411641,
+      "identityKey": "3aaaea55021d7eb7c17c909f5a48df09b7b540cfbb368cf0b51aa22184bc5284",
+      "sourcePath": "/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-411641",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-411641",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T11:00:00+00:00",
+      "endedAt": "2026-12-09T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Adıyaman Merkez, Kömür,Boğazözü,Yeşilyurt,Zorköy,Ömeran,Halilan veYeşiltepe Köyleri",
+      "neighborhoodName": "Yeşilyurt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Yeşilyurt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [
+            "Ömeran Caddesi"
+          ],
+          "bulvarlar": [],
+          "yerler": [
+            "Kömür",
+            "Boğazözü",
+            "Halilan Veyeşiltepe"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Yeşilyurt",
+          "sokaklar": [
+            "Zorköy Sokak"
+          ],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [
+        "Zorköy Sokak"
+      ],
+      "avenues": [
+        "Ömeran Caddesi"
+      ],
+      "boulevards": [],
+      "places": [
+        "Kömür",
+        "Boğazözü",
+        "Halilan Veyeşiltepe"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T07:04:10+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 411649,
+      "identityKey": "f71d680a649007c05cb614cef1504a72aa9368ee81b9dbb4c6f96927c1912afa",
+      "sourcePath": "/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-411649",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/9-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-411649",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-09T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-09T11:00:00+00:00",
+      "endedAt": "2026-12-09T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Adıyaman Merkez, Malpınar,Üçdirek,Köristan,Ahuri,Uğurca Köyleri",
+      "neighborhoodName": "Üçdirek",
+      "neighborhoodCount": 2,
+      "neighborhoodNames": [
+        "Üçdirek",
+        "Uğurca"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Malpınar",
+            "Köristan",
+            "Ahuri"
+          ],
+          "koy": false
+        },
+        {
+          "mahalle": "Üçdirek",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        },
+        {
+          "mahalle": "Uğurca",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": true
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Malpınar",
+        "Köristan",
+        "Ahuri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-03T07:04:10+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 417903,
+      "identityKey": "3a08ebfe37828362afeb54fe48d2644505af3a317e02811b7ee19364932b07f2",
+      "sourcePath": "/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-417903",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-417903",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T08:30:00+00:00",
+      "endedAt": "2026-12-08T08:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Malazgirt Mahallesi Bir Kısmı",
+      "neighborhoodName": "Malazgirt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malazgirt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T13:03:30+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 415670,
+      "identityKey": "77444a30c4a25e368c7e20817ba19d8b481f22601a8ab3ecd492dde8559226b7",
+      "sourcePath": "/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-415670",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-415670",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T08:30:00+00:00",
+      "endedAt": "2026-12-08T08:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Malazgirt Mahallesi Bir Kısmı",
+      "neighborhoodName": "Malazgirt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malazgirt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:03:39+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 415671,
+      "identityKey": "658de005b30c542f24e119d12524480482ace0bb2dd467aaa52408b3dad7d075",
+      "sourcePath": "/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-415671",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-415671",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T04:30:00+00:00",
+      "endedAt": "2026-12-08T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Malazgirt Mahallesi Bir Kısmı",
+      "neighborhoodName": "Malazgirt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malazgirt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T12:03:39+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 415499,
+      "identityKey": "22a7778728646e4695dde612d37102f3153df1cf5f0fc65a8af55424454710ba",
+      "sourcePath": "/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-415499",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/8-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-415499",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-08T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-08T04:30:00+00:00",
+      "endedAt": "2026-12-08T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Malazgirt Mahallesi Bir Kısmı",
+      "neighborhoodName": "Malazgirt",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Malazgirt"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Malazgirt",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-04T11:04:27+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408696,
+      "identityKey": "d5b127cff9a979b312ab84f50648265da7f365db857195c9d141ab99ede9703a",
+      "sourcePath": "/adiyaman/merkez/elektrik/6-aralik-2026-merkez-adiyaman-elektrik-kesintisi-04-00-408696",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/6-aralik-2026-merkez-adiyaman-elektrik-kesintisi-04-00-408696",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-06T04:00:00+00:00",
+      "estimatedEndAt": "2026-12-06T08:00:00+00:00",
+      "endedAt": "2026-12-06T08:00:00+00:00",
+      "durationMinutes": 240,
+      "cause": "3. Şahıs Talebi",
+      "rawArea": "Adıyaman Merkez, Sümerevler Mahallesi Bir Kısmı",
+      "neighborhoodName": "Sümerevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sümerevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sümerevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T07:03:36+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408997,
+      "identityKey": "49839111f2f5b6b1a7467ae447e63f6bb4fe0a6834e09327104bfa877916a582",
+      "sourcePath": "/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-408997",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-408997",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T08:30:00+00:00",
+      "endedAt": "2026-12-05T08:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Sümerevler Mahallesi Bir Kısmı",
+      "neighborhoodName": "Sümerevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sümerevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sümerevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T09:03:21+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408852,
+      "identityKey": "4f14f3ad2a137744bf041ce39c3adad02bfb800a41fc0029424900f2e3cd8e6a",
+      "sourcePath": "/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-408852",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-07-00-408852",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T07:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T08:30:00+00:00",
+      "endedAt": "2026-12-05T08:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Sümerevler Mahallesi Bir Kısmı",
+      "neighborhoodName": "Sümerevler",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Sümerevler"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Sümerevler",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T08:03:19+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 409322,
+      "identityKey": "5e41e6d155220a1a9a83131f5f81fb62be857b13615bf912685dbee349980924",
+      "sourcePath": "/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-409322",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-409322",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T11:00:00+00:00",
+      "endedAt": "2026-12-05T11:00:00+00:00",
+      "durationMinutes": 480,
+      "cause": "Tesis Çalışması",
+      "rawArea": "Adıyaman Merkez, Eskisaray Mahallesi Bir Kısmı",
+      "neighborhoodName": "Eskisaray",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Eskisaray"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Eskisaray",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T12:03:23+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408855,
+      "identityKey": "d4a857a240c7d5c6ff987c7258670d7f0b799b40e6ca7b05c975fa083344c887",
+      "sourcePath": "/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-408855",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-408855",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T04:30:00+00:00",
+      "endedAt": "2026-12-05T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Barbaros ve Karapınar Mahalleri Bir Kısmı",
+      "neighborhoodName": null,
+      "neighborhoodCount": 0,
+      "neighborhoodNames": [],
+      "affectedGroups": [
+        {
+          "mahalle": null,
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [
+            "Barbaros Ve Karapınar Mahalleri"
+          ],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [
+        "Barbaros Ve Karapınar Mahalleri"
+      ],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T08:03:19+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408853,
+      "identityKey": "28fd42c6d18e2a2c79696f59156b1327981185022bcd0bd2b75886bc0b4801cf",
+      "sourcePath": "/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-408853",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-408853",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T04:30:00+00:00",
+      "endedAt": "2026-12-05T04:30:00+00:00",
+      "durationMinutes": 90,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Karapınar Mahallesi Bir Kısmı",
+      "neighborhoodName": "Karapınar",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Karapınar"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Karapınar",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T08:03:19+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    },
+    {
+      "id": 408694,
+      "identityKey": "6d618ade6c514f3c9d1e182f6ec951b930e27415403684da8762c1c94f578f8a",
+      "sourcePath": "/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-408694",
+      "sourceUrl": "https://kesintivar.com/adiyaman/merkez/elektrik/5-aralik-2026-merkez-adiyaman-elektrik-kesintisi-03-00-408694",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "districtId": 113,
+      "districtName": "Merkez",
+      "districtSlug": "merkez",
+      "serviceType": "elektrik",
+      "status": "tamamlandi",
+      "startsAt": "2026-12-05T03:00:00+00:00",
+      "estimatedEndAt": "2026-12-05T05:00:00+00:00",
+      "endedAt": "2026-12-05T05:00:00+00:00",
+      "durationMinutes": 120,
+      "cause": "Bakım Onarım",
+      "rawArea": "Adıyaman Merkez, Esentepe mahallesi bir kısmı.",
+      "neighborhoodName": "Esentepe",
+      "neighborhoodCount": 1,
+      "neighborhoodNames": [
+        "Esentepe"
+      ],
+      "affectedGroups": [
+        {
+          "mahalle": "Esentepe",
+          "sokaklar": [],
+          "caddeler": [],
+          "bulvarlar": [],
+          "yerler": [],
+          "koy": false
+        }
+      ],
+      "streets": [],
+      "avenues": [],
+      "boulevards": [],
+      "places": [],
+      "coordinates": [],
+      "provider": {
+        "name": "AKEDAŞ",
+        "attribution": "AKEDAŞ",
+        "lastSuccessScrapedAt": null
+      },
+      "repairProgress": null,
+      "scrapedAt": "2026-12-02T07:03:36+00:00",
+      "detailFetchedAt": "2026-12-15T21:11:54.971Z"
+    }
+  ]
+}

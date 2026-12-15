@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "province": "Adıyaman",
+    "provinceSlug": "adiyaman",
+    "source": "https://kesintivar.com/adiyaman",
+    "syncedAt": "2026-12-15T21:11:54.971Z",
+    "syncDurationMs": 39062,
+    "detailEnrichedCount": 141,
+    "schemaVersion": "1.0.0"
+  },
+  "summary": {
+    "activeElectric": 0,
+    "activeWater": 0,
+    "totalActive": 0,
+    "totalPlanned": 8,
+    "totalCompleted": 133,
+    "totalOutages": 141,
+    "districtCount": 9,
+    "affectedDistrictCount": 2,
+    "byService": {
+      "elektrik": {
+        "aktif": 0,
+        "planli": 8,
+        "tamamlandi": 133,
+        "toplam": 141
+      },
+      "su": {
+        "aktif": 0,
+        "planli": 0,
+        "tamamlandi": 0,
+        "toplam": 0
+      }
+    }
+  },
+  "districts": [
+    {
+      "id": 108,
+      "name": "Besni",
+      "slug": "besni",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 20,
+      "electricCount": 20,
+      "waterCount": 0,
+      "totalCount": 20,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 109,
+      "name": "Çelikhan",
+      "slug": "celikhan",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 12,
+      "electricCount": 12,
+      "waterCount": 0,
+      "totalCount": 12,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 110,
+      "name": "Gerger",
+      "slug": "gerger",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 9,
+      "electricCount": 9,
+      "waterCount": 0,
+      "totalCount": 9,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 111,
+      "name": "Gölbaşı",
+      "slug": "golbasi",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 20,
+      "electricCount": 20,
+      "waterCount": 0,
+      "totalCount": 20,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 112,
+      "name": "Kahta",
+      "slug": "kahta",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 2,
+      "completedCount": 20,
+      "electricCount": 22,
+      "waterCount": 0,
+      "totalCount": 22,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 113,
+      "name": "Merkez",
+      "slug": "merkez",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 6,
+      "completedCount": 20,
+      "electricCount": 26,
+      "waterCount": 0,
+      "totalCount": 26,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 114,
+      "name": "Samsat",
+      "slug": "samsat",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 9,
+      "electricCount": 9,
+      "waterCount": 0,
+      "totalCount": 9,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 115,
+      "name": "Sincik",
+      "slug": "sincik",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 13,
+      "electricCount": 13,
+      "waterCount": 0,
+      "totalCount": 13,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    },
+    {
+      "id": 116,
+      "name": "Tut",
+      "slug": "tut",
+      "province": "Adıyaman",
+      "provinceSlug": "adiyaman",
+      "activeCount": 0,
+      "plannedCount": 0,
+      "completedCount": 10,
+      "electricCount": 10,
+      "waterCount": 0,
+      "totalCount": 10,
+      "lastCheckedAt": "2026-12-15 21:08:14"
+    }
+  ]
+}
