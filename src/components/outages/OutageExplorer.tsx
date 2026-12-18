@@ -31,6 +31,13 @@ import { SummaryCards } from "./SummaryCards";
 
 import { useOutages } from "@/hooks/useOutages";
 import { formatDateTR } from "@/utils/outageFormat";
+import {
+  getProvinceName,
+  getProvinceInfo,
+  getOutageKey,
+  withProvince,
+  type ProvinceFilter,
+} from "@/utils/province";
 
 import type {
   ApiEnvelope,
@@ -43,6 +50,7 @@ import type {
 } from "@/types/outage";
 
 interface OutageExplorerProps {
+  selectedProvince: ProvinceFilter;
   initialSummary: OutageSummary;
   initialDistricts: DistrictSummary[];
   initialOutages: OutageRecord[];
@@ -55,12 +63,20 @@ type SortMode = "yeni" | "eski" | "bitis";
 const PAGE_SIZE = 24;
 
 export function OutageExplorer({
+  selectedProvince,
   initialSummary,
   initialDistricts,
   initialOutages,
   initialTotal,
   syncedAt,
 }: OutageExplorerProps) {
+  const provinceName = getProvinceName(selectedProvince);
+
+  const provinceInfo = getProvinceInfo(selectedProvince);
+
+  const isAllProvinces = selectedProvince === "hepsi";
+
+  const expectedDistrictCount = provinceInfo.districtCount;
   /* =====================================================
      STATE
      ===================================================== */
@@ -105,25 +121,39 @@ export function OutageExplorer({
      API FİLTRELERİ
      ===================================================== */
 
-  const filters = useMemo<OutageQueryFilters>(
-    () => ({
-      ilce: selectedDistrict || undefined,
+  const filters = useMemo<OutageQueryFilters>(() => {
+    let queryProvince: ProvinceFilter = selectedProvince;
+
+    let queryDistrict = selectedDistrict || undefined;
+
+    if (selectedProvince === "hepsi" && selectedDistrict) {
+      const [province, districtSlug] = selectedDistrict.split(":");
+
+      if (districtSlug && (province === "ankara" || province === "adiyaman")) {
+        queryProvince = province;
+        queryDistrict = districtSlug;
+      }
+    }
+
+    return {
+      il: queryProvince,
+      ilce: queryDistrict,
       servis: selectedService || undefined,
       durum: selectedStatus || undefined,
       q: debouncedSearch || undefined,
       sirala: sort,
       sayfa: page,
       limit: PAGE_SIZE,
-    }),
-    [
-      selectedDistrict,
-      selectedService,
-      selectedStatus,
-      debouncedSearch,
-      sort,
-      page,
-    ],
-  );
+    };
+  }, [
+    selectedProvince,
+    selectedDistrict,
+    selectedService,
+    selectedStatus,
+    debouncedSearch,
+    sort,
+    page,
+  ]);
 
   const { items, total, totalPages, loading, error, refetch } = useOutages(
     filters,
@@ -144,22 +174,41 @@ export function OutageExplorer({
      İLÇE SEÇENEKLERİ
      ===================================================== */
 
-  const districtOptions = useMemo(
-    () => [
+  const districtOptions = useMemo(() => {
+    const options = [...districts]
+      .sort((a, b) => a.name.localeCompare(b.name, "tr-TR"))
+      .flatMap((district) => {
+        if (!isAllProvinces) {
+          return [
+            {
+              value: district.slug,
+              label: district.name,
+            },
+          ];
+        }
+
+        const districtProvince = district.provinceSlug;
+
+        if (!districtProvince) {
+          return [];
+        }
+
+        return [
+          {
+            value: `${districtProvince}:${district.slug}`,
+            label: `${district.name} — ${getProvinceName(districtProvince)}`,
+          },
+        ];
+      });
+
+    return [
       {
         value: "",
         label: "Tüm ilçeler",
       },
-
-      ...[...districts]
-        .sort((a, b) => a.name.localeCompare(b.name, "tr-TR"))
-        .map((district) => ({
-          value: district.slug,
-          label: district.name,
-        })),
-    ],
-    [districts],
-  );
+      ...options,
+    ];
+  }, [districts, isAllProvinces]);
 
   const activeFilterCount = [
     selectedDistrict,
@@ -196,7 +245,7 @@ export function OutageExplorer({
     setSummaryError(null);
 
     try {
-      const response = await fetch("/api/v1/ozet", {
+      const response = await fetch(`/api/v1/ozet?il=${selectedProvince}`, {
         cache: "no-store",
       });
 
@@ -297,9 +346,9 @@ export function OutageExplorer({
               "
             >
               <Activity size={14} />
-              Ankara Açık Veri Sistemi
+              {provinceName} Açık Veri Sistemi
               <span className="opacity-50">•</span>
-              {summary.districtCount} İlçe
+              {summary.districtCount} / {expectedDistrictCount} İlçe
             </div>
 
             <h1
@@ -310,8 +359,18 @@ export function OutageExplorer({
                 sm:text-4xl lg:text-5xl
               "
             >
-              Ankara Elektrik ve
-              <span className="block">Su Kesintileri</span>
+              {isAllProvinces ? (
+                <>
+                  Ankara &amp; Adıyaman
+                  <span className="block">Elektrik ve Su Kesintileri</span>
+                </>
+              ) : (
+                <>
+                  {provinceName} genelindeki elektrik ve su kesintilerini tek
+                  noktadan takip edin. Aktif kesintileri, planlanan çalışmaları
+                  ve etkilenen bölgeleri inceleyin.
+                </>
+              )}
             </h1>
 
             <p
@@ -365,7 +424,7 @@ export function OutageExplorer({
               </Button>
 
               <Link
-                href="/harita"
+                href={withProvince("/harita", selectedProvince)}
                 className="
                   inline-flex min-h-12
                   items-center justify-center
@@ -437,7 +496,7 @@ export function OutageExplorer({
               text-[var(--text-primary)]
             "
           >
-            Ankara genel durumu
+            {provinceName} genel durumu
           </h2>
 
           <p className="mt-1 text-sm text-[var(--text-muted)]">
@@ -445,7 +504,11 @@ export function OutageExplorer({
           </p>
         </div>
 
-        <SummaryCards summary={summary} loading={refreshingSummary} />
+        <SummaryCards
+          summary={summary}
+          loading={refreshingSummary}
+          provinceName={provinceName}
+        />
 
         {summaryError && (
           <div
@@ -882,7 +945,11 @@ export function OutageExplorer({
             "
           >
             {items.map((outage) => (
-              <OutageCard key={outage.id} outage={outage} />
+              <OutageCard
+                key={getOutageKey(outage.id, outage.provinceSlug)}
+                outage={outage}
+                showProvince={isAllProvinces}
+              />
             ))}
           </div>
         )}
@@ -940,27 +1007,35 @@ export function OutageExplorer({
           VERİ KAYNAĞI BİLGİSİ
           ================================================= */}
 
-      <div
-        className="
-          mt-10 rounded-xl border
-          border-[var(--border-subtle)]
-          bg-[var(--bg-surface)]
-          p-4 text-xs leading-6
-          text-[var(--text-muted)]
-        "
-      >
-        <span
-          className="
-            font-bold
-            text-[var(--text-primary)]
-          "
-        >
-          Veri kaynağı:
-        </span>{" "}
-        KesintiVar üzerinden derlenen Başkent EDAŞ ve ASKİ kesinti kayıtları.
-        Veriler son başarılı senkronizasyonu yansıtır. Kesinti saatleri ilgili
-        kurumlar tarafından değiştirilebilir.
-      </div>
+     <div
+       className="
+         mt-10 rounded-xl border
+         border-[var(--border-subtle)]
+         bg-[var(--bg-surface)]
+         p-4 text-xs leading-6
+         text-[var(--text-muted)]
+       "
+     >
+       <span
+         className="
+           font-bold
+           text-[var(--text-primary)]
+         "
+       >
+         Veri kaynağı:
+       </span>{" "}
+
+       {selectedProvince === "ankara"
+         ? "KesintiVar üzerinden derlenen Başkent EDAŞ ve ASKİ kesinti kayıtları."
+         : selectedProvince === "adiyaman"
+           ? "KesintiVar üzerinden derlenen AKEDAŞ ve ilgili su hizmeti kurumlarının kesinti kayıtları."
+           : "KesintiVar üzerinden derlenen Ankara ve Adıyaman elektrik ve su kesinti kayıtları."}
+
+       {" "}
+
+       Veriler son başarılı senkronizasyonu yansıtır.
+       Kesinti saatleri ilgili kurumlar tarafından değiştirilebilir.
+     </div>
     </div>
   );
 }

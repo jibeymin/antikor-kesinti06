@@ -9,9 +9,14 @@ import type {
   ApiEnvelope,
   OutageSummary,
   DistrictSummary,
+  ProvinceFilter,
 } from "@/types/outage";
 
-export function SyncIndicator() {
+interface SyncIndicatorProps {
+  province?: ProvinceFilter;
+}
+
+export function SyncIndicator({ province = "ankara" }: SyncIndicatorProps) {
   const [syncedAt, setSyncedAt] = useState<string | null>(null);
 
   const [loading, setLoading] = useState(true);
@@ -20,16 +25,18 @@ export function SyncIndicator() {
 
   useEffect(() => {
     let cancelled = false;
+
     let controller: AbortController | null = null;
 
     async function fetchSyncStatus() {
       controller?.abort();
 
       const request = new AbortController();
+
       controller = request;
 
       try {
-        const response = await fetch("/api/v1/ozet", {
+        const response = await fetch(`/api/v1/ozet?il=${province}`, {
           cache: "no-store",
           signal: request.signal,
         });
@@ -71,10 +78,12 @@ export function SyncIndicator() {
 
     return () => {
       cancelled = true;
+
       controller?.abort();
+
       window.clearInterval(interval);
     };
-  }, []);
+  }, [province]);
 
   const hasSyncDate =
     Boolean(syncedAt) && Number.isFinite(new Date(syncedAt ?? "").getTime());
@@ -83,7 +92,8 @@ export function SyncIndicator() {
     <div
       aria-live="polite"
       className="
-        flex flex-wrap items-center
+        flex flex-wrap
+        items-center
         gap-x-2 gap-y-1
         text-[11px]
         text-[var(--text-muted)]
@@ -95,7 +105,10 @@ export function SyncIndicator() {
         <span
           aria-hidden="true"
           className={`
-            h-2 w-2 shrink-0 rounded-full
+            h-2
+            w-2
+            shrink-0
+            rounded-full
             ${
               loading
                 ? "animate-pulse bg-[var(--text-muted)]"
@@ -120,7 +133,13 @@ export function SyncIndicator() {
       </span>
 
       {error && hasSyncDate && (
-        <span className="badge-planned rounded-md px-2 py-1">
+        <span
+          className="
+            badge-planned
+            rounded-md
+            px-2 py-1
+          "
+        >
           Güncellenemedi
         </span>
       )}

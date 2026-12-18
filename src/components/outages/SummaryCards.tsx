@@ -14,12 +14,17 @@ import type { OutageSummary } from "@/types/outage";
 interface SummaryCardsProps {
   summary: OutageSummary;
   loading?: boolean;
+  provinceName?: string;
 }
 
-export function SummaryCards({ summary, loading = false }: SummaryCardsProps) {
+export function SummaryCards({
+  summary,
+  loading = false,
+  provinceName = "Ankara",
+}: SummaryCardsProps) {
   return (
     <section
-      aria-label="Ankara kesinti istatistikleri"
+      aria-label={`${provinceName} kesinti istatistikleri`}
       className="
         grid grid-cols-1
         gap-4
@@ -67,7 +72,7 @@ export function SummaryCards({ summary, loading = false }: SummaryCardsProps) {
       <StatCard
         title="Etkilenen İlçeler"
         value={`${summary.affectedDistrictCount} / ${summary.districtCount}`}
-        description="Ankara genelinde"
+        description={`${provinceName} genelinde`}
         icon={<MapPin size={22} />}
         variant="default"
         loading={loading}

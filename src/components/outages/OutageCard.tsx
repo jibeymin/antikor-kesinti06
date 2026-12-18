@@ -17,7 +17,9 @@ import type { OutageRecord } from "@/types/outage";
 
 interface OutageCardProps {
   outage: OutageRecord;
+  showProvince?: boolean;
 }
+import { getProvinceName, getProvinceLabel } from "@/utils/province";
 
 const statusColors = {
   aktif: "var(--status-active)",
@@ -25,7 +27,7 @@ const statusColors = {
   tamamlandi: "var(--status-completed)",
 };
 
-export function OutageCard({ outage }: OutageCardProps) {
+export function OutageCard({ outage, showProvince = false }: OutageCardProps) {
   const neighborhoods =
     outage.neighborhoodNames.length > 0
       ? outage.neighborhoodNames
@@ -51,9 +53,21 @@ export function OutageCard({ outage }: OutageCardProps) {
     outage.affectedGroups.length > 0,
   );
 
+  const isAdiyaman = outage.provinceSlug === "adiyaman";
+
   const provider =
-    outage.provider?.name ??
-    (outage.serviceType === "elektrik" ? "Başkent EDAŞ" : "ASKİ");
+    outage.provider?.name?.trim() ||
+    (isAdiyaman
+      ? outage.serviceType === "elektrik"
+        ? "AKEDAŞ"
+        : "Su kurumu belirtilmedi"
+      : outage.serviceType === "elektrik"
+        ? "Başkent EDAŞ"
+        : "ASKİ");
+
+  const provinceName = getProvinceName(outage.provinceSlug);
+
+  const provinceLabel = getProvinceLabel(outage.provinceSlug);
 
   return (
     <article className="min-w-0">
@@ -79,6 +93,41 @@ export function OutageCard({ outage }: OutageCardProps) {
             <Badge variant={outage.serviceType} />
 
             <Badge variant={outage.status} />
+
+            {showProvince && (
+              <span
+                className="
+                  inline-flex
+                  items-center
+                  gap-1.5
+                  rounded-lg
+                  border
+                  border-[var(--border-subtle)]
+                  bg-[var(--bg-surface-elevated)]
+                  px-2.5
+                  py-1.5
+                  text-[11px]
+                  font-semibold
+                  text-[var(--text-primary)]
+                "
+              >
+                <span
+                  className="
+                    rounded
+                    border
+                    border-[var(--border-subtle)]
+                    px-1.5
+                    py-0.5
+                    text-[10px]
+                    font-extrabold
+                  "
+                >
+                  {provinceLabel}
+                </span>
+
+                {provinceName}
+              </span>
+            )}
 
             <Badge variant="kurum" className="sm:ml-auto">
               {provider}
