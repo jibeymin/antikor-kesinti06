@@ -1,5 +1,12 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
+import {
+  normalizeProvince,
+  getProvinceName,
+  getProvinceLabel,
+  getOutageKey,
+  withProvince,
+} from "@/utils/province";
 
 import {
   ArrowLeft,
@@ -34,6 +41,7 @@ interface DistrictPageProps {
   }>;
 
   searchParams: Promise<{
+    il?: string | string[];
     durum?: string | string[];
     sayfa?: string | string[];
   }>;
@@ -44,9 +52,24 @@ export default async function DistrictDetailPage({
   searchParams,
 }: DistrictPageProps) {
   const { slug } = await params;
+
   const query = await searchParams;
 
-  const dataset = await readMasterDataset();
+  const selectedProvince = normalizeProvince(
+    Array.isArray(query.il) ? query.il[0] : query.il,
+  );
+
+  if (selectedProvince === "hepsi") {
+    redirect("/ilceler?il=hepsi");
+  }
+
+  const provinceName = getProvinceName(selectedProvince);
+
+  const provinceLabel = getProvinceLabel(selectedProvince);
+
+  const dataset = await readMasterDataset({
+    il: selectedProvince,
+  });
 
   const district = dataset.districts.find((item) => item.slug === slug);
 
@@ -115,7 +138,11 @@ export default async function DistrictDetailPage({
 
     const queryString = search.toString();
 
-    return `/ilceler/${slug}${queryString ? `?${queryString}` : ""}`;
+    const href =
+      `/ilceler/${encodeURIComponent(slug)}` +
+      (queryString ? `?${queryString}` : "");
+
+    return withProvince(href, selectedProvince);
   }
 
   return (
@@ -123,7 +150,7 @@ export default async function DistrictDetailPage({
       {/* GERİ DÖN */}
 
       <Link
-        href="/ilceler"
+        href={withProvince("/ilceler", selectedProvince)}
         className="
           mb-6 inline-flex items-center gap-2
           text-sm font-semibold
@@ -152,9 +179,32 @@ export default async function DistrictDetailPage({
           </div>
 
           <div className="min-w-0">
-            <p className="text-xs font-semibold text-[var(--text-muted)]">
-              ANKARA / İLÇELER
-            </p>
+            <div
+              className="
+                flex flex-wrap
+                items-center gap-2
+                text-xs font-semibold
+                text-[var(--text-muted)]
+              "
+            >
+              <span
+                className="
+                  rounded-md border
+                  border-[var(--border-strong)]
+                  bg-[var(--bg-surface-elevated)]
+                  px-1.5 py-0.5
+                  text-[10px] font-extrabold
+                  text-[var(--text-primary)]
+                "
+              >
+                {provinceLabel}
+              </span>
+
+              <span>
+                {provinceName.toLocaleUpperCase("tr-TR")}
+                {" / İLÇELER"}
+              </span>
+            </div>
 
             <h1
               className="
@@ -328,7 +378,10 @@ export default async function DistrictDetailPage({
         "
         >
           {result.items.map((outage) => (
-            <OutageCard key={outage.id} outage={outage} />
+            <OutageCard
+              key={getOutageKey(outage.id, outage.provinceSlug)}
+              outage={outage}
+            />
           ))}
         </div>
       ) : (

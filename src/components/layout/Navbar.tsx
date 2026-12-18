@@ -1,14 +1,34 @@
 "use client";
 
-import { useState } from "react";
+import { Suspense, useEffect, useState } from "react";
+
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
+
+import { usePathname, useSearchParams } from "next/navigation";
 
 import { LayoutDashboard, MapPin, Map, Code2, Menu, X } from "lucide-react";
 
 import { ThemeToggle } from "@/components/theme/ThemeToggle";
 import { SyncIndicator } from "./SyncIndicator";
+import { ProvinceSwitcher } from "./ProvinceSwitcher";
+
+import {
+  normalizeProvince,
+  getProvinceLabel,
+  getProvinceName,
+  withProvince,
+  type ProvinceFilter,
+} from "@/utils/province";
+
+import type { ApiEnvelope, OutageSummary, ProvinceSlug } from "@/types/outage";
+
+interface ProvinceSummaryItem {
+  slug: ProvinceSlug;
+  name: string;
+  plateCode: string;
+  summary: OutageSummary;
+}
 
 const navigation = [
   {
@@ -33,10 +53,76 @@ const navigation = [
   },
 ];
 
-export function Navbar() {
+function NavbarContent() {
   const pathname = usePathname();
+  const searchParams = useSearchParams();
+
+  const selectedProvince = normalizeProvince(searchParams.get("il"));
+
+  const provinceName = getProvinceName(selectedProvince);
+
+  const provinceLabel = getProvinceLabel(selectedProvince);
 
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const [activeCounts, setActiveCounts] = useState<
+    Partial<Record<ProvinceFilter, number>>
+  >({});
+
+  /* =========================================
+     İL BAZLI AKTİF KESİNTİ SAYAÇLARI
+  ========================================= */
+
+  useEffect(() => {
+    const controller = new AbortController();
+
+    async function loadProvinceSummaries() {
+      try {
+        const response = await fetch("/api/v1/iller", {
+          signal: controller.signal,
+          cache: "no-store",
+        });
+
+        if (!response.ok) {
+          return;
+        }
+
+        const json = (await response.json()) as ApiEnvelope<
+          ProvinceSummaryItem[]
+        >;
+
+        if (!json.ok || !Array.isArray(json.data)) {
+          return;
+        }
+
+        const counts: Partial<Record<ProvinceFilter, number>> = {};
+
+        for (const province of json.data) {
+          counts[province.slug] = province.summary.totalActive;
+        }
+
+        if (
+          typeof counts.ankara === "number" &&
+          typeof counts.adiyaman === "number"
+        ) {
+          counts.hepsi = counts.ankara + counts.adiyaman;
+        }
+
+        if (!controller.signal.aborted) {
+          setActiveCounts(counts);
+        }
+      } catch {
+        // Sayaçlar alınamazsa navigasyon
+        // normal şekilde çalışmaya devam eder.
+      }
+    }
+
+    void loadProvinceSummaries();
+
+    return () => {
+      controller.abort();
+    };
+  }, []);
 
   function isActive(href: string) {
     if (href === "/") {
@@ -66,18 +152,20 @@ export function Navbar() {
           "
         >
           {/* MARKA LOGOSU */}
+
           <Link
-            href="/"
+            href={withProvince("/", selectedProvince)}
             className="flex shrink-0 items-center gap-3"
             onClick={() => setMobileMenuOpen(false)}
           >
             <div
               className="
-                relative h-12 w-12
+                relative
+                h-12 w-12
                 shrink-0
                 overflow-hidden
                 rounded-xl
-                bg-[#00082D]
+                bg-[var(--brand-primary)]
               "
             >
               <Image
@@ -92,7 +180,8 @@ export function Navbar() {
             <div>
               <div
                 className="
-                  text-lg font-extrabold
+                  text-lg
+                  font-extrabold
                   tracking-tight
                   text-[var(--text-primary)]
                 "
@@ -108,16 +197,19 @@ export function Navbar() {
                   text-[var(--text-muted)]
                 "
               >
-                KESİNTİ 06
+                KESİNTİ {provinceLabel}
               </div>
             </div>
           </Link>
 
           {/* MASAÜSTÜ NAVİGASYONU */}
+
           <nav
             aria-label="Ana navigasyon"
             className="
-              hidden items-center gap-1
+              hidden
+              items-center
+              gap-1
               lg:flex
             "
           >
@@ -128,7 +220,7 @@ export function Navbar() {
               return (
                 <Link
                   key={item.href}
-                  href={item.href}
+                  href={withProvince(item.href, selectedProvince)}
                   aria-current={active ? "page" : undefined}
                   className={`
                     inline-flex
@@ -165,10 +257,10 @@ export function Navbar() {
           </nav>
 
           {/* SAĞ KONTROLLER */}
+
           <div className="flex items-center gap-2">
             <ThemeToggle />
 
-            {/* MOBİL MENÜ BUTONU */}
             <button
               type="button"
               aria-label={mobileMenuOpen ? "Menüyü kapat" : "Menüyü aç"}
@@ -193,24 +285,93 @@ export function Navbar() {
             </button>
           </div>
         </div>
+
+        {/* İL SEÇİCİ & SENKRONİZASYON */}
+
         <div
           className="
-    flex flex-wrap items-center
-    justify-end
-    border-t
-    border-[var(--border-subtle)]
-    py-2
-  "
+            flex
+            flex-wrap
+            items-center
+            justify-between
+            gap-3
+            border-t
+            border-[var(--border-subtle)]
+            py-3
+          "
         >
-          <SyncIndicator />
+          <div
+            className="
+              flex
+              flex-wrap
+              items-center
+              gap-3
+            "
+          >
+            <div
+              className="
+                hidden
+                items-center
+                gap-2
+                text-xs
+                font-semibold
+                text-[var(--text-muted)]
+                xl:flex
+              "
+            >
+              <MapPin size={15} strokeWidth={1.8} />
+
+              <span>Hizmet Bölgesi</span>
+            </div>
+
+            <ProvinceSwitcher activeCounts={activeCounts} />
+          </div>
+
+          <div
+            className="
+              flex
+              flex-wrap
+              items-center
+              gap-3
+            "
+          >
+            <span
+              className="
+                hidden
+                items-center
+                gap-2
+                text-xs
+                font-medium
+                text-[var(--text-muted)]
+                sm:inline-flex
+              "
+            >
+              <span
+                className="
+                  h-2
+                  w-2
+                  rounded-full
+                  bg-[var(--status-completed)]
+                "
+              />
+
+              {provinceName}
+            </span>
+
+            <SyncIndicator key={selectedProvince} province={selectedProvince} />
+          </div>
         </div>
+
         {/* MOBİL NAVİGASYON */}
+
         {mobileMenuOpen && (
           <nav
             id="mobile-navigation"
             aria-label="Mobil navigasyon"
             className="
-              flex flex-col gap-2
+              flex
+              flex-col
+              gap-2
               border-t
               border-[var(--border-subtle)]
               py-4
@@ -224,14 +385,18 @@ export function Navbar() {
               return (
                 <Link
                   key={item.href}
-                  href={item.href}
+                  href={withProvince(item.href, selectedProvince)}
                   aria-current={active ? "page" : undefined}
                   onClick={() => setMobileMenuOpen(false)}
                   className={`
-                    flex items-center gap-3
+                    flex
+                    items-center
+                    gap-3
                     rounded-xl
-                    px-4 py-3
-                    text-sm font-semibold
+                    px-4
+                    py-3
+                    text-sm
+                    font-semibold
                     transition-colors
 
                     ${
@@ -249,6 +414,7 @@ export function Navbar() {
                   `}
                 >
                   <Icon size={19} />
+
                   {item.label}
                 </Link>
               );
@@ -257,5 +423,55 @@ export function Navbar() {
         )}
       </div>
     </header>
+  );
+}
+
+function NavbarFallback() {
+  return (
+    <header
+      aria-busy="true"
+      className="
+        sticky top-0 z-40
+        border-b
+        border-[var(--border-subtle)]
+        bg-[var(--bg-surface)]
+      "
+    >
+      <div className="antikor-container">
+        <div className="flex min-h-20 items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="skeleton h-12 w-12" />
+
+            <div className="space-y-2">
+              <div className="skeleton h-5 w-24" />
+              <div className="skeleton h-3 w-20" />
+            </div>
+          </div>
+
+          <div className="skeleton h-11 w-11" />
+        </div>
+
+        <div
+          className="
+            flex
+            items-center
+            justify-between
+            border-t
+            border-[var(--border-subtle)]
+            py-3
+          "
+        >
+          <div className="skeleton h-11 w-64 max-w-full" />
+        </div>
+      </div>
+    </header>
+  );
+}
+
+export function Navbar() {
+  return (
+    <Suspense fallback={<NavbarFallback />}>
+      <NavbarContent />
+    </Suspense>
   );
 }

@@ -7,6 +7,11 @@ import { Footer } from "@/components/layout/Footer";
 
 import "leaflet/dist/leaflet.css";
 import "./globals.css";
+
+/* =========================================
+   THEME INITIALIZATION
+========================================= */
+
 const themeInitializationScript = `
   (function () {
     try {
@@ -23,6 +28,7 @@ const themeInitializationScript = `
         "data-theme",
         theme
       );
+
     } catch (error) {
       document.documentElement.setAttribute(
         "data-theme",
@@ -31,28 +37,42 @@ const themeInitializationScript = `
     }
   })();
 `;
+
+/* =========================================
+   FONT
+========================================= */
+
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin", "latin-ext"],
   variable: "--font-plus-jakarta",
   display: "swap",
 });
 
+/* =========================================
+   METADATA
+========================================= */
+
 export const metadata: Metadata = {
-  title: "Antikor | Ankara Elektrik ve Su Kesintileri",
+  title: "Antikor | Ankara ve Adıyaman Elektrik ve Su Kesintileri",
 
   description:
-    "Ankara ve 25 ilçesindeki elektrik ve su kesintilerini takip edin. Aktif, planlı ve tamamlanan kesintileri inceleyin.",
+    "Ankara ve Adıyaman'ın toplam 34 ilçesindeki elektrik ve su kesintilerini takip edin. Aktif, planlı ve tamamlanan kesintileri inceleyin.",
 
   applicationName: "Antikor Kesinti",
 
   keywords: [
     "Antikor",
     "Ankara",
+    "Adıyaman",
     "Elektrik kesintisi",
     "Su kesintisi",
     "ASKİ",
     "Başkent EDAŞ",
+    "AKEDAŞ",
     "Ankara kesintileri",
+    "Adıyaman kesintileri",
+    "Planlı kesintiler",
+    "Güncel kesintiler",
   ],
 
   icons: {
@@ -60,6 +80,10 @@ export const metadata: Metadata = {
     apple: "/branding/antikor-logo.png",
   },
 };
+
+/* =========================================
+   ROOT LAYOUT
+========================================= */
 
 export default function RootLayout({
   children,
@@ -75,6 +99,7 @@ export default function RootLayout({
           }}
         />
       </head>
+
       <body
         className={`
           ${plusJakartaSans.variable}

@@ -14,12 +14,27 @@ import { Card } from "@/components/ui/Card";
 import { Badge } from "@/components/ui/Badge";
 
 import type { DistrictSummary } from "@/types/outage";
+import {
+  getDistrictHref,
+  getProvinceName,
+  getProvinceLabel,
+} from "@/utils/province";
 
 interface DistrictCardProps {
   district: DistrictSummary;
+  showProvince?: boolean;
 }
 
-export function DistrictCard({ district }: DistrictCardProps) {
+export function DistrictCard({
+  district,
+  showProvince = true,
+}: DistrictCardProps) {
+  const provinceSlug = district.provinceSlug ?? "ankara";
+
+  const provinceName = getProvinceName(provinceSlug);
+
+  const provinceLabel = getProvinceLabel(provinceSlug);
+
   return (
     <Card
       hoverable
@@ -64,7 +79,33 @@ export function DistrictCard({ district }: DistrictCardProps) {
               >
                 {district.name}
               </h2>
+              {showProvince && (
+                <div
+                  className="
+      mt-1.5 inline-flex
+      items-center gap-1.5
+      rounded-md border
+      border-[var(--border-subtle)]
+      bg-[var(--bg-surface-elevated)]
+      px-2 py-1
+      text-[10px] font-semibold
+      text-[var(--text-primary)]
+    "
+                >
+                  <span
+                    className="
+        rounded border
+        border-[var(--border-strong)]
+        px-1 py-0.5
+        font-extrabold
+      "
+                  >
+                    {provinceLabel}
+                  </span>
 
+                  {provinceName}
+                </div>
+              )}
               <p className="mt-1 text-xs text-[var(--text-muted)]">
                 {district.neighborhoodCount} mahalle
               </p>
@@ -151,7 +192,7 @@ export function DistrictCard({ district }: DistrictCardProps) {
 
         <div className="mt-auto pt-5">
           <Link
-            href={`/ilceler/${district.slug}`}
+            href={getDistrictHref(district.slug, provinceSlug)}
             className="
               flex min-h-11 w-full
               items-center justify-between
