@@ -1,0 +1,4 @@
+# Tüm depo dosyaları için varsayılan kod sahibi
+# Branch protection / Ruleset üzerinde "Require review from Code Owners" aktif edildiğinde
+# main dalına yapılacak tüm PR'lar için @jibeymin onayı zorunlu olur.
+* @jibeymin
